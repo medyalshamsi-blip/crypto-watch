@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-11-29T10:12:09.824Z",
+ "heartbeat": "2026-11-29T18:45:08.329Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,42 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-11-29T18:45:08.329Z",
+   "focus": true,
+   "key": "ETH|touch-down|2026-11-29",
+   "coin": "ETH",
+   "type": "touch-down",
+   "text": "ETH is trading below the bear trigger 1,608.86 (now 1,671.16); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T18:45:08.329Z",
+   "focus": true,
+   "key": "TRUMP|touch-down|2026-11-29",
+   "coin": "TRUMP",
+   "type": "touch-down",
+   "text": "TRUMP is trading below the bear trigger 0.7280 (now 0.7210); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T18:45:08.329Z",
+   "focus": false,
+   "key": "LDO|touch-up|2026-11-29",
+   "coin": "LDO",
+   "type": "touch-up",
+   "text": "LDO is trading above the bull trigger 0.2450 (now 0.2387); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T18:45:08.329Z",
+   "focus": false,
+   "key": "PUMP|touch-up|2026-11-29",
+   "coin": "PUMP",
+   "type": "touch-up",
+   "text": "PUMP is trading above the bull trigger 0.002705 (now 0.002700); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-11-29T10:12:09.824Z",
    "focus": true,
@@ -788,7 +824,11 @@
   "PUMP|brk-down|2026-11-28": 1795917524434,
   "ETHFI|touch-down|2026-11-29": 1795947129824,
   "ORDI|touch-down|2026-11-29": 1795947129824,
-  "KAITO|touch-down|2026-11-29": 1795947129824
+  "KAITO|touch-down|2026-11-29": 1795947129824,
+  "ETH|touch-down|2026-11-29": 1795977908329,
+  "TRUMP|touch-down|2026-11-29": 1795977908329,
+  "LDO|touch-up|2026-11-29": 1795977908329,
+  "PUMP|touch-up|2026-11-29": 1795977908329
  },
- "lastSuccess": "2026-11-29T10:12:09.824Z"
+ "lastSuccess": "2026-11-29T18:45:08.329Z"
 }
