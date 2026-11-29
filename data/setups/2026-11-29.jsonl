@@ -1,0 +1,13 @@
+{"id":"ONDO|ping|1795910400000","coin":"ONDO","wl":true,"type":"ping","t":1795910400000,"price":0.2869,"r":0.0232,"vm":36.7,"buy":0.622,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1795921555374}
+{"id":"ONDO|ping-result|1795910400000","coin":"ONDO","wl":true,"type":"ping-result","t":1795910400000,"of":"ONDO|ping|1795910400000","spikeAt":null,"maxUp":0.0411,"seen":1795921555374}
+{"id":"SAHARA|ping|1795911300000","coin":"SAHARA","wl":true,"type":"ping","t":1795911300000,"price":0.00441,"r":0.0092,"vm":7.64,"buy":0.737,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1795921555374}
+{"id":"SAHARA|ping-result|1795911300000","coin":"SAHARA","wl":true,"type":"ping-result","t":1795911300000,"of":"SAHARA|ping|1795911300000","spikeAt":null,"maxUp":0.0204,"seen":1795921555374}
+{"id":"TIA|ping|1795914000000","coin":"TIA","wl":true,"type":"ping","t":1795914000000,"price":0.3261,"r":0.0099,"vm":4.88,"buy":0.481,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1795921555374}
+{"id":"TIA|ping-result|1795914000000","coin":"TIA","wl":true,"type":"ping-result","t":1795914000000,"of":"TIA|ping|1795914000000","spikeAt":null,"maxUp":0.0123,"seen":1795921555374}
+{"id":"NIGHT|warn-simple|1795914000000","coin":"NIGHT","type":"warn-simple","t":1795914000000,"lv":0.05543,"dist":0.951,"seen":1795921555374}
+{"id":"PEPE|ping|1795914900000","coin":"PEPE","wl":true,"type":"ping","t":1795914900000,"price":0.00000341,"r":0.0089,"vm":3.34,"buy":0.614,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1795921555374}
+{"id":"ESP|warn-simple|1795914900000","coin":"ESP","type":"warn-simple","t":1795914900000,"lv":0.07255,"dist":0.81,"seen":1795921555374}
+{"id":"KERNEL|ping|1795916700000","coin":"KERNEL","wl":true,"type":"ping","t":1795916700000,"price":0.0398,"r":0.0127,"vm":2.25,"buy":0.954,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1795921555374}
+{"id":"TRUMP|ping|1795917600000","coin":"TRUMP","wl":true,"type":"ping","t":1795917600000,"price":0.771,"r":0.0131,"vm":2.2,"buy":0.504,"aboveVwap":true,"above16":true,"confirmed":false,"seen":1795921555374}
+{"id":"CGPT|ping|1795917600000","coin":"CGPT","wl":true,"type":"ping","t":1795917600000,"price":0.01199,"r":0.011,"vm":5.7,"buy":0.954,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1795921555374}
+{"id":"NIGHT|breakout|1795921200000","coin":"NIGHT","type":"breakout","t":1795921200000,"lv":0.05543,"close":0.05633,"vm":3.33,"tb":0.647,"atr4":0.0019146999844427083,"simpleAt":1795914000000,"fullAt":null,"seen":1795921555374}

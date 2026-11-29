@@ -202,3 +202,5 @@
 {"id":"RESOLV|breakout|1795799700000","coin":"RESOLV","type":"breakout","t":1795799700000,"lv":0.01448,"close":0.01449,"vm":5.3,"tb":0.316,"atr4":0.0003273515995361769,"simpleAt":null,"fullAt":null,"seen":1795875525853}
 {"id":"RESOLV|breakout-result|1795799700000","coin":"RESOLV","type":"breakout-result","t":1795799700000,"of":"RESOLV|breakout|1795799700000","spike":true,"spikeAt":1795849200000,"retest":"failed","seen":1795875525853}
 {"id":"RESOLV|retest-fail|1795800600000","coin":"RESOLV","type":"retest-fail","t":1795800600000,"of":"RESOLV|breakout|1795799700000","lv":0.01448,"seen":1795875525853}
+{"id":"XAI|warn-simple|1795783500000","coin":"XAI","type":"warn-simple","t":1795783500000,"lv":0.00588,"dist":0.913,"seen":1795921555374}
+{"id":"WIF|breakout-result|1795819500000","coin":"WIF","type":"breakout-result","t":1795819500000,"of":"WIF|breakout|1795819500000","spike":false,"spikeAt":null,"retest":"retest","seen":1795921555374}
