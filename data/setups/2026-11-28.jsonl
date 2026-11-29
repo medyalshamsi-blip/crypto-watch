@@ -73,3 +73,4 @@
 {"id":"IO|ping-result|1795903200000","coin":"IO","wl":true,"type":"ping-result","t":1795903200000,"of":"IO|ping|1795903200000","spikeAt":null,"maxUp":0.0074,"seen":1795921555374}
 {"id":"LDO|ping|1795909500000","coin":"LDO","wl":true,"type":"ping","t":1795909500000,"price":0.2394,"r":0.008,"vm":2.06,"buy":0.748,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1795921555374}
 {"id":"LDO|ping-result|1795909500000","coin":"LDO","wl":true,"type":"ping-result","t":1795909500000,"of":"LDO|ping|1795909500000","spikeAt":null,"maxUp":0,"seen":1795921555374}
+{"id":"OPG|breakout-result|1795876200000","coin":"OPG","type":"breakout-result","t":1795876200000,"of":"OPG|breakout|1795876200000","spike":false,"spikeAt":null,"retest":"failed","seen":1795984793005}
