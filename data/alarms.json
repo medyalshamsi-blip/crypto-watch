@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-11-29T01:58:44.434Z",
+ "heartbeat": "2026-11-29T10:12:09.824Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,33 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-11-29T10:12:09.824Z",
+   "focus": true,
+   "key": "ETHFI|touch-down|2026-11-29",
+   "coin": "ETHFI",
+   "type": "touch-down",
+   "text": "ETHFI is trading below the bear trigger 0.4143 (now 0.4115); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T10:12:09.824Z",
+   "focus": true,
+   "key": "ORDI|touch-down|2026-11-29",
+   "coin": "ORDI",
+   "type": "touch-down",
+   "text": "ORDI is trading below the bear trigger 2.453 (now 2.457); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T10:12:09.824Z",
+   "focus": false,
+   "key": "KAITO|touch-down|2026-11-29",
+   "coin": "KAITO",
+   "type": "touch-down",
+   "text": "KAITO is trading below the bear trigger 0.1436 (now 0.1401); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-11-29T01:58:44.434Z",
    "focus": true,
@@ -758,7 +785,10 @@
   "MAGIC|brk-down|2026-11-28": 1795917524434,
   "ORCA|brk-down|2026-11-28": 1795917524434,
   "ONDO|touch-up|2026-11-29": 1795917524434,
-  "PUMP|brk-down|2026-11-28": 1795917524434
+  "PUMP|brk-down|2026-11-28": 1795917524434,
+  "ETHFI|touch-down|2026-11-29": 1795947129824,
+  "ORDI|touch-down|2026-11-29": 1795947129824,
+  "KAITO|touch-down|2026-11-29": 1795947129824
  },
- "lastSuccess": "2026-11-29T01:58:44.434Z"
+ "lastSuccess": "2026-11-29T10:12:09.824Z"
 }
