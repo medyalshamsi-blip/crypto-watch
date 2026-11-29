@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-11-28T21:03:13.669Z",
+ "heartbeat": "2026-11-29T01:58:44.434Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,276 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": true,
+   "key": "TRUMP|close-down|2026-11-28",
+   "coin": "TRUMP",
+   "type": "close-down",
+   "text": "TRUMP closed 2026-11-28 at 0.7550, below the bear trigger 0.7900",
+   "strong": true
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": false,
+   "key": "IO|close-down|2026-11-28",
+   "coin": "IO",
+   "type": "close-down",
+   "text": "IO closed 2026-11-28 at 0.09400, below the bear trigger 0.09510",
+   "strong": true
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": false,
+   "key": "KAITO|close-down|2026-11-28",
+   "coin": "KAITO",
+   "type": "close-down",
+   "text": "KAITO closed 2026-11-28 at 0.1465, below the bear trigger 0.1475",
+   "strong": true
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": false,
+   "key": "KERNEL|close-down|2026-11-28",
+   "coin": "KERNEL",
+   "type": "close-down",
+   "text": "KERNEL closed 2026-11-28 at 0.03930, below the bear trigger 0.04090",
+   "strong": true
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": false,
+   "key": "KERNEL|struct-down|2026-11-28",
+   "coin": "KERNEL",
+   "type": "struct-down",
+   "text": "KERNEL daily CHoCH down: closed 2026-11-28 at 0.03930 below the swing at 0.04090",
+   "strong": true
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": false,
+   "key": "SAHARA|close-down|2026-11-28",
+   "coin": "SAHARA",
+   "type": "close-down",
+   "text": "SAHARA closed 2026-11-28 at 0.004370, below the bear trigger 0.004830",
+   "strong": true
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": false,
+   "key": "SAHARA|struct-down|2026-11-28",
+   "coin": "SAHARA",
+   "type": "struct-down",
+   "text": "SAHARA daily CHoCH down: closed 2026-11-28 at 0.004370 below the swing at 0.004830",
+   "strong": true
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": true,
+   "key": "PEPE|brk-down|2026-11-28",
+   "coin": "PEPE",
+   "type": "brk-down",
+   "text": "PEPE daily breakout down through a support / resistance area on 2026-11-28, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": true,
+   "key": "ETHFI|brk-down|2026-11-28",
+   "coin": "ETHFI",
+   "type": "brk-down",
+   "text": "ETHFI daily breakout down through a support / resistance area on 2026-11-28, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": true,
+   "key": "TRUMP|spike|2026-11-28",
+   "coin": "TRUMP",
+   "type": "spike",
+   "text": "TRUMP daily volume 3.8× its 20-day average on 2026-11-28, 46% taker buys, red candle",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": true,
+   "key": "TRUMP|struct-down|2026-11-28",
+   "coin": "TRUMP",
+   "type": "struct-down",
+   "text": "TRUMP daily BoS down: closed 2026-11-28 at 0.7550 below the swing at 0.7900",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": true,
+   "key": "TRUMP|brk-down|2026-11-28",
+   "coin": "TRUMP",
+   "type": "brk-down",
+   "text": "TRUMP daily breakout down out of the 20-day range on 2026-11-28, volume 3.8× average",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": true,
+   "key": "ORDI|brk-down|2026-11-28",
+   "coin": "ORDI",
+   "type": "brk-down",
+   "text": "ORDI daily breakout down through a support / resistance area on 2026-11-28, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": false,
+   "key": "SOL|brk-down|2026-11-28",
+   "coin": "SOL",
+   "type": "brk-down",
+   "text": "SOL daily breakout down through a support / resistance area on 2026-11-28, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": false,
+   "key": "TAO|brk-down|2026-11-28",
+   "coin": "TAO",
+   "type": "brk-down",
+   "text": "TAO daily breakout down through a support / resistance area on 2026-11-28, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": false,
+   "key": "IO|struct-down|2026-11-28",
+   "coin": "IO",
+   "type": "struct-down",
+   "text": "IO daily BoS down: closed 2026-11-28 at 0.09400 below the swing at 0.09510",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": false,
+   "key": "IO|brk-down|2026-11-28",
+   "coin": "IO",
+   "type": "brk-down",
+   "text": "IO daily breakout down through a support / resistance area on 2026-11-28, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": false,
+   "key": "TIA|brk-down|2026-11-28",
+   "coin": "TIA",
+   "type": "brk-down",
+   "text": "TIA daily breakout down through a support / resistance area on 2026-11-28, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": false,
+   "key": "KAITO|struct-down|2026-11-28",
+   "coin": "KAITO",
+   "type": "struct-down",
+   "text": "KAITO daily BoS down: closed 2026-11-28 at 0.1465 below the swing at 0.1475",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": false,
+   "key": "TRB|brk-down|2026-11-28",
+   "coin": "TRB",
+   "type": "brk-down",
+   "text": "TRB daily breakout down through a support / resistance area on 2026-11-28, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": false,
+   "key": "FTT|brk-down|2026-11-28",
+   "coin": "FTT",
+   "type": "brk-down",
+   "text": "FTT daily breakout down through a support / resistance area on 2026-11-28, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": false,
+   "key": "KERNEL|brk-down|2026-11-28",
+   "coin": "KERNEL",
+   "type": "brk-down",
+   "text": "KERNEL daily breakout down through a support / resistance area on 2026-11-28, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": false,
+   "key": "BONK|brk-down|2026-11-28",
+   "coin": "BONK",
+   "type": "brk-down",
+   "text": "BONK daily breakout down through a support / resistance area on 2026-11-28, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": false,
+   "key": "SAHARA|touch-down|2026-11-29",
+   "coin": "SAHARA",
+   "type": "touch-down",
+   "text": "SAHARA is trading below the bear trigger 0.004360 (now 0.004380); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": false,
+   "key": "SAHARA|brk-down|2026-11-28",
+   "coin": "SAHARA",
+   "type": "brk-down",
+   "text": "SAHARA daily breakout down out of the 20-day range on 2026-11-28, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": false,
+   "key": "SUI|brk-down|2026-11-28",
+   "coin": "SUI",
+   "type": "brk-down",
+   "text": "SUI daily breakout down through a support / resistance area on 2026-11-28, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": false,
+   "key": "MAGIC|brk-down|2026-11-28",
+   "coin": "MAGIC",
+   "type": "brk-down",
+   "text": "MAGIC daily breakout down through a support / resistance area on 2026-11-28, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": false,
+   "key": "ORCA|brk-down|2026-11-28",
+   "coin": "ORCA",
+   "type": "brk-down",
+   "text": "ORCA daily breakout down through a support / resistance area on 2026-11-28, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": false,
+   "key": "ONDO|touch-up|2026-11-29",
+   "coin": "ONDO",
+   "type": "touch-up",
+   "text": "ONDO is trading above the bull trigger 0.2986 (now 0.2899); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-11-29T01:58:44.434Z",
+   "focus": false,
+   "key": "PUMP|brk-down|2026-11-28",
+   "coin": "PUMP",
+   "type": "brk-down",
+   "text": "PUMP daily breakout down through a support / resistance area on 2026-11-28, on low volume",
+   "strong": false
+  },
   {
    "at": "2026-11-28T21:03:13.669Z",
    "focus": false,
@@ -458,7 +728,37 @@
   "IO|touch-down|2026-11-28": 1795871760781,
   "KERNEL|touch-down|2026-11-28": 1795871760781,
   "SAHARA|touch-down|2026-11-28": 1795871760781,
-  "KAITO|touch-down|2026-11-28": 1795899793669
+  "KAITO|touch-down|2026-11-28": 1795899793669,
+  "PEPE|brk-down|2026-11-28": 1795917524434,
+  "ETHFI|brk-down|2026-11-28": 1795917524434,
+  "TRUMP|close-down|2026-11-28": 1795917524434,
+  "TRUMP|spike|2026-11-28": 1795917524434,
+  "TRUMP|struct-down|2026-11-28": 1795917524434,
+  "TRUMP|brk-down|2026-11-28": 1795917524434,
+  "ORDI|brk-down|2026-11-28": 1795917524434,
+  "SOL|brk-down|2026-11-28": 1795917524434,
+  "TAO|brk-down|2026-11-28": 1795917524434,
+  "IO|close-down|2026-11-28": 1795917524434,
+  "IO|struct-down|2026-11-28": 1795917524434,
+  "IO|brk-down|2026-11-28": 1795917524434,
+  "TIA|brk-down|2026-11-28": 1795917524434,
+  "KAITO|close-down|2026-11-28": 1795917524434,
+  "KAITO|struct-down|2026-11-28": 1795917524434,
+  "TRB|brk-down|2026-11-28": 1795917524434,
+  "FTT|brk-down|2026-11-28": 1795917524434,
+  "KERNEL|close-down|2026-11-28": 1795917524434,
+  "KERNEL|struct-down|2026-11-28": 1795917524434,
+  "KERNEL|brk-down|2026-11-28": 1795917524434,
+  "BONK|brk-down|2026-11-28": 1795917524434,
+  "SAHARA|close-down|2026-11-28": 1795917524434,
+  "SAHARA|touch-down|2026-11-29": 1795917524434,
+  "SAHARA|struct-down|2026-11-28": 1795917524434,
+  "SAHARA|brk-down|2026-11-28": 1795917524434,
+  "SUI|brk-down|2026-11-28": 1795917524434,
+  "MAGIC|brk-down|2026-11-28": 1795917524434,
+  "ORCA|brk-down|2026-11-28": 1795917524434,
+  "ONDO|touch-up|2026-11-29": 1795917524434,
+  "PUMP|brk-down|2026-11-28": 1795917524434
  },
- "lastSuccess": "2026-11-28T21:03:13.669Z"
+ "lastSuccess": "2026-11-29T01:58:44.434Z"
 }
