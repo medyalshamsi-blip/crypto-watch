@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-11-30T09:45:38.654Z",
+ "heartbeat": "2026-11-30T22:57:00.298Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,42 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-11-30T22:57:00.298Z",
+   "focus": true,
+   "key": "JASMY|touch-down|2026-11-30",
+   "coin": "JASMY",
+   "type": "touch-down",
+   "text": "JASMY is trading below the bear trigger 0.002950 (now 0.003020); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-11-30T22:57:00.298Z",
+   "focus": true,
+   "key": "TRUMP|touch-down|2026-11-30",
+   "coin": "TRUMP",
+   "type": "touch-down",
+   "text": "TRUMP is trading below the bear trigger 0.6880 (now 0.7460); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-11-30T22:57:00.298Z",
+   "focus": false,
+   "key": "DOGE|touch-up|2026-11-30",
+   "coin": "DOGE",
+   "type": "touch-up",
+   "text": "DOGE is trading above the bull trigger 0.05910 (now 0.05907); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-11-30T22:57:00.298Z",
+   "focus": false,
+   "key": "SAHARA|touch-down|2026-11-30",
+   "coin": "SAHARA",
+   "type": "touch-down",
+   "text": "SAHARA is trading below the bear trigger 0.004250 (now 0.004350); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-11-30T09:45:38.654Z",
    "focus": true,
@@ -908,7 +944,11 @@
   "LDO|brk-down|2026-11-29": 1796000043631,
   "GRT|brk-up|2026-11-29": 1796000043631,
   "ETHFI|touch-down|2026-11-30": 1796031938654,
-  "ORCA|touch-up|2026-11-30": 1796031938654
+  "ORCA|touch-up|2026-11-30": 1796031938654,
+  "JASMY|touch-down|2026-11-30": 1796079420298,
+  "TRUMP|touch-down|2026-11-30": 1796079420298,
+  "DOGE|touch-up|2026-11-30": 1796079420298,
+  "SAHARA|touch-down|2026-11-30": 1796079420298
  },
- "lastSuccess": "2026-11-30T09:45:38.654Z"
+ "lastSuccess": "2026-11-30T22:57:00.298Z"
 }
