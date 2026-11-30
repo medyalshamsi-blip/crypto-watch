@@ -191,3 +191,4 @@
 {"id":"ZEN|ping-result|1795995900000","coin":"ZEN","wl":true,"type":"ping-result","t":1795995900000,"of":"ZEN|ping|1795995900000","spikeAt":null,"maxUp":0.0185,"seen":1796006715414}
 {"id":"ONDO|ping|1795995900000","coin":"ONDO","wl":true,"type":"ping","t":1795995900000,"price":0.277,"r":0.0128,"vm":2.87,"buy":0.893,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1796006715414}
 {"id":"ONDO|ping-result|1795995900000","coin":"ONDO","wl":true,"type":"ping-result","t":1795995900000,"of":"ONDO|ping|1795995900000","spikeAt":null,"maxUp":0.0101,"seen":1796006715414}
+{"id":"ESP|breakout-result|1795932900000","coin":"ESP","type":"breakout-result","t":1795932900000,"of":"ESP|breakout|1795932900000","spike":false,"spikeAt":null,"retest":"failed","seen":1796046970131}
