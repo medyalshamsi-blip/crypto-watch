@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-11-29T18:45:08.329Z",
+ "heartbeat": "2026-11-30T00:54:03.631Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,60 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-11-30T00:54:03.631Z",
+   "focus": true,
+   "key": "TRUMP|close-down|2026-11-29",
+   "coin": "TRUMP",
+   "type": "close-down",
+   "text": "TRUMP closed 2026-11-29 at 0.7110, below the bear trigger 0.7280",
+   "strong": true
+  },
+  {
+   "at": "2026-11-30T00:54:03.631Z",
+   "focus": true,
+   "key": "INIT|brk-up|2026-11-29",
+   "coin": "INIT",
+   "type": "brk-up",
+   "text": "INIT daily breakout up through a support / resistance area on 2026-11-29, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-11-30T00:54:03.631Z",
+   "focus": true,
+   "key": "ZRO|brk-up|2026-11-29",
+   "coin": "ZRO",
+   "type": "brk-up",
+   "text": "ZRO daily breakout up through a support / resistance area on 2026-11-29, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-11-30T00:54:03.631Z",
+   "focus": false,
+   "key": "LDO|spike|2026-11-29",
+   "coin": "LDO",
+   "type": "spike",
+   "text": "LDO daily volume 3.7× its 20-day average on 2026-11-29, 52% taker buys, red candle; not bullish yet",
+   "strong": false
+  },
+  {
+   "at": "2026-11-30T00:54:03.631Z",
+   "focus": false,
+   "key": "LDO|brk-down|2026-11-29",
+   "coin": "LDO",
+   "type": "brk-down",
+   "text": "LDO daily breakout down through a support / resistance area on 2026-11-29, volume 3.7× average",
+   "strong": false
+  },
+  {
+   "at": "2026-11-30T00:54:03.631Z",
+   "focus": false,
+   "key": "GRT|brk-up|2026-11-29",
+   "coin": "GRT",
+   "type": "brk-up",
+   "text": "GRT daily breakout up through a support / resistance area on 2026-11-29, on low volume",
+   "strong": false
+  },
   {
    "at": "2026-11-29T18:45:08.329Z",
    "focus": true,
@@ -828,7 +882,13 @@
   "ETH|touch-down|2026-11-29": 1795977908329,
   "TRUMP|touch-down|2026-11-29": 1795977908329,
   "LDO|touch-up|2026-11-29": 1795977908329,
-  "PUMP|touch-up|2026-11-29": 1795977908329
+  "PUMP|touch-up|2026-11-29": 1795977908329,
+  "INIT|brk-up|2026-11-29": 1796000043631,
+  "ZRO|brk-up|2026-11-29": 1796000043631,
+  "TRUMP|close-down|2026-11-29": 1796000043631,
+  "LDO|spike|2026-11-29": 1796000043631,
+  "LDO|brk-down|2026-11-29": 1796000043631,
+  "GRT|brk-up|2026-11-29": 1796000043631
  },
- "lastSuccess": "2026-11-29T18:45:08.329Z"
+ "lastSuccess": "2026-11-30T00:54:03.631Z"
 }
