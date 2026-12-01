@@ -276,6 +276,50 @@ dialog form{padding:18px;display:grid;gap:12px;overflow:auto;max-height:88vh}
   .stack td:empty{display:none}.board td{white-space:normal}.stack td.n{text-align:start}.board td.opt{display:none}
   .stack td.wrap{margin:0;max-width:none;min-width:0}.stack .rtag{white-space:normal}
 }
+/* ---- round 14: updated-X-ago labels, market charts, zones loop, new test radars ---- */
+.card[data-upd]{position:relative;padding-bottom:28px}
+.card[data-upd]::after{content:attr(data-upd);position:absolute;right:14px;bottom:7px;font-size:11.5px;color:var(--ink3);pointer-events:none}
+.card.updold[data-upd]::after{color:var(--orange)}
+.mx2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+@media (max-width:900px){.mx2{grid-template-columns:minmax(0,1fr)}}
+.mxgap{margin-top:16px}
+.mxbig{font-size:32px;font-weight:650;letter-spacing:-.01em;margin:2px 0 6px}
+.mxbar{display:flex;height:14px;border-radius:7px;overflow:hidden;margin:8px 0;background:var(--soft)}.mxbar i{display:block;height:100%}
+.mxkey{display:flex;flex-wrap:wrap;gap:4px 14px;margin:4px 0}
+.mxkey i,.rbleg i,.mxleg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;flex:none}
+.gauge{position:relative;height:12px;border-radius:6px;margin:14px 0 6px;background:linear-gradient(90deg,var(--orange),var(--grid) 50%,var(--violet))}
+.gauge i{position:absolute;top:-5px;width:4px;height:22px;background:var(--ink);border-radius:2px;transform:translateX(-50%)}
+.gauge span{position:absolute;top:0;width:1px;height:12px;background:var(--card)}
+.gaugek{display:flex;justify-content:space-between;font-size:12px;margin:0 0 8px}
+.rbtwo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.rbtwo h4{margin:6px 0 4px;font-size:13px}
+.mxl{list-style:none;margin:0;padding:0;font-size:13.5px}.mxl li{padding:2px 0}
+.donutwrap{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:16px;align-items:center}
+@media (max-width:640px){.donutwrap{grid-template-columns:minmax(0,1fr)}}
+.donut{width:100%;max-width:230px;margin:0 auto;display:block}
+.mxleg td,.mxleg th{padding:3px 8px}.mxleg td:first-child{white-space:nowrap}
+.mxfig{width:100%;overflow:hidden;margin:4px 0 8px}.mxsvg{width:100%;height:auto;display:block}
+.rbleg{list-style:none;margin:6px 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:3px 16px;font-size:13px}
+.rbleg li{display:flex;align-items:center;gap:6px}.rbleg i{width:12px;height:12px;border-radius:3px;margin:0}.rbleg small{color:var(--ink3);margin-left:auto}.rbnow{font-weight:700}
+.zwrap{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:18px;align-items:start}
+@media (max-width:900px){.zwrap{grid-template-columns:minmax(0,1fr)}}
+.zflow{width:100%;height:auto;display:block;max-width:460px;margin:0 auto}
+.zarc{cursor:pointer;stroke-width:1.5;transition:opacity .15s}.zarc:hover,.zarc.sel{opacity:.8;stroke-width:3}
+.zlink{fill:none;stroke-linecap:round;stroke-dasharray:6 7;animation:zdash 1.1s linear infinite;opacity:.85}
+@keyframes zdash{to{stroke-dashoffset:-13}}
+@media (prefers-reduced-motion:reduce){.zlink{animation:none}}
+.zwrap h4{margin:8px 0 4px;font-size:13.5px}
+.zl{list-style:none;margin:0 0 8px;padding:0;font-size:13.5px}.zl li{padding:5px 0;border-top:1px solid var(--grid);line-height:1.4}.zl li:first-child{border-top:0}
+.vrbox{max-height:340px;overflow:auto;border:1px solid var(--grid);border-radius:10px}
+.board{width:100%;border-collapse:collapse;font-size:13px}.board th,.board td{padding:5px 9px;text-align:left;border-bottom:1px solid var(--grid);white-space:nowrap}.board th.n,.board td.n{text-align:right}
+.board th{color:var(--ink3);font-weight:500;position:sticky;top:0;background:var(--card)}
+tr.hit{background:var(--upbg)}
+.bkp{list-style:none;margin:6px 0 0;padding:0;font-size:13px}.bkp li{padding:3px 0}
+.cfbox{border:1px solid var(--grid);border-radius:10px;padding:10px 12px;margin:10px 0}
+.cfbox.green{border-color:var(--up);background:var(--upbg)}
+.cfbox h4{margin:0 0 6px;font-size:13.5px}.cfbox ul{list-style:none;margin:0;padding:0}
+.cfbox li{padding:5px 0;border-top:1px solid var(--grid);line-height:2}.cfbox li:first-child{border-top:0}.cfg .lnk{font-weight:700}
+.banner.cfalert{border-color:var(--up);background:var(--upbg);justify-content:space-between}
+.card.full{grid-column:1/-1}
 </style>
 </head>
 <body>
@@ -303,7 +347,7 @@ dialog form{padding:18px;display:grid;gap:12px;overflow:auto;max-height:88vh}
     <button role="tab" id="tab-notes" data-tab="notes" aria-controls="p-notes">Notes</button>
   </nav>
 </div></div>
-<div class="wrap msgs"><div id="banner"></div><div id="problems"></div><div id="lite"></div></div>
+<div class="wrap msgs"><div id="banner"></div><div id="problems"></div><div id="cfBanner"></div><div id="lite"></div></div>
 
 <main>
 <div id="p-summary" class="tabp" role="tabpanel" aria-labelledby="tab-summary" hidden><div class="wrap">
@@ -333,14 +377,22 @@ dialog form{padding:18px;display:grid;gap:12px;overflow:auto;max-height:88vh}
   <h2>Market regime</h2>
   <div class="tiles" id="tiles"></div>
 </div></section>
+<section class="band" id="mxBand"><div class="wrap">
+  <div class="head"><h2>Market charts</h2><p class="note" id="mxStatus"></p></div>
+  <div class="mx2"><div class="card" id="mxCap"></div><div class="card" id="mxAlt"></div></div>
+  <div class="card mxgap" id="mxFlow"></div>
+  <div class="card mxgap" id="mxCo"></div>
+  <div class="card mxgap" id="mxPi"></div>
+  <div class="card mxgap" id="mxRb"></div>
+</div></section>
 
 <section class="band"><div class="wrap two">
-  <div class="card">
+  <div id="cycCard" class="card">
     <h2>Cycle clock</h2>
     <div class="fig" id="cycleFig"><svg id="cycleSvg" role="img" aria-label="Days since the cycle peak and since the halving, against past cycle lows"></svg></div>
     <div id="cycleText" class="note"></div>
   </div>
-  <div class="card">
+  <div id="zonesCard" class="card">
     <h2>Buy zones</h2>
     <div id="zones"><p class="note">Waiting for BTC and ETH prices.</p></div>
   </div>
@@ -354,11 +406,11 @@ dialog form{padding:18px;display:grid;gap:12px;overflow:auto;max-height:88vh}
   <div class="head"><h2>Watchlist</h2><p class="note">Indicators on daily candles (UTC), today's candle included. Click a coin for the chart.</p></div>
   <div id="wlSum" class="wlsum"></div>
   <div class="two wlx">
-    <div class="card"><div class="head"><h3>Breadth, last 30 days</h3><p class="note">Playbook verdicts per day</p></div><div class="fig bfig"><svg id="breadthSvg" role="img" aria-label="Number of bullish, mixed and bearish coins per day over the last 30 days"></svg></div><div id="breadthNote" class="note"></div></div>
-    <div class="card"><div class="head"><h3>Coin groups</h3><button class="btn sm" id="btnEdit" aria-expanded="false">Edit coins and groups</button></div><div id="groups"></div></div>
+    <div id="brdCard" class="card"><div class="head"><h3>Breadth, last 30 days</h3><p class="note">Playbook verdicts per day</p></div><div class="fig bfig"><svg id="breadthSvg" role="img" aria-label="Number of bullish, mixed and bearish coins per day over the last 30 days"></svg></div><div id="breadthNote" class="note"></div></div>
+    <div id="grpCard" class="card"><div class="head"><h3>Coin groups</h3><button class="btn sm" id="btnEdit" aria-expanded="false">Edit coins and groups</button></div><div id="groups"></div></div>
   </div>
   <div id="editor" class="card editor" hidden></div>
-  <div class="card heat"><div class="head"><h3>Daily moves, last 14 days</h3><p class="note">Close-to-close %, UTC days; the last column is today, still forming</p></div><div class="scroll" id="heat"></div></div>
+  <div id="heatCard" class="card heat"><div class="head"><h3>Daily moves, last 14 days</h3><p class="note">Close-to-close %, UTC days; the last column is today, still forming</p></div><div class="scroll" id="heat"></div></div>
   <div id="changes" class="changes"></div>
   <div id="alerts" class="alerts"></div>
   <div id="alarms" class="card alarms" hidden></div>
@@ -387,6 +439,10 @@ dialog form{padding:18px;display:grid;gap:12px;overflow:auto;max-height:88vh}
 
 <div id="p-test" class="tabp" role="tabpanel" aria-labelledby="tab-test" hidden>
   <p class="note" id="tsStatus">The test radars read the same 20 days of Binance candles as the Radar tab.</p>
+  <section class="card ts" id="cfCard" hidden>
+    <div class="head"><h2>On several radars at once</h2><p class="note">Coins more than one radar flags; green when the volume-candle test is passed</p></div>
+    <div id="cfBody"></div>
+  </section>
   <div class="tsgrid">
     <section class="card radar ts" id="swCard">
       <div class="head"><h2>Sweep &amp; Wyckoff radar</h2><p class="note">Stop hunts that close back inside, Wyckoff springs, upthrusts and range breaks</p></div>
@@ -403,7 +459,28 @@ dialog form{padding:18px;display:grid;gap:12px;overflow:auto;max-height:88vh}
       <div class="tsbrief" id="flBrief"></div>
     </section>
   </div>
-  <p class="note">Both radars are being tested: a hit marks a coin to look at, not an entry. "What a hit has meant" compares the hits of the last 20 days with every hour of the same coins. Read-only; not financial advice.</p>
+  <div class="tsgrid" style="margin-top:14px">
+    <section class="card radar ts" id="vrCard" hidden>
+      <div class="head"><h2>Volume-candle radar</h2><p class="note" id="vrStatus"></p></div>
+      <p class="note">A 15-minute candle with buy (or sell) volume of 2.5× or more the average of the 20 before it puts the coin on the watch list for 24 hours; a group of such candles counts once. If the coin then gains 5% or more in one hour, the radar looks in the same hour for a 15-minute burst: +5% over 3 candles or +10% in one candle. Both met = a green circle, bigger the bigger the gain.</p>
+      <div class="rcbox"><canvas id="vrCan" aria-label="Volume-candle radar: closer to the centre = a newer confirmation; angle is the coin group; green circles are coins that passed both tests, bigger for a bigger gain"></canvas><div class="rctip" id="vrTip" hidden></div></div>
+      <div class="rclegend"><span><i style="background:var(--up)"></i>passed: +5% in 1 h and a 15m burst</span><span>rings: 1 h, 3 h, 6 h, edge 24 h</span><span>size: gain</span></div>
+      <div class="tsbrief" id="vrBrief"></div>
+    </section>
+    <section class="card radar ts" id="bkCard" hidden>
+      <div class="head"><h2>Book-strategy radar</h2><p class="note" id="bkStatus"></p></div>
+      <p class="note">Each coin's daily chart is checked against six strategy checklists from your trading books. The centre is a 100% match; the further out, the weaker the match. Each sector is one strategy, and a coin sits in the sector of its best match. A match to a checklist, not odds of winning.</p>
+      <div class="tstools"><label>Coins <select id="bkShow"><option value="all">All tracked coins</option><option value="focus">Focus list only</option></select></label><label>Show matches of <select id="bkMin"><option value="20">20% or more</option><option value="40">40% or more</option><option value="60">60% or more</option><option value="80">80% or more</option></select></label></div>
+      <div class="rcbox"><canvas id="bkCan" aria-label="Book-strategy radar: the centre is a 100% match to a strategy checklist; each sector is one strategy; green leans long, red leans short, grey direction open"></canvas><div class="rctip" id="bkTip" hidden></div></div>
+      <div class="rclegend"><span><i style="background:var(--up)"></i>long setup</span><span><i style="background:var(--down)"></i>short setup</span><span><i style="background:var(--ink3)"></i>direction still open</span><span>rings: 75%, 50%, 20% match</span></div>
+      <div class="tsbrief" id="bkBrief"></div>
+    </section>
+  </div>
+  <section class="card ts" id="spCard" hidden style="margin-top:14px">
+    <div class="head"><h2>Spike radar: 15-minute volume spikes</h2><p class="note">Nine coins, the cleaned Notification. Activity, not direction.</p></div>
+    <div class="tsbrief" id="spBrief"></div>
+  </section>
+  <p class="note">The test radars are being tested: a hit marks a coin to look at, not an entry. "What a hit has meant" compares the hits of the last 20 days with every hour of the same coins. Read-only; not financial advice.</p>
 </div>
 <div id="p-radar" class="tabp" role="tabpanel" aria-labelledby="tab-radar" hidden>
   <section class="card radar" id="rcCard">
@@ -418,9 +495,9 @@ dialog form{padding:18px;display:grid;gap:12px;overflow:auto;max-height:88vh}
     <div class="head"><h2>Heat maps</h2><p class="note" id="rhStatus"></p></div>
     <h4>Signals by coin (nearest to a trigger first)</h4><div class="scroll" id="rhSig"></div>
     <h4>Coins by hour: each 1H candle's move, last 24 hours (• = a 15m ping in that hour)</h4><div class="scroll" id="rhHour"></div>
-    <p class="note">Signals: the latest radar hit (1H within 6 hours, 15m within 2 hours); darker = stronger, green bullish, red bearish. Buyers: taker buys over the last 4 closed 15m candles. vs BTC: the coin's move minus BTC's over the last 12 closed 15m candles. Hours are your local time; the coloured band marks the Asia, London and New York sessions.</p>
+    <p class="note">Signals: the latest radar hit (1H within 6 hours, 15m within 2 hours); darker = stronger, green bullish, red bearish. Buyers: taker buys over the last 4 closed 15m candles. vs BTC: the coin's move minus BTC's over the last 12 closed 15m candles. Hours are UAE time; the coloured band marks the Asia, London and New York sessions.</p>
   </section>
-  <section class="card radar">
+  <section id="rdCard" class="card radar">
     <div class="head"><h2>Radar: early moves across Binance</h2><p class="note" id="rdStatus"></p></div>
     <div class="tools rdtools"><label>24-hour volume at least <select id="rdMinVol"><option value="1000000">$1M</option><option value="2000000">$2M</option><option value="5000000">$5M</option><option value="20000000">$20M</option></select></label>
       <label>Show <select id="rdDir"><option value="up">Bullish hits</option><option value="all">All hits</option><option value="down">Bearish hits</option></select></label>
@@ -459,7 +536,7 @@ dialog form{padding:18px;display:grid;gap:12px;overflow:auto;max-height:88vh}
 </div>
 <div id="p-chart" class="tabp" role="tabpanel" aria-labelledby="tab-chart" hidden>
 <section class="band"><div class="wrap detail">
-  <div class="card">
+  <div id="chartCard" class="card">
     <div class="bar">
       <select id="selCoin" aria-label="Coin or macro chart"></select>
       <form class="look sm" id="lookForm2" autocomplete="off"><input name="sym" placeholder="Check a coin" aria-label="Check any coin" spellcheck="false" autocapitalize="characters"><button class="btn" type="submit">Go</button><span class="note lookMsg" aria-live="polite"></span></form>
@@ -480,14 +557,14 @@ dialog form{padding:18px;display:grid;gap:12px;overflow:auto;max-height:88vh}
   <aside class="card side" id="side"><p class="note">Pick a coin.</p></aside>
 </div></section>
 
-<section class="band"><div class="wrap"><div class="card">
+<section class="band"><div class="wrap"><div id="intraCard" class="card">
   <div class="head"><h2>Intraday setups</h2><p class="note" id="intraNote"></p></div>
   <div id="intra"></div>
 </div></div></section>
 </div>
 
 <div id="p-portfolio" class="tabp" role="tabpanel" aria-labelledby="tab-portfolio" hidden>
-<section class="band"><div class="wrap"><div class="card"><h2>Holdings and risk</h2><div id="hold"></div></div></div></section>
+<section class="band"><div class="wrap"><div id="holdCard" class="card"><h2>Holdings and risk</h2><div id="hold"></div></div></div></section>
 </div>
 <div id="p-notes" class="tabp" role="tabpanel" aria-labelledby="tab-notes" hidden>
 <section class="band"><div class="wrap"><div class="card notes">
@@ -505,7 +582,7 @@ dialog form{padding:18px;display:grid;gap:12px;overflow:auto;max-height:88vh}
 </main>
 
 <footer class="band foot"><div class="wrap">
-  <p><b>How it reads.</b> Main read: close vs EMA200, EMA20 vs EMA50, MACD vs its signal and vs zero, RSI above 55 or below 45 (+3 or more Bullish, −3 or less Bearish). Playbook: the rules of your trading books, the same scanner as the Python version. <b>WAIT</b> when no key level is at price, or when R:R is below 1:3 on both sides. Triggers count on a daily close (00:00 UTC, 01:00 Berlin); an intraday touch only highlights the row. Odds come from a zero-drift block bootstrap (20,000 paths, volatility 0.6×RV30 + 0.4×RV90): they measure how far normal volatility can carry price, not where it will go.</p>
+  <p><b>How it reads.</b> Main read: close vs EMA200, EMA20 vs EMA50, MACD vs its signal and vs zero, RSI above 55 or below 45 (+3 or more Bullish, −3 or less Bearish). Playbook: the rules of your trading books, the same scanner as the Python version. <b>WAIT</b> when no key level is at price, or when R:R is below 1:3 on both sides. Triggers count on a daily close (00:00 UTC, 04:00 UAE time); an intraday touch only highlights the row. Odds come from a zero-drift block bootstrap (20,000 paths, volatility 0.6×RV30 + 0.4×RV90): they measure how far normal volatility can carry price, not where it will go.</p>
   <p id="srcNote"></p>
   <p>Read-only: no orders, no exchange keys, nothing sent to TradingView beyond reading data. Not financial advice.</p>
 </div></footer>
@@ -1888,6 +1965,450 @@ const PAT = (() => {
   return { P, NAME, BIAS, find, rejections, atr, pivots };
 })();
 
+// <<engine:bookradar>> generated by engine/embed.py from engine/bookradar.js: edit that file, then run the script
+// Book-strategy radar (round 14). Rules only, no network. Not financial advice.
+// For one coin's daily chart it scores how closely the chart matches each strategy of the trading playbook (the five books):
+// the share of the strategy's checklist that is true right now, each item weighted. 100% = every item is true (the centre of
+// the circle). It measures how much the chart LOOKS LIKE the book setup, not how often that setup wins: the playbook's own tests
+// (section 13) found no reliable edge, so this is a structured second opinion, not odds.
+// Inputs: d = daily candles {t,o,h,l,c,v}; x = Playbook.scan(d) of the same candles; pats = PAT.find(d, n); PB = Playbook (helpers).
+const BK = (() => {
+  const STRATS = [
+    { id: 'trend', name: 'Trend pullback', book: 'TAD §4, DT, SMC' },
+    { id: 'break', name: 'Breakout & retest', book: 'DT §7' },
+    { id: 'ob', name: 'Order block', book: 'SMC §6' },
+    { id: 'sweep', name: 'Liquidity sweep', book: 'SMC §6' },
+    { id: 'pattern', name: 'Chart pattern', book: 'ALC/PT §8' },
+    { id: 'wyckoff', name: 'Wyckoff / effort', book: 'TAD §3' }
+  ];
+  const ok = x => typeof x === 'number' && isFinite(x);
+  const mean = a => { let s = 0, k = 0; for (const x of a) if (ok(x)) { s += x; k++; } return k ? s / k : NaN; };
+  const tri = (x, full, half) => !ok(x) ? 0 : x <= full ? 1 : x <= half ? .5 : 0;        // 1 inside `full`, .5 inside `half`, else 0 (smaller is better)
+  const fmt = x => ok(x) ? Number(x.toPrecision(4)).toString() : '–';
+  const score = parts => { let w = 0, s = 0; for (const q of parts) { w += q.w; s += q.w * q.v; } return w ? s / w : 0; };
+  const P = (w, v, text) => ({ w, v: Math.max(0, Math.min(1, v || 0)), text });
+
+  // numbers every strategy shares, from the last closed-or-forming daily candle
+  function feat(d, x, PB) {
+    const n = d.c.length, c0 = d.c[n - 1], a0 = x.atr, c = d.c, h = d.h, l = d.l, v = d.v, o = d.o;
+    const rng = h.map((q, i) => q - l[i]), E20 = PB.ema(c, 20), E50 = PB.ema(c, 50), E200 = PB.ema(c, 200);
+    const avg = (a, i0, i1) => mean(a.slice(Math.max(0, i0), i1 + 1));
+    const volRel = i => v[i] / avg(v, i - 20, i - 1), rngRel = i => rng[i] / avg(rng, i - 20, i - 1);
+    const clv = i => rng[i] ? (c[i] - l[i]) / rng[i] : .5;
+    const rsi = x.rsi, e20 = E20[n - 1], e50 = E50[n - 1], e200 = E200[n - 1];
+    const stack = c0 > e20 && e20 > e50 && e50 > e200 ? 1 : c0 < e20 && e20 < e50 && e50 < e200 ? -1 : 0;
+    const note = (re, k) => { for (const t of x.notes || []) { const m = re.exec(t); if (m) return +m[k]; } return 0; };
+    return { n, c0, a0, c, h, l, v, o, rng, e20, e50, e200, rsi, stack, volRel, rngRel, clv, avg,
+      testsUp: note(/bull trigger tested (\d+)x/, 1), testsDn: note(/bear trigger tested (\d+)x/, 1),
+      compress: avg(rng, n - 8, n - 1) / avg(rng, n - 28, n - 9), quiet: avg(v, n - 8, n - 1) / avg(v, n - 28, n - 9) };
+  }
+  const lastEv = (x, side, within) => { const e = (x.events || [])[(x.events || []).length - 1]; return e && e.kind.endsWith(side > 0 ? 'up' : 'down') && x.events.length && (within == null || (x._n - 1 - e.t) <= within) ? e : null; };
+
+  // ------------------------------------------------------------ the six strategies, one side at a time (side +1 long, -1 short)
+  function trendPull(f, x, side) {
+    const up = side > 0, trend = x.trend === (up ? 'up' : 'down'), q = String(x.quality || ''), pb = String(x.pullback || '');
+    const dEma = Math.min(Math.abs(f.c0 - f.e20), Math.abs(f.c0 - f.e50)) / f.a0;
+    return [
+      P(2, trend ? 1 : 0, `daily structure ${up ? 'HH + HL' : 'LH + LL'} (${x.trend || 'none'})`),
+      P(1, f.stack === side ? 1 : (up ? f.c0 > f.e50 && f.e50 > f.e200 : f.c0 < f.e50 && f.e50 < f.e200) ? .6 : (up ? f.e50 > f.e200 : f.e50 < f.e200) ? .3 : 0, `EMA 20/50/200 ${f.stack === side ? 'stacked ' + (up ? 'bull' : 'bear') : 'not fully stacked'}`),
+      P(1, /^(strong|healthy)/.test(q) ? 1 : /^too young/.test(q) ? .5 : 0, `trend quality: ${q.split(' (')[0] || 'n/a'}`),
+      P(2, /^weak/.test(pb) ? 1 : /^moderate/.test(pb) ? .5 : /^n\/a/.test(pb) ? .3 : 0, `${up ? 'pullback' : 'bounce'} ${pb.split(' (')[0] || 'n/a'} (weak = continuation)`),
+      P(2, x.atLevel ? 1 : tri(dEma, 1, 2), `price ${x.atLevel ? 'at a key level or the 50-61.8% zone' : 'within ' + fmt(dEma) + ' ATR of the 20/50 EMA'}`),
+      P(1, up ? (f.rsi >= 40 && f.rsi <= 58 ? 1 : f.rsi >= 35 && f.rsi <= 65 ? .5 : 0) : (f.rsi >= 42 && f.rsi <= 60 ? 1 : f.rsi >= 35 && f.rsi <= 65 ? .5 : 0), `RSI ${fmt(f.rsi)} in the ${up ? '40-58' : '42-60'} pullback band`)
+    ];
+  }
+  function breakRetest(f, x, side) {
+    const up = side > 0, lv = up ? x.bullTrigger : x.bearTrigger, gap = ok(lv) ? (up ? lv - f.c0 : f.c0 - lv) / f.a0 : NaN, tests = up ? f.testsUp : f.testsDn, n = f.n;
+    // before the break: a tight, quiet base pressed against the level
+    const lows3 = Math.min(...f.l.slice(n - 3)), lows3b = Math.min(...f.l.slice(n - 6, n - 3)), highs3 = Math.max(...f.h.slice(n - 3)), highs3b = Math.max(...f.h.slice(n - 6, n - 3));
+    const pre = [
+      P(2.5, gap >= 0 ? tri(gap, 1, 2) : gap >= -1 ? .8 : 0, `${ok(gap) ? fmt(Math.abs(gap)) + ' ATR ' + (gap >= 0 ? 'from' : 'beyond') : 'no'} ${up ? 'resistance' : 'support'} ${fmt(lv)}`),
+      P(1.5, tri(f.compress, .8, 1), `ranges ${fmt(f.compress)}x the previous 20 (tight base < 0.8x)`),
+      P(1, tri(f.quiet, .9, 1.1), `base volume ${fmt(f.quiet)}x the previous 20 (quiet < 0.9x)`),
+      P(1, up ? (lows3 > lows3b ? 1 : 0) : (highs3 < highs3b ? 1 : 0), `${up ? 'higher lows' : 'lower highs'} into the level`),
+      P(1, tests >= 2 ? 1 : tests === 1 ? .5 : 0, `level tested ${tests}x`)
+    ];
+    // after the break: a clean break bar, then a quiet retest that holds
+    const e = (x.events || [])[(x.events || []).length - 1], fresh = e && e.kind.endsWith(up ? 'up' : 'down') && n - 1 - e.t <= 5, bi = fresh ? e.t : -1;
+    const clean = fresh && Math.abs(f.c[bi] - f.o[bi]) / (f.rng[bi] || 1) >= .5 && (up ? f.clv(bi) > 2 / 3 : f.clv(bi) < 1 / 3) && f.volRel(bi) >= 1.2;
+    const back = fresh ? Math.abs(f.c0 - e.level) / f.a0 : NaN, holds = fresh && (up ? f.c0 > e.level : f.c0 < e.level);
+    const post = [
+      P(2, fresh ? 1 : 0, `${fresh ? e.kind + ' ' + (n - 1 - e.t) + ' bars ago' : 'no fresh break in the last 5 bars'}`),
+      P(1.5, clean ? 1 : fresh ? .3 : 0, `break bar ${clean ? 'clean (full body, close at the extreme, volume up)' : 'not clean'}`),
+      P(2, fresh ? tri(back, 1, 2) : 0, `price ${fresh ? fmt(back) + ' ATR from the broken level' : 'not retesting'}`),
+      P(1, fresh && bi + 1 < n ? (mean(f.v.slice(bi + 1)) < f.v[bi] ? 1 : 0) : 0, 'retest volume below the break bar'),
+      P(1.5, holds ? 1 : 0, `close still ${up ? 'above' : 'below'} the broken level`)
+    ];
+    const a = score(pre), b = score(post);
+    return { parts: b > a ? post : pre, m: Math.max(a, b), phase: b > a ? 'after the break: retest' : 'before the break: base at the level' };
+  }
+  function orderBlock(f, x, side) {
+    const up = side > 0, ob = up ? x.demand : x.supply, n = f.n;
+    const dist = ob ? (up ? f.c0 - ob.hi : ob.lo - f.c0) / f.a0 : NaN, inside = ob && f.c0 <= ob.hi && f.c0 >= ob.lo;
+    const sl = x.bearTrigger, sh = x.bullTrigger, pos = ok(sl) && ok(sh) && sh > sl ? (f.c0 - sl) / (sh - sl) : NaN;
+    const i = n - 1, body = Math.abs(f.c[i] - f.o[i]) || 1e-12, lw = Math.min(f.o[i], f.c[i]) - f.l[i], uw = f.h[i] - Math.max(f.o[i], f.c[i]);
+    const conf = up ? (lw >= 2 * body && lw >= .5 * f.rng[i]) || (f.c[i] > f.o[i] && f.clv(i) > 2 / 3 && f.volRel(i) >= 1.2) : (uw >= 2 * body && uw >= .5 * f.rng[i]) || (f.c[i] < f.o[i] && f.clv(i) < 1 / 3 && f.volRel(i) >= 1.2);
+    const ev = lastEv(Object.assign({ _n: n }, x), side);
+    return [
+      P(3, !ob ? 0 : inside ? 1 : tri(dist, 1, 2), ob ? `untested ${up ? 'demand' : 'supply'} OB ${fmt(ob.lo)}-${fmt(ob.hi)}, ${inside ? 'price inside it' : fmt(Math.abs(dist)) + ' ATR away'}` : `no untested ${up ? 'demand' : 'supply'} OB`),
+      P(2, ob ? ob.score / 5 : 0, `OB validity ${ob ? ob.score : 0}/5 (liquidity taken, imbalance, volume, untested)`),
+      P(1.5, ev ? 1 : 0, `last structure break is ${up ? 'up' : 'down'} (${(x.events && x.events.length && x.events[x.events.length - 1].kind) || 'none'})`),
+      P(1, !ok(pos) ? 0 : up ? (pos <= .5 ? 1 : pos <= .62 ? .5 : 0) : (pos >= .5 ? 1 : pos >= .38 ? .5 : 0), `price in the ${up ? 'discount' : 'premium'} half of the last swing range`),
+      P(1.5, conf ? 1 : 0, `${up ? 'bullish' : 'bearish'} confirmation candle (pin or genuine bar on volume)`)
+    ];
+  }
+  function sweep(f, x, side) {
+    const up = side > 0, n = f.n, pool = up ? x.liqDn : x.liqUp, sw = up ? x.bearTrigger : x.bullTrigger;
+    const prior = up ? Math.min(...f.l.slice(n - 13, n - 3)) : Math.max(...f.h.slice(n - 13, n - 3));
+    const lvls = [pool, sw, prior].filter(ok); let hit = null;
+    for (let k = 1; k <= 3 && !hit; k++) { const i = n - k; for (const lv of lvls) if (up ? f.l[i] < lv && f.c[i] >= lv : f.h[i] > lv && f.c[i] <= lv) { hit = { i, lv }; break; } }
+    const near = lvls.some(lv => Math.abs(f.c0 - lv) / f.a0 <= 3);
+    let rej = false, spike = false, follow = false;
+    if (hit) { const i = hit.i, body = Math.abs(f.c[i] - f.o[i]) || 1e-12, w = up ? Math.min(f.o[i], f.c[i]) - f.l[i] : f.h[i] - Math.max(f.o[i], f.c[i]); rej = w >= 2 * body && w >= .5 * f.rng[i]; spike = f.volRel(i) >= 1.5; follow = i < n - 1 && (up ? f.c0 > f.h[i] : f.c0 < f.l[i]); }
+    const ev = lastEv(Object.assign({ _n: n }, x), side, 5);
+    return [
+      P(1, ok(pool) || near ? 1 : 0, `${up ? 'equal lows / swing low' : 'equal highs / swing high'} pool within 3 ATR`),
+      P(3, hit ? 1 : 0, hit ? `${up ? 'low' : 'high'} swept ${fmt(hit.lv)} ${n - 1 - hit.i} bars ago and closed back inside` : `no sweep of a ${up ? 'low' : 'high'} in the last 3 bars`),
+      P(1.5, rej ? 1 : 0, 'rejection wick on the sweep bar (wick ≥ 2x body)'),
+      P(1, spike ? 1 : 0, 'volume spike on the sweep bar (≥ 1.5x)'),
+      P(1, follow ? 1 : 0, `a later close ${up ? 'above the sweep bar high' : 'below the sweep bar low'}`),
+      P(1, ev ? 1 : 0, `${up ? 'CHoCH / BOS up' : 'CHoCH / BOS down'} in the last 5 bars`)
+    ];
+  }
+  function pattern(f, x, side, pats) {
+    const list = (pats || []).filter(p => p.status !== 'failed');
+    let best = null, bm = -1;
+    for (const p of list) {
+      const dir = p.dir || p.bias || 0, fits = dir === 0 ? .8 : dir === side ? 1 : 0;
+      const recent = p.brk ? (f.n - 1 - p.brk.i <= 3 ? 1 : f.n - 1 - p.brk.i <= 8 ? .75 : f.n - 1 - p.brk.i <= 15 ? .4 : .15) : 1;
+      const m = fits * (p.status === 'confirmed' ? (p.volOk ? .95 : .7) * recent : .55);
+      if (m > bm) { bm = m; best = { p, dir, fits, recent }; }
+    }
+    if (!best) return [P(1, 0, 'no chart pattern from the playbook list (triangles, wedges, flags, double/triple tops and bottoms, head and shoulders) in the last 160 bars')];
+    const p = best.p;
+    const parts = [
+      P(2, 1, `${p.name} ${p.status}${p.brk ? ' ' + (f.n - 1 - p.brk.i) + ' bars ago' : ''}`),
+      P(2, best.fits, best.dir === 0 ? 'direction open until the break' : `bias ${best.dir > 0 ? 'up' : 'down'}${best.dir === side ? '' : ' (the other side)'}`),
+      P(2, p.status === 'confirmed' ? best.recent : .4, p.status === 'confirmed' ? 'close beyond the boundary' : 'still forming: no close beyond the boundary yet'),
+      P(1.5, p.status === 'confirmed' ? (p.volOk ? 1 : 0) : (p.vol && p.vol.contracted ? 1 : .5), p.status === 'confirmed' ? 'volume expanded on the break' : 'volume contracting inside the pattern'),
+      P(1, p.status === 'confirmed' && !p.against ? 1 : p.status === 'confirmed' ? .2 : .5, p.against ? 'break went against the pattern\'s usual bias' : 'break with the pattern\'s usual bias')
+    ];
+    if (p.status === 'confirmed' && ok(p.target) && ok(p.entry) && p.target !== p.entry) {      // how far price has already travelled to the pattern's measured target
+      const prog = (f.c0 - p.entry) / (p.target - p.entry);
+      parts.push(P(2, prog < .4 ? 1 : prog < .8 ? .5 : 0, prog >= 1 ? `target ${fmt(p.target)} already reached` : `${Math.round(Math.max(0, prog) * 100)}% of the way to the target ${fmt(p.target)}`));
+    }
+    parts.neutral = best.dir === 0; return parts;
+  }
+  function wyckoff(f, x, side) {
+    const up = side > 0, n = f.n, w = 30, hi = Math.max(...f.h.slice(n - w)), lo = Math.min(...f.l.slice(n - w)), width = (hi - lo) / f.a0;
+    const prevLo = Math.min(...f.l.slice(n - 30, n - 5)), prevHi = Math.max(...f.h.slice(n - 30, n - 5));
+    let spring = false; for (let k = 1; k <= 5; k++) { const i = n - k; if (up ? f.l[i] < prevLo && f.c[i] > prevLo : f.h[i] > prevHi && f.c[i] < prevHi) spring = true; }
+    let test = false, absorb = false, sos = false;
+    for (let k = 1; k <= 3; k++) { const i = n - k; if (up ? f.c[i] < f.c[i - 1] && f.volRel(i) < .7 && f.clv(i) >= .5 : f.c[i] > f.c[i - 1] && f.volRel(i) < .7 && f.clv(i) <= .5) test = true; if (f.rngRel(i) < .6 && f.volRel(i) >= 1.5) absorb = true; }
+    for (let k = 1; k <= 5; k++) { const i = n - k; if (f.rngRel(i) > 1.5 && f.volRel(i) >= 1.5 && (up ? f.c[i] > f.o[i] && f.clv(i) > 2 / 3 : f.c[i] < f.o[i] && f.clv(i) < 1 / 3)) sos = true; }
+    return [
+      P(1.5, tri(width, 8, 12), `${w}-day range ${fmt(width)} ATR wide (a base is under 8)`),
+      P(1.5, tri(f.quiet, .7, .9), `volume ${fmt(f.quiet)}x the previous 20 (dried up < 0.7x)`),
+      P(2.5, spring ? 1 : 0, `${up ? 'spring (low under the range, closed back)' : 'upthrust (high over the range, closed back)'} in the last 5 bars`),
+      P(1, test ? 1 : 0, `${up ? 'no-supply test (down bar, low volume, closes mid or high)' : 'no-demand test (up bar, low volume, closes mid or low)'} in the last 3 bars`),
+      P(1, absorb ? 1 : 0, 'absorption bar (narrow range, heavy volume) in the last 3 bars'),
+      P(1.5, sos ? 1 : 0, `sign of ${up ? 'strength' : 'weakness'}: wide ${up ? 'up' : 'down'} bar on volume in the last 5 bars`)
+    ];
+  }
+
+  // all strategies, both sides; `best` is the highest match
+  function read(d, x, pats, PB) {
+    if (!d || !x || d.c.length < 60 || !ok(x.atr) || !(x.atr > 0)) return null;
+    const f = feat(d, x, PB), out = [];
+    for (const S of STRATS) {
+      const sides = {};
+      for (const side of [1, -1]) {
+        let parts, extra = {};
+        if (S.id === 'trend') parts = trendPull(f, x, side);
+        else if (S.id === 'break') { const r = breakRetest(f, x, side); parts = r.parts; extra.phase = r.phase; extra.m = r.m; }
+        else if (S.id === 'ob') parts = orderBlock(f, x, side);
+        else if (S.id === 'sweep') parts = sweep(f, x, side);
+        else if (S.id === 'pattern') parts = pattern(f, x, side, pats);
+        else parts = wyckoff(f, x, side);
+        sides[side > 0 ? 'long' : 'short'] = Object.assign({ m: extra.m != null ? extra.m : score(parts), parts }, extra);
+      }
+      out.push({ id: S.id, name: S.name, book: S.book, long: sides.long, short: sides.short });
+    }
+    let best = null;
+    for (const s of out) for (const side of ['long', 'short']) { const m = s[side].m; if (!best || m > best.m) best = { id: s.id, name: s.name, side, dir: side === 'long' ? 1 : -1, m, parts: s[side].parts, phase: s[side].phase }; }
+    if (best.parts && best.parts.neutral) best.dir = 0;                   // a pattern whose direction is not decided yet is drawn grey
+    return { strategies: out, best, close: f.c0, atr: f.a0 };
+  }
+  return { STRATS, read, score };
+})();
+// <</engine:bookradar>>
+
+// <<engine:volradar>> generated by engine/embed.py from engine/volradar.js: edit that file, then run the script
+// Volume-candle radar (round 14). Rules only, no network. Not financial advice.
+// Stage 1, Watch: a 15m candle whose taker-BUY volume (or taker-SELL volume) is 2.5x or more the mean of the previous 20 candles'
+//   buy (or sell) volume. Volume candles at most 4 candles apart form one group. A group stays on the watch list for 24 hours
+//   after its last volume candle.
+// Stage 2, 1H +5%: after the volume candle (from the hour that holds it), the coin gains 5% or more inside one hourly candle
+//   (measured from the hour's open at each 15m close, so a forming hour counts).
+// Stage 3, Confirmed: a fast 15m burst inside the same hour as well: +5% or more across 3 candles (first open to third close)
+//   or +10% or more in one candle. Confirmed coins get the green circle, sized by the gain.
+// Point in time: every check at candle j uses candles up to the close of j.
+const VR = (() => {
+  const M15 = 900e3, H1 = 3600e3;
+  const P = { base: 20, mult: 2.5, minBaseUSDT: 10000, groupGap: 4, watchHours: 24, hourGain: 0.05, burstRun: 3, burstGain: 0.05, singleGain: 0.10, outBars: 24, outThr: 0.05 };
+  const ok = x => typeof x === 'number' && isFinite(x);
+
+  // 15m candles whose buy or sell volume is a multiple of the previous `base` candles' mean (and the baseline is worth at least minBaseUSDT)
+  function events(d, n, p = P) {
+    const out = [], pb = new Float64Array(n + 1), ps = new Float64Array(n + 1), sell = i => Math.max(0, d.v[i] - d.tb[i]);
+    for (let i = 0; i < n; i++) { pb[i + 1] = pb[i] + d.tb[i]; ps[i + 1] = ps[i] + sell(i); }
+    for (let i = p.base; i < n; i++) {
+      const bb = (pb[i] - pb[i - p.base]) / p.base, bs = (ps[i] - ps[i - p.base]) / p.base, px = d.c[i - 1];
+      const bx = bb > 0 && bb * px >= p.minBaseUSDT ? d.tb[i] / bb : 0, sx = bs > 0 && bs * px >= p.minBaseUSDT ? sell(i) / bs : 0;
+      const buy = bx >= p.mult, sl = sx >= p.mult;
+      if (buy || sl) out.push({ i, t: d.t[i], kind: buy && sl ? 'both' : buy ? 'buy' : 'sell', bx, sx });
+    }
+    return out;
+  }
+  function groups(ev, p = P) {
+    const G = []; let cur = null;
+    for (const e of ev) {
+      if (cur && e.i - cur.last <= p.groupGap) { cur.last = e.i; cur.tLast = e.t; cur.n++; cur.peak = Math.max(cur.peak, e.bx, e.sx); if (cur.kind !== e.kind) cur.kind = 'mixed'; cur.ev.push(e); }
+      else { cur = { first: e.i, tFirst: e.t, last: e.i, tLast: e.t, n: 1, kind: e.kind, peak: Math.max(e.bx, e.sx), ev: [e] }; G.push(cur); }
+    }
+    return G;
+  }
+  // stages 2 and 3 for one group, walking forward candle by candle
+  function stages(d, n, g, p = P) {
+    const end = Math.min(n - 1, g.last + Math.round(p.watchHours * H1 / M15)), hs = Math.floor(d.t[g.first] / H1) * H1;
+    let i0 = g.first; while (i0 > 0 && d.t[i0 - 1] >= hs) i0--;
+    let hour = -1, hOpen = NaN, burst = null, hourBest = 0, hourAt = -1, conf = null;
+    for (let j = i0; j <= end; j++) {
+      const hk = Math.floor(d.t[j] / H1);
+      if (hk !== hour) { hour = hk; hOpen = d.o[j]; burst = null; }
+      const hg = d.c[j] / hOpen - 1;
+      if (hg > hourBest) hourBest = hg;
+      if (hg >= p.hourGain && hourAt < 0) hourAt = j;
+      const run = j - p.burstRun + 1 >= i0 ? d.c[j] / d.o[j - p.burstRun + 1] - 1 : NaN, one = d.c[j] / d.o[j] - 1;
+      if (ok(run) && run >= p.burstGain && (!burst || run > burst.g)) burst = { g: run, kind: 'run', j };
+      if (one >= p.singleGain && (!burst || one >= burst.g)) burst = { g: one, kind: 'one', j };
+      if (hg >= p.hourGain && burst) { conf = { j, t: d.t[j] + M15, hg, burst: burst.g, burstKind: burst.kind, gain: Math.max(hg, burst.g) }; break; }
+    }
+    return { hourBest, hourAt, conf };
+  }
+  // all groups of a coin with their stage and state, as of candle n-1
+  function scan(d, n, p = P) {
+    const G = groups(events(d, n, p), p), now = d.t[n - 1] + M15;
+    for (const g of G) {
+      const s = stages(d, n, g, p); g.hourBest = s.hourBest; g.hourAt = s.hourAt; g.conf = s.conf;
+      g.expires = g.tLast + p.watchHours * H1;
+      g.status = g.conf ? 'confirmed' : now > g.expires ? 'expired' : g.hourAt >= 0 ? 'hour' : 'watch';
+      g.sinceFirst = d.c[n - 1] / d.o[g.first] - 1;
+    }
+    return { groups: G, n, at: now };
+  }
+  // what a confirmation has meant: after the confirming close, the next outBars candles against any hour of the same coins
+  function track(items, p = P) {
+    const z = () => ({ n: 0, up: 0, dn: 0, close: 0 }), C = z(), B = z(), add = (b, d, j) => {
+      let hi = -Infinity, lo = Infinity; const c0 = d.c[j];
+      for (let k = j + 1; k <= j + p.outBars; k++) { if (d.h[k] > hi) hi = d.h[k]; if (d.l[k] < lo) lo = d.l[k]; }
+      b.n++; if (hi / c0 - 1 >= p.outThr) b.up++; if (lo / c0 - 1 <= -p.outThr) b.dn++; if (d.c[j + p.outBars] > c0) b.close++;
+    };
+    for (const { d, n, res } of items) {
+      for (let j = 100; j < n - p.outBars - 1; j += 4) add(B, d, j);
+      for (const g of res.groups) if (g.conf && g.conf.j < n - p.outBars - 1) add(C, d, g.conf.j);
+    }
+    const pc = (a, b) => b ? Math.round(a / b * 1000) / 10 : null, f = b => ({ n: b.n, up5Pct: pc(b.up, b.n), dn5Pct: pc(b.dn, b.n), closeUpPct: pc(b.close, b.n) });
+    return { confirmed: f(C), base: f(B) };
+  }
+  const api = { P, M15, H1, events, groups, stages, scan, track };
+  return api;
+})();
+// <</engine:volradar>>
+
+// <<engine:spike-radar2>> generated by engine/embed.py from engine/spike-radar2.js: edit that file, then run the script
+const SR2 = (() => {
+// 15-minute volume-spike radar: the rules only (no network). Stages: Watch, Priority, Notification, Retest, Fade (and Expired).
+// Used by engine/spike-radar2-test.js (replay on Binance history) and later by the dashboard. Paper only. Not financial advice.
+// Every threshold lives in engine/spike-radar2.config.json. Only completed candles are used, and every check at candle i uses
+// data up to the close of candle i (the calendar, the baseline of earlier matching slots, VWAP, the earlier 8 highs, completed 1H bars).
+const M15 = 900e3, H1 = 3600e3, DAY = 864e5;
+const LABELS = ['TYO', 'LON', 'NY', 'LON-NY', 'OFF-WKDY', 'OFF-WKND'];
+const OUT = ['O1', 'O2', 'O3', 'N1', 'N2', 'N3', 'D1', 'D2', 'D3'];     // outcome codes, see outcomesAt
+const TAGS = [[1, 'TYO first hour'], [2, 'TYO last hour'], [4, 'LON first hour'], [8, 'LON last hour'], [16, 'NY first hour'], [32, 'NY last hour']];
+const hm = s => { const [a, b] = s.split(':').map(Number); return a * 60 + b; };
+
+// ---------------------------------------------------------------- calendar and sessions (one grid shared by all coins)
+const fmtCache = new Map();
+function zoneOffsetMs(tz, t) {                     // offset of a time zone from UTC at time t (handles daylight saving)
+  let f = fmtCache.get(tz);
+  if (!f) { f = new Intl.DateTimeFormat('en-US', { timeZone: tz, hourCycle: 'h23', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric', second: 'numeric' }); fmtCache.set(tz, f); }
+  const p = {}; for (const x of f.formatToParts(new Date(t))) p[x.type] = +x.value;
+  return Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute, p.second) - Math.floor(t / 1000) * 1000;
+}
+// For every 15m slot from t0: primary session label, baseline slot key, VWAP anchor, early-close flag and first/last-hour tags.
+function buildGrid(cfg, t0, N) {
+  const S = cfg.sessions, loc = {};
+  for (const name of ['TSE', 'LSE', 'NYSE']) {
+    const h = S.hours[name], hol = new Set(S.holidays[name] || []), early = (S.earlyClose && S.earlyClose[name]) || {};
+    const open = hm(h.open), close = hm(h.close), lunch = h.lunch ? [hm(h.lunch[0]), hm(h.lunch[1])] : null, offs = new Map();
+    const L = loc[name] = { in: new Uint8Array(N), min: new Int16Array(N), start: new Int32Array(N).fill(-1), close: new Int16Array(N), early: new Uint8Array(N) };
+    let start = -1, prevIn = false, prevDate = -1;
+    for (let i = 0; i < N; i++) {
+      const t = t0 + i * M15, hk = Math.floor(t / H1); let off = offs.get(hk); if (off === undefined) { off = zoneOffsetMs(h.tz, t); offs.set(hk, off); }
+      const lt = t + off, date = Math.floor(lt / DAY), min = Math.floor((lt - date * DAY) / 60000), dow = (date + 4) % 7;
+      const ymd = new Date(date * DAY).toISOString().slice(0, 10), ec = early[ymd], closeMin = ec ? hm(ec) : close;
+      let inS = dow >= 1 && dow <= 5 && !hol.has(ymd) && min >= open && min + 15 <= closeMin;
+      if (inS && lunch && S.tokyoLunch === 'outside' && min >= lunch[0] && min < lunch[1]) inS = false;
+      if (inS && (!prevIn || prevDate !== date)) start = i;
+      L.in[i] = inS ? 1 : 0; L.min[i] = min; L.start[i] = inS ? start : -1; L.close[i] = closeMin; L.early[i] = ec ? 1 : 0;
+      prevIn = inS; prevDate = date;
+    }
+  }
+  const lab = new Uint8Array(N), key = new Int32Array(N), anchor = new Int32Array(N), early = new Uint8Array(N), tags = new Uint8Array(N);
+  const ids = new Map(), keyNames = [], kid = s => { let k = ids.get(s); if (k === undefined) { k = keyNames.length; ids.set(s, k); keyNames.push(s); } return k; };
+  const T = loc.TSE, Lc = loc.LSE, Ny = loc.NYSE;
+  for (let i = 0; i < N; i++) {
+    const t = t0 + i * M15, inT = T.in[i], inL = Lc.in[i], inN = Ny.in[i]; let l, k, a, e = 0, g = 0;
+    if (inL && inN) { l = 3; k = kid('LN|' + Ny.min[i]); a = S.vwapInOverlap === 'london' ? Lc.start[i] : Ny.start[i]; e = Ny.early[i] | Lc.early[i]; }
+    else if (inN) { l = 2; k = kid('NY|' + Ny.min[i]); a = Ny.start[i]; e = Ny.early[i]; }
+    else if (inL) { l = 1; k = kid('LON|' + Lc.min[i]); a = Lc.start[i]; e = Lc.early[i]; }
+    else if (inT) { l = 0; k = kid('TYO|' + T.min[i]); a = T.start[i]; e = T.early[i]; }
+    else { const dow = (Math.floor(t / DAY) + 4) % 7; l = dow === 0 || dow === 6 ? 5 : 4; k = kid((l === 5 ? 'OE|' : 'OW|') + Math.floor((t % DAY) / 60000)); a = i - Math.floor((t % DAY) / M15); }
+    if (inT) { if (i - T.start[i] < 4) g |= 1; if (T.close[i] - (T.min[i] + 15) < 60) g |= 2; }
+    if (inL) { if (i - Lc.start[i] < 4) g |= 4; if (Lc.close[i] - (Lc.min[i] + 15) < 60) g |= 8; }
+    if (inN) { if (i - Ny.start[i] < 4) g |= 16; if (Ny.close[i] - (Ny.min[i] + 15) < 60) g |= 32; }
+    lab[i] = l; key[i] = k; anchor[i] = Math.max(0, a); early[i] = e; tags[i] = g;
+  }
+  return { t0, N, lab, key, keyNames, anchor, early, tags };
+}
+
+// ---------------------------------------------------------------- small indicator helpers
+function median(a) { const s = Float64Array.from(a).sort(), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; }
+function rsiSeries(c, n) {                         // Wilder RSI
+  const out = new Float64Array(c.length).fill(NaN); let ag = 0, al = 0;
+  for (let i = 1; i < c.length; i++) {
+    const d = c[i] - c[i - 1], up = Math.max(d, 0), dn = Math.max(-d, 0);
+    if (i <= n) { ag += up; al += dn; if (i === n) { ag /= n; al /= n; out[i] = al === 0 ? 100 : 100 - 100 / (1 + ag / al); } }
+    else { ag = (ag * (n - 1) + up) / n; al = (al * (n - 1) + dn) / n; out[i] = al === 0 ? 100 : 100 - 100 / (1 + ag / al); }
+  }
+  return out;
+}
+function ema(x, n) { const a = 2 / (n + 1), o = new Float64Array(x.length); if (!x.length) return o; o[0] = x[0]; for (let i = 1; i < x.length; i++) o[i] = a * x[i] + (1 - a) * o[i - 1]; return o; }
+function macdHist(c, f, s, g) { const e1 = ema(c, f), e2 = ema(c, s), line = e1.map((v, i) => v - e2[i]), sig = ema(line, g); return line.map((v, i) => v - sig[i]); }
+
+// 1H bars from the 15m grid (UTC hours; a quiet hour carries the last close forward)
+function hourly(C, ok, N, R, macd) {
+  const NH = Math.ceil(N / 4), hc = new Float64Array(NH).fill(NaN); let first = -1, last = NaN;
+  for (let k = 0; k < NH; k++) {
+    let c = NaN; for (let q = 3; q >= 0; q--) { const i = 4 * k + q; if (i < N && ok[i]) { c = C[i]; break; } }
+    if (!Number.isNaN(c)) { last = c; if (first < 0) first = k; }
+    hc[k] = last;
+  }
+  const rsi = new Float64Array(NH).fill(NaN), hist = new Float64Array(NH).fill(NaN);
+  if (first >= 0) {
+    const s = hc.slice(first), r = rsiSeries(s, R.rsiPeriod), h = macdHist(s, macd[0], macd[1], macd[2]);
+    for (let k = first + R.h1MinBars; k < NH; k++) { rsi[k] = r[k - first]; hist[k] = h[k - first]; }
+  }
+  return { rsi, hist, first };
+}
+
+// ---------------------------------------------------------------- outcomes
+// O: from the alert close. N: from the next open. D: the mirror, a fall of the same size.  1 = hit, 0 = miss, -1 = pending / not observed.
+// x1 next close, x2 next high (low for D), x3 any of the next `horizon` closes.   first: 1 up first, 2 down first, 0 neither, -1 not observed.
+function outcomesAt(g, i, N, gain, horizon) {
+  const { C, O, Hh, Ll, ok } = g, o = new Int8Array(9).fill(-1), up = C[i] * (1 + gain), dn = C[i] * (1 - gain);
+  const have1 = i + 1 < N && ok[i + 1], E = have1 ? O[i + 1] : NaN, upE = E * (1 + gain);
+  if (have1) { o[0] = C[i + 1] > up ? 1 : 0; o[1] = Hh[i + 1] > up ? 1 : 0; o[3] = C[i + 1] > upE ? 1 : 0; o[4] = Hh[i + 1] > upE ? 1 : 0; o[6] = C[i + 1] < dn ? 1 : 0; o[7] = Ll[i + 1] < dn ? 1 : 0; }
+  let hit = 0, hitN = 0, hitD = 0, all = true, first = null;
+  for (let k = 1; k <= horizon; k++) {
+    const j = i + k; if (j >= N || !ok[j]) { all = false; continue; }
+    const c = C[j]; if (c > up) hit = 1; if (c < dn) hitD = 1; if (have1 && c > upE) hitN = 1;
+    if (first === null && (c > up || c < dn)) first = c > up ? 1 : 2;
+  }
+  o[2] = hit ? 1 : all ? 0 : -1; o[8] = hitD ? 1 : all ? 0 : -1; o[5] = !have1 ? -1 : hitN ? 1 : all ? 0 : -1;
+  return { o, first: first !== null ? first : all ? 0 : -1 };
+}
+
+function gridCoin(m, t0, N) {
+  const mk = () => new Float64Array(N).fill(NaN), g = { O: mk(), Hh: mk(), Ll: mk(), C: mk(), Q: mk(), TQ: mk(), ok: new Uint8Array(N), N };
+  for (let r = 0; r < m.t.length; r++) {
+    const i = Math.round((m.t[r] - t0) / M15); if (i < 0 || i >= N) continue;
+    g.O[i] = m.o[r]; g.Hh[i] = m.h[r]; g.Ll[i] = m.l[r]; g.C[i] = m.c[r]; g.Q[i] = m.q[r]; g.TQ[i] = m.tq[r]; g.ok[i] = 1;
+  }
+  return g;
+}
+
+// ---------------------------------------------------------------- the radar for one coin
+// m: { t, o, h, l, c, q, tq } 15m candles (q = quote volume, tq = taker-buy quote volume). A0 = first grid index to record events from.
+function analyseCoin(sym, m, grid, cfg, A0, N) {
+  const R = cfg.rules, X = cfg.outcomes, g = gridCoin(m, grid.t0, N), { C, O, Hh, Ll, Q, TQ, ok } = g, t0 = grid.t0;
+  const cpv = new Float64Array(N + 1), cv = new Float64Array(N + 1);
+  for (let i = 0; i < N; i++) { const q = ok[i] ? Q[i] : 0; cpv[i + 1] = cpv[i] + (ok[i] ? (Hh[i] + Ll[i] + C[i]) / 3 * q : 0); cv[i + 1] = cv[i] + q; }
+  const vwap = i => { const a = grid.anchor[i], v = cv[i + 1] - cv[a]; return v > 0 ? (cpv[i + 1] - cpv[a]) / v : NaN; };
+  // baseline: median taker-buy quote volume of the previous N matching slots (same session label and local clock time, or the same UTC time off-session)
+  const base = new Float64Array(N).fill(NaN), hist = new Map(), maxAge = R.baselineMaxAgeDays * DAY, K = R.baselineSlots, scratch = new Float64Array(K);
+  for (let i = 0; i < N; i++) {
+    if (!ok[i]) continue;
+    const kid = grid.key[i], t = t0 + i * M15; let H = hist.get(kid); if (!H) { H = []; hist.set(kid, H); }
+    if (H.length >= K && t - H[H.length - K].t <= maxAge) { for (let q = 0; q < K; q++) scratch[q] = H[H.length - K + q].v; scratch.sort(); base[i] = K % 2 ? scratch[K >> 1] : (scratch[K / 2 - 1] + scratch[K / 2]) / 2; }
+    if (!(grid.early[i] && cfg.sessions.excludeEarlyCloseFromBaseline)) { H.push({ t, v: TQ[i] }); if (H.length > K * 2) H.shift(); }
+  }
+  const hr = hourly(C, ok, N, R, R.macd), NH = hr.rsi.length;
+  const h1 = (i, rule) => { const k = (rule === 'beforeOpen' ? Math.floor((t0 + i * M15 - t0) / H1) : Math.floor((i * M15 + M15) / H1)) - 1; return k >= 0 && k < NH ? { rsi: hr.rsi[k], hist: hr.hist[k] } : { rsi: NaN, hist: NaN }; };
+  const pass = x => !R.h1Filter || (x.rsi >= R.rsiMin && x.hist > R.macdHistMin);
+  const row = (stage, i, extra) => {
+    const oc = outcomesAt(g, i, N, X.gain, X.horizon);
+    return Object.assign({ sym, stage, i, t: t0 + i * M15, lab: grid.lab[i], tags: grid.tags[i], mult: base[i] > 0 ? TQ[i] / base[i] : NaN, base: base[i], tq: TQ[i], close: C[i], vwap: vwap(i),
+      late: C[i] / O[i] - 1 > R.lateSpikeReturn, out: Array.from(oc.o), first: oc.first }, extra);
+  };
+  const ev = []; let watches = [], pend = null;
+  for (let i = 0; i < N; i++) {
+    if (!ok[i]) continue;
+    const rec = i >= A0;
+    if (pend) {                                           // 1. the pending Priority: Fade, Retest or Expired on the next closes
+      pend.n++; const bos = pend.bos, c = C[i]; let st = null;
+      if (c <= bos) st = 'Fade'; else if (Ll[i] <= bos && c > bos && c > vwap(i)) st = 'Retest'; else if (pend.n >= R.stageWindow) st = 'Expired';
+      if (st) { if (pend.rec) { const p = pend.row; ev.push(row(st, i, { bos, k: pend.n, pi: p.i, pNotified: p.notified, pNotifiedB: p.notifiedB, pLate: p.late, pBase: p.base })); } pend = null; }
+    }
+    const tq = TQ[i], b = base[i], watch = b > 0 && b >= R.minBaselineUSDT && tq / b >= R.watchMult;   // 2. Watch
+    watches = watches.filter(w => w >= i - R.priorityWindowAfterWatch);
+    if (watch) watches.push(i);
+    let hi = NaN;                                         // 3. Priority: close above the highest high of the previous 8 candles and above VWAP, in the top share of the range
+    if (watches.length) { hi = -Infinity; for (let q = i - R.priorityLookback; q < i; q++) { if (q < 0 || !ok[q]) { hi = NaN; break; } if (Hh[q] > hi) hi = Hh[q]; } }
+    if (watch && rec) ev.push(row('Watch', i, { bos: hi }));
+    if (watches.length && hi === hi) {
+      const vw = vwap(i), range = Hh[i] - Ll[i];
+      if (C[i] > hi && C[i] > vw && range > 0 && (C[i] - Ll[i]) / range >= 1 - R.closeInTopShare) {
+        const a = h1(i, 'latestClosed'), bb = h1(i, 'beforeOpen'), same = watch, tracked = !pend || R.newPriorityWhilePending === 'replace';
+        const p = row('Priority', i, { bos: hi, same, watchAge: i - watches[0], notified: same && pass(a), notifiedB: same && pass(bb), rsi: a.rsi, macdHist: a.hist, rsiB: bb.rsi, macdHistB: bb.hist, tracked });
+        if (rec) ev.push(p);
+        watches = [];
+        if (tracked) pend = { n: 0, bos: hi, rec, row: p };
+      }
+    }
+  }
+  // control rates: how often the same outcomes happen after any candle of the same session label
+  const rates = LABELS.map(() => ({ obs: new Int32Array(9), hit: new Int32Array(9), first: new Int32Array(3) }));
+  const cov = { first: null, last: null, candles: 0, missing: 0, noBaseline: 0, byLab: LABELS.map(() => ({ candles: 0, noBaseline: 0 })) };
+  for (let i = 0; i < N; i++) {
+    if (ok[i]) { if (cov.first === null) cov.first = t0 + i * M15; cov.last = t0 + i * M15; }
+    if (i < A0) continue;
+    if (cov.first === null || t0 + i * M15 < cov.first) continue;
+    if (!ok[i]) { cov.missing++; continue; }
+    cov.candles++; cov.byLab[grid.lab[i]].candles++; if (!(base[i] > 0)) { cov.noBaseline++; cov.byLab[grid.lab[i]].noBaseline++; }
+    const oc = outcomesAt(g, i, N, X.gain, X.horizon), Rt = rates[grid.lab[i]];
+    for (let j = 0; j < 9; j++) if (oc.o[j] >= 0) { Rt.obs[j]++; if (oc.o[j] === 1) Rt.hit[j]++; }
+    if (oc.first >= 0) Rt.first[oc.first]++;
+  }
+  return { events: ev, rates, cov };
+}
+
+return { M15, H1, DAY, LABELS, OUT, TAGS, buildGrid, analyseCoin, outcomesAt, gridCoin, median, rsiSeries, macdHist, ema, zoneOffsetMs };
+})();
+const SR2_CFG = {"about":"15-minute volume-spike radar (Watch, Priority, Notification, Retest, Fade). Every number below can be changed; push the file and the GitHub job reruns the replay on the cached candles. Paper only, not financial advice.","period":{"analysisFrom":"2026-05-01T00:00:00Z","split":"2026-09-01T00:00:00Z"},"rules":{"baselineSlots":20,"baselineMaxAgeDays":90,"minBaselineUSDT":0,"watchMult":3,"lateSpikeReturn":0.05,"priorityLookback":8,"priorityWindowAfterWatch":4,"closeInTopShare":0.35,"rsiPeriod":14,"rsiMin":50,"macd":[12,26,9],"macdHistMin":0,"h1Filter":true,"h1Rule":"latestClosed","h1MinBars":100,"stageWindow":4,"newPriorityWhilePending":"ignore"},"outcomes":{"gain":0.05,"horizon":4},"sessions":{"tokyoLunch":"inside","vwapInOverlap":"ny","excludeEarlyCloseFromBaseline":true,"hours":{"TSE":{"tz":"Asia/Tokyo","open":"09:00","close":"15:30","lunch":["11:30","12:30"]},"LSE":{"tz":"Europe/London","open":"08:00","close":"16:30"},"NYSE":{"tz":"America/New_York","open":"09:30","close":"16:00"}},"holidays":{"TSE":["2026-01-01","2026-01-02","2026-01-03","2026-01-12","2026-02-11","2026-02-23","2026-03-20","2026-04-29","2026-05-03","2026-05-04","2026-05-05","2026-05-06","2026-07-20","2026-08-11","2026-09-21","2026-09-22","2026-09-23","2026-10-12","2026-11-03","2026-11-23","2026-12-31"],"LSE":["2026-01-01","2026-04-03","2026-04-06","2026-05-04","2026-05-25","2026-08-31","2026-12-25","2026-12-28"],"NYSE":["2026-01-01","2026-01-19","2026-02-16","2026-04-03","2026-05-25","2026-06-19","2026-07-03","2026-09-07","2026-11-26","2026-12-25"]},"earlyClose":{"LSE":{"2026-12-24":"12:30","2026-12-31":"12:30"},"NYSE":{"2026-11-27":"13:00","2026-12-24":"13:00"}},"calendarSources":"TSE: jpx.co.jp market holidays page (checked). NYSE: nyse.com hours-calendars (checked). LSE: londonstockexchange.com half days 24 and 31 Dec and 25/28 Dec closures, 31 Aug bank holiday (checked); 1 Jan, 3 Apr, 6 Apr, 4 May, 25 May from public calendars (not checked against the exchange page)."},"report":{"withoutMostActive":[2,3],"baselineBucketsUSDT":[10000,50000,250000],"withoutCoins":["MUBARAK","INIT"]},"variants":[{"name":"as written"},{"name":"cleaned","dedupeCandles":4,"excludeLateFromNotification":true,"rules":{"minBaselineUSDT":10000,"h1Rule":"beforeOpen"}},{"name":"no 1H filter","rules":{"h1Filter":false}},{"name":"1H bar before the candle opens","rules":{"h1Rule":"beforeOpen"}},{"name":"Watch 2x","rules":{"watchMult":2}},{"name":"Watch 5x","rules":{"watchMult":5}},{"name":"RSI 40","rules":{"rsiMin":40}},{"name":"Priority lookback 4","rules":{"priorityLookback":4}},{"name":"close in top 20%","rules":{"closeInTopShare":0.2}},{"name":"baseline 10 slots","rules":{"baselineSlots":10}}]};
+// <</engine:spike-radar2>>
+
 
 </script>
 <script>
@@ -1904,6 +2425,7 @@ const store = {
   set(k, v) { try { localStorage.setItem('cw.' + k, JSON.stringify(v)); } catch (e) { /* storage blocked: keep in memory */ } }
 };
 const DAY = 864e5;
+const TZ = 'Asia/Dubai';                     // every clock time on the page is UAE time (UTC+4, no daylight saving); daily-candle dates stay UTC days
 
 // ---------------------------------------------------------------- settings and fixed levels
 const REST0 = ['SOL', 'XRP', 'NOT', 'FET', 'TAO', 'IO', 'DOT', 'LDO', 'TIA', 'KAITO', 'TRB', 'DOGE', 'FTT', 'KERNEL', 'NEIRO', 'BONK', 'NEWT', 'SAHARA', 'SUI', 'GRT', 'AIXBT', 'MAGIC', 'ORCA', 'ZEN', 'ZEC', 'DASH', 'CFX', 'POPCAT', 'ONDO', 'CGPT', 'PUMP', 'VIRTUAL'];   // the rest of the 43-coin TradingView watchlist
@@ -1963,7 +2485,8 @@ const cls = x => x > 0 ? 'up' : x < 0 ? 'dn' : '';
 const fusd = x => ok(x) ? (x < 0 ? '−$' : '$') + nf(Math.abs(x), Math.abs(x) < 100 ? 2 : 0) : '–';
 const fbig = x => !ok(x) ? '–' : x >= 1e12 ? '$' + (x / 1e12).toFixed(2) + ' tn' : '$' + nf(x / 1e9, 0) + ' bn';
 const fdate = (t, y) => new Date(t).toLocaleDateString('en-GB', Object.assign({ day: 'numeric', month: 'short', timeZone: 'UTC' }, y ? { year: 'numeric' } : {}));
-const ftime = t => new Date(t).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+const ftime = t => new Date(t).toLocaleTimeString('en-GB', { timeZone: TZ, hour: '2-digit', minute: '2-digit' });
+const fdateT = t => new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: TZ });   // the date of a clock time (UAE), not of a daily candle
 const days = ms => Math.floor(ms / DAY);
 const last = a => a[a.length - 1];
 const sma = (a, n) => a.length < n ? NaN : a.slice(-n).reduce((s, x) => s + x, 0) / n;
@@ -2170,7 +2693,7 @@ async function resync() {
 function gecko() {
   fetch('https://api.coingecko.com/api/v3/global').then(r => r.ok ? r.json() : Promise.reject(r.status)).then(j => {
     const m = j.data.market_cap_percentage, tot = j.data.total_market_cap.usd;
-    G.dom = { usdt: m.usdt, btc: m.btc, eth: m.eth, total3: tot * (1 - (m.btc + m.eth) / 100), chg: j.data.market_cap_change_percentage_24h_usd / 100, at: Date.now(), src: 'CoinGecko' };
+    G.dom = { total: tot, vol: j.data.total_volume && j.data.total_volume.usd, usdt: m.usdt, btc: m.btc, eth: m.eth, total3: tot * (1 - (m.btc + m.eth) / 100), chg: j.data.market_cap_change_percentage_24h_usd / 100, at: Date.now(), src: 'CoinGecko' };
     later();
   }).catch(() => { if (G.dom) G.dom.stale = true; later(); });
 }
@@ -2313,7 +2836,7 @@ async function startTV() {
   watch('q', 'mcp-tv-get-symbol-data-batch', { symbols: tracked().map(c => 'BINANCE:' + c + 'USDT'), columns: QCOLS }, p => {
     if (p === null) return; const m = tvQuotes(p); if (!m) return false;
     let n = 0; for (const c of tracked()) { const q = m['BINANCE:' + c + 'USDT']; if (q) { setQuote(c, q); n++; } }
-    if (!n) return false;
+    if (!n) return false; G.tvAt = Date.now();
   });
   loadCoin('BTC'); if (sel !== 'BTC') loadCoin(sel);
   watchBars('btcW', tvIn('BINANCE:BTCUSDT', '1W', 300), b => { G.btcW = b; });
@@ -2568,7 +3091,7 @@ const NOTE_MAX = 2000, NOTE_KEEP = 300, NT = { list: [], edit: null, del: null, 
 function noteSave() { try { localStorage.setItem('cw.notes', JSON.stringify(NT.list)); NT.saved = true; } catch (e) { NT.saved = false; } }
 function renderNotes() {
   const ul = $('#noteList'); if (!ul) return;
-  const n = NT.list.length, when = t => new Date(t).toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+  const n = NT.list.length, when = t => new Date(t).toLocaleString('en-GB', { timeZone: TZ, day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
   ul.innerHTML = n ? NT.list.map(x => `<li data-id="${esc(x.id)}"${NT.edit === x.id ? ' class="ed"' : ''}><p class="nt">${esc(x.text)}</p><div class="nm"><time datetime="${new Date(x.at).toISOString()}">${when(x.at)}${x.ed ? ' · edited ' + when(x.ed) : ''}</time><span class="sp"></span><button class="btn sm" type="button" data-nedit="${esc(x.id)}">Edit</button><button class="btn sm${NT.del === x.id ? ' dn' : ''}" type="button" data-ndel="${esc(x.id)}">${NT.del === x.id ? 'Confirm delete' : 'Delete'}</button></div></li>`).join('') : '<li class="none note">No notes yet. Write one above and press Submit.</li>';
   $('#noteStatus').textContent = (n ? `${n} note${n === 1 ? '' : 's'}.` : '') + (NT.saved ? '' : ' This browser would not save them: copy them before you close the page.') + (NT.msg ? ' ' + NT.msg : '');
   $('#noteSubmit').textContent = NT.edit ? 'Save change' : 'Submit'; $('#noteCancel').hidden = !NT.edit; $('#noteCopy').hidden = !n;
@@ -2842,8 +3365,8 @@ function rdWS() {
   w.onmessage = e => {
     let m; try { m = JSON.parse(e.data); } catch (er) { return; } const k = m && m.k; if (!k) return; RD.wsAt = Date.now();
     const s = k.s, d = RD.d15[s]; if (!d) return; putBar(d, k);
-    if (k.x) { RD.d1h[s] = RADAR.toHours(d); RD.hits = RD.hits.filter(h => h.s !== s).concat(s === 'BTCUSDT' ? [] : rdScanCoin(s)); if (RD.back === 'done') { suCompute(s, true); if (TS.at) tsCompute(s); } }
-    if (Date.now() - rt > 3000) { rt = Date.now(); if (tab === 'radar') renderRadar(); else if (tab === 'summary') { rcBuild(); renderSumTab(); } if (k.x) renderBrief(); }
+    if (k.x) { RD.d1h[s] = RADAR.toHours(d); RD.hits = RD.hits.filter(h => h.s !== s).concat(s === 'BTCUSDT' ? [] : rdScanCoin(s)); if (RD.back === 'done') { suCompute(s, true); if (TS.at) tsCompute(s); if (VRS.at) { vrCompute(s); VRS.at = Date.now(); } } }
+    if (Date.now() - rt > 3000) { rt = Date.now(); if (tab === 'radar') renderRadar(); else if (tab === 'summary') { rcBuild(); renderSumTab(); } else if (tab === 'test' && k.x) renderTest(); if (k.x) renderBrief(); }
     if (SM.res && SM.res.sym === s && SM.tf === '15m') smLive(k);
   };
   w.onclose = () => { RD.ws = null; setTimeout(() => { if (RD.on) rdWS(); }, 5000); };
@@ -2880,7 +3403,7 @@ function renderRadar() {
   if (mode === 'tv') { st.textContent = 'The radar reads all of Binance live, which the Claude link cannot do. Use the website or the PC file for the radar; Simulate below works here through your TradingView connector (2 calls).'; $('#rdBrief').innerHTML = ''; $('#rdTable').innerHTML = ''; $('#rdTrack').textContent = ''; return; }
   if (mode !== 'live') { st.textContent = 'Waiting for data.'; return; }
   const loaded = RD.syms.filter(s => RD.d15[s]).length;
-  st.textContent = RD.err ? RD.err : RD.busy ? `Loading 7 days of 15-minute candles: ${loaded} of ${RD.syms.length || '…'} coins…` : RD.on ? `${loaded} Binance USDT coins with 24-hour volume of $${fmtM(RD.minVol)} or more · scanned ${new Date(RD.at).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' })} · ${RD.ws && Date.now() - RD.wsAt < 120e3 ? 'live' : 'reconnecting'}` : 'Open this tab to start the radar.';
+  st.textContent = RD.err ? RD.err : RD.busy ? `Loading 7 days of 15-minute candles: ${loaded} of ${RD.syms.length || '…'} coins…` : RD.on ? `${loaded} Binance USDT coins with 24-hour volume of $${fmtM(RD.minVol)} or more · scanned ${new Date(RD.at).toLocaleTimeString('en-GB', { timeZone: TZ, hour: '2-digit', minute: '2-digit' })} · ${RD.ws && Date.now() - RD.wsAt < 120e3 ? 'live' : 'reconnecting'}` : 'Open this tab to start the radar.';
   if (!RD.on) return;
   const dirOk = h => RD.dir === 'all' || (RD.dir === 'up') === h.x.up, now = Date.now();
   const list = RD.hits.filter(h => dirOk(h) && now - h.t < (h.tf === '1H' ? 6 : 2) * 3600e3).sort((a, b) => b.x.score - a.x.score || b.t - a.t);
@@ -2892,7 +3415,7 @@ function renderRadar() {
     ${top.length ? `<p><b>Strongest now</b>: ${top.map(h => `<button class="lnk" data-sim="${esc(h.s)}" data-tf="${h.tf}">${esc(rdBase(h.s))}</button> ${h.tf} score ${h.x.score.toFixed(1)} (${esc(why(h))}${ok(h.x.rs) ? `, ${fpc(h.x.rs)} against BTC over 12 bars` : ''})`).join('; ')}.</p>` : '<p>No hits right now in this direction.</p>'}
     ${tr && tr.base[0] ? `<p><b>What a hit has meant</b> (the last ${Math.round((now - tr.from) / DAY)} days, ${tr.coins} coins, 1H): a bullish hit scoring 4 or more was followed by a rise of 5% or more within 6 hours <b>${pc(tr.bull, 1)}</b> of the time and by a 5% drop <b>${pc(tr.bull, 2)}</b> (any hour: ${pc(tr.base, 1)} and ${pc(tr.base, 2)}). Hits mark coins about to move a lot; which way is close to a coin flip, so a stop matters more than usual.</p>` : '<p class="mut">Working out how past hits played out…</p>'}`;
   const sigs = h => [...new Set(h.x.sig.filter(q => q.up === h.x.up).map(q => q.k))].map(k => `<span class="rtag ${h.x.up ? 'up' : 'dn'}">${SIG_NAME[k]}</span>`).join(' ');
-  const rows = list.slice(0, 40).map(h => { const tk = RD.tick[h.s] || {}, x = h.x; return `<tr class="main"><td data-l="Coin"><b>${esc(rdBase(h.s))}</b><small>${h.tf} · ${new Date(h.t).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' })}</small></td>
+  const rows = list.slice(0, 40).map(h => { const tk = RD.tick[h.s] || {}, x = h.x; return `<tr class="main"><td data-l="Coin"><b>${esc(rdBase(h.s))}</b><small>${h.tf} · ${new Date(h.t).toLocaleTimeString('en-GB', { timeZone: TZ, hour: '2-digit', minute: '2-digit' })}</small></td>
     <td data-l="Score" class="n"><span class="pill ${x.up ? 'up' : 'dn'}">${x.up ? 'Bull' : 'Bear'} ${x.score.toFixed(1)}</span></td><td data-l="What fired" class="wrap">${sigs(h)}<small>${esc(why(h))}</small></td>
     <td data-l="Price" class="n">${fp(x.price)}</td><td data-l="24h" class="n"><span class="${cls(tk.ch)}">${fpc(tk.ch)}</span></td><td data-l="24h volume" class="n">$${fmtM(tk.qv)}</td>
     <td data-l="Buyers (4 bars)" class="n">${Math.round(x.tb4 * 100)}%</td><td data-l="vs BTC (12 bars)" class="n"><span class="${cls(x.rs)}">${ok(x.rs) ? fpc(x.rs) : '–'}</span></td>
@@ -2937,7 +3460,7 @@ function suNote(sym, r) {
   const L = r.last, b = r.lastBrk, t = b && b.trade, c = rdBase(sym), st = r.status;
   if (st === 'armed') return `<b>${esc(c)}</b>: the retest of ${fp(b.lv)} closed back above it and above VWAP ${fp(L.vwap)}. The entry price is the open of the next 15m candle, which does not exist yet, so the target is not set. The stop is fixed at ${fp(t.stop)}${t.res ? `; first resistance ${fp(t.res.lv)} (${esc(t.res.src)})` : ''}. This turns into a paper entry on the next update, or drops out if that open leaves less than 2R to the first resistance. Catalyst: not checked on this page.`;
   if (st === 'entry') return `<b>${esc(c)}</b>: paper entry ${fp(t.entry)}, stop ${fp(t.stop)}, target ${fp(t.target)} (+2R after costs)${t.res ? `, first resistance ${fp(t.res.lv)} (${esc(t.res.src)})` : ''}. It closes at the stop, the target, or 24 hours after entry. Alert levels to set yourself: price crossing ${fp(t.stop)} and ${fp(t.target)}. Catalyst: not checked on this page.`;
-  if (st === 'await' || st === 'extended') return `<b>${esc(c)}</b>: broke ${fp(b.lv)} at ${new Date(b.t).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' })} with ${xf(b.vm)} volume${ok(b.tb) ? ` and ${Math.round(b.tb * 100)}% taker buys` : ''}. A paper entry needs a retest of ${fp(b.lv)} that closes back above it, above VWAP ${fp(L.vwap)}; a 15m close below ${fp(b.lv)} fails it. Alerts: price crossing down ${fp(b.lv)} (retest), and 15m close below ${fp(b.lv)}, Once Per Bar Close (failure). Catalyst: not checked on this page.`;
+  if (st === 'await' || st === 'extended') return `<b>${esc(c)}</b>: broke ${fp(b.lv)} at ${new Date(b.t).toLocaleTimeString('en-GB', { timeZone: TZ, hour: '2-digit', minute: '2-digit' })} with ${xf(b.vm)} volume${ok(b.tb) ? ` and ${Math.round(b.tb * 100)}% taker buys` : ''}. A paper entry needs a retest of ${fp(b.lv)} that closes back above it, above VWAP ${fp(L.vwap)}; a 15m close below ${fp(b.lv)} fails it. Alerts: price crossing down ${fp(b.lv)} (retest), and 15m close below ${fp(b.lv)}, Once Per Bar Close (failure). Catalyst: not checked on this page.`;
   if (st === 'warn' || st === 'near') { const miss = [!L.hl && 'two rising 4H lows', !L.squeeze && 'a squeeze', !(L.rv >= 1.3) && 'volume 1.3× for the time of day'].filter(Boolean);
     return `<b>${esc(c)}</b>: ${L.dist.toFixed(2)} ATR under the ${fp(L.ceil.lv)} ceiling${miss.length ? `; still missing ${miss.join(', ')}` : '; every early check passes'}. Confirms on a 15m close above ${fp(L.ceil.lv)} on 1.5× volume; invalid on a 4H close below ${L.lows.length ? fp(L.lows[L.lows.length - 1]) : 'the last swing low'}. Alerts: price crossing up ${fp(L.ceil.lv - L.atr4)} (early warning) and 15m close above ${fp(L.ceil.lv)}, Once Per Bar Close (breakout). Catalyst: not checked on this page.`; }
   return '';
@@ -2948,7 +3471,7 @@ function suLogHTML() {
   const blk = (lab, S) => { const t = k => { const x = S.trade[k], y = S.trade[k + 'DoubleSlippage']; return `<td>${x.n}</td><td>${x.target} / ${x.stop} / ${x.time}</td><td>${rr(x.avgR)}</td><td>${rr(x.totalR)}</td><td>${x.n ? x.maxDrawdownR.toFixed(1) : '–'}</td><td>${y && y.n ? rr(y.avgR) : '–'}</td>`; };
     return `<tr><td>${lab}: simple alert</td><td>${S.scanner.simple.alerts}</td><td>${pc(S.scanner.simple.ledToSpike)}</td><td>${pc(S.scanner.simple.spikesWarned)}</td><td>${h(S.scanner.simple.medianLeadH)}</td></tr><tr><td>${lab}: full scanner</td><td>${S.scanner.full.alerts}</td><td>${pc(S.scanner.full.ledToSpike)}</td><td>${pc(S.scanner.full.spikesWarned)}</td><td>${h(S.scanner.full.medianLeadH)}</td></tr>|<tr><td>${lab}: plain</td>${t('plain')}</tr><tr><td>${lab}: full strategy</td>${t('full')}</tr>${S.trade.paper ? `<tr><td>${lab}: paper entries (rule as written)</td>${t('paper')}</tr>` : ''}`; };
   const a = blk('Live', L.live).split('|'), b = blk('With backfill', L.withBackfill).split('|');
-  return `<p class="note" style="margin-top:14px"><b>24/7 log on GitHub</b> (every hour, ${L.coins} coins, live since ${new Date(L.liveSince).toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}; updated ${new Date(L.updated).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' })}). Live rows count only events logged as they happened; "with backfill" adds the first run's replay of the 20 days before.</p>
+  return `<p class="note" style="margin-top:14px"><b>24/7 log on GitHub</b> (every hour, ${L.coins} coins, live since ${new Date(L.liveSince).toLocaleString('en-GB', { timeZone: TZ, day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}; updated ${new Date(L.updated).toLocaleTimeString('en-GB', { timeZone: TZ, hour: '2-digit', minute: '2-digit' })}). Live rows count only events logged as they happened; "with backfill" adds the first run's replay of the 20 days before.</p>
     <div class="scroll"><table><thead><tr><th>Scanner</th><th>Alerts</th><th>Led to a spike</th><th>Spikes warned in advance</th><th>Median lead</th></tr></thead><tbody>${a[0]}${b[0]}</tbody></table></div>
     <div class="scroll"><table><thead><tr><th>Paper trade</th><th>Trades</th><th>Target / stop / time</th><th>Avg net R</th><th>Total R</th><th>Max drawdown R</th><th>Avg R, double slippage</th></tr></thead><tbody>${a[1]}${b[1]}</tbody></table></div>`;
 }
@@ -2958,7 +3481,7 @@ const RC = { show: store.get('rcShow', 'active'), blips: [], groups: [], sel: nu
 const RC_GROUPS = { BNB: 'Majors', SOL: 'Layer 1', ADA: 'Layer 1', AVAX: 'Layer 1', DOT: 'Layer 1', NEAR: 'Layer 1', SUI: 'Layer 1', APT: 'Layer 1', SEI: 'Layer 1', TON: 'Layer 1', TRX: 'Layer 1', ATOM: 'Layer 1', ICP: 'Layer 1', HBAR: 'Layer 1', ALGO: 'Layer 1', INJ: 'Layer 1', TIA: 'Layer 1', XRP: 'Payments', XLM: 'Payments', LTC: 'Payments', BCH: 'Payments', DOGE: 'Meme', SHIB: 'Meme', WIF: 'Meme', BONK: 'Meme', NEIRO: 'Meme', MUBARAK: 'Meme', PENGU: 'Meme', ARB: 'Layer 2', OP: 'Layer 2', POL: 'Layer 2', STRK: 'Layer 2', LINK: 'Infrastructure', PYTH: 'Infrastructure', FET: 'AI', TAO: 'AI', RENDER: 'AI', VIRTUAL: 'AI', WLD: 'AI', AAVE: 'DeFi', UNI: 'DeFi', CRV: 'DeFi', PENDLE: 'DeFi', LDO: 'DeFi', JUP: 'DeFi', RAY: 'DeFi', ORCA: 'DeFi', CAKE: 'DeFi', SAND: 'Gaming', AXS: 'Gaming', GALA: 'Gaming', IMX: 'Gaming', FIL: 'Data / IoT', AR: 'Data / IoT', ZEC: 'Privacy', DASH: 'Privacy' };
 const rcGroup = c => { const g = groupOf(c); return g !== 'Other' ? g : RC_GROUPS[c] || 'Other'; };
 const tint = (hex, a) => { const h = String(hex).replace('#', ''), n = parseInt(h.length === 3 ? h.split('').map(x => x + x).join('') : h, 16); return `rgba(${n >> 16 & 255},${n >> 8 & 255},${n & 255},${a})`; };
-const hm = t => new Date(t).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+const hm = t => new Date(t).toLocaleTimeString('en-GB', { timeZone: TZ, hour: '2-digit', minute: '2-digit' });
 const pl = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 function rcCss() {
   const th = document.documentElement.dataset.theme || 'light'; if (RC.css && RC.theme === th) return RC.css;
@@ -3031,7 +3554,8 @@ function rcLoop() {
   RC.raf = 0; const now = Date.now(); let any = false;
   for (const id of ['#rcCan', '#sumRc']) { const cv = $(id); if (cv && cv.offsetParent && cv.clientWidth) { rcDraw(cv, now); any = true; } }
   for (const k of ['sw', 'fl']) { const cv = $('#' + k + 'Can'); if (cv && cv.offsetParent && cv.clientWidth) { rcDraw(cv, now, TS[k], TS_RINGS); any = true; } }
-  if (any && !document.hidden && !RC.reduce && (RC.blips.length || TS.sw.blips.length || TS.fl.blips.length)) RC.raf = requestAnimationFrame(rcLoop);
+  for (const [id, st, rings] of [['#vrCan', VRS, VR_RINGS], ['#bkCan', BKS, BK_RINGS]]) { const cv = $(id); if (cv && cv.offsetParent && cv.clientWidth) { rcDraw(cv, now, st, rings); any = true; } }
+  if (any && !document.hidden && !RC.reduce && (RC.blips.length || TS.sw.blips.length || TS.fl.blips.length || VRS.blips.length || BKS.blips.length)) RC.raf = requestAnimationFrame(rcLoop);
 }
 function rcKick() { if (!RC.raf) { RC.raf = requestAnimationFrame(rcLoop); clearTimeout(RC.kt); RC.kt = setTimeout(() => { if (RC.raf) { cancelAnimationFrame(RC.raf); rcLoop(); } }, 400); } }
 setInterval(() => { if (tab === 'summary' && !document.hidden) { try { renderSumTab(); } catch (e) { console.error('summary', e); } } }, 5000);
@@ -3072,7 +3596,7 @@ function renderRH() {
   const ref = RD.d1h.BTCUSDT; if (!ref) { $('#rhHour').innerHTML = ''; return; }
   const cols = ref.t.slice(Math.max(0, ref.t.length - 24)), ses = sessionsBetween(cols[0], cols[cols.length - 1] + 3600e3);
   const sessAt = t => ses.filter(z => t + 1800e3 >= z.a && t + 1800e3 < z.b).pop();
-  const head = cols.map((t, i) => `<th>${i % 3 === 0 || i === cols.length - 1 ? String(new Date(t).getHours()).padStart(2, '0') : ''}</th>`).join('');
+  const head = cols.map((t, i) => `<th>${i % 3 === 0 || i === cols.length - 1 ? hm(t).slice(0, 2) : ''}</th>`).join('');
   const band = cols.map(t => { const z = sessAt(t); return `<td style="background:${z ? `var(${z.col})` : 'transparent'}" title="${z ? esc(z.name) : 'no main session'}"></td>`; }).join('');
   const hrows = L.map(b => { const h = RD.d1h[b.s]; if (!h) return ''; const ix = new Map(h.t.map((t, i) => [t, i])), P = RD.pg[b.s] ? RD.pg[b.s].pings : [];
     return `<tr><td class="c"><button class="lnk" data-rc="${esc(b.s)}">${esc(b.c)}</button></td>${cols.map((t, k) => { const i = ix.get(t); if (i == null) return `<td style="background:${css.soft}"></td>`; const r = h.c[i] / h.o[i] - 1, mk = P.some(q => q.t > t && q.t <= t + 3600e3), al = Math.min(1, Math.abs(r) / .03) * .82 + .08;
@@ -3232,9 +3756,10 @@ function tsLogText(k) {
 }
 function renderTest() {
   const st = $('#tsStatus'); if (!st) return;
-  for (const id of ['#swCard', '#flCard']) $(id).hidden = mode !== 'live';
+  for (const id of ['#swCard', '#flCard', '#vrCard', '#bkCard', '#spCard', '#cfCard']) $(id).hidden = mode !== 'live';
   if (mode === 'tv') { st.innerHTML = `The test radars read all of Binance live, which this Claude link cannot reach. ${siteLink()}`; return; }
   if (mode !== 'live') return;
+  try { r14Test(); } catch (e) { console.error('round 14 radars', e); }
   if (!TS.logAsked) { TS.logAsked = true; loadRadarsLog(); setInterval(loadRadarsLog, 10 * 60e3); loadReplay(); }
   if (!RD.on || RD.back !== 'done') { st.textContent = RD.busy || RD.on ? `Waiting for the radar's candles: ${RD.back === 'done' ? '' : (RD.backN || 0) + ' of ' + (RD.syms.length || '…') + ' coins (20 days)'}…` : 'Starts with the radar.'; if (!RD.on && tab === 'test') rdStart(); return; }
   if (!TS.at && !TS.busy) { tsAll(); }
@@ -3251,7 +3776,7 @@ function renderTest() {
     }
     const sel = S.sel && TS.res[S.sel] ? (() => { const r = TS.res[S.sel], c = rdBase(S.sel), list = (k === 'sw' ? r.sweep : r.flow).filter(h => h.score >= S.min).sort((x, y) => y.t - x.t).slice(0, 3), px = RD.d15[S.sel].c[r.n - 1];
       const P = k === 'sw' ? ['1H', '4H'].map(tf => r.phase[tf] ? `${tf}: ${r.phase[tf].phase} range ${fp(r.phase[tf].lo)}–${fp(r.phase[tf].hi)} (${r.phase[tf].L} bars${r.phase[tf].dry ? ', volume dried up' : ''})` : '').filter(Boolean).join('<br>') : '';
-      return `<div class="rcsel"><b>${esc(c)}</b> ${fp(px)} ${RD.wl.has(S.sel) ? '· watchlist' : ''}<br>${list.length ? list.map(h => `${h.tf} ${fdate(h.t)} ${hm(h.t)}: <b class="${h.side > 0 ? 'up' : 'dn'}">${esc(tsName(h))}</b> score ${h.score} <span class="k">${esc(h.tags.join('; '))}</span>`).join('<br>') : 'No hit at this score in the loaded days.'}${P ? '<br>' + P : ''}<div style="margin-top:6px"><button class="btn sm" data-sim="${esc(S.sel)}" data-tf="15m">Simulate</button> <button class="btn sm" data-look="${esc(c)}">Chart</button></div></div>`; })() : '';
+      return `<div class="rcsel"><b>${esc(c)}</b> ${fp(px)} ${RD.wl.has(S.sel) ? '· watchlist' : ''}<br>${list.length ? list.map(h => `${h.tf} ${fdateT(h.t)} ${hm(h.t)}: <b class="${h.side > 0 ? 'up' : 'dn'}">${esc(tsName(h))}</b> score ${h.score} <span class="k">${esc(h.tags.join('; '))}</span>`).join('<br>') : 'No hit at this score in the loaded days.'}${P ? '<br>' + P : ''}<div style="margin-top:6px"><button class="btn sm" data-sim="${esc(S.sel)}" data-tf="15m">Simulate</button> <button class="btn sm" data-look="${esc(c)}">Chart</button></div></div>`; })() : '';
     $('#' + k + 'Brief').innerHTML = `<p><b>Last 24 h:</b> ${pl(bull.length, 'bullish hit', 'bullish hits')}, ${pl(bear.length, 'bearish', 'bearish')} on ${pl(new Set(H.map(h => h.s)).size, 'coin', 'coins')}${byTf ? ` <span class="k">(${byTf})</span>` : ''}</p>${sel}
       ${top.length ? `<h4>Strongest of the last 6 hours, then newest</h4><ul>${top.map(h => `<li>${tsLine(h, k)}</li>`).join('')}</ul>` : '<p class="k">No hit at this score in the last 24 hours.</p>'}${ph}${tsTrackText(k)}${tsReplayText(k)}${tsLogText(k)}`;
   }
@@ -3285,7 +3810,7 @@ function renderPings() {
   const card = $('#pgCard'); if (card) card.hidden = mode === 'tv';
   if (mode !== 'live') return;
   if (RD.back !== 'done') { st.textContent = RD.on ? 'Waiting for the 20 days of 15-minute candles…' : 'Starts with the radar.'; for (const id of ['#pgBrief', '#pgTable', '#pgScore']) $(id).innerHTML = ''; return; }
-  const W = [...RD.wl].filter(s => RD.pg[s]), now = Date.now(), tm = t => new Date(t).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+  const W = [...RD.wl].filter(s => RD.pg[s]), now = Date.now(), tm = t => new Date(t).toLocaleTimeString('en-GB', { timeZone: TZ, hour: '2-digit', minute: '2-digit' });
   st.textContent = `${W.length} watchlist coins on Binance · checked on each 15m close · ${RD.ws && now - RD.wsAt < 120e3 ? 'live' : 'reconnecting'}`;
   const list = W.flatMap(s => RD.pg[s].pings.filter(q => now - q.t < DAY).map(q => ({ s, q }))).sort((a, b) => b.q.t - a.q.t);
   const two = list.filter(x => now - x.q.t < 2 * 3600e3), coins = new Set(list.map(x => x.s));
@@ -3303,7 +3828,7 @@ function renderPings() {
   $('#pgScore').innerHTML = `<p class="note" style="margin-top:12px"><b>How pings have done</b> (replay of the loaded ${days} days, rules fixed; a ping is scored once its 2 hours have passed; the 24/7 log's watchlist row counts only pings logged since it started recording them).</p>
     <div class="scroll"><table><thead><tr><th>Coins</th><th>Pings scored</th><th>Followed by a 5% hour within 2 h</th><th>Chance at any moment</th><th>5% hours</th><th>Had a ping first</th><th>Median lead</th></tr></thead><tbody>
     ${sr(`Your watchlist (${W.length})`, SETUPS.pingScore(W.map(s => RD.pg[s])))}${sr(`All loaded coins (${all.length})`, SETUPS.pingScore(all))}
-    ${Lg ? sr(`24/7 log, watchlist, since ${new Date(Lg.since).toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}`, Lg.live.watchlist) + sr(`24/7 log, all ${Lg.coins} coins, last 20 days`, Lg.last20Days.all) : `<tr><td colspan="7" class="note">24/7 log: ${RD.log === null ? 'not available yet' : RD.log ? 'pings not recorded yet' : 'loading…'}</td></tr>`}
+    ${Lg ? sr(`24/7 log, watchlist, since ${new Date(Lg.since).toLocaleString('en-GB', { timeZone: TZ, day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}`, Lg.live.watchlist) + sr(`24/7 log, all ${Lg.coins} coins, last 20 days`, Lg.last20Days.all) : `<tr><td colspan="7" class="note">24/7 log: ${RD.log === null ? 'not available yet' : RD.log ? 'pings not recorded yet' : 'loading…'}</td></tr>`}
     <tr><td>Replay before adding (May–Aug 2026, 130 coins)</td><td>21,363</td><td>3.4%</td><td>0.5%</td><td>942</td><td>66%</td><td>30 min</td></tr></tbody></table></div>`;
 }
 function renderSetups() {
@@ -3313,7 +3838,7 @@ function renderSetups() {
   if (mode !== 'live') return;
   if (RD.back !== 'done') { st.textContent = RD.on ? `Loading 20 days of 15-minute candles for the 4H checks: ${RD.backN || 0} of ${RD.syms.length} coins…` : 'Starts with the radar.'; $('#suTable').innerHTML = ''; $('#suTop').innerHTML = ''; $('#suScore').innerHTML = ''; $('#suBrief').innerHTML = ''; return; }
   const all = Object.entries(RD.su).filter(([, r]) => r && r.last);
-  st.textContent = `${all.length} coins (${[...RD.wl].filter(s => RD.su[s]).length} from your watchlist) · 4H from ${all.length ? Math.round(all[0][1].d4n / 6) : 0} days of 15m candles · ${new Date(RD.suAt).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' })}, updated on each 15m close`;
+  st.textContent = `${all.length} coins (${[...RD.wl].filter(s => RD.su[s]).length} from your watchlist) · 4H from ${all.length ? Math.round(all[0][1].d4n / 6) : 0} days of 15m candles · ${new Date(RD.suAt).toLocaleTimeString('en-GB', { timeZone: TZ, hour: '2-digit', minute: '2-digit' })}, updated on each 15m close`;
   const show = RD.suShow, act = ([, r]) => r.status && r.status !== 'done' && r.status !== 'skipped';
   const list = all.filter(x => show === 'all' ? true : show === 'watch' ? RD.wl.has(x[0]) : act(x)).sort((a, b) => (SU_RANK[a[1].status] ?? 9) - (SU_RANK[b[1].status] ?? 9) || suRank(b[1]) - suRank(a[1]));
   const cnt = k => all.filter(([, r]) => r.status === k).length;
@@ -3478,7 +4003,7 @@ $('#brief').addEventListener('toggle', e => store.set('briefOpen', e.target.open
 $('#brief').addEventListener('click', e => { const b = e.target.closest('[data-c]'); if (b) { e.preventDefault(); selectCoin(b.dataset.c, true); } });
 function renderAll() {
   const bad = [];
-  for (const [f, name] of [[renderFinding, 'headline'], [renderTiles, 'regime'], [drawCycle, 'cycle clock'], [renderZones, 'buy zones'], [renderStrip, 'top strip'], [renderBrief, 'brief'], [() => { if (mode === 'live' && !RD.logAsked) { RD.logAsked = true; loadSetupLog(); setInterval(loadSetupLog, 10 * 60e3); } if ((tab === 'radar' || RD_AUTO()) && mode !== 'init') { if (mode === 'live' && !RD.on && !RD.busy && !RD.err) rdStart(); if (tab === 'radar') renderRadar(); } }, 'radar'], [renderSumTab, 'summary'], [() => { if (tab === 'test') renderTest(); }, 'test radars'], [() => { if (mode === 'live' && !NW.asked) { NW.asked = true; loadNews(); setInterval(loadNews, 5 * 60e3); } renderNews(); }, 'breaking news'], [renderChanges, 'what changed'], [renderGroups, 'coin groups'], [drawBreadth, 'breadth'], [renderHeat, 'heatmap'], [renderAlerts, 'alerts'], [renderAlarms, 'phone alarms'], [renderBoard, 'watchlist'], [renderIntra, 'intraday setups'], [renderJournal, 'signal journal'], [renderSide, 'coin detail'], [renderHold, 'holdings'], [ensureChart, 'chart'], [renderSessClock, 'session clock']])
+  for (const [f, name] of [[renderFinding, 'headline'], [renderTiles, 'regime'], [drawCycle, 'cycle clock'], [renderZones, 'buy zones'], [renderStrip, 'top strip'], [renderBrief, 'brief'], [() => { if (mode === 'live' && !MX.asked) mxKick(); renderMx(); updTick(); }, 'market charts'], [() => { if (mode === 'live' && !RD.logAsked) { RD.logAsked = true; loadSetupLog(); setInterval(loadSetupLog, 10 * 60e3); } if ((tab === 'radar' || RD_AUTO()) && mode !== 'init') { if (mode === 'live' && !RD.on && !RD.busy && !RD.err) rdStart(); if (tab === 'radar') renderRadar(); } }, 'radar'], [renderSumTab, 'summary'], [() => { if (tab === 'test') renderTest(); }, 'test radars'], [() => { if (mode === 'live' && !NW.asked) { NW.asked = true; loadNews(); setInterval(loadNews, 5 * 60e3); } renderNews(); }, 'breaking news'], [renderChanges, 'what changed'], [renderGroups, 'coin groups'], [drawBreadth, 'breadth'], [renderHeat, 'heatmap'], [renderAlerts, 'alerts'], [renderAlarms, 'phone alarms'], [renderBoard, 'watchlist'], [renderIntra, 'intraday setups'], [renderJournal, 'signal journal'], [renderSide, 'coin detail'], [renderHold, 'holdings'], [ensureChart, 'chart'], [renderSessClock, 'session clock']])
     try { f(); } catch (e) { console.error(name, e); bad.push(name + ': ' + e.message); }
   $('#problems').innerHTML = bad.length ? `<div class="banner">Display problem in ${esc(bad.join('; '))}. Reload the page; if it stays, tell Claude this line.</div>` : '';
   setTitle();
@@ -3872,7 +4397,7 @@ function newsRow(it, wl) {
   const imp = it.w >= 3 ? 'pill hot' : it.w === 2 ? 'pill' : 'pill w1';
   const cs = it.coins.length ? it.coins.map(c => `<button class="lnk" data-look="${esc(c)}"${wl.has(c) ? ' title="On your watchlist"' : ''}>${wl.has(c) ? '★ ' : ''}${esc(c)}</button>`).join(' ') : it.market ? '<span>whole market</span>' : '';
   const also = (it.also || []).length ? ` <span title="${esc(it.also.map(a => a.name).join(', '))}">+${it.also.length} more</span>` : '';
-  return `<div class="nwm"><time datetime="${new Date(it.at).toISOString()}">${ftime(it.at)}${Date.now() - it.at > 20 * 3600e3 ? ' ' + fdate(it.at) : ''}</time><span>${esc(it.srcName || '')}${also}</span><span class="${imp}">${it.w >= 3 ? 'High impact · ' : ''}${esc(it.label)}</span>${cs}</div>`
+  return `<div class="nwm"><time datetime="${new Date(it.at).toISOString()}">${ftime(it.at)}${Date.now() - it.at > 20 * 3600e3 ? ' ' + fdateT(it.at) : ''}</time><span>${esc(it.srcName || '')}${also}</span><span class="${imp}">${it.w >= 3 ? 'High impact · ' : ''}${esc(it.label)}</span>${cs}</div>`
     + `<a class="nwt" href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener">${esc(it.title)}</a>${newsReact(it)}`;
 }
 function renderNews() {
@@ -3924,7 +4449,7 @@ function loadAlarms() { if (mode !== 'live') return; fetch(ALARM_URL, { cache: '
 function renderAlarms() {
   const el = $('#alarms'), j = G.alarms; if (!j) { el.hidden = true; return; } el.hidden = false;
   const beat = Date.parse(j.lastSuccess || j.heartbeat), ago = ok(beat) ? Math.max(0, Math.round((Date.now() - beat) / 6e4)) : NaN, list = (j.alerts || []).slice(0, 8), nf2 = Object.keys(j.failed || {});
-  const when = t => { const d = new Date(t); return (Date.now() - d < DAY ? '' : fdate(d.getTime()) + ' ') + d.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' }); };
+  const when = t => { const d = new Date(t); return (Date.now() - d < DAY ? '' : fdateT(d.getTime()) + ' ') + d.toLocaleTimeString('en-GB', { timeZone: TZ, hour: '2-digit', minute: '2-digit' }); };
   el.innerHTML = `<div class="head"><h3>24/7 phone alarms</h3><p class="note">${ok(ago) ? `Engine last read Binance ${ago < 90 ? ago + ' min' : Math.round(ago / 60) + ' h'} ago` : 'Engine has not run yet'}${ok(ago) && ago > 240 ? ' <b class="dn">(late: check the Actions tab)</b>' : ''} · ${+j.scanned || 0} of ${+j.of || '–'} coins${nf2.length ? ` · ${nf2.length} not read: ${esc(nf2.slice(0, 6).join(', '))}${nf2.length > 6 ? '…' : ''}` : ''}. The Claude app gets these within about an hour.</p></div>
     ${list.length ? `<ul>${list.map(a => `<li><time>${esc(when(a.at))}</time>${a.strong ? '<b>' : ''}${esc(a.text)}${a.strong ? '</b>' : ''}</li>`).join('')}</ul>` : '<p class="note">No alarms yet.</p>'}`;
 }
@@ -4319,7 +4844,7 @@ function renderFc(F) {
   if (!(tf === '1H' || tf === '15m')) { el.innerHTML = layers.fc ? '<span class="mut">Forecast for the next 6 bars: switch to 1H or 15m.</span>' : ''; return; }
   if (!layers.fc) { el.innerHTML = ''; return; }
   if (!F) { el.innerHTML = '<span class="mut">Forecast: not enough candles yet.</span>'; return; }
-  const e = last(F.band), lo = F.c0 * Math.exp(e.p10), hi = F.c0 * Math.exp(e.p90), end = new Date((F.t0 + (FC_H + 1) * F.step) * 1000).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+  const e = last(F.band), lo = F.c0 * Math.exp(e.p10), hi = F.c0 * Math.exp(e.p90), end = new Date((F.t0 + (FC_H + 1) * F.step) * 1000).toLocaleTimeString('en-GB', { timeZone: TZ, hour: '2-digit', minute: '2-digit' });
   const pc = p => p < .005 ? '<1%' : Math.round(p * 100) + '%', tr = F.track;
   el.innerHTML = `<b>Next 6 bars (${tf}, to about ${end})</b> <span class="mut">neutral simulation, 4,000 paths from the last ${tf === '1H' ? '500 hours' : '500 quarter-hours'}; no direction guess</span><br>
     Higher after 6 bars <b>${pc(F.up)}</b> · lower <b>${pc(1 - F.up)}</b> · likely range (80%) <b>${fp(lo)} – ${fp(hi)}</b> <span class="mut">(${fpc(lo / F.c0 - 1)} / ${fpc(hi / F.c0 - 1)})</span>
@@ -4405,7 +4930,7 @@ function sessionsBetween(t0, t1) {
   return out;
 }
 function renderSessClock() {
-  const now = Date.now(), dt = new Date(now), y = dt.getUTCFullYear(), m = dt.getUTCMonth(), d = dt.getUTCDate(), fmt = t => new Date(t).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+  const now = Date.now(), dt = new Date(now), y = dt.getUTCFullYear(), m = dt.getUTCMonth(), d = dt.getUTCDate(), fmt = t => new Date(t).toLocaleTimeString('en-GB', { timeZone: TZ, hour: '2-digit', minute: '2-digit' });
   let any = false;
   const parts = SESS.map(([name, tz, h0, h1]) => {
     let a = localToUtc(tz, y, m, d, h0), b = localToUtc(tz, y, m, d, h1);
@@ -4413,8 +4938,7 @@ function renderSessClock() {
     const open = now >= a && now < b; any = any || open;
     return `<span class="si">${open ? `<b class="up">${name} open</b>` : `<b>${name}</b>`} ${fmt(a)}–${fmt(b)}${open ? `, closes in ${Math.round((b - now) / 6e4 / 60 * 10) / 10} h` : `, opens in ${Math.round((a - now) / 6e4 / 60 * 10) / 10} h`}</span>`;
   });
-  let zone = ''; try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch (e) { /* unknown */ }
-  $('#sessClock').innerHTML = `<span class="si">Sessions in your time${zone ? ' (' + esc(zone) + ')' : ''}:</span>` + parts.join('') + (any ? '' : '<span class="si">no main session open</span>');
+  $('#sessClock').innerHTML = '<span class="si">Sessions in UAE time (UTC+4):</span>' + parts.join('') + (any ? '' : '<span class="si">no main session open</span>');
 }
 class SessBands {
   constructor(list, T, step, font) { this.list = list; this.T = T; this.step = step; this.font = font; this.at = null; const me = this; this.view = { zOrder: () => 'bottom', renderer: () => ({ draw: t => me.paint(t) }) }; }
@@ -4731,7 +5255,7 @@ function renderCal() {
   const when = e => { const w = e.date || e.time || e.datetime || e.timestamp; const t = typeof w === 'number' ? (w < 1e12 ? w * 1000 : w) : Date.parse(w); return t; };
   const rows = arr.map(e => ({ t: when(e), title: e.title || e.event || e.name || e.indicator || '–', ctry: e.country || e.currency || '', fc: e.forecast, pv: e.previous, ac: e.actual })).filter(x => ok(x.t)).sort((a, b) => a.t - b.t).slice(0, 40);
   el.style.height = 'auto';
-  el.innerHTML = rows.length ? `<div class="scroll"><table class="stack"><thead><tr><th>When (your time)</th><th>Event</th><th>Where</th><th class="n">Forecast</th><th class="n">Previous</th><th class="n">Actual</th></tr></thead><tbody>${rows.map(x => `<tr><td data-l="When">${esc(new Date(x.t).toLocaleString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }))}</td><td data-l="Event">${esc(x.title)}</td><td data-l="Where">${esc(x.ctry)}</td><td data-l="Forecast" class="n">${esc(x.fc == null ? '–' : x.fc)}</td><td data-l="Previous" class="n">${esc(x.pv == null ? '–' : x.pv)}</td><td data-l="Actual" class="n">${esc(x.ac == null ? '–' : x.ac)}</td></tr>`).join('')}</tbody></table></div><p class="note">High-importance US and EU events, next 14 days, from TradingView.</p>` : '<p class="note">No high-importance US or EU events in the next 14 days.</p>';
+  el.innerHTML = rows.length ? `<div class="scroll"><table class="stack"><thead><tr><th>When (UAE time)</th><th>Event</th><th>Where</th><th class="n">Forecast</th><th class="n">Previous</th><th class="n">Actual</th></tr></thead><tbody>${rows.map(x => `<tr><td data-l="When">${esc(new Date(x.t).toLocaleString('en-GB', { timeZone: TZ, weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }))}</td><td data-l="Event">${esc(x.title)}</td><td data-l="Where">${esc(x.ctry)}</td><td data-l="Forecast" class="n">${esc(x.fc == null ? '–' : x.fc)}</td><td data-l="Previous" class="n">${esc(x.pv == null ? '–' : x.pv)}</td><td data-l="Actual" class="n">${esc(x.ac == null ? '–' : x.ac)}</td></tr>`).join('')}</tbody></table></div><p class="note">High-importance US and EU events, next 14 days, from TradingView.</p>` : '<p class="note">No high-importance US or EU events in the next 14 days.</p>';
 }
 
 // ---------------------------------------------------------------- settings, theme, controls
@@ -4798,6 +5322,444 @@ setInterval(() => {                       // live prices every second
 }, 1000);
 setInterval(() => { let any = false; for (const c in S) if (S[c].dirty) { compute(c); any = true; } if (any) later(); }, 60e3);
 setInterval(drawCycle, 3600e3);
+
+// ======================================================================= round 14, part A: UAE time, "updated X ago" labels, Market tab additions
+const tmz = (t, o) => new Date(t).toLocaleTimeString('en-GB', Object.assign({ timeZone: TZ, hour: '2-digit', minute: '2-digit' }, o));
+const dtz = t => new Date(t).toLocaleString('en-GB', { timeZone: TZ, day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+const agoTxt = ms => { const m = Math.max(0, Math.round(ms / 6e4)); return m < 1 ? 'just now' : m < 60 ? m + ' min ago' : m < 1440 ? (m / 60).toFixed(m < 600 ? 1 : 0) + ' h ago' : Math.round(m / 1440) + ' d ago'; };
+
+// every card shows when its data was last updated (a data-upd attribute, so it survives the card being redrawn)
+const UPD = {};
+const updTag = (id, fn, staleMs) => { UPD[id] = { fn, stale: staleMs || 30 * 60e3 }; };
+function updTick() {
+  const now = Date.now();
+  for (const id in UPD) {
+    const el = document.getElementById(id); if (!el) continue;
+    let t = null; try { t = UPD[id].fn(); } catch (e) { /* source not ready */ }
+    const txt = t && ok(t) ? 'updated ' + agoTxt(now - t) : 'waiting for data', old = t && now - t > UPD[id].stale;
+    if (el.dataset.upd !== txt) el.dataset.upd = txt; el.classList.toggle('updold', !!old);
+  }
+}
+function updSetup() {
+  const live = () => mode === 'tv' ? G.tvAt || null : lastMsg || null, rd = () => RD.wsAt || RD.at || null, bj = j => { const t = j && Date.parse(j.updated || j.lastSuccess || j.heartbeat); return ok(t) ? t : null; };
+  const m = { sumMarket: [live, 120e3], sumAlerts: [() => bj(G.alarms), 3 * 3600e3], sumRadar: [rd, 300e3], sumWatch: [live, 120e3], sumPort: [live, 120e3], sumTests: [() => TS.at || null, 3600e3],
+    newsCard: [() => bj(NW.j), 3 * 3600e3], cycCard: [live, 120e3], zonesCard: [live, 120e3], brdCard: [live, 120e3], grpCard: [live, 120e3], heatCard: [live, 120e3], alarms: [() => bj(G.alarms), 3 * 3600e3],
+    chartCard: [live, 120e3], intraCard: [live, 120e3], holdCard: [live, 120e3], side: [live, 120e3],
+    rcCard: [rd, 300e3], rhCard: [rd, 300e3], rdCard: [rd, 300e3], pgCard: [rd, 300e3], suCard: [() => RD.suAt || rd(), 3600e3], smCard: [() => SM.res && SM.res.at, 3600e3],
+    swCard: [() => TS.at, 3600e3], flCard: [() => TS.at, 3600e3], vrCard: [() => VRS.at, 3600e3], bkCard: [() => BKS.at, 1800e3], cfCard: [() => Math.max(VRS.at || 0, TS.at || 0, BKS.at || 0) || null, 3600e3], spCard: [() => SPK.at, 3600e3],
+    mxCap: [() => G.dom && G.dom.at, 900e3], mxAlt: [() => MX.alt && MX.alt.at, 4 * 3600e3], mxCo: [() => MX.treas && MX.treas.at, 12 * 3600e3], mxFlow: [rd, 300e3], mxPi: [() => MX.px && MX.px.at, 24 * 3600e3], mxRb: [() => MX.px && MX.px.at, 24 * 3600e3] };
+  for (const id in m) updTag(id, m[id][0], m[id][1]);
+}
+setInterval(updTick, 15e3);
+
+// ---------------------------------------------------------------- Market tab: market cap, altcoin season, bitcoin held by companies, Pi cycle top, rainbow
+const MX = { treas: null, alt: null, px: null, err: {}, busy: {}, asked: false, zWin: store.get('mxZWin', '24h'), zLens: store.get('mxZLens', 'big'), zSel: null };
+const mxJson = async url => { const r = await fetch(url, { cache: 'no-store' }); if (!r.ok) throw new Error('HTTP ' + r.status); return scrub(await r.json()); };
+const fUSD = x => !ok(x) ? '–' : Math.abs(x) >= 1e12 ? '$' + (x / 1e12).toFixed(2) + 'T' : Math.abs(x) >= 1e9 ? '$' + (x / 1e9).toFixed(1) + 'B' : Math.abs(x) >= 1e6 ? '$' + (x / 1e6).toFixed(1) + 'M' : Math.abs(x) >= 1e3 ? '$' + (x / 1e3).toFixed(0) + 'K' : '$' + x.toFixed(0);
+const fSUSD = x => (x >= 0 ? '+' : '−') + fUSD(Math.abs(x));
+async function mxLoadTreas() {
+  if (MX.busy.treas) return; const c = store.get('mx.treas', null);
+  if (c && Date.now() - c.at < 6 * 3600e3) { MX.treas = c; return; }
+  MX.busy.treas = true;
+  try {
+    const j = await mxJson('https://api.coingecko.com/api/v3/companies/public_treasury/bitcoin');
+    MX.treas = { at: Date.now(), total: j.total_holdings, usd: j.total_value_usd, n: (j.companies || []).length, rows: (j.companies || []).slice(0, 40).map(x => ({ n: x.name, s: x.symbol, cc: x.country, h: x.total_holdings, v: x.total_current_value_usd, p: x.percentage_of_total_supply })) };
+    store.set('mx.treas', MX.treas); delete MX.err.treas;
+  } catch (e) { MX.err.treas = e.message; if (c) MX.treas = Object.assign({}, c, { stale: true }); }
+  MX.busy.treas = false; renderMx();
+}
+const MX_SKIP = new Set(['usdt', 'usdc', 'dai', 'fdusd', 'usde', 'usds', 'tusd', 'usdd', 'pyusd', 'busd', 'usdp', 'gusd', 'frax', 'susds', 'susde', 'usdt0', 'usd1', 'usdg', 'usdy', 'buidl', 'ousg', 'usdtb', 'rlusd', 'usdf', 'eusd', 'paxg', 'xaut', 'wbtc', 'weth', 'steth', 'wsteth', 'weeth', 'cbbtc', 'reth', 'beth', 'bnsol', 'jitosol', 'msol', 'wbnb', 'lbtc', 'solvbtc', 'tbtc', 'fbtc', 'ezeth', 'rseth', 'cgeth', 'ethx', 'sfrax', 'bsc-usd', 'usdc.e', 'susdai', 'wbeth', 'btcb', 'hbtc']);
+async function mxLoadAlt() {
+  if (MX.busy.alt) return; const c = store.get('mx.alt', null);
+  if (c && Date.now() - c.at < 3600e3) { MX.alt = c; return; }
+  MX.busy.alt = true; renderMx();
+  try {
+    const m = await mxJson('https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=100&page=1&sparkline=false');
+    const top = m.filter(x => String(x.symbol).toLowerCase() !== 'btc' && !MX_SKIP.has(String(x.symbol).toLowerCase()) && !/wrapped|staked|bridged|restaked|liquid staking/i.test(String(x.name))).slice(0, 50);
+    const rows = []; let btc = null;
+    const one = async (sym, name) => { try { const a = await bn(`/api/v3/klines?symbol=${sym}USDT&interval=1d&limit=91`); if (a.length >= 91) { const r = { s: sym, n: name, ch: +a[a.length - 1][4] / +a[0][4] - 1 }; if (sym === 'BTC') btc = r; else rows.push(r); } } catch (e) { /* not on Binance spot */ } };
+    const jobs = [['BTC', 'Bitcoin']].concat(top.map(x => [String(x.symbol).toUpperCase(), String(x.name)]));
+    for (let i = 0; i < jobs.length; i += 6) await Promise.all(jobs.slice(i, i + 6).map(([s, n]) => one(s, n)));
+    if (!btc || rows.length < 10) throw new Error('only ' + rows.length + ' coins had 90 days of Binance prices');
+    const win = rows.filter(r => r.ch > btc.ch).length, srt = rows.slice().sort((a, b) => b.ch - a.ch);
+    MX.alt = { at: Date.now(), idx: Math.round(win / rows.length * 100), n: rows.length, of: top.length, win, btc: btc.ch, best: srt.slice(0, 5), worst: srt.slice(-5).reverse() };
+    store.set('mx.alt', MX.alt); delete MX.err.alt;
+  } catch (e) { MX.err.alt = e.message; if (c) MX.alt = Object.assign({}, c, { stale: true }); }
+  MX.busy.alt = false; renderMx();
+}
+async function mxLoadPx() {
+  if (MX.busy.px) return; const c = store.get('mx.px', null);
+  if (c && c.v && c.v.length > 5000 && Date.now() - c.at < 12 * 3600e3) { MX.px = c; return; }
+  MX.busy.px = true;
+  try {
+    const j = await mxJson('https://api.blockchain.info/charts/market-price?timespan=all&sampled=false&format=json&cors=true');
+    const v = (j.values || []).filter(p => p.y > 0); if (v.length < 4000) throw new Error('short history');
+    const t0 = v[0].x * 1000, n = Math.round((v[v.length - 1].x * 1000 - t0) / DAY) + 1, arr = new Array(n).fill(null);
+    for (const p of v) arr[Math.round((p.x * 1000 - t0) / DAY)] = Math.round(p.y * 100) / 100;
+    for (let i = 0; i < n; i++) if (arr[i] == null) arr[i] = i ? arr[i - 1] : 0;
+    MX.px = { at: Date.now(), t0, v: arr }; store.set('mx.px', MX.px); delete MX.err.px;
+  } catch (e) { MX.err.px = e.message; if (c) MX.px = Object.assign({}, c, { stale: true }); }
+  MX.busy.px = false; renderMx();
+}
+function mxKick() {
+  if (mode !== 'live') { renderMx(); return; }
+  MX.asked = true; mxLoadTreas(); mxLoadAlt(); mxLoadPx(); renderMx();
+}
+setInterval(() => { if (MX.asked && mode === 'live' && !document.hidden) { mxLoadTreas(); mxLoadAlt(); mxLoadPx(); } }, 30 * 60e3);
+// daily prices: Blockchain.com's all-time daily average price, with the last days replaced by Binance's daily closes
+function mxSeries() {
+  const p = MX.px; if (!p || !p.v) return null; const v = p.v.slice(), t0 = p.t0, b = S.BTC && S.BTC.d;
+  if (b && b.t.length) for (let i = 0; i < b.t.length; i++) { const k = Math.round((b.t[i] - t0) / DAY); if (k >= 0 && k < v.length + 3) v[k] = b.c[i]; }
+  if (b && b.t.length) { const last = Math.round((b.t[b.t.length - 1] - t0) / DAY); while (v.length <= last) v.push(b.c[b.c.length - 1]); }
+  return { t0, v };
+}
+const mxDate = (t0, i) => new Date(t0 + i * DAY).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+const smaArr = (v, k) => { const o = new Float64Array(v.length).fill(NaN); let s = 0; for (let i = 0; i < v.length; i++) { s += v[i]; if (i >= k) s -= v[i - k]; if (i >= k - 1) o[i] = s / k; } return o; };
+function mxPiCalc(s) {
+  const v = s.v, n = v.length, a = smaArr(v, 111), b0 = smaArr(v, 350), b = b0.map(x => x * 2), cross = [];
+  for (let i = 351; i < n; i++) if (a[i] > b[i] && a[i - 1] <= b[i - 1] && (!cross.length || i - cross[cross.length - 1].i > 120)) { let hi = 0, hj = i; for (let k = i; k < Math.min(n, i + 60); k++) if (v[k] > hi) { hi = v[k]; hj = k; } cross.push({ i, px: v[i], hi, hj }); }
+  return { a, b, cross, gap: (b[n - 1] - a[n - 1]) / a[n - 1], n };
+}
+// log-log fit of price on time since the genesis block (from 2011): the rainbow's middle line; the bands are multiples of the fit's own spread
+const RB_NAMES = ['Fire sale', 'Deep value', 'Accumulate', 'Still cheap', 'Fair value', 'Heating up', 'FOMO', 'Overheated', 'Bubble'];
+const RB_COL = ['#3b6fd8', '#3a9bd8', '#3ec1a8', '#5fc267', '#a9d34b', '#f2d33b', '#f5a03a', '#ee6a35', '#d93b3b'];
+function mxRbCalc(s) {
+  const G0 = Date.UTC(2009, 0, 3), v = s.v, i0 = Math.max(0, Math.round((Date.UTC(2011, 0, 1) - s.t0) / DAY)); let sx = 0, sy = 0, sxx = 0, sxy = 0, m = 0;
+  const X = i => Math.log((s.t0 + i * DAY - G0) / DAY);
+  for (let i = i0; i < v.length; i++) { if (!(v[i] > 0)) continue; const x = X(i), y = Math.log10(v[i]); sx += x; sy += y; sxx += x * x; sxy += x * y; m++; }
+  const bb = (m * sxy - sx * sy) / (m * sxx - sx * sx), aa = (sy - bb * sx) / m; let ss = 0;
+  for (let i = i0; i < v.length; i++) if (v[i] > 0) ss += Math.pow(Math.log10(v[i]) - (aa + bb * X(i)), 2);
+  const sd = Math.sqrt(ss / m), step = .5 * sd, line = (t, k) => Math.pow(10, aa + bb * Math.log((t - G0) / DAY) + (k - 4.5) * step);   // k = 0..9: the 10 band edges
+  const nowI = v.length - 1, r = (Math.log10(v[nowI]) - (aa + bb * X(nowI))) / step + 4.5, band = Math.max(0, Math.min(8, Math.floor(r)));
+  return { a: aa, b: bb, sd, line, i0, band, r, px: v[nowI] };
+}
+const mxNarrow = () => innerWidth < 640, mxFs = () => mxNarrow() ? 13 : 11;      // on a phone the charts are drawn narrower, so the text stays readable
+const mxSvgWrap = (inner, h = 340, w = 900) => `<svg class="mxsvg" viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid meet" role="img">${inner}</svg>`;
+function mxAxes(x0, x1, y0, y1, W, H, M) {                  // log y, time x: returns scales and tick markup
+  const lx = t => M.l + (t - x0) / (x1 - x0) * (W - M.l - M.r), ly = p => H - M.b - (Math.log10(p) - Math.log10(y0)) / (Math.log10(y1) - Math.log10(y0)) * (H - M.t - M.b);
+  let g = ''; for (let k = Math.ceil(Math.log10(y0)); k <= Math.floor(Math.log10(y1)); k++) { const y = ly(Math.pow(10, k)); g += `<line x1="${M.l}" x2="${W - M.r}" y1="${y}" y2="${y}" style="stroke:var(--grid)"/><text x="${M.l - 6}" y="${y + 4}" text-anchor="end" style="fill:var(--ink3);font-size:${mxFs()}px">${fUSD(Math.pow(10, k)).replace('.0', '')}</text>`; }
+  for (let yr = new Date(x0).getUTCFullYear() + 1; yr <= new Date(x1).getUTCFullYear(); yr += 2) { const x = lx(Date.UTC(yr, 0, 1)); g += `<line x1="${x}" x2="${x}" y1="${M.t}" y2="${H - M.b}" style="stroke:var(--grid)"/><text x="${x}" y="${H - M.b + 15}" text-anchor="middle" style="fill:var(--ink3);font-size:${mxFs()}px">${yr}</text>`; }
+  return { lx, ly, g };
+}
+const mxPath = (xs, ys, step) => { let d = ''; for (let i = 0; i < xs.length; i += step) { if (!ok(ys[i])) continue; d += (d ? 'L' : 'M') + xs[i].toFixed(1) + ' ' + ys[i].toFixed(1); } return d; };
+function mxPiHtml() {
+  const s = mxSeries(); if (!s) return MX.err.px ? `<p class="note">Price history did not load (${esc(MX.err.px)}). Reload to retry.</p>` : '<p class="note">Loading Bitcoin’s price history…</p>';
+  const R = mxPiCalc(s), W = mxNarrow() ? 440 : 900, H = mxNarrow() ? 380 : 340, M = { l: 52, r: 14, t: 12, b: 24 }, x0 = Date.UTC(2011, 5, 1), x1 = s.t0 + (R.n - 1) * DAY + 20 * DAY, vv = s.v.slice(Math.round((x0 - s.t0) / DAY));
+  const A = mxAxes(x0, x1, 3, Math.max(...vv) * 1.6, W, H, M), xs = s.v.map((_, i) => A.lx(s.t0 + i * DAY)), j0 = Math.round((x0 - s.t0) / DAY), st = 3;
+  const cut = (arr, f) => { const o = []; for (let i = 0; i < arr.length; i++) o.push(i >= j0 ? f(arr[i]) : NaN); return o; };
+  const last = R.n - 1, closeNow = R.a[last] / R.b[last];
+  const marks = R.cross.map((c, q) => `<line x1="${xs[c.i]}" x2="${xs[c.i]}" y1="${M.t}" y2="${H - M.b}" stroke-dasharray="3 4" style="stroke:var(--down)"/><circle cx="${xs[c.i]}" cy="${A.ly(c.px)}" r="4" style="fill:var(--down)"/><text x="${xs[c.i] - 4}" y="${M.t + 11 + (q % 2) * 13}" text-anchor="end" style="fill:var(--down);font-size:${mxFs()}px">${new Date(s.t0 + c.i * DAY).toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' })}</text>`).join('');
+  const svg = A.g + `<path d="${mxPath(xs, cut(s.v, x => A.ly(x)), st)}" fill="none" style="stroke:var(--ink3)" stroke-width="1.2"/><path d="${mxPath(xs, cut(R.a, x => A.ly(x)), st)}" fill="none" style="stroke:var(--blue)" stroke-width="1.8"/><path d="${mxPath(xs, cut(R.b, x => A.ly(x)), st)}" fill="none" style="stroke:var(--orange)" stroke-width="1.8"/>` + marks
+    + `<text x="${W - M.r}" y="${A.ly(R.a[last]) - 6}" text-anchor="end" style="fill:var(--blue);font-size:${mxFs()}px">111-day average ${fp(R.a[last])}</text><text x="${W - M.r}" y="${A.ly(R.b[last]) - 6}" text-anchor="end" style="fill:var(--orange);font-size:${mxFs()}px">2 × 350-day average ${fp(R.b[last])}</text>`;
+  const rows = R.cross.map(c => `<tr><td>${mxDate(s.t0, c.i)}</td><td class="n">${fp(c.px)}</td><td class="n">${fp(c.hi)} <small>(${mxDate(s.t0, c.hj)})</small></td></tr>`).join('');
+  return `<div class="mxfig">${mxSvgWrap(svg, H, W)}</div>
+    <p><b>Now:</b> the 111-day average is <b class="${closeNow > .9 ? 'dn' : ''}">${(closeNow * 100).toFixed(0)}%</b> of the 2 × 350-day average (${R.gap > 0 ? `it would need to rise ${(R.gap * 100).toFixed(0)}% to cross` : 'it has crossed above'}). A cross has marked each major top within weeks. <span class="k">${R.cross.length ? `Crosses since 2011: ${R.cross.length}.` : 'No cross since 2011 in this data.'}</span></p>
+    ${rows ? `<details><summary class="k">Every cross in the data and the highest price in the 60 days after it</summary><table class="kv"><thead><tr><th>Cross</th><th class="n">Price then</th><th class="n">Highest in 60 days</th></tr></thead><tbody>${rows}</tbody></table></details>` : ''}
+    <p class="note">Pi Cycle Top: the 111-day average of the daily price crossing above twice the 350-day average. It has fired only a handful of times, so it is a pattern, not a tested system. Prices: Blockchain.com daily averages, replaced by Binance daily closes for the days Binance data covers. Not financial advice.</p>`;
+}
+function mxRbHtml() {
+  const s = mxSeries(); if (!s) return MX.err.px ? `<p class="note">Price history did not load (${esc(MX.err.px)}).</p>` : '<p class="note">Loading Bitcoin’s price history…</p>';
+  const F = mxRbCalc(s), W = mxNarrow() ? 440 : 900, H = mxNarrow() ? 380 : 360, M = { l: 52, r: 14, t: 12, b: 24 }, x0 = Date.UTC(2011, 0, 1), x1 = s.t0 + (s.v.length - 1) * DAY + 365 * DAY, vmax = F.line(x1, 9) * 1.1;
+  const A = mxAxes(x0, x1, 1, vmax, W, H, M), N = 90, ts = Array.from({ length: N + 1 }, (_, i) => x0 + (x1 - x0) * i / N);
+  let bands = ''; for (let k = 0; k < 9; k++) { const top = ts.map(t => `${A.lx(t).toFixed(1)} ${A.ly(F.line(t, k + 1)).toFixed(1)}`), bot = ts.map(t => `${A.lx(t).toFixed(1)} ${A.ly(F.line(t, k)).toFixed(1)}`).reverse(); bands += `<path d="M${top.join('L')}L${bot.join('L')}Z" fill="${RB_COL[k]}" fill-opacity=".38"/>`; }
+  const j0 = Math.round((x0 - s.t0) / DAY), xs = s.v.map((_, i) => A.lx(s.t0 + i * DAY)), ys = s.v.map((p, i) => i >= j0 && p > 0 ? A.ly(p) : NaN), nowT = s.t0 + (s.v.length - 1) * DAY;
+  const svg = A.g.replace(/stroke:var\(--grid\)/g, 'stroke:rgba(128,128,128,.25)') + bands + `<path d="${mxPath(xs, ys, 3)}" fill="none" style="stroke:var(--ink)" stroke-width="1.6"/><circle cx="${A.lx(nowT)}" cy="${A.ly(s.v[s.v.length - 1])}" r="5" style="fill:var(--ink);stroke:var(--card)" stroke-width="2"/><line x1="${A.lx(nowT)}" x2="${A.lx(nowT)}" y1="${M.t}" y2="${H - M.b}" stroke-dasharray="3 4" style="stroke:var(--ink3)"/>`;
+  const edge = k => F.line(nowT, k), leg = RB_NAMES.map((nm, k) => `<li><i style="background:${RB_COL[k]}"></i><span${k === F.band ? ' class="rbnow"' : ''}>${nm}</span><small>${fp(edge(k))} to ${fp(edge(k + 1))}</small></li>`).reverse().join('');
+  const mid = Math.pow(10, F.a + F.b * Math.log((nowT - Date.UTC(2009, 0, 3)) / DAY));
+  return `<div class="mxfig">${mxSvgWrap(svg, H, W)}</div>
+    <div class="rbwrap"><p><b>Now:</b> BTC ${fp(F.px)} sits in the <b>${RB_NAMES[F.band]}</b> band, ${fpa(F.px / mid - 1)} ${F.px < mid ? 'below' : 'above'} the fitted middle line (${fp(mid)}).</p><ul class="rbleg">${leg}</ul></div>
+    <p class="note">Our own fit: a straight line through log price against the log of time since the first block, from 2011 to today, with nine bands each half a standard deviation wide. The popular Blockchaincenter rainbow uses a different fit and offsets, so its bands and prices differ. The band names are historical labels for how stretched price is against its own past, not instructions. Not financial advice.</p>`;
+}
+function mxCapHtml() {
+  const d = G.dom; if (!d) return `<h2>Crypto market cap</h2><p class="note">${mode === 'live' ? 'Loading from CoinGecko…' : 'Needs the website or the PC file.'}</p>`;
+  const tot = d.total, btc = d.btc, eth = d.eth, usdt = d.usdt, alt = Math.max(0, 100 - btc - eth - usdt);
+  const bar = [['BTC', btc, 'var(--orange)'], ['ETH', eth, 'var(--blue)'], ['USDT', usdt, 'var(--ink3)'], ['Other', alt, 'var(--violet)']].map(([n, p, c]) => `<i style="width:${p}%;background:${c}" title="${n} ${p.toFixed(1)}%"></i>`).join('');
+  return `<h2>Crypto market cap</h2><div class="mxbig">${fUSD(tot)} <span class="${cls(d.chg)}" style="font-size:16px">${fpc(d.chg)} 24h</span></div>
+    <div class="mxbar">${bar}</div><p class="k mxkey"><span><i style="background:var(--orange)"></i>BTC ${btc.toFixed(1)}%</span><span><i style="background:var(--blue)"></i>ETH ${eth.toFixed(1)}%</span><span><i style="background:var(--ink3)"></i>USDT ${usdt.toFixed(1)}%</span><span><i style="background:var(--violet)"></i>everything else ${alt.toFixed(1)}%</span></p>
+    ${ok(d.vol) ? `<p>24-hour volume ${fUSD(d.vol)} · ${(d.vol / tot * 100).toFixed(1)}% of the market cap</p>` : ''}
+    <p class="note">CoinGecko's whole-market total (about 21,000 coins), so it reads differently from TradingView's TOTAL${d.stale ? ' · last good value shown, CoinGecko did not answer' : ''}.</p>`;
+}
+function mxAltHtml() {
+  const a = MX.alt; if (!a) return `<h2>Altcoin season index</h2><p class="note">${MX.err.alt ? 'Could not load (' + esc(MX.err.alt) + ').' : MX.busy.alt ? 'Comparing the top 50 coins with Bitcoin over 90 days (about 50 Binance requests)…' : 'Waiting.'}</p>`;
+  const lab = a.idx >= 75 ? 'Altcoin season' : a.idx <= 25 ? 'Bitcoin season' : 'In between', pos = Math.max(1, Math.min(99, a.idx));
+  const li = x => x.map(r => `<li>${esc(r.s)} <b class="${cls(r.ch - a.btc)}">${fpc(r.ch, 0)}</b></li>`).join('');
+  return `<h2>Altcoin season index</h2><div class="mxbig">${a.idx} <span style="font-size:16px">${lab}</span></div>
+    <div class="gauge"><i style="left:${pos}%"></i><span style="left:25%"></span><span style="left:75%"></span></div><p class="k gaugek"><span>0 Bitcoin season</span><span>25</span><span>75</span><span>100 Altcoin season</span></p>
+    <p>${a.win} of ${a.n} coins did better than Bitcoin (${fpc(a.btc, 0)}) over the last 90 days.</p>
+    <div class="rbtwo"><div><h4>Best vs Bitcoin</h4><ul class="mxl">${li(a.best)}</ul></div><div><h4>Weakest</h4><ul class="mxl">${li(a.worst)}</ul></div></div>
+    <p class="note">The usual definition: the share of the top 50 coins (stablecoins and wrapped coins left out) that beat Bitcoin over 90 days; 75 or more is altcoin season, 25 or less is Bitcoin season. Ours is worked out here from Binance prices, so ${a.of - a.n} of the 50 that are not on Binance spot are skipped.${a.stale ? ' Last good value shown.' : ''}</p>`;
+}
+function mxCoHtml() {
+  const t = MX.treas; if (!t) return `<h2>Bitcoin held by companies</h2><p class="note">${MX.err.treas ? 'Could not load (' + esc(MX.err.treas) + ').' : 'Loading from CoinGecko…'}</p>`;
+  const top = t.rows.slice(0, 8), rest = t.total - top.reduce((x, r) => x + r.h, 0), parts = top.map(r => ({ n: r.n, v: r.h, s: r.s })).concat([{ n: 'All other companies', v: rest, s: '' }]);
+  const col = ['#e8963a', '#3b6fd8', '#3ec1a8', '#a9d34b', '#f2d33b', '#d93b3b', '#8a5cf5', '#4aa8d8', '#8c96a3'], R = 92, r0 = 60, cx = 110, cy = 110; let a = -Math.PI / 2, arcs = '';
+  parts.forEach((p, i) => { const f = p.v / t.total, b = a + f * 2 * Math.PI, large = f > .5 ? 1 : 0, P = (rr, ang) => `${(cx + rr * Math.cos(ang)).toFixed(2)} ${(cy + rr * Math.sin(ang)).toFixed(2)}`;
+    arcs += f > .9995 ? `<circle cx="${cx}" cy="${cy}" r="${(R + r0) / 2}" fill="none" stroke="${col[i]}" stroke-width="${R - r0}"/>` : `<path d="M${P(R, a)}A${R} ${R} 0 ${large} 1 ${P(R, b)}L${P(r0, b)}A${r0} ${r0} 0 ${large} 0 ${P(r0, a)}Z" fill="${col[i]}"><title>${esc(p.n)}: ${Math.round(p.v).toLocaleString('en-US')} BTC (${(f * 100).toFixed(1)}%)</title></path>`; a = b; });
+  const leg = parts.map((p, i) => `<tr><td><i style="background:${col[i]}"></i>${esc(p.n)}${p.s ? ` <small>${esc(p.s)}</small>` : ''}</td><td class="n">${Math.round(p.v).toLocaleString('en-US')}</td><td class="n">${(p.v / t.total * 100).toFixed(1)}%</td></tr>`).join('');
+  return `<h2>Bitcoin held by companies</h2><div class="donutwrap"><svg viewBox="0 0 220 220" class="donut" role="img" aria-label="Bitcoin held by public companies, share per company">${arcs}<text x="110" y="104" text-anchor="middle" style="fill:var(--ink);font-size:17px;font-weight:600">${(t.total / 1e6).toFixed(2)}M BTC</text><text x="110" y="122" text-anchor="middle" style="fill:var(--ink3);font-size:11px">${(t.total / 21e6 * 100).toFixed(1)}% of 21M · ${fUSD(t.usd)}</text></svg>
+    <table class="kv mxleg"><thead><tr><th>Company</th><th class="n">BTC</th><th class="n">Share</th></tr></thead><tbody>${leg}</tbody></table></div>
+    <p class="note">${t.n} listed companies and treasuries in CoinGecko's public-treasury list; the circle shows each company's share of what companies hold in total.${t.stale ? ' Last good value shown.' : ''}</p>`;
+}
+// ---- zones: where the money goes (net taker flow by coin group, Binance spot USDT pairs)
+const MX_WIN = { '4h': 16, '24h': 96, '3d': 288 };
+function mxFlowCalc() {
+  const win = MX_WIN[MX.zWin] || 96, big = MX.zLens === 'big', Z = {}; let tot = 0;
+  for (const s of RD.syms) {
+    const d = RD.d15[s]; if (!d || !d.tb) continue; const n = closedN(d); if (n < win + 22) continue; const c = rdBase(s), g = rcGroup(c);
+    const z = Z[g] || (Z[g] = { g, buy: 0, sell: 0, bnet: 0, bvol: 0, prev: 0, coins: [] }); let nb = 0, ns = 0, bn = 0, bv = 0, pv = 0;
+    let base = 0; for (let k = n - win - 20; k < n - win; k++) base += d.v[k]; base /= 20;
+    for (let i = n - win; i < n; i++) { const px = d.c[i], vq = d.v[i] * px, bq = d.tb[i] * px, sq = Math.max(0, vq - bq); nb += bq; ns += sq; if (d.v[i] >= 2 * base) { bn += bq - sq; bv += vq; } base += (d.v[i] - d.v[i - 20]) / 20; }
+    for (let i = n - 2 * win; i < n - win; i++) pv += d.v[i] * d.c[i];
+    z.buy += nb; z.sell += ns; z.bnet += bn; z.bvol += bv; z.prev += pv; const net = big ? bn : nb - ns; z.coins.push({ c, net, vol: nb + ns, ch: d.c[n - 1] / d.c[n - win] - 1 });
+  }
+  const A = Object.values(Z).map(z => { const vol = z.buy + z.sell, net = big ? z.bnet : z.buy - z.sell, den = big ? z.bvol : vol; return { g: z.g, vol, net, pct: den > 0 ? net / den : 0, rel: z.prev > 0 ? vol / z.prev : NaN, coins: z.coins.sort((a, b) => b.net - a.net), n: z.coins.length }; }).filter(z => z.n >= 2 && z.vol > 0);
+  for (const z of A) tot += z.vol; for (const z of A) z.share = z.vol / (tot || 1);
+  return A.sort((a, b) => b.net - a.net);
+}
+function mxFlowHtml() {
+  const ctl = `<div class="tools rdtools" style="margin:6px 0"><label>Window <select id="mxzWin"><option value="4h">4 hours</option><option value="24h">24 hours</option><option value="3d">3 days</option></select></label><label>Counting <select id="mxzLens"><option value="big">Big candles only (smart-money lens)</option><option value="all">All trades</option></select></label></div>`;
+  let body;
+  if (mode !== 'live') body = `<p class="note">Reads all of Binance live, which this link cannot do. ${siteLink()}</p>`;
+  else if (!RD.on || !RD.syms.length) body = `<p class="note">${RD.busy ? `Loading 15-minute candles: ${RD.syms.filter(x => RD.d15[x]).length} of ${RD.syms.length || '…'} coins…` : RD_AUTO() ? 'Starting the radar data…' : 'This needs the 15-minute candles of every Binance coin (about 400 requests). <button class="btn sm" id="mxzLoad">Load them</button>'}</p>`;
+  else {
+    const Z = mxFlowCalc(); if (!Z.length) body = '<p class="note">Not enough candles yet.</p>';
+    else {
+      const maxA = Math.max(...Z.map(z => Math.abs(z.net)), 1), cx = 210, cy = 210, Ro = 168, Ri = 138, Rh = 56, gap = .035; let a = -Math.PI / 2, ring = '', links = '', lab = '';
+      const col = p => { const t = Math.min(1, Math.abs(p) / .08), c = p >= 0 ? '62,170,108' : '224,78,78'; return `rgba(${c},${(.25 + .6 * t).toFixed(2)})`; }, solid = p => p >= 0 ? 'var(--up)' : 'var(--down)';
+      Z.forEach(z => {
+        const span = z.share * 2 * Math.PI, a0 = a + gap / 2, a1 = Math.max(a0 + .02, a + span - gap / 2), am = (a0 + a1) / 2, big = a1 - a0 > Math.PI ? 1 : 0, P = (r, t) => `${(cx + r * Math.cos(t)).toFixed(1)} ${(cy + r * Math.sin(t)).toFixed(1)}`;
+        ring += `<path class="zarc${MX.zSel === z.g ? ' sel' : ''}" data-z="${esc(z.g)}" d="M${P(Ro, a0)}A${Ro} ${Ro} 0 ${big} 1 ${P(Ro, a1)}L${P(Ri, a1)}A${Ri} ${Ri} 0 ${big} 0 ${P(Ri, a0)}Z" fill="${col(z.pct)}" stroke="${solid(z.pct)}"><title>${esc(z.g)}: ${fSUSD(z.net)} net, ${(z.share * 100).toFixed(0)}% of the volume</title></path>`;
+        const w = 1 + 8 * Math.sqrt(Math.abs(z.net) / maxA), s0 = P(Rh, am), s1 = P(Ri - 4, am), cA = P((Rh + Ri) / 2, am + (z.net >= 0 ? .0 : .0));
+        links += `<path class="zlink ${z.net >= 0 ? 'in' : 'out'}" d="M${z.net >= 0 ? s0 : s1}L${z.net >= 0 ? s1 : s0}" style="stroke:${solid(z.pct)};stroke-width:${w.toFixed(1)}"/>`;
+        const lr = Ro + 10, lx = cx + lr * Math.cos(am), ly = cy + lr * Math.sin(am), anc = Math.cos(am) > .25 ? 'start' : Math.cos(am) < -.25 ? 'end' : 'middle';
+        if (span > .16) lab += `<text x="${lx.toFixed(1)}" y="${(ly + 4).toFixed(1)}" text-anchor="${anc}" style="fill:var(--ink2);font-size:11px;font-weight:600">${esc(z.g.length > 14 ? z.g.slice(0, 13) + '…' : z.g)}</text>`;
+        a += span;
+      });
+      const totNet = Z.reduce((x, z) => x + z.net, 0);
+      const svg = `<svg viewBox="0 0 420 420" class="zflow" role="img" aria-label="Money flow by coin group: green arcs and moving dashes mean net buying, red net selling">${ring}${links}<circle cx="${cx}" cy="${cy}" r="${Rh}" style="fill:var(--card);stroke:var(--grid)"/><text x="${cx}" y="${cy - 6}" text-anchor="middle" style="fill:var(--ink3);font-size:11px">net, all groups</text><text x="${cx}" y="${cy + 14}" text-anchor="middle" style="fill:${totNet >= 0 ? 'var(--up)' : 'var(--down)'};font-size:17px;font-weight:600">${fSUSD(totNet)}</text>${lab}</svg>`;
+      const row = z => `<li><button class="lnk" data-z="${esc(z.g)}">${esc(z.g)}</button> <b class="${z.net >= 0 ? 'up' : 'dn'}">${fSUSD(z.net)}</b> <span class="k">${fpc(z.pct, 1)} of its ${MX.zLens === 'big' ? 'big-candle ' : ''}volume · ${(z.share * 100).toFixed(0)}% of all${ok(z.rel) ? ' · volume ' + z.rel.toFixed(1) + '× the window before' : ''}</span></li>`;
+      const into = Z.filter(z => z.net > 0).slice(0, 4), out = Z.filter(z => z.net < 0).slice(-4).reverse(), sel = Z.find(z => z.g === MX.zSel);
+      body = `<div class="zwrap">${svg}<div><h4>Money going in</h4><ul class="zl">${into.map(row).join('') || '<li class="k">no group has net buying</li>'}</ul><h4>Money going out</h4><ul class="zl">${out.map(row).join('') || '<li class="k">no group has net selling</li>'}</ul>
+        ${sel ? `<div class="rcsel"><b>${esc(sel.g)}</b> (${sel.n} coins): ${sel.coins.slice(0, 5).map(c => `${esc(c.c)} <b class="${c.net >= 0 ? 'up' : 'dn'}">${fSUSD(c.net)}</b>`).join(', ')}<br><span class="k">biggest net sellers: ${sel.coins.slice(-3).reverse().map(c => `${esc(c.c)} ${fSUSD(c.net)}`).join(', ')}</span></div>` : '<p class="k">Click a group for its coins.</p>'}</div></div>`;
+    }
+  }
+  return `<h2>Where the money is going: zones</h2>${ctl}${body}<p class="note">A zone is a coin group (Majors, Layer 1, DeFi, AI, Meme…). Arc size is the group's share of Binance spot volume in the window; green or red is net aggressive buying or selling (taker buys minus taker sells). “Big candles only” counts just the 15-minute candles with at least twice their usual volume, the footprint of large players: a proxy for smart money, because exchange data cannot show who is trading or what wallets do. Spot USDT pairs only.</p>`;
+}
+function renderMx() {
+  const el = $('#mxBand'); if (!el) return;
+  const tv = mode !== 'live';
+  const put = (id, html) => { const e = $('#' + id); if (e && e._h !== html) { e._h = html; e.innerHTML = html; } };
+  if (tv) { for (const id of ['mxCap', 'mxAlt', 'mxCo', 'mxPi', 'mxRb']) put(id, `<p class="note">${mode === 'tv' ? 'These charts read public data sources that the Claude link cannot reach. ' + siteLink() : 'Loading…'}</p>`); put('mxFlow', mxFlowHtml()); $('#mxStatus').textContent = ''; return; }
+  put('mxCap', mxCapHtml()); put('mxAlt', mxAltHtml()); put('mxCo', mxCoHtml());
+  put('mxFlow', mxFlowHtml()); bindFlow();
+  const key = (MX.px ? MX.px.at : 0) + ':' + (S.BTC && S.BTC.d && S.BTC.d.c.length ? S.BTC.d.c[S.BTC.d.c.length - 1] : 0) + ':' + MX.err.px + ':' + mxNarrow();
+  if (MX.key !== key) { MX.key = key; MX.piH = '<h2>Pi Cycle Top indicator</h2>' + mxPiHtml(); MX.rbH = '<h2>Bitcoin rainbow chart</h2>' + mxRbHtml(); }
+  put('mxPi', MX.piH); put('mxRb', MX.rbH);
+  $('#mxStatus').textContent = 'free public sources: CoinGecko, Binance, Blockchain.com';
+}
+function bindFlow() {
+  const w = $('#mxzWin'), l = $('#mxzLens'); if (w) { w.value = MX.zWin; w.onchange = e => { MX.zWin = e.target.value; store.set('mxZWin', MX.zWin); const f = $('#mxFlow'); f._h = ''; renderMx(); }; }
+  if (l) { l.value = MX.zLens; l.onchange = e => { MX.zLens = e.target.value; store.set('mxZLens', MX.zLens); const f = $('#mxFlow'); f._h = ''; renderMx(); }; }
+  const b = $('#mxzLoad'); if (b) b.onclick = () => { rdStart(); renderMx(); };
+}
+document.addEventListener('click', e => { const z = e.target.closest('#mxFlow [data-z]'); if (z) { MX.zSel = z.dataset.z; $('#mxFlow')._h = ''; renderMx(); } });
+setInterval(() => { if (tab === 'market' && mode === 'live' && RD.on && !document.hidden) { $('#mxFlow')._h = ''; renderMx(); } }, 60e3);
+
+// ======================================================================= round 14, part B: new radars in the Test tab
+const rhash = str => { let x = 2166136261; for (const ch of str) x = Math.imul(x ^ ch.charCodeAt(0), 16777619); return ((x >>> 0) % 1000) / 1000; };
+const VR_RINGS = [['1 h', .25], ['3 h', .5], ['6 h', .8]], BK_RINGS = [['75%', .25], ['50%', .5], ['20%', .8]];
+const VRS = { res: {}, busy: false, at: 0, track: null, sel: null, blips: [], groups: [], sect: [], more: false };
+const BKS = { res: {}, busy: false, at: 0, blips: [], groups: BK.STRATS.map(x => x.name), sect: BK.STRATS.map((x, k) => ({ g: x.name, a0: k / BK.STRATS.length, a1: (k + 1) / BK.STRATS.length })), sel: null, show: store.get('bkShow', 'all'), min: +store.get('bkMin', 40) };
+function sectorize(st, B) {                  // sectors sized by how many coins each group has (square root), as the other test radars
+  const groups = [...new Set(B.map(b => b.g))].sort((a, z) => a === 'Other' ? 1 : z === 'Other' ? -1 : a.localeCompare(z));
+  const cnt = g => B.filter(b => b.g === g).length, wts = groups.map(g => Math.sqrt(Math.max(1, cnt(g)))), tot = wts.reduce((x, y) => x + y, 0) || 1; let acc = 0;
+  st.sect = groups.map((g, k) => { const a0 = acc / tot; acc += wts[k]; return { g, a0, a1: acc / tot }; });
+  for (const b of B) { const q = st.sect[groups.indexOf(b.g)]; b.a = (q.a0 + (q.a1 - q.a0) * (.08 + .84 * rhash(b.c))) * 2 * Math.PI - Math.PI / 2; }
+  st.blips = B; st.groups = groups;
+}
+// ---- 1. volume-candle radar
+function vrCompute(s) { const d = RD.d15[s]; if (!d || !d.tb || d.c.length < 60) return; try { VRS.res[s] = VR.scan(d, closedN(d)); } catch (e) { console.error('volume radar', s, e); VRS.res[s] = null; } }
+async function vrAll() {
+  if (VRS.busy || mode !== 'live' || RD.back !== 'done') return; VRS.busy = true;
+  const syms = RD.syms.filter(x => RD.d15[x]);
+  for (let i = 0; i < syms.length; i++) { vrCompute(syms[i]); if (i % 25 === 24) await new Promise(r => setTimeout(r, 0)); }
+  VRS.busy = false; VRS.at = Date.now(); vrTrack(); renderTest();
+}
+function vrTrack() { const items = []; for (const [s, r] of Object.entries(VRS.res)) if (r) items.push({ d: RD.d15[s], n: r.n, res: r }); VRS.track = VR.track(items); }
+function vrRows() {                          // every group still on the watch list, and every confirmation of the last 24 hours
+  const now = Date.now(), out = [];
+  for (const [s, r] of Object.entries(VRS.res)) { if (!r) continue; for (const g of r.groups) { if (g.conf ? now - g.conf.t > 864e5 : g.expires < now) continue; out.push({ s, c: rdBase(s), g }); } }
+  return out;
+}
+function vrBuild() {
+  const by = new Map(); for (const x of vrRows()) if (x.g.conf && (!by.has(x.s) || x.g.conf.t > by.get(x.s).g.conf.t)) by.set(x.s, x);
+  const now = Date.now(); vrBuildB([...by.values()].map(({ s, c, g }) => { const age = Math.max(0, now - g.conf.t); return { s, c, g: rcGroup(c), r: tsAgeR(age), up: true, size: 3.5 + Math.min(9, g.conf.gain * 100 * .5), wl: RD.wl.has(s), fresh: age <= 36e5, h: g }; }));
+}
+const vrBuildB = B => sectorize(VRS, B);
+const vrShare = (g, s) => { const d = RD.d15[s]; if (!d || !d.tb) return NaN; let tb = 0, v = 0; for (const e of g.ev) { tb += d.tb[e.i]; v += d.v[e.i]; } return v > 0 ? tb / v : NaN; };     // taker-buy share of the volume candles
+const vrSide = (g, s) => { const sh = vrShare(g, s); return g.kind === 'buy' ? 'buy' : g.kind === 'sell' ? 'sell' : !ok(sh) ? 'two' : sh >= .58 ? 'buy' : sh <= .42 ? 'sell' : 'two'; };
+const vrKind = (g, s) => { const sh = vrShare(g, s), side = vrSide(g, s); return `${side === 'buy' ? 'Buy-led volume' : side === 'sell' ? 'Sell-led volume' : 'Two-sided volume'} ×${g.peak.toFixed(1)}${g.n > 1 ? ` (group of ${g.n})` : ''}${ok(sh) ? `, ${Math.round(sh * 100)}% taker buys` : ''}`; };
+function vrHtml() {
+  const rows = vrRows(), now = Date.now(), confAll = rows.filter(x => x.g.conf).sort((a, z) => z.g.conf.t - a.g.conf.t), conf = [...new Map(confAll.map(x => [x.s, x])).values()], hour = rows.filter(x => !x.g.conf && x.g.status === 'hour'), wat = rows.filter(x => !x.g.conf && x.g.status === 'watch');
+  const open = rows.filter(x => !x.g.conf), coinN = new Set(open.map(x => x.s)).size, buyN = new Set(open.filter(x => vrSide(x.g, x.s) === 'buy').map(x => x.s)).size, sellN = new Set(open.filter(x => vrSide(x.g, x.s) === 'sell').map(x => x.s)).size, hourN = new Set(hour.map(x => x.s)).size;
+  const age = t => { const a = now - t; return a < 36e5 ? Math.max(1, Math.round(a / 6e4)) + ' min' : (a / 36e5).toFixed(1) + ' h'; };
+  const burst = c => c.burstKind === 'one' ? `one 15m candle +${(c.burst * 100).toFixed(1)}%` : `+${(c.burst * 100).toFixed(1)}% in 3 candles`;
+  const confLi = x => `<li><button class="lnk" data-vr="${esc(x.s)}">${esc(x.c)}</button> <b class="up">+${(x.g.conf.gain * 100).toFixed(1)}%</b> <span class="k">1H +${(x.g.conf.hg * 100).toFixed(1)}% · ${burst(x.g.conf)} · ${age(x.g.conf.t)} ago · ${esc(vrKind(x.g, x.s))} · now ${fpc(RD.d15[x.s].c[RD.d15[x.s].c.length - 1] / RD.d15[x.s].c[x.g.conf.j] - 1)} since</span></li>`;
+  const ord = rows.filter(x => !x.g.conf).sort((a, z) => (z.g.status === 'hour') - (a.g.status === 'hour') || z.g.tLast - a.g.tLast), lim = VRS.more ? 200 : 25;
+  const tr = x => { const g = x.g; return `<tr><td><button class="lnk" data-vr="${esc(x.s)}">${esc(x.c)}</button></td><td>${esc(vrKind(g, x.s))}</td><td>${tmz(g.tFirst)}${g.n > 1 ? '–' + tmz(g.tLast) : ''}</td><td>${g.status === 'hour' ? `<b class="up">1H +${(g.hourBest * 100).toFixed(1)}%</b> waiting for the 15m burst` : 'watching'}</td><td class="n ${cls(g.sinceFirst)}">${fpc(g.sinceFirst)}</td><td class="n">${Math.max(0, Math.round((g.expires - now) / 36e5))} h</td></tr>`; };
+  const T = VRS.track, tt = T && T.confirmed.n ? `<p class="k">What a confirmation has meant (the 20 loaded days, ${T.confirmed.n} confirmations): +5% more within 6 h <b>${T.confirmed.up5Pct}%</b>, −5% <b>${T.confirmed.dn5Pct}%</b>, higher 6 h later <b>${T.confirmed.closeUpPct}%</b>; any hour of the same coins: +5% ${T.base.up5Pct}%, −5% ${T.base.dn5Pct}%, higher ${T.base.closeUpPct}%.</p>` : '<p class="k">What a confirmation has meant: worked out once there are confirmations in the loaded days.</p>';
+  const vs = VRS.sel && VRS.res[VRS.sel], vg = vs && vs.groups.filter(g => g.conf).sort((p, q) => q.conf.t - p.conf.t)[0];
+  const selTxt = vg ? `<div class="rcsel"><b>${esc(rdBase(VRS.sel))}</b>: ${esc(vrKind(vg, VRS.sel))} at ${tmz(vg.tFirst)}; 1H +${(vg.conf.hg * 100).toFixed(1)}%, ${burst(vg.conf)} at ${tmz(vg.conf.t)} (UAE time). <button class="btn sm" data-vr="${esc(VRS.sel)}">Chart</button></div>` : '';
+  return `<p><b>Watch list:</b> ${pl(coinN, 'coin', 'coins')} (${buyN} buy-led, ${sellN} sell-led, ${coinN - new Set(open.filter(x => vrSide(x.g, x.s) !== 'two').map(x => x.s)).size} two-sided), ${hourN} already up 5% in an hour and waiting for the 15m burst · <b>Confirmed in 24 h:</b> ${pl(conf.length, 'coin', 'coins')}</p>
+    ${conf.length ? `<h4>Confirmed: green circles</h4><ul>${conf.slice(0, 8).map(confLi).join('')}</ul>` : '<p class="k">Nothing confirmed in the last 24 hours.</p>'}
+    ${selTxt}<h4>Watch box</h4><div class="vrbox">${ord.length ? `<table class="board"><thead><tr><th>Coin</th><th>Volume candle</th><th>Time (UAE)</th><th>Stage</th><th class="n">Since</th><th class="n">Left</th></tr></thead><tbody>${ord.slice(0, lim).map(tr).join('')}</tbody></table>${ord.length > lim ? `<p class="k"><button class="btn sm" id="vrMore">Show all ${ord.length}</button></p>` : ''}` : '<p class="k">No coin on the watch list.</p>'}</div>${tt}`;
+}
+// ---- 2. book-strategy radar
+function bkCompute(c) {
+  const s = S[c]; if (!s || !s.d || !s.scan || s.d.c.length < 120) return;
+  try { const d = s.d, n = d.c.length, nc = Date.now() < d.t[n - 1] + DAY ? n - 1 : n, pats = nc > 80 ? PAT.find(d, nc) : [], r = BK.read(d, s.scan, pats, P); if (r) r.at = Date.now(); BKS.res[c] = r; }
+  catch (e) { console.error('book radar', c, e); BKS.res[c] = null; }
+}
+async function bkAll() {
+  if (BKS.busy || mode !== 'live') return; BKS.busy = true;
+  const list = tracked().filter(c => !isMacro(c) && S[c] && S[c].d && S[c].scan);
+  for (const c of list) { bkCompute(c); await new Promise(r => setTimeout(r, 0)); }
+  BKS.busy = false; BKS.at = Date.now(); renderTest();
+}
+function bkBuild() {
+  const B = [], list = BKS.show === 'focus' ? cfg.coins : tracked().filter(c => !isMacro(c)), n = BK.STRATS.length;
+  for (const c of list) { const r = BKS.res[c]; if (!r || !r.best || r.best.m < BKS.min / 100) continue; const si = BK.STRATS.findIndex(x => x.id === r.best.id);
+    B.push({ s: c, c, g: r.best.name, r: Math.min(.97, 1 - r.best.m), up: r.best.dir > 0 ? true : r.best.dir < 0 ? false : null, size: 3 + 5 * r.best.m, wl: true, fresh: r.best.m >= .8, a: (si + .12 + .76 * rhash(c)) / n * 2 * Math.PI - Math.PI / 2, h: r }); }
+  BKS.blips = B;
+}
+const bkPct = m => Math.round(m * 100) + '%';
+function bkHtml() {
+  const all = Object.entries(BKS.res).filter(([c, r]) => r && r.best && (BKS.show !== 'focus' || cfg.coins.includes(c))).sort((a, z) => z[1].best.m - a[1].best.m), shown = all.filter(([, r]) => r.best.m >= BKS.min / 100);
+  if (!all.length) return `<p class="k">${BKS.busy ? 'Reading the daily charts…' : 'Waiting for the daily candles of your watchlist coins.'}</p>`;
+  const side = r => r.best.dir > 0 ? '<b class="up">long</b>' : r.best.dir < 0 ? '<b class="dn">short</b>' : '<b>direction open</b>';
+  const li = ([c, r]) => `<li><button class="lnk" data-bk="${esc(c)}">${esc(c)}</button> <b>${bkPct(r.best.m)}</b> ${esc(r.best.name)} ${side(r)} <span class="k">${r.best.phase ? esc(r.best.phase) : ''}</span></li>`;
+  let sel = ''; const r = BKS.sel && BKS.res[BKS.sel];
+  if (r) {
+    const rows = r.strategies.map(s => { const best = r.best.id === s.id; return `<tr${best ? ' class="hit"' : ''}><td>${esc(s.name)} <small>${esc(s.book)}</small></td><td class="n ${s.long.m >= s.short.m ? 'up' : ''}">${bkPct(s.long.m)}</td><td class="n ${s.short.m > s.long.m ? 'dn' : ''}">${bkPct(s.short.m)}</td></tr>`; }).join('');
+    const parts = r.best.parts.map(q => `<li>${q.v >= .75 ? '<b class="up">✓</b>' : q.v >= .3 ? '<b>~</b>' : '<b class="dn">✗</b>'} ${esc(q.text)} <span class="k">(weight ${q.w})</span></li>`).join('');
+    sel = `<div class="rcsel"><b>${esc(BKS.sel)}</b> ${fp(r.close)} · best: ${esc(r.best.name)} ${r.best.dir > 0 ? 'long' : r.best.dir < 0 ? 'short' : ''} ${bkPct(r.best.m)}<table class="kv"><thead><tr><th>Strategy</th><th class="n">Long</th><th class="n">Short</th></tr></thead><tbody>${rows}</tbody></table><h4>Checklist of the best match</h4><ul class="bkp">${parts}</ul></div>`;
+  }
+  return `<p><b>${all.length} coins read</b> on their daily charts (${shown.length} at ${BKS.min}% or more). Today's candle is still forming.</p><h4>Closest to a book setup</h4><ul>${all.slice(0, 10).map(li).join('')}</ul>${sel || '<p class="k">Click a coin for its checklist.</p>'}`;
+}
+// ---- 3. coins on several radars at once
+const CF = { min: store.get('cfMin', 'all'), seen: store.get('cfSeen', {}), list: [], green: [], amber: [], dismissed: {} };
+const CF_NAMES = { early: 'Early moves', ping: '15m pings', setup: 'Breakout setups', sweep: 'Sweep & Wyckoff', flow: 'Order flow', vol: 'Volume candle', book: 'Book match', spike: 'Spike radar' };
+function cfCompute() {
+  const now = Date.now(), F = {}, add = (s, k, info) => { const f = F[s] || (F[s] = { s, c: s.replace(/USDT$/, ''), flags: {}, info: {} }); f.flags[k] = 1; f.info[k] = info; };
+  for (const h of RD.hits || []) if (h.x && h.x.score >= 3 && now - h.t < 6 * 36e5) add(h.s, 'early', `${h.tf} score ${h.x.score}`);
+  for (const [s, r] of Object.entries(RD.pg || {})) if (r && r.pings.some(q => now - q.t < 2 * 36e5)) add(s, 'ping', 'in the last 2 h');
+  for (const [s, r] of Object.entries(RD.su || {})) if (r && ['warn', 'await', 'armed', 'entry'].includes(r.status)) add(s, 'setup', r.status);
+  for (const h of tsHits('sw', 6 * 36e5)) add(h.s, 'sweep', `${h.tf} ${tsName(h)}`);
+  for (const h of tsHits('fl', 6 * 36e5)) add(h.s, 'flow', `${h.tf} ${tsName(h)}`);
+  for (const [s, r] of Object.entries(VRS.res)) if (r) { const g = r.groups.filter(x => x.conf && now - x.conf.t < 864e5).sort((a, z) => z.conf.t - a.conf.t)[0]; if (g) { add(s, 'vol', `+${(g.conf.gain * 100).toFixed(1)}%`); F[s].volT = g.conf.t; F[s].volGain = g.conf.gain; } }
+  for (const [c, r] of Object.entries(BKS.res)) if (r && r.best && r.best.m >= .6) add(c + 'USDT', 'book', `${bkPct(r.best.m)} ${r.best.name}`);
+  for (const e of SPK.recent) add(e.sym, 'spike', `×${e.mult.toFixed(1)} ${e.labName}`);
+  const out = Object.values(F).map(f => { f.n = Object.keys(f.flags).length; f.possible = 6 + (BKS.res[f.c] ? 1 : 0) + (SPK.cov.has(f.s) ? 1 : 0); return f; });
+  const need = f => CF.min === 'all' ? f.n >= Math.max(3, f.possible) : f.n >= +CF.min;
+  CF.list = out.filter(f => f.n >= 2).sort((a, z) => z.n / z.possible - a.n / a.possible || z.n - a.n || (z.volT || 0) - (a.volT || 0));
+  CF.green = CF.list.filter(f => need(f) && f.flags.vol); CF.amber = CF.list.filter(f => need(f) && !f.flags.vol);
+  for (const k of Object.keys(CF.seen)) if (now - CF.seen[k] > 2 * 864e5) delete CF.seen[k];
+  const fresh = CF.green.filter(f => !CF.seen[f.s + ':' + f.volT]);
+  for (const f of fresh) CF.seen[f.s + ':' + f.volT] = now;
+  if (fresh.length) { store.set('cfSeen', CF.seen); const txt = `${fresh.map(f => f.c).join(', ')}: on ${fresh[0].n} radars and passed the +5% 1H / 15m burst test. Look at the chart; this is not a signal to buy.`; toast(txt); if (cfg.popup) { try { beep(); notify(txt); } catch (e) { /* sound or notification blocked */ } } CF.dismissed = {}; }
+  cfBanner();
+}
+function cfBanner() {
+  const el = $('#cfBanner'); if (!el) return; const live = CF.green.filter(f => !CF.dismissed[f.s + ':' + f.volT] && Date.now() - f.volT < 36e5 * 6);
+  el.innerHTML = live.length ? `<div class="banner cfalert"><span>● <b>${live.map(f => esc(f.c)).join(', ')}</b> is on ${live[0].n} of ${live[0].possible} radars and passed the 1H +5% / 15m burst test. <button class="lnk" data-goto="test">Open the Test tab</button></span><button class="btn sm" id="cfDismiss">Dismiss</button></div>` : '';
+  const b = $('#cfDismiss'); if (b) b.onclick = () => { for (const f of live) CF.dismissed[f.s + ':' + f.volT] = 1; cfBanner(); };
+  document.title = (live.length ? '● ' : '') + document.title.replace(/^● /, '');
+}
+setInterval(() => { if (mode === 'live' && RD.back === 'done' && !document.hidden) { try { cfCompute(); } catch (e) { console.error('overlap', e); } } }, 20e3);
+function cfHtml() {
+  const chips = f => Object.keys(CF_NAMES).map(k => `<span class="pill ${f.flags[k] ? 'up' : 'w1'}" title="${esc(f.info[k] || 'not flagged')}">${CF_NAMES[k]}</span>`).join(' ');
+  const li = (f, g) => `<li class="${g ? 'cfg' : ''}"><button class="lnk" data-vr="${esc(f.s)}">${esc(f.c)}</button> <b>${f.n}/${f.possible}</b> ${chips(f)}${f.flags.vol ? ` <span class="k">test passed: +${(f.volGain * 100).toFixed(1)}%</span>` : ''}</li>`;
+  const sel = `<label class="k">Alert when a coin is on <select id="cfMin"><option value="all">all the radars that cover it (at least 3)</option><option value="3">3 or more radars</option><option value="4">4 or more</option><option value="5">5 or more</option></select></label>`;
+  const near = CF.list.filter(f => !CF.green.includes(f) && !CF.amber.includes(f)).slice(0, 6);
+  return `${sel}<div class="cfbox green"><h4>Green: on the radars and tested</h4><ul>${CF.green.length ? CF.green.map(f => li(f, 1)).join('') : '<li class="k">No coin right now.</li>'}</ul><p class="k">Tested = the volume-candle radar confirmed it: +5% in one hour and a 15m burst (+5% in 3 candles or +10% in one). A new green coin raises the alert above and on the page title; nothing is set on TradingView.</p></div>
+    ${CF.amber.length ? `<div class="cfbox"><h4>On enough radars, not yet tested</h4><ul>${CF.amber.map(f => li(f)).join('')}</ul></div>` : ''}
+    <div class="cfbox"><h4>Closest</h4><ul>${near.length ? near.map(f => li(f)).join('') : '<li class="k">No coin is on two radars at once.</li>'}</ul><p class="k">A radar counts a coin while its hit is fresh: early moves 6 h, 15m pings 2 h, breakout setups while active, sweep and order-flow 6 h, volume candle 24 h, book match 60% or more, spike radar 6 h. Each coin is compared with the radars that can see it (the book radar reads your watchlist, the spike radar its nine coins).</p></div>`;
+}
+// ---- 4. spike radar (the cleaned Notification of the 15-minute volume-spike replay)
+const SPK = { at: 0, busy: false, err: '', events: [], recent: [], cov: new Set(), data: {}, asked: false, prog: '' };
+const SPK_COINS = ['ETHFI', 'ENA', 'FET', 'ZEC', 'ORDI', 'MUBARAK', 'INIT', 'ORCA', 'KERNEL'];
+async function spkFetch(sym, from, end) {
+  const d = SPK.data[sym] || (SPK.data[sym] = { t: [], o: [], h: [], l: [], c: [], q: [], tq: [] }); let s = d.t.length ? d.t[d.t.length - 1] + 9e5 : from;
+  while (s < end) { const k = await bn(`/api/v3/klines?symbol=${sym}&interval=15m&startTime=${s}&endTime=${end - 1}&limit=1000`); if (!k.length) break; for (const x of k) { d.t.push(+x[0]); d.o.push(+x[1]); d.h.push(+x[2]); d.l.push(+x[3]); d.c.push(+x[4]); d.q.push(+x[7]); d.tq.push(+x[10]); } s = +k[k.length - 1][0] + 9e5; if (k.length < 1000) break; }
+  return d;
+}
+async function spkRun() {
+  if (SPK.busy || mode !== 'live') return; SPK.busy = true; SPK.err = ''; renderTest();
+  try {
+    const M = SR2.M15, end = Math.floor(Date.now() / M) * M, T0 = Math.floor((end - 100 * DAY) / DAY) * DAY, N = Math.ceil((end - T0) / M);
+    const cfg0 = JSON.parse(JSON.stringify(SR2_CFG)); cfg0.rules = Object.assign({}, cfg0.rules, { minBaselineUSDT: 10000, h1Rule: 'beforeOpen' });
+    const grid = SR2.buildGrid(cfg0, T0, N), A0 = Math.max(0, N - 96 * 14), evs = [], cov = new Set(); let k = 0;
+    for (let i = 0; i < SPK_COINS.length; i += 3) await Promise.all(SPK_COINS.slice(i, i + 3).map(async c => { const sym = c + 'USDT'; try { await spkFetch(sym, T0, end); k++; SPK.prog = `${k} of ${SPK_COINS.length} coins`; if (tab === 'test') renderTest(); } catch (e) { /* not on Binance spot right now */ } }));
+    for (const c of SPK_COINS) {
+      const sym = c + 'USDT', m = SPK.data[sym]; if (!m || m.t.length < 2000) continue; cov.add(sym);
+      const r = SR2.analyseCoin(sym, m, grid, cfg0, A0, N); let ev = r.events;
+      const last = new Map(), keptP = new Set();                                    // the cleaned variant: one Watch / Priority per 4 candles, no Notification on a late spike
+      ev = ev.filter(e => { if (e.stage === 'Watch' || e.stage === 'Priority') { const l = last.get(e.stage); if (l !== undefined && e.i - l <= 4) return false; last.set(e.stage, e.i); if (e.stage === 'Priority') keptP.add(e.i); return true; } return keptP.has(e.pi); });
+      for (const e of ev) if (e.stage === 'Priority') { e.notif = !!e.notifiedB && !e.late; }
+      for (const e of ev) if (e.stage === 'Priority' && e.notif) evs.push(e);
+    }
+    SPK.events = evs.sort((a, z) => z.t - a.t).map(e => Object.assign(e, { labName: SR2.LABELS[e.lab], closeT: e.t + M }));
+    SPK.recent = SPK.events.filter(e => Date.now() - e.closeT < 6 * 36e5); SPK.cov = cov; SPK.at = Date.now();
+  } catch (e) { SPK.err = e.message || 'failed'; }
+  SPK.busy = false; renderTest();
+}
+function spkHtml() {
+  if (!SPK.at) return `<p class="k">${SPK.busy ? 'Loading 100 days of 15-minute candles for the nine coins… ' + esc(SPK.prog) : SPK.err ? 'Could not load (' + esc(SPK.err) + ').' : 'Starts when this tab is open.'}</p>`;
+  const now = Date.now(), px = s => SPK.data[s].c[SPK.data[s].c.length - 1], rows = SPK.events.filter(e => now - e.closeT < 3 * 864e5).slice(0, 12);
+  return `<p><b>${SPK.recent.length}</b> Notifications in the last 6 hours, ${SPK.events.filter(e => now - e.closeT < 864e5).length} in 24 hours, on ${SPK.cov.size} coins.</p>
+    ${rows.length ? `<ul>${rows.map(e => `<li><b>${esc(e.sym.replace('USDT', ''))}</b> <span class="k">${dtz(e.closeT)} · volume ×${e.mult.toFixed(1)} the usual for ${esc(e.labName)} · now ${fpc(px(e.sym) / e.close - 1)} since the alert close</span></li>`).join('')}</ul>` : '<p class="k">No Notification in the last 3 days.</p>'}
+    <p class="k"><b>Activity, not direction.</b> Replay of these nine coins, 1 May to 28 Nov 2026, with the cleaned rules (this card): 561 Notifications, 3.2% followed by +5% on one of the next four closes (95% range 2.0–5.0%), against 0.6% after an ordinary candle. With the rules as first written the same test gave 3.8% for +5% and 2.7% for −5%, about the same lift (×4.8 and ×5.2), so a Notification marks a coin in play, not which way it goes. A third of the +5% hits came from one coin (MUBARAK, 33 of 93) and the London–New York overlap did far better (9.0% of 178) than Tokyo hours (1.3% of 375). The holiday calendar inside the rules covers 2026 only.</p>`;
+}
+// ---- the cards, canvases and wiring
+function r14Test() {
+  if (mode !== 'live') return;
+  if (tab === 'test' && !SPK.asked) { SPK.asked = true; spkRun(); setInterval(() => { if (!document.hidden && tab === 'test') spkRun(); }, 10 * 60e3); }
+  if (VRS.at) vrBuild(); bkBuild();
+  const set = (id, html) => { const e = $(id); if (e && e._h !== html) { e._h = html; e.innerHTML = html; } };
+  $('#vrStatus').textContent = VRS.busy ? 'Scanning the coins…' : VRS.at ? `${Object.keys(VRS.res).length} coins scanned · ${VRS.blips.length} confirmed in 24 h · updated on every closed 15m candle` : RD.back === 'done' ? 'Starting…' : 'Waiting for the radar’s 15m candles.';
+  set('#vrBrief', VRS.at ? vrHtml() : '<p class="k">Waiting for the radar’s candles.</p>');
+  $('#bkStatus').textContent = BKS.at ? `${Object.keys(BKS.res).length} coins read from their daily candles` : 'Reading your watchlist coins…';
+  set('#bkBrief', bkHtml()); $('#bkShow').value = BKS.show; $('#bkMin').value = String(BKS.min);
+  set('#spBrief', spkHtml());
+  cfCompute(); set('#cfBody', cfHtml()); const sm = $('#cfMin'); if (sm) { sm.value = CF.min; sm.onchange = e => { CF.min = e.target.value; store.set('cfMin', CF.min); cfCompute(); $('#cfBody')._h = ''; renderTest(); }; }
+  const vm = $('#vrMore'); if (vm) vm.onclick = () => { VRS.more = true; $('#vrBrief')._h = ''; renderTest(); };
+  rcKick();
+}
+// the scans run in the background, so the alert works while another tab is open
+setInterval(() => {
+  if (mode !== 'live' || document.hidden) return;
+  if (RD.back === 'done' && !VRS.at && !VRS.busy) vrAll();
+  if (VRS.at && Date.now() - (VRS.trackAt || 0) > 300e3) { VRS.trackAt = Date.now(); vrTrack(); }
+  if (!BKS.busy && (!BKS.at ? tracked().some(c => S[c] && S[c].scan) : Date.now() - BKS.at > 15 * 60e3)) bkAll();
+}, 10e3);
+function bindRadarCanvas(id, tipId, st, tipHtml, pickKey) {
+  const cv = $(id), tip = $(tipId); if (!cv) return;
+  const pick = e => { const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; let best = null, bd = 14; for (const q of cv._pts || []) { const d = Math.hypot(q.x - x, q.y - y); if (d < bd) { bd = d; best = q; } } return { best, x, y }; };
+  cv.addEventListener('mousemove', e => { const { best, x, y } = pick(e); if (!best) { tip.hidden = true; return; } tip.hidden = false; tip.innerHTML = tipHtml(best.b); const w = cv.clientWidth; tip.style.left = Math.min(Math.max(x, 70), w - 70) + 'px'; tip.style.top = Math.max(y - 12, 4) + 'px'; });
+  cv.addEventListener('mouseleave', () => { tip.hidden = true; });
+  cv.addEventListener('click', e => { const { best } = pick(e); if (best) { st.sel = best.b.s; if (pickKey === 'bk') { $('#bkBrief')._h = ''; } renderTest(); } });
+}
+bindRadarCanvas('#vrCan', '#vrTip', VRS, b => `<b>${esc(b.c)}</b> +${(b.h.conf.gain * 100).toFixed(1)}% · ${esc(vrKind(b.h, b.s))} · ${Math.round((Date.now() - b.h.conf.t) / 6e4)} min ago`, 'vr');
+bindRadarCanvas('#bkCan', '#bkTip', BKS, b => `<b>${esc(b.c)}</b> ${bkPct(b.h.best.m)} ${esc(b.h.best.name)} ${b.h.best.dir > 0 ? 'long' : b.h.best.dir < 0 ? 'short' : ''}`, 'bk');
+$('#bkShow').addEventListener('change', e => { BKS.show = e.target.value; store.set('bkShow', BKS.show); $('#bkBrief')._h = ''; renderTest(); });
+$('#bkMin').addEventListener('change', e => { BKS.min = +e.target.value; store.set('bkMin', BKS.min); $('#bkBrief')._h = ''; renderTest(); });
+for (const id of ['#vrCard', '#bkCard', '#cfCard']) $(id).addEventListener('click', e => {
+  const v = e.target.closest('[data-vr]'); if (v) { VRS.sel = v.dataset.vr; lookCoin(rdBase(v.dataset.vr), true); return; }
+  const b = e.target.closest('[data-bk]'); if (b) { BKS.sel = b.dataset.bk; $('#bkBrief')._h = ''; renderTest(); }
+});
+document.addEventListener('click', e => { const g = e.target.closest('[data-goto]'); if (g && g.closest('#cfBanner')) setTab(g.dataset.goto, true); });
+
+updSetup(); updTick();
 
 setTab(tab);
 applyTheme(store.get('theme', matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));

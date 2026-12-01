@@ -27,3 +27,11 @@ A read-only crypto dashboard in one page (`index.html`). It streams public Binan
 - `engine/ta.js` is generated from the dashboard source; `engine/playbook.js` is the playbook scanner. Both are shared with the dashboard so the rules match.
 
 Not financial advice.
+
+## Round 14 (1 Dec 2026): market charts, volume-candle radar, book radar
+- **Market tab, new "Market charts" band** (website and PC file only; the Claude link cannot reach these sources): crypto market cap and dominance (CoinGecko), altcoin season index (top 50 coins that beat Bitcoin over 90 days, worked out from Binance prices), Bitcoin held by companies (CoinGecko public-treasury list), a **zones money-flow circle** (net taker buying by coin group from the radar's 15m candles; "big candles only" counts the candles with 2x or more their usual volume), Pi Cycle Top (111-day average against 2 x 350-day average, Blockchain.com daily prices) and a rainbow chart (our own log-log fit, not the Blockchaincenter original).
+- **Test tab**: *Volume-candle radar* (rules in `engine/volradar.js`, 41 checks in `engine/volradar-test.js`), *Book-strategy radar* (`engine/bookradar.js`, 13 checks), *On several radars at once* (green and an alert when a coin is flagged by every radar that covers it and has passed the volume-candle test) and the *Spike radar* (the cleaned Notification of the 15-minute replay above, nine coins).
+- **Engines in the page**: `python3 engine/embed.py` copies `volradar.js`, `bookradar.js` and `spike-radar2.js` (+ its config) into `index.html`; `node engine/embed-test.js` fails if a copy has drifted. Run it after editing any of them.
+- **Time**: every clock time on the page is UAE time (`TZ = 'Asia/Dubai'`, UTC+4). Daily candles stay UTC days (the close is 04:00 UAE).
+- **Every card shows "updated X ago"** (orange when stale): the 24/7 GitHub jobs run late and unevenly, so the age is shown instead of an outside timer.
+- All of it is read-only and a match to a checklist or a pattern of activity, not odds. Not financial advice.

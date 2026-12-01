@@ -112,7 +112,7 @@ const BK = (() => {
     let best = null, bm = -1;
     for (const p of list) {
       const dir = p.dir || p.bias || 0, fits = dir === 0 ? .8 : dir === side ? 1 : 0;
-      const recent = p.brk ? (f.n - 1 - p.brk.i <= 5 ? 1 : f.n - 1 - p.brk.i <= 15 ? .8 : .5) : 1;
+      const recent = p.brk ? (f.n - 1 - p.brk.i <= 3 ? 1 : f.n - 1 - p.brk.i <= 8 ? .75 : f.n - 1 - p.brk.i <= 15 ? .4 : .15) : 1;
       const m = fits * (p.status === 'confirmed' ? (p.volOk ? .95 : .7) * recent : .55);
       if (m > bm) { bm = m; best = { p, dir, fits, recent }; }
     }
@@ -125,6 +125,10 @@ const BK = (() => {
       P(1.5, p.status === 'confirmed' ? (p.volOk ? 1 : 0) : (p.vol && p.vol.contracted ? 1 : .5), p.status === 'confirmed' ? 'volume expanded on the break' : 'volume contracting inside the pattern'),
       P(1, p.status === 'confirmed' && !p.against ? 1 : p.status === 'confirmed' ? .2 : .5, p.against ? 'break went against the pattern\'s usual bias' : 'break with the pattern\'s usual bias')
     ];
+    if (p.status === 'confirmed' && ok(p.target) && ok(p.entry) && p.target !== p.entry) {      // how far price has already travelled to the pattern's measured target
+      const prog = (f.c0 - p.entry) / (p.target - p.entry);
+      parts.push(P(2, prog < .4 ? 1 : prog < .8 ? .5 : 0, prog >= 1 ? `target ${fmt(p.target)} already reached` : `${Math.round(Math.max(0, prog) * 100)}% of the way to the target ${fmt(p.target)}`));
+    }
     parts.neutral = best.dir === 0; return parts;
   }
   function wyckoff(f, x, side) {
