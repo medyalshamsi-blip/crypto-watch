@@ -3,11 +3,12 @@
 const fs = require('fs'), path = require('path');
 const P = require('./playbook.js'), { mainRead, ta, fp } = require('./ta.js');
 
-const DAY = 864e5, ROOT = path.join(__dirname, '..'), FILE = path.join(ROOT, 'data', 'alarms.json');
+const DAY = 864e5, ROOT = path.join(__dirname, '..'), FILE = process.env.ALARMS_FILE || path.join(ROOT, 'data', 'alarms.json');   // ALARMS_FILE: tests only
 const HOSTS = ['https://data-api.binance.vision', 'https://api.binance.com', 'https://api1.binance.com', 'https://api2.binance.com', 'https://api3.binance.com'];
 const COINS = JSON.parse(fs.readFileSync(path.join(__dirname, 'coins.json'), 'utf8'));
 const SPIKE = 2;                                   // volume vs its 20-day average, same as the dashboard
 const KEEP_ALERTS = 300, KEEP_KEYS = 14 * DAY, HEARTBEAT = 3 * 3600e3;
+const BACK = 4;                                   // closed daily candles looked back over: GitHub starts this job only a few times a day, so a late run must still catch every close (a gap of up to 4 days)
 
 const pct = x => (x >= 0 ? '+' : '−') + Math.abs(x * 100).toFixed(1) + '%';
 const day = t => new Date(t).toISOString().slice(0, 10);
@@ -31,19 +32,27 @@ async function klines(sym, limit) {
   throw err;
 }
 
-// every alarm the dashboard can raise from daily candles, for one coin
-function check(c, d, now) {
+// every alarm the dashboard can raise from daily candles, for one coin, as the data stood `o` days ago (o = 0 is now).
+// Touch alarms need the live candle, so they are raised for o = 0 only; everything else is about a closed candle and is keyed by its day,
+// so looking back never rings twice.
+function checkAt(c, d, o) {
   const out = [], n = d.c.length; if (n < 80) return out;
   const closed = cut(d, n - 2), m = n - 1, lc = closed.c[m - 1], lt = closed.t[m - 1];
-  const r0 = P.scan(facing(d, n - 2), c), rc = P.scan(facing(d, n - 1), c);
+  const r0 = P.scan(facing(d, n - 2), c), rc = o ? null : P.scan(facing(d, n - 1), c);   // rc (today's triggers) is only for the live touch alarms
   const add = (type, dayT, text, strong) => out.push({ key: `${c}|${type}|${day(dayT)}`, coin: c, type, text, strong });
   // 1. daily close through a trigger (the playbook's confirmed signal)
   if (lc > r0.bullTrigger) add('close-up', lt, `${c} closed ${day(lt)} at ${fp(lc)}, above the bull trigger ${fp(r0.bullTrigger)}`, true);
   if (lc < r0.bearTrigger) add('close-down', lt, `${c} closed ${day(lt)} at ${fp(lc)}, below the bear trigger ${fp(r0.bearTrigger)}`, true);
-  // 2. today's candle trading through a trigger it started on the other side of (needs a close to count)
-  const th = d.h[n - 1], tl = d.l[n - 1], tt = d.t[n - 1], px = d.c[n - 1];
-  if (lc <= rc.bullTrigger && th > rc.bullTrigger) add('touch-up', tt, `${c} is trading above the bull trigger ${fp(rc.bullTrigger)} (now ${fp(px)}); it needs a daily close to count`, false);
-  if (lc >= rc.bearTrigger && tl < rc.bearTrigger) add('touch-down', tt, `${c} is trading below the bear trigger ${fp(rc.bearTrigger)} (now ${fp(px)}); it needs a daily close to count`, false);
+  // 2. today's candle trading through a trigger it started on the other side of (needs a close to count); said as it really is now
+  if (!o) {
+    const th = d.h[n - 1], tl = d.l[n - 1], tt = d.t[n - 1], px = d.c[n - 1];
+    if (lc <= rc.bullTrigger && th > rc.bullTrigger) add('touch-up', tt, px > rc.bullTrigger
+      ? `${c} is trading above the bull trigger ${fp(rc.bullTrigger)} (now ${fp(px)}); it needs a daily close to count`
+      : `${c} pushed above the bull trigger ${fp(rc.bullTrigger)} today (high ${fp(th)}) and is back below it (now ${fp(px)}); it needs a daily close to count`, false);
+    if (lc >= rc.bearTrigger && tl < rc.bearTrigger) add('touch-down', tt, px < rc.bearTrigger
+      ? `${c} is trading below the bear trigger ${fp(rc.bearTrigger)} (now ${fp(px)}); it needs a daily close to count`
+      : `${c} dipped below the bear trigger ${fp(rc.bearTrigger)} today (low ${fp(tl)}) and is back above it (now ${fp(px)}); it needs a daily close to count`, false);
+  }
   // 3. volume spike on the last closed candle
   const rv = P.relPrior(closed.v)[m - 1];
   if (rv >= SPIKE) {
@@ -55,6 +64,11 @@ function check(c, d, now) {
   const Z = ta(closed), e = Z.events[Z.events.length - 1], b = Z.brk[Z.brk.length - 1];
   if (e && e.t === m - 1) add('struct-' + (e.up ? 'up' : 'down'), lt, `${c} daily ${e.kind} ${e.up ? 'up' : 'down'}: closed ${day(lt)} at ${fp(lc)} ${e.up ? 'above' : 'below'} the swing at ${fp(e.p)}`, e.kind === 'CHoCH');
   if (b && b.t === m - 1) add('brk-' + (b.up ? 'up' : 'down'), lt, `${c} daily breakout ${b.up ? 'up' : 'down'} ${b.kind === 'level' ? 'through a support / resistance area' : 'out of the 20-day range'} on ${day(lt)}${Z.hasV ? (b.vol ? `, volume ${b.rv.toFixed(1)}× average` : ', on low volume') : ''}`, false);
+  return out;
+}
+function check(c, d, back = BACK) {
+  const out = [], seen = new Set();
+  for (let o = 0; o < back; o++) for (const a of checkAt(c, o ? cut(d, d.c.length - 1 - o) : d, o)) if (!seen.has(a.key)) { seen.add(a.key); out.push(a); }
   return out;
 }
 
@@ -83,7 +97,7 @@ async function main() {
       const c = part[j];
       if (r.status === 'rejected') { failed[c] = r.reason.message; return; }
       hosts.add(r.value.host); scanned++;
-      try { for (const a of check(c, r.value.d, now)) if (!fired[a.key]) { fired[a.key] = now; if (!seeding) fresh.push(Object.assign({ at: new Date(now).toISOString(), focus: COINS.focus.includes(c) }, a)); } }
+      try { for (const a of check(c, r.value.d)) if (!fired[a.key]) { fired[a.key] = now; if (!seeding) fresh.push(Object.assign({ at: new Date(now).toISOString(), focus: COINS.focus.includes(c) }, a)); } }
       catch (e) { failed[c] = 'scan failed: ' + e.message; }
     });
   }
@@ -103,4 +117,4 @@ async function main() {
   if (!ok) process.exitCode = 1;                   // a red run in the Actions tab when Binance cannot be reached at all
 }
 if (require.main === module) main().catch(e => { console.error(e); process.exitCode = 1; });
-module.exports = { telegram };
+module.exports = { telegram, check, checkAt, main, BACK };

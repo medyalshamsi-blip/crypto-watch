@@ -1,7 +1,19 @@
 name: alarms
+# GitHub starts scheduled jobs on this repository only a few times a day (measured 27 Nov - 1 Dec 2026: gaps of 5 to 17 hours, never closer than 5 h),
+# whatever the cron says. So the slots are concentrated in the two hours after the 00:00 UTC daily close, and the engine looks back over
+# the last 4 closed candles: a late run still catches every close. It also runs when the engine itself changes.
 on:
   schedule:
-    - cron: '7,22,37,52 * * * *'
+    - cron: '3,13,23,33,43,53 0-1 * * *'
+    - cron: '17,47 2-23 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'engine/alarms.js'
+      - 'engine/playbook.js'
+      - 'engine/ta.js'
+      - 'engine/coins.json'
+      - '.github/workflows/alarms.yml'
   workflow_dispatch: {}
 permissions:
   contents: write
@@ -30,6 +42,11 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add data
             git commit -q -m "alarms $(date -u +%Y-%m-%dT%H:%MZ)"
-            git pull -q --rebase
-            git push -q
+            # the news job pushes at the same time now and then: retry, and fail loudly if it still cannot (a lost push would ring the same alarm twice)
+            saved=0
+            for i in 1 2 3 4 5; do
+              if git pull -q --rebase && git push -q; then saved=1; break; fi
+              sleep 10
+            done
+            [ "$saved" = 1 ] || { echo "could not push data/alarms.json after 5 tries"; exit 1; }
           fi
