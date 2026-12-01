@@ -1,0 +1,81 @@
+// Volume-candle radar (round 14). Rules only, no network. Not financial advice.
+// Stage 1, Watch: a 15m candle whose taker-BUY volume (or taker-SELL volume) is 2.5x or more the mean of the previous 20 candles'
+//   buy (or sell) volume. Volume candles at most 4 candles apart form one group. A group stays on the watch list for 24 hours
+//   after its last volume candle.
+// Stage 2, 1H +5%: after the volume candle (from the hour that holds it), the coin gains 5% or more inside one hourly candle
+//   (measured from the hour's open at each 15m close, so a forming hour counts).
+// Stage 3, Confirmed: a fast 15m burst inside the same hour as well: +5% or more across 3 candles (first open to third close)
+//   or +10% or more in one candle. Confirmed coins get the green circle, sized by the gain.
+// Point in time: every check at candle j uses candles up to the close of j.
+const VR = (() => {
+  const M15 = 900e3, H1 = 3600e3;
+  const P = { base: 20, mult: 2.5, minBaseUSDT: 10000, groupGap: 4, watchHours: 24, hourGain: 0.05, burstRun: 3, burstGain: 0.05, singleGain: 0.10, outBars: 24, outThr: 0.05 };
+  const ok = x => typeof x === 'number' && isFinite(x);
+
+  // 15m candles whose buy or sell volume is a multiple of the previous `base` candles' mean (and the baseline is worth at least minBaseUSDT)
+  function events(d, n, p = P) {
+    const out = [], pb = new Float64Array(n + 1), ps = new Float64Array(n + 1), sell = i => Math.max(0, d.v[i] - d.tb[i]);
+    for (let i = 0; i < n; i++) { pb[i + 1] = pb[i] + d.tb[i]; ps[i + 1] = ps[i] + sell(i); }
+    for (let i = p.base; i < n; i++) {
+      const bb = (pb[i] - pb[i - p.base]) / p.base, bs = (ps[i] - ps[i - p.base]) / p.base, px = d.c[i - 1];
+      const bx = bb > 0 && bb * px >= p.minBaseUSDT ? d.tb[i] / bb : 0, sx = bs > 0 && bs * px >= p.minBaseUSDT ? sell(i) / bs : 0;
+      const buy = bx >= p.mult, sl = sx >= p.mult;
+      if (buy || sl) out.push({ i, t: d.t[i], kind: buy && sl ? 'both' : buy ? 'buy' : 'sell', bx, sx });
+    }
+    return out;
+  }
+  function groups(ev, p = P) {
+    const G = []; let cur = null;
+    for (const e of ev) {
+      if (cur && e.i - cur.last <= p.groupGap) { cur.last = e.i; cur.tLast = e.t; cur.n++; cur.peak = Math.max(cur.peak, e.bx, e.sx); if (cur.kind !== e.kind) cur.kind = 'mixed'; cur.ev.push(e); }
+      else { cur = { first: e.i, tFirst: e.t, last: e.i, tLast: e.t, n: 1, kind: e.kind, peak: Math.max(e.bx, e.sx), ev: [e] }; G.push(cur); }
+    }
+    return G;
+  }
+  // stages 2 and 3 for one group, walking forward candle by candle
+  function stages(d, n, g, p = P) {
+    const end = Math.min(n - 1, g.last + Math.round(p.watchHours * H1 / M15)), hs = Math.floor(d.t[g.first] / H1) * H1;
+    let i0 = g.first; while (i0 > 0 && d.t[i0 - 1] >= hs) i0--;
+    let hour = -1, hOpen = NaN, burst = null, hourBest = 0, hourAt = -1, conf = null;
+    for (let j = i0; j <= end; j++) {
+      const hk = Math.floor(d.t[j] / H1);
+      if (hk !== hour) { hour = hk; hOpen = d.o[j]; burst = null; }
+      const hg = d.c[j] / hOpen - 1;
+      if (hg > hourBest) hourBest = hg;
+      if (hg >= p.hourGain && hourAt < 0) hourAt = j;
+      const run = j - p.burstRun + 1 >= i0 ? d.c[j] / d.o[j - p.burstRun + 1] - 1 : NaN, one = d.c[j] / d.o[j] - 1;
+      if (ok(run) && run >= p.burstGain && (!burst || run > burst.g)) burst = { g: run, kind: 'run', j };
+      if (one >= p.singleGain && (!burst || one >= burst.g)) burst = { g: one, kind: 'one', j };
+      if (hg >= p.hourGain && burst) { conf = { j, t: d.t[j] + M15, hg, burst: burst.g, burstKind: burst.kind, gain: Math.max(hg, burst.g) }; break; }
+    }
+    return { hourBest, hourAt, conf };
+  }
+  // all groups of a coin with their stage and state, as of candle n-1
+  function scan(d, n, p = P) {
+    const G = groups(events(d, n, p), p), now = d.t[n - 1] + M15;
+    for (const g of G) {
+      const s = stages(d, n, g, p); g.hourBest = s.hourBest; g.hourAt = s.hourAt; g.conf = s.conf;
+      g.expires = g.tLast + p.watchHours * H1;
+      g.status = g.conf ? 'confirmed' : now > g.expires ? 'expired' : g.hourAt >= 0 ? 'hour' : 'watch';
+      g.sinceFirst = d.c[n - 1] / d.o[g.first] - 1;
+    }
+    return { groups: G, n, at: now };
+  }
+  // what a confirmation has meant: after the confirming close, the next outBars candles against any hour of the same coins
+  function track(items, p = P) {
+    const z = () => ({ n: 0, up: 0, dn: 0, close: 0 }), C = z(), B = z(), add = (b, d, j) => {
+      let hi = -Infinity, lo = Infinity; const c0 = d.c[j];
+      for (let k = j + 1; k <= j + p.outBars; k++) { if (d.h[k] > hi) hi = d.h[k]; if (d.l[k] < lo) lo = d.l[k]; }
+      b.n++; if (hi / c0 - 1 >= p.outThr) b.up++; if (lo / c0 - 1 <= -p.outThr) b.dn++; if (d.c[j + p.outBars] > c0) b.close++;
+    };
+    for (const { d, n, res } of items) {
+      for (let j = 100; j < n - p.outBars - 1; j += 4) add(B, d, j);
+      for (const g of res.groups) if (g.conf && g.conf.j < n - p.outBars - 1) add(C, d, g.conf.j);
+    }
+    const pc = (a, b) => b ? Math.round(a / b * 1000) / 10 : null, f = b => ({ n: b.n, up5Pct: pc(b.up, b.n), dn5Pct: pc(b.dn, b.n), closeUpPct: pc(b.close, b.n) });
+    return { confirmed: f(C), base: f(B) };
+  }
+  const api = { P, M15, H1, events, groups, stages, scan, track };
+  return api;
+})();
+if (typeof module !== 'undefined' && module.exports) module.exports = VR;
