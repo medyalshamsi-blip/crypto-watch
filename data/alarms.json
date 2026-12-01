@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-11-30T22:57:00.298Z",
+ "heartbeat": "2026-12-01T11:38:18.591Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,204 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-01T11:38:18.591Z",
+   "focus": false,
+   "key": "DOGE|close-up|2026-11-30",
+   "coin": "DOGE",
+   "type": "close-up",
+   "text": "DOGE closed 2026-11-30 at 0.05933, above the bull trigger 0.05910",
+   "strong": true
+  },
+  {
+   "at": "2026-12-01T11:38:18.591Z",
+   "focus": false,
+   "key": "DOGE|struct-up|2026-11-30",
+   "coin": "DOGE",
+   "type": "struct-up",
+   "text": "DOGE daily CHoCH up: closed 2026-11-30 at 0.05933 above the swing at 0.05910",
+   "strong": true
+  },
+  {
+   "at": "2026-12-01T11:38:18.591Z",
+   "focus": true,
+   "key": "JASMY|brk-up|2026-11-30",
+   "coin": "JASMY",
+   "type": "brk-up",
+   "text": "JASMY daily breakout up through a support / resistance area on 2026-11-30, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-01T11:38:18.591Z",
+   "focus": true,
+   "key": "PEPE|touch-up|2026-12-01",
+   "coin": "PEPE",
+   "type": "touch-up",
+   "text": "PEPE pushed above the bull trigger 0.000003670 today (high 0.000003870) and is back below it (now 0.000003640); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-01T11:38:18.591Z",
+   "focus": true,
+   "key": "ENA|touch-up|2026-12-01",
+   "coin": "ENA",
+   "type": "touch-up",
+   "text": "ENA is trading above the bull trigger 0.1086 (now 0.1092); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-01T11:38:18.591Z",
+   "focus": true,
+   "key": "ETHFI|brk-up|2026-11-30",
+   "coin": "ETHFI",
+   "type": "brk-up",
+   "text": "ETHFI daily breakout up through a support / resistance area on 2026-11-30, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-01T11:38:18.591Z",
+   "focus": true,
+   "key": "TRUMP|spike|2026-11-30",
+   "coin": "TRUMP",
+   "type": "spike",
+   "text": "TRUMP daily volume 2.0× its 20-day average on 2026-11-30, 48% taker buys, green candle; not bullish yet",
+   "strong": false
+  },
+  {
+   "at": "2026-12-01T11:38:18.591Z",
+   "focus": true,
+   "key": "ORDI|brk-up|2026-11-30",
+   "coin": "ORDI",
+   "type": "brk-up",
+   "text": "ORDI daily breakout up through a support / resistance area on 2026-11-30, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-01T11:38:18.591Z",
+   "focus": false,
+   "key": "SOL|touch-up|2026-12-01",
+   "coin": "SOL",
+   "type": "touch-up",
+   "text": "SOL pushed above the bull trigger 73.930 today (high 74.090) and is back below it (now 73.770); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-01T11:38:18.591Z",
+   "focus": false,
+   "key": "SOL|brk-up|2026-11-30",
+   "coin": "SOL",
+   "type": "brk-up",
+   "text": "SOL daily breakout up through a support / resistance area on 2026-11-30, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-01T11:38:18.591Z",
+   "focus": false,
+   "key": "KAITO|spike|2026-11-30",
+   "coin": "KAITO",
+   "type": "spike",
+   "text": "KAITO daily volume 4.3× its 20-day average on 2026-11-30, 55% taker buys, green candle; not bullish yet",
+   "strong": false
+  },
+  {
+   "at": "2026-12-01T11:38:18.591Z",
+   "focus": false,
+   "key": "TRB|brk-down|2026-11-30",
+   "coin": "TRB",
+   "type": "brk-down",
+   "text": "TRB daily breakout down through a support / resistance area on 2026-11-30, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-01T11:38:18.591Z",
+   "focus": false,
+   "key": "KERNEL|brk-down|2026-11-30",
+   "coin": "KERNEL",
+   "type": "brk-down",
+   "text": "KERNEL daily breakout down through a support / resistance area on 2026-11-30, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-01T11:38:18.591Z",
+   "focus": false,
+   "key": "NEIRO|touch-up|2026-12-01",
+   "coin": "NEIRO",
+   "type": "touch-up",
+   "text": "NEIRO is trading above the bull trigger 0.00004843 (now 0.00004900); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-01T11:38:18.591Z",
+   "focus": false,
+   "key": "SUI|brk-up|2026-11-30",
+   "coin": "SUI",
+   "type": "brk-up",
+   "text": "SUI daily breakout up through a support / resistance area on 2026-11-30, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-01T11:38:18.591Z",
+   "focus": false,
+   "key": "MAGIC|brk-up|2026-11-30",
+   "coin": "MAGIC",
+   "type": "brk-up",
+   "text": "MAGIC daily breakout up through a support / resistance area on 2026-11-30, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-01T11:38:18.591Z",
+   "focus": false,
+   "key": "ORCA|touch-up|2026-12-01",
+   "coin": "ORCA",
+   "type": "touch-up",
+   "text": "ORCA pushed above the bull trigger 1.262 today (high 1.279) and is back below it (now 1.255); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-01T11:38:18.591Z",
+   "focus": false,
+   "key": "ORCA|brk-up|2026-11-30",
+   "coin": "ORCA",
+   "type": "brk-up",
+   "text": "ORCA daily breakout up through a support / resistance area on 2026-11-30, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-01T11:38:18.591Z",
+   "focus": false,
+   "key": "ZEC|brk-up|2026-11-30",
+   "coin": "ZEC",
+   "type": "brk-up",
+   "text": "ZEC daily breakout up through a support / resistance area on 2026-11-30, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-01T11:38:18.591Z",
+   "focus": false,
+   "key": "ONDO|brk-up|2026-11-30",
+   "coin": "ONDO",
+   "type": "brk-up",
+   "text": "ONDO daily breakout up through a support / resistance area on 2026-11-30, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-01T11:38:18.591Z",
+   "focus": false,
+   "key": "PUMP|touch-up|2026-12-01",
+   "coin": "PUMP",
+   "type": "touch-up",
+   "text": "PUMP is trading above the bull trigger 0.002827 (now 0.002956); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-01T11:38:18.591Z",
+   "focus": false,
+   "key": "PUMP|brk-up|2026-11-30",
+   "coin": "PUMP",
+   "type": "brk-up",
+   "text": "PUMP daily breakout up through a support / resistance area on 2026-11-30, on low volume",
+   "strong": false
+  },
   {
    "at": "2026-11-30T22:57:00.298Z",
    "focus": true,
@@ -948,7 +1146,29 @@
   "JASMY|touch-down|2026-11-30": 1796079420298,
   "TRUMP|touch-down|2026-11-30": 1796079420298,
   "DOGE|touch-up|2026-11-30": 1796079420298,
-  "SAHARA|touch-down|2026-11-30": 1796079420298
+  "SAHARA|touch-down|2026-11-30": 1796079420298,
+  "JASMY|brk-up|2026-11-30": 1796125098591,
+  "PEPE|touch-up|2026-12-01": 1796125098591,
+  "ENA|touch-up|2026-12-01": 1796125098591,
+  "ETHFI|brk-up|2026-11-30": 1796125098591,
+  "TRUMP|spike|2026-11-30": 1796125098591,
+  "ORDI|brk-up|2026-11-30": 1796125098591,
+  "SOL|touch-up|2026-12-01": 1796125098591,
+  "SOL|brk-up|2026-11-30": 1796125098591,
+  "KAITO|spike|2026-11-30": 1796125098591,
+  "TRB|brk-down|2026-11-30": 1796125098591,
+  "DOGE|close-up|2026-11-30": 1796125098591,
+  "DOGE|struct-up|2026-11-30": 1796125098591,
+  "KERNEL|brk-down|2026-11-30": 1796125098591,
+  "NEIRO|touch-up|2026-12-01": 1796125098591,
+  "SUI|brk-up|2026-11-30": 1796125098591,
+  "MAGIC|brk-up|2026-11-30": 1796125098591,
+  "ORCA|touch-up|2026-12-01": 1796125098591,
+  "ORCA|brk-up|2026-11-30": 1796125098591,
+  "ZEC|brk-up|2026-11-30": 1796125098591,
+  "ONDO|brk-up|2026-11-30": 1796125098591,
+  "PUMP|touch-up|2026-12-01": 1796125098591,
+  "PUMP|brk-up|2026-11-30": 1796125098591
  },
- "lastSuccess": "2026-11-30T22:57:00.298Z"
+ "lastSuccess": "2026-12-01T11:38:18.591Z"
 }
