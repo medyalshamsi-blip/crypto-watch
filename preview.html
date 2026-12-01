@@ -5429,39 +5429,40 @@ function mxRbCalc(s) {
   const nowI = v.length - 1, r = (Math.log10(v[nowI]) - (aa + bb * X(nowI))) / step + 4.5, band = Math.max(0, Math.min(8, Math.floor(r)));
   return { a: aa, b: bb, sd, line, i0, band, r, px: v[nowI] };
 }
-const mxSvgWrap = (inner, h = 340) => `<svg class="mxsvg" viewBox="0 0 900 ${h}" preserveAspectRatio="xMidYMid meet" role="img">${inner}</svg>`;
+const mxNarrow = () => innerWidth < 640, mxFs = () => mxNarrow() ? 13 : 11;      // on a phone the charts are drawn narrower, so the text stays readable
+const mxSvgWrap = (inner, h = 340, w = 900) => `<svg class="mxsvg" viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid meet" role="img">${inner}</svg>`;
 function mxAxes(x0, x1, y0, y1, W, H, M) {                  // log y, time x: returns scales and tick markup
   const lx = t => M.l + (t - x0) / (x1 - x0) * (W - M.l - M.r), ly = p => H - M.b - (Math.log10(p) - Math.log10(y0)) / (Math.log10(y1) - Math.log10(y0)) * (H - M.t - M.b);
-  let g = ''; for (let k = Math.ceil(Math.log10(y0)); k <= Math.floor(Math.log10(y1)); k++) { const y = ly(Math.pow(10, k)); g += `<line x1="${M.l}" x2="${W - M.r}" y1="${y}" y2="${y}" style="stroke:var(--grid)"/><text x="${M.l - 6}" y="${y + 4}" text-anchor="end" style="fill:var(--ink3);font-size:11px">${fUSD(Math.pow(10, k)).replace('.0', '')}</text>`; }
-  for (let yr = new Date(x0).getUTCFullYear() + 1; yr <= new Date(x1).getUTCFullYear(); yr += 2) { const x = lx(Date.UTC(yr, 0, 1)); g += `<line x1="${x}" x2="${x}" y1="${M.t}" y2="${H - M.b}" style="stroke:var(--grid)"/><text x="${x}" y="${H - M.b + 15}" text-anchor="middle" style="fill:var(--ink3);font-size:11px">${yr}</text>`; }
+  let g = ''; for (let k = Math.ceil(Math.log10(y0)); k <= Math.floor(Math.log10(y1)); k++) { const y = ly(Math.pow(10, k)); g += `<line x1="${M.l}" x2="${W - M.r}" y1="${y}" y2="${y}" style="stroke:var(--grid)"/><text x="${M.l - 6}" y="${y + 4}" text-anchor="end" style="fill:var(--ink3);font-size:${mxFs()}px">${fUSD(Math.pow(10, k)).replace('.0', '')}</text>`; }
+  for (let yr = new Date(x0).getUTCFullYear() + 1; yr <= new Date(x1).getUTCFullYear(); yr += 2) { const x = lx(Date.UTC(yr, 0, 1)); g += `<line x1="${x}" x2="${x}" y1="${M.t}" y2="${H - M.b}" style="stroke:var(--grid)"/><text x="${x}" y="${H - M.b + 15}" text-anchor="middle" style="fill:var(--ink3);font-size:${mxFs()}px">${yr}</text>`; }
   return { lx, ly, g };
 }
 const mxPath = (xs, ys, step) => { let d = ''; for (let i = 0; i < xs.length; i += step) { if (!ok(ys[i])) continue; d += (d ? 'L' : 'M') + xs[i].toFixed(1) + ' ' + ys[i].toFixed(1); } return d; };
 function mxPiHtml() {
   const s = mxSeries(); if (!s) return MX.err.px ? `<p class="note">Price history did not load (${esc(MX.err.px)}). Reload to retry.</p>` : '<p class="note">Loading Bitcoin’s price history…</p>';
-  const R = mxPiCalc(s), W = 900, H = 340, M = { l: 52, r: 14, t: 12, b: 24 }, x0 = Date.UTC(2011, 5, 1), x1 = s.t0 + (R.n - 1) * DAY + 20 * DAY, vv = s.v.slice(Math.round((x0 - s.t0) / DAY));
+  const R = mxPiCalc(s), W = mxNarrow() ? 440 : 900, H = mxNarrow() ? 380 : 340, M = { l: 52, r: 14, t: 12, b: 24 }, x0 = Date.UTC(2011, 5, 1), x1 = s.t0 + (R.n - 1) * DAY + 20 * DAY, vv = s.v.slice(Math.round((x0 - s.t0) / DAY));
   const A = mxAxes(x0, x1, 3, Math.max(...vv) * 1.6, W, H, M), xs = s.v.map((_, i) => A.lx(s.t0 + i * DAY)), j0 = Math.round((x0 - s.t0) / DAY), st = 3;
   const cut = (arr, f) => { const o = []; for (let i = 0; i < arr.length; i++) o.push(i >= j0 ? f(arr[i]) : NaN); return o; };
   const last = R.n - 1, closeNow = R.a[last] / R.b[last];
-  const marks = R.cross.map(c => `<line x1="${xs[c.i]}" x2="${xs[c.i]}" y1="${M.t}" y2="${H - M.b}" stroke-dasharray="3 4" style="stroke:var(--down)"/><circle cx="${xs[c.i]}" cy="${A.ly(c.px)}" r="4" style="fill:var(--down)"/><text x="${xs[c.i] - 4}" y="${M.t + 11}" text-anchor="end" style="fill:var(--down);font-size:11px">${new Date(s.t0 + c.i * DAY).toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' })}</text>`).join('');
+  const marks = R.cross.map((c, q) => `<line x1="${xs[c.i]}" x2="${xs[c.i]}" y1="${M.t}" y2="${H - M.b}" stroke-dasharray="3 4" style="stroke:var(--down)"/><circle cx="${xs[c.i]}" cy="${A.ly(c.px)}" r="4" style="fill:var(--down)"/><text x="${xs[c.i] - 4}" y="${M.t + 11 + (q % 2) * 13}" text-anchor="end" style="fill:var(--down);font-size:${mxFs()}px">${new Date(s.t0 + c.i * DAY).toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' })}</text>`).join('');
   const svg = A.g + `<path d="${mxPath(xs, cut(s.v, x => A.ly(x)), st)}" fill="none" style="stroke:var(--ink3)" stroke-width="1.2"/><path d="${mxPath(xs, cut(R.a, x => A.ly(x)), st)}" fill="none" style="stroke:var(--blue)" stroke-width="1.8"/><path d="${mxPath(xs, cut(R.b, x => A.ly(x)), st)}" fill="none" style="stroke:var(--orange)" stroke-width="1.8"/>` + marks
-    + `<text x="${W - M.r}" y="${A.ly(R.a[last]) - 6}" text-anchor="end" style="fill:var(--blue);font-size:11px">111-day average ${fp(R.a[last])}</text><text x="${W - M.r}" y="${A.ly(R.b[last]) - 6}" text-anchor="end" style="fill:var(--orange);font-size:11px">2 × 350-day average ${fp(R.b[last])}</text>`;
+    + `<text x="${W - M.r}" y="${A.ly(R.a[last]) - 6}" text-anchor="end" style="fill:var(--blue);font-size:${mxFs()}px">111-day average ${fp(R.a[last])}</text><text x="${W - M.r}" y="${A.ly(R.b[last]) - 6}" text-anchor="end" style="fill:var(--orange);font-size:${mxFs()}px">2 × 350-day average ${fp(R.b[last])}</text>`;
   const rows = R.cross.map(c => `<tr><td>${mxDate(s.t0, c.i)}</td><td class="n">${fp(c.px)}</td><td class="n">${fp(c.hi)} <small>(${mxDate(s.t0, c.hj)})</small></td></tr>`).join('');
-  return `<div class="mxfig">${mxSvgWrap(svg, H)}</div>
+  return `<div class="mxfig">${mxSvgWrap(svg, H, W)}</div>
     <p><b>Now:</b> the 111-day average is <b class="${closeNow > .9 ? 'dn' : ''}">${(closeNow * 100).toFixed(0)}%</b> of the 2 × 350-day average (${R.gap > 0 ? `it would need to rise ${(R.gap * 100).toFixed(0)}% to cross` : 'it has crossed above'}). A cross has marked each major top within weeks. <span class="k">${R.cross.length ? `Crosses since 2011: ${R.cross.length}.` : 'No cross since 2011 in this data.'}</span></p>
     ${rows ? `<details><summary class="k">Every cross in the data and the highest price in the 60 days after it</summary><table class="kv"><thead><tr><th>Cross</th><th class="n">Price then</th><th class="n">Highest in 60 days</th></tr></thead><tbody>${rows}</tbody></table></details>` : ''}
     <p class="note">Pi Cycle Top: the 111-day average of the daily price crossing above twice the 350-day average. It has fired only a handful of times, so it is a pattern, not a tested system. Prices: Blockchain.com daily averages, replaced by Binance daily closes for the days Binance data covers. Not financial advice.</p>`;
 }
 function mxRbHtml() {
   const s = mxSeries(); if (!s) return MX.err.px ? `<p class="note">Price history did not load (${esc(MX.err.px)}).</p>` : '<p class="note">Loading Bitcoin’s price history…</p>';
-  const F = mxRbCalc(s), W = 900, H = 360, M = { l: 52, r: 14, t: 12, b: 24 }, x0 = Date.UTC(2011, 0, 1), x1 = s.t0 + (s.v.length - 1) * DAY + 365 * DAY, vmax = F.line(x1, 9) * 1.1;
+  const F = mxRbCalc(s), W = mxNarrow() ? 440 : 900, H = mxNarrow() ? 380 : 360, M = { l: 52, r: 14, t: 12, b: 24 }, x0 = Date.UTC(2011, 0, 1), x1 = s.t0 + (s.v.length - 1) * DAY + 365 * DAY, vmax = F.line(x1, 9) * 1.1;
   const A = mxAxes(x0, x1, 1, vmax, W, H, M), N = 90, ts = Array.from({ length: N + 1 }, (_, i) => x0 + (x1 - x0) * i / N);
   let bands = ''; for (let k = 0; k < 9; k++) { const top = ts.map(t => `${A.lx(t).toFixed(1)} ${A.ly(F.line(t, k + 1)).toFixed(1)}`), bot = ts.map(t => `${A.lx(t).toFixed(1)} ${A.ly(F.line(t, k)).toFixed(1)}`).reverse(); bands += `<path d="M${top.join('L')}L${bot.join('L')}Z" fill="${RB_COL[k]}" fill-opacity=".38"/>`; }
   const j0 = Math.round((x0 - s.t0) / DAY), xs = s.v.map((_, i) => A.lx(s.t0 + i * DAY)), ys = s.v.map((p, i) => i >= j0 && p > 0 ? A.ly(p) : NaN), nowT = s.t0 + (s.v.length - 1) * DAY;
   const svg = A.g.replace(/stroke:var\(--grid\)/g, 'stroke:rgba(128,128,128,.25)') + bands + `<path d="${mxPath(xs, ys, 3)}" fill="none" style="stroke:var(--ink)" stroke-width="1.6"/><circle cx="${A.lx(nowT)}" cy="${A.ly(s.v[s.v.length - 1])}" r="5" style="fill:var(--ink);stroke:var(--card)" stroke-width="2"/><line x1="${A.lx(nowT)}" x2="${A.lx(nowT)}" y1="${M.t}" y2="${H - M.b}" stroke-dasharray="3 4" style="stroke:var(--ink3)"/>`;
   const edge = k => F.line(nowT, k), leg = RB_NAMES.map((nm, k) => `<li><i style="background:${RB_COL[k]}"></i><span${k === F.band ? ' class="rbnow"' : ''}>${nm}</span><small>${fp(edge(k))} to ${fp(edge(k + 1))}</small></li>`).reverse().join('');
   const mid = Math.pow(10, F.a + F.b * Math.log((nowT - Date.UTC(2009, 0, 3)) / DAY));
-  return `<div class="mxfig">${mxSvgWrap(svg, H)}</div>
+  return `<div class="mxfig">${mxSvgWrap(svg, H, W)}</div>
     <div class="rbwrap"><p><b>Now:</b> BTC ${fp(F.px)} sits in the <b>${RB_NAMES[F.band]}</b> band, ${fpa(F.px / mid - 1)} ${F.px < mid ? 'below' : 'above'} the fitted middle line (${fp(mid)}).</p><ul class="rbleg">${leg}</ul></div>
     <p class="note">Our own fit: a straight line through log price against the log of time since the first block, from 2011 to today, with nine bands each half a standard deviation wide. The popular Blockchaincenter rainbow uses a different fit and offsets, so its bands and prices differ. The band names are historical labels for how stretched price is against its own past, not instructions. Not financial advice.</p>`;
 }
@@ -5547,7 +5548,7 @@ function renderMx() {
   if (tv) { for (const id of ['mxCap', 'mxAlt', 'mxCo', 'mxPi', 'mxRb']) put(id, `<p class="note">${mode === 'tv' ? 'These charts read public data sources that the Claude link cannot reach. ' + siteLink() : 'Loading…'}</p>`); put('mxFlow', mxFlowHtml()); $('#mxStatus').textContent = ''; return; }
   put('mxCap', mxCapHtml()); put('mxAlt', mxAltHtml()); put('mxCo', mxCoHtml());
   put('mxFlow', mxFlowHtml()); bindFlow();
-  const key = (MX.px ? MX.px.at : 0) + ':' + (S.BTC && S.BTC.d && S.BTC.d.c.length ? S.BTC.d.c[S.BTC.d.c.length - 1] : 0) + ':' + MX.err.px;
+  const key = (MX.px ? MX.px.at : 0) + ':' + (S.BTC && S.BTC.d && S.BTC.d.c.length ? S.BTC.d.c[S.BTC.d.c.length - 1] : 0) + ':' + MX.err.px + ':' + mxNarrow();
   if (MX.key !== key) { MX.key = key; MX.piH = '<h2>Pi Cycle Top indicator</h2>' + mxPiHtml(); MX.rbH = '<h2>Bitcoin rainbow chart</h2>' + mxRbHtml(); }
   put('mxPi', MX.piH); put('mxRb', MX.rbH);
   $('#mxStatus').textContent = 'free public sources: CoinGecko, Binance, Blockchain.com';
@@ -5593,8 +5594,8 @@ function vrBuild() {
 const vrBuildB = B => sectorize(VRS, B);
 const vrKind = g => `${g.kind === 'buy' ? 'Buy volume' : g.kind === 'sell' ? 'Sell volume' : g.kind === 'both' ? 'Buy + sell volume' : 'Mixed volume'} ×${g.peak.toFixed(1)}${g.n > 1 ? ` (group of ${g.n})` : ''}`;
 function vrHtml() {
-  const rows = vrRows(), now = Date.now(), conf = rows.filter(x => x.g.conf).sort((a, z) => z.g.conf.t - a.g.conf.t), hour = rows.filter(x => !x.g.conf && x.g.status === 'hour'), wat = rows.filter(x => !x.g.conf && x.g.status === 'watch');
-  const buyN = rows.filter(x => !x.g.conf && x.g.kind !== 'sell').length, sellN = rows.filter(x => !x.g.conf && x.g.kind === 'sell').length;
+  const rows = vrRows(), now = Date.now(), confAll = rows.filter(x => x.g.conf).sort((a, z) => z.g.conf.t - a.g.conf.t), conf = [...new Map(confAll.map(x => [x.s, x])).values()], hour = rows.filter(x => !x.g.conf && x.g.status === 'hour'), wat = rows.filter(x => !x.g.conf && x.g.status === 'watch');
+  const open = rows.filter(x => !x.g.conf), coinN = new Set(open.map(x => x.s)).size, buyN = new Set(open.filter(x => x.g.kind !== 'sell').map(x => x.s)).size, sellN = new Set(open.filter(x => x.g.kind !== 'buy').map(x => x.s)).size, hourN = new Set(hour.map(x => x.s)).size;
   const age = t => { const a = now - t; return a < 36e5 ? Math.max(1, Math.round(a / 6e4)) + ' min' : (a / 36e5).toFixed(1) + ' h'; };
   const burst = c => c.burstKind === 'one' ? `one 15m candle +${(c.burst * 100).toFixed(1)}%` : `+${(c.burst * 100).toFixed(1)}% in 3 candles`;
   const confLi = x => `<li><button class="lnk" data-vr="${esc(x.s)}">${esc(x.c)}</button> <b class="up">+${(x.g.conf.gain * 100).toFixed(1)}%</b> <span class="k">1H +${(x.g.conf.hg * 100).toFixed(1)}% · ${burst(x.g.conf)} · ${age(x.g.conf.t)} ago · ${esc(vrKind(x.g))} · now ${fpc(RD.d15[x.s].c[RD.d15[x.s].c.length - 1] / RD.d15[x.s].c[x.g.conf.j] - 1)} since</span></li>`;
@@ -5603,7 +5604,7 @@ function vrHtml() {
   const T = VRS.track, tt = T && T.confirmed.n ? `<p class="k">What a confirmation has meant (the 20 loaded days, ${T.confirmed.n} confirmations): +5% more within 6 h <b>${T.confirmed.up5Pct}%</b>, −5% <b>${T.confirmed.dn5Pct}%</b>, higher 6 h later <b>${T.confirmed.closeUpPct}%</b>; any hour of the same coins: +5% ${T.base.up5Pct}%, −5% ${T.base.dn5Pct}%, higher ${T.base.closeUpPct}%.</p>` : '<p class="k">What a confirmation has meant: worked out once there are confirmations in the loaded days.</p>';
   const vs = VRS.sel && VRS.res[VRS.sel], vg = vs && vs.groups.filter(g => g.conf).sort((p, q) => q.conf.t - p.conf.t)[0];
   const selTxt = vg ? `<div class="rcsel"><b>${esc(rdBase(VRS.sel))}</b>: ${esc(vrKind(vg))} at ${tmz(vg.tFirst)}; 1H +${(vg.conf.hg * 100).toFixed(1)}%, ${burst(vg.conf)} at ${tmz(vg.conf.t)} (UAE time). <button class="btn sm" data-vr="${esc(VRS.sel)}">Chart</button></div>` : '';
-  return `<p><b>Watch list:</b> ${pl(wat.length + hour.length, 'coin', 'coins')} (${buyN} with buy volume, ${sellN} with sell volume), ${hour.length} already up 5% in an hour and waiting for the 15m burst · <b>Confirmed in 24 h:</b> ${conf.length}</p>
+  return `<p><b>Watch list:</b> ${pl(coinN, 'coin', 'coins')} (${buyN} with buy volume, ${sellN} with sell volume), ${hourN} already up 5% in an hour and waiting for the 15m burst · <b>Confirmed in 24 h:</b> ${pl(conf.length, 'coin', 'coins')}</p>
     ${conf.length ? `<h4>Confirmed: green circles</h4><ul>${conf.slice(0, 8).map(confLi).join('')}</ul>` : '<p class="k">Nothing confirmed in the last 24 hours.</p>'}
     ${selTxt}<h4>Watch box</h4><div class="vrbox">${ord.length ? `<table class="board"><thead><tr><th>Coin</th><th>Volume candle</th><th>Time (UAE)</th><th>Stage</th><th class="n">Since</th><th class="n">Left</th></tr></thead><tbody>${ord.slice(0, lim).map(tr).join('')}</tbody></table>${ord.length > lim ? `<p class="k"><button class="btn sm" id="vrMore">Show all ${ord.length}</button></p>` : ''}` : '<p class="k">No coin on the watch list.</p>'}</div>${tt}`;
 }
