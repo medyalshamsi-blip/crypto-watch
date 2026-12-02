@@ -154,3 +154,6 @@
 {"id":"LDO|ping|1796082300000","coin":"LDO","wl":true,"type":"ping","t":1796082300000,"price":0.2415,"r":0.0122,"vm":4.02,"buy":0.538,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1796100416382}
 {"id":"LDO|ping-result|1796082300000","coin":"LDO","wl":true,"type":"ping-result","t":1796082300000,"of":"LDO|ping|1796082300000","spikeAt":null,"maxUp":0.0021,"seen":1796100416382}
 {"id":"PARTI|breakout-result|1796038200000","coin":"PARTI","type":"breakout-result","t":1796038200000,"of":"PARTI|breakout|1796038200000","spike":true,"spikeAt":1796109300000,"retest":"failed","seen":1796169536165}
+{"id":"SXT|breakout|1796008500000","coin":"SXT","type":"breakout","t":1796008500000,"lv":0.00839,"close":0.0084,"vm":0.59,"tb":0.507,"atr4":0.00018516056609573398,"simpleAt":1795972500000,"fullAt":null,"seen":1796247733788}
+{"id":"SXT|breakout-result|1796008500000","coin":"SXT","type":"breakout-result","t":1796008500000,"of":"SXT|breakout|1796008500000","spike":true,"spikeAt":1796030100000,"retest":"failed","seen":1796247733788}
+{"id":"SXT|retest-fail|1796009400000","coin":"SXT","type":"retest-fail","t":1796009400000,"of":"SXT|breakout|1796008500000","lv":0.00839,"seen":1796247733788}
