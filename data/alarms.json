@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-02T09:26:39.568Z",
+ "heartbeat": "2026-12-02T21:22:31.557Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,24 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-02T21:22:31.557Z",
+   "focus": true,
+   "key": "ENA|touch-up|2026-12-02",
+   "coin": "ENA",
+   "type": "touch-up",
+   "text": "ENA pushed above the bull trigger 0.1086 today (high 0.1087) and is back below it (now 0.1066); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-02T21:22:31.557Z",
+   "focus": true,
+   "key": "ORDI|touch-up|2026-12-02",
+   "coin": "ORDI",
+   "type": "touch-up",
+   "text": "ORDI pushed above the bull trigger 2.723 today (high 2.760) and is back below it (now 2.674); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-02T09:26:39.568Z",
    "focus": false,
@@ -1278,7 +1296,9 @@
   "CGPT|spike|2026-12-01": 1796203599568,
   "PUMP|close-up|2026-12-01": 1796203599568,
   "PUMP|struct-up|2026-12-01": 1796203599568,
-  "PUMP|brk-up|2026-12-01": 1796203599568
+  "PUMP|brk-up|2026-12-01": 1796203599568,
+  "ENA|touch-up|2026-12-02": 1796246551557,
+  "ORDI|touch-up|2026-12-02": 1796246551557
  },
- "lastSuccess": "2026-12-02T09:26:39.568Z"
+ "lastSuccess": "2026-12-02T21:22:31.557Z"
 }
