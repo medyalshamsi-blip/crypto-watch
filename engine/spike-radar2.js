@@ -112,50 +112,60 @@ function gridCoin(m, t0, N) {
 
 // ---------------------------------------------------------------- the radar for one coin
 // m: { t, o, h, l, c, q, tq } 15m candles (q = quote volume, tq = taker-buy quote volume). A0 = first grid index to record events from.
-function analyseCoin(sym, m, grid, cfg, A0, N) {
+// sides: [1] is the original green radar (heavy taker BUYING, a close above the recent highs). Round 15 (spot only) adds -1, the red radar, with every
+// rule mirrored: heavy taker SELLING, a close below the previous 8 lows and below VWAP, in the bottom share of the range, 1H RSI at or below 100 - rsiMin
+// and 1H MACD histogram below the minimum. A red Notification is a warning (not a buy; consider the holding), never a short entry.
+function analyseCoin(sym, m, grid, cfg, A0, N, sides = [1]) {
   const R = cfg.rules, X = cfg.outcomes, g = gridCoin(m, grid.t0, N), { C, O, Hh, Ll, Q, TQ, ok } = g, t0 = grid.t0;
-  const cpv = new Float64Array(N + 1), cv = new Float64Array(N + 1);
-  for (let i = 0; i < N; i++) { const q = ok[i] ? Q[i] : 0; cpv[i + 1] = cpv[i] + (ok[i] ? (Hh[i] + Ll[i] + C[i]) / 3 * q : 0); cv[i + 1] = cv[i] + q; }
+  const cpv = new Float64Array(N + 1), cv = new Float64Array(N + 1), SQ = new Float64Array(N).fill(NaN);
+  for (let i = 0; i < N; i++) { const q = ok[i] ? Q[i] : 0; cpv[i + 1] = cpv[i] + (ok[i] ? (Hh[i] + Ll[i] + C[i]) / 3 * q : 0); cv[i + 1] = cv[i] + q; if (ok[i]) SQ[i] = Math.max(0, Q[i] - TQ[i]); }
   const vwap = i => { const a = grid.anchor[i], v = cv[i + 1] - cv[a]; return v > 0 ? (cpv[i + 1] - cpv[a]) / v : NaN; };
-  // baseline: median taker-buy quote volume of the previous N matching slots (same session label and local clock time, or the same UTC time off-session)
-  const base = new Float64Array(N).fill(NaN), hist = new Map(), maxAge = R.baselineMaxAgeDays * DAY, K = R.baselineSlots, scratch = new Float64Array(K);
-  for (let i = 0; i < N; i++) {
-    if (!ok[i]) continue;
-    const kid = grid.key[i], t = t0 + i * M15; let H = hist.get(kid); if (!H) { H = []; hist.set(kid, H); }
-    if (H.length >= K && t - H[H.length - K].t <= maxAge) { for (let q = 0; q < K; q++) scratch[q] = H[H.length - K + q].v; scratch.sort(); base[i] = K % 2 ? scratch[K >> 1] : (scratch[K / 2 - 1] + scratch[K / 2]) / 2; }
-    if (!(grid.early[i] && cfg.sessions.excludeEarlyCloseFromBaseline)) { H.push({ t, v: TQ[i] }); if (H.length > K * 2) H.shift(); }
-  }
-  const hr = hourly(C, ok, N, R, R.macd), NH = hr.rsi.length;
-  const h1 = (i, rule) => { const k = (rule === 'beforeOpen' ? Math.floor((t0 + i * M15 - t0) / H1) : Math.floor((i * M15 + M15) / H1)) - 1; return k >= 0 && k < NH ? { rsi: hr.rsi[k], hist: hr.hist[k] } : { rsi: NaN, hist: NaN }; };
-  const pass = x => !R.h1Filter || (x.rsi >= R.rsiMin && x.hist > R.macdHistMin);
-  const row = (stage, i, extra) => {
-    const oc = outcomesAt(g, i, N, X.gain, X.horizon);
-    return Object.assign({ sym, stage, i, t: t0 + i * M15, lab: grid.lab[i], tags: grid.tags[i], mult: base[i] > 0 ? TQ[i] / base[i] : NaN, base: base[i], tq: TQ[i], close: C[i], vwap: vwap(i),
-      late: C[i] / O[i] - 1 > R.lateSpikeReturn, out: Array.from(oc.o), first: oc.first }, extra);
-  };
-  const ev = []; let watches = [], pend = null;
-  for (let i = 0; i < N; i++) {
-    if (!ok[i]) continue;
-    const rec = i >= A0;
-    if (pend) {                                           // 1. the pending Priority: Fade, Retest or Expired on the next closes
-      pend.n++; const bos = pend.bos, c = C[i]; let st = null;
-      if (c <= bos) st = 'Fade'; else if (Ll[i] <= bos && c > bos && c > vwap(i)) st = 'Retest'; else if (pend.n >= R.stageWindow) st = 'Expired';
-      if (st) { if (pend.rec) { const p = pend.row; ev.push(row(st, i, { bos, k: pend.n, pi: p.i, pNotified: p.notified, pNotifiedB: p.notifiedB, pLate: p.late, pBase: p.base })); } pend = null; }
+  // baseline: median taker-buy (red side: taker-sell) quote volume of the previous N matching slots (same session label and local clock time, or the same UTC time off-session)
+  const baseOf = V => {
+    const base = new Float64Array(N).fill(NaN), hist = new Map(), maxAge = R.baselineMaxAgeDays * DAY, K = R.baselineSlots, scratch = new Float64Array(K);
+    for (let i = 0; i < N; i++) {
+      if (!ok[i]) continue;
+      const kid = grid.key[i], t = t0 + i * M15; let H = hist.get(kid); if (!H) { H = []; hist.set(kid, H); }
+      if (H.length >= K && t - H[H.length - K].t <= maxAge) { for (let q = 0; q < K; q++) scratch[q] = H[H.length - K + q].v; scratch.sort(); base[i] = K % 2 ? scratch[K >> 1] : (scratch[K / 2 - 1] + scratch[K / 2]) / 2; }
+      if (!(grid.early[i] && cfg.sessions.excludeEarlyCloseFromBaseline)) { H.push({ t, v: V[i] }); if (H.length > K * 2) H.shift(); }
     }
-    const tq = TQ[i], b = base[i], watch = b > 0 && b >= R.minBaselineUSDT && tq / b >= R.watchMult;   // 2. Watch
-    watches = watches.filter(w => w >= i - R.priorityWindowAfterWatch);
-    if (watch) watches.push(i);
-    let hi = NaN;                                         // 3. Priority: close above the highest high of the previous 8 candles and above VWAP, in the top share of the range
-    if (watches.length) { hi = -Infinity; for (let q = i - R.priorityLookback; q < i; q++) { if (q < 0 || !ok[q]) { hi = NaN; break; } if (Hh[q] > hi) hi = Hh[q]; } }
-    if (watch && rec) ev.push(row('Watch', i, { bos: hi }));
-    if (watches.length && hi === hi) {
-      const vw = vwap(i), range = Hh[i] - Ll[i];
-      if (C[i] > hi && C[i] > vw && range > 0 && (C[i] - Ll[i]) / range >= 1 - R.closeInTopShare) {
-        const a = h1(i, 'latestClosed'), bb = h1(i, 'beforeOpen'), same = watch, tracked = !pend || R.newPriorityWhilePending === 'replace';
-        const p = row('Priority', i, { bos: hi, same, watchAge: i - watches[0], notified: same && pass(a), notifiedB: same && pass(bb), rsi: a.rsi, macdHist: a.hist, rsiB: bb.rsi, macdHistB: bb.hist, tracked });
-        if (rec) ev.push(p);
-        watches = [];
-        if (tracked) pend = { n: 0, bos: hi, rec, row: p };
+    return base;
+  };
+  const hr = hourly(C, ok, N, R, R.macd), NH = hr.rsi.length, baseUp = baseOf(TQ);
+  const h1 = (i, rule) => { const k = (rule === 'beforeOpen' ? Math.floor((t0 + i * M15 - t0) / H1) : Math.floor((i * M15 + M15) / H1)) - 1; return k >= 0 && k < NH ? { rsi: hr.rsi[k], hist: hr.hist[k] } : { rsi: NaN, hist: NaN }; };
+  const ev = [], base = baseUp;                           // `base` is the taker-buy baseline the coverage numbers below use
+  for (const side of sides) {
+    const V = side > 0 ? TQ : SQ, bs = side > 0 ? baseUp : baseOf(SQ), ext = side > 0 ? Hh : Ll;
+    const pass = x => !R.h1Filter || (side > 0 ? x.rsi >= R.rsiMin && x.hist > R.macdHistMin : x.rsi <= 100 - R.rsiMin && x.hist < -R.macdHistMin);
+    const row = (stage, i, extra) => {
+      const oc = outcomesAt(g, i, N, X.gain, X.horizon);
+      return Object.assign({ sym, stage, side, i, t: t0 + i * M15, lab: grid.lab[i], tags: grid.tags[i], mult: bs[i] > 0 ? V[i] / bs[i] : NaN, base: bs[i], tq: V[i], close: C[i], vwap: vwap(i),
+        late: side * (C[i] / O[i] - 1) > R.lateSpikeReturn, out: Array.from(oc.o), first: oc.first }, extra);
+    };
+    let watches = [], pend = null;
+    for (let i = 0; i < N; i++) {
+      if (!ok[i]) continue;
+      const rec = i >= A0;
+      if (pend) {                                         // 1. the pending Priority: Fade, Retest or Expired on the next closes
+        pend.n++; const bos = pend.bos, c = C[i]; let st = null;
+        if (side > 0 ? c <= bos : c >= bos) st = 'Fade'; else if (side > 0 ? Ll[i] <= bos && c > bos && c > vwap(i) : Hh[i] >= bos && c < bos && c < vwap(i)) st = 'Retest'; else if (pend.n >= R.stageWindow) st = 'Expired';
+        if (st) { if (pend.rec) { const p = pend.row; ev.push(row(st, i, { bos, k: pend.n, pi: p.i, pNotified: p.notified, pNotifiedB: p.notifiedB, pLate: p.late, pBase: p.base })); } pend = null; }
+      }
+      const tq = V[i], b = bs[i], watch = b > 0 && b >= R.minBaselineUSDT && tq / b >= R.watchMult;   // 2. Watch
+      watches = watches.filter(w => w >= i - R.priorityWindowAfterWatch);
+      if (watch) watches.push(i);
+      let hi = NaN;                                       // 3. Priority: close beyond the extreme of the previous 8 candles and beyond VWAP, in the outer share of the range
+      if (watches.length) { hi = side > 0 ? -Infinity : Infinity; for (let q = i - R.priorityLookback; q < i; q++) { if (q < 0 || !ok[q]) { hi = NaN; break; } if (side > 0 ? ext[q] > hi : ext[q] < hi) hi = ext[q]; } }
+      if (watch && rec) ev.push(row('Watch', i, { bos: hi }));
+      if (watches.length && hi === hi) {
+        const vw = vwap(i), range = Hh[i] - Ll[i];
+        if ((side > 0 ? C[i] > hi && C[i] > vw : C[i] < hi && C[i] < vw) && range > 0 && (side > 0 ? C[i] - Ll[i] : Hh[i] - C[i]) / range >= 1 - R.closeInTopShare) {
+          const a = h1(i, 'latestClosed'), bb = h1(i, 'beforeOpen'), same = watch, tracked = !pend || R.newPriorityWhilePending === 'replace';
+          const p = row('Priority', i, { bos: hi, same, watchAge: i - watches[0], notified: same && pass(a), notifiedB: same && pass(bb), rsi: a.rsi, macdHist: a.hist, rsiB: bb.rsi, macdHistB: bb.hist, tracked });
+          if (rec) ev.push(p);
+          watches = [];
+          if (tracked) pend = { n: 0, bos: hi, rec, row: p };
+        }
       }
     }
   }

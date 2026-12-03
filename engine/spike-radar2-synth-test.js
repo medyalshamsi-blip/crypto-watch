@@ -106,5 +106,11 @@ for (const seed of [11, 22, 33]) {
   const m = { t: [], o: [], h: [], l: [], c: [], q: [], tq: [] }; let px = 100;
   for (let i = 0; i < N; i++) { const spike = rnd() < 0.05, v = 1000 * Math.exp(0.4 * gauss()) * (spike ? 3 + 5 * rnd() : 1), jump = spike && rnd() < 0.6 ? 0.01 + 0.03 * rnd() : 0, o = px, c = px * (1 + 0.0015 * gauss() + jump), h = Math.max(o, c) * (1 + 0.001 * rnd()), l = Math.min(o, c) * (1 - 0.001 * rnd()); px = c; m.t.push(t0 + i * M15); m.o.push(o); m.h.push(h); m.l.push(l); m.c.push(c); m.q.push(v * 5); m.tq.push(v); }
   const s = cutCheck(m, 'fuzz' + seed, 80); ok(s.n >= 30, `fuzz ${seed} cut check ran on ${s.n} events`); console.log('fuzz', seed, s.stages, 'checked', s.n);
+  // round 15, the red radar: a price-mirrored copy (prices 300 - p, taker-buy volume = quote volume - taker-buy) read with sides [-1] gives the same stages, candles and notifications as the original read green
+  const mm = { t: m.t, o: m.o.map(x => 300 - x), h: m.l.map(x => 300 - x), l: m.h.map(x => 300 - x), c: m.c.map(x => 300 - x), q: m.q, tq: m.q.map((q, i) => q - m.tq[i]) };
+  const key = r => r.events.map(e => [e.stage, e.i, e.stage === 'Priority' ? +!!e.notifiedB : 0].join(':')).join(' '), green = X.analyseCoin('G', m, grid, cfg, 0, N, [1]), red = X.analyseCoin('R', mm, grid, cfg, 0, N, [-1]), both = X.analyseCoin('B', m, grid, cfg, 0, N, [1, -1]);
+  ok(green.events.length > 100, `fuzz ${seed} has ${green.events.length} green events`); ok(key(green) === key(red), `fuzz ${seed}: the mirrored red read equals the green read`);
+  ok(both.events.filter(e => e.side === 1).map(e => e.stage + e.i).join() === green.events.map(e => e.stage + e.i).join(), `fuzz ${seed}: adding the red side does not change the green events`);
+  ok(both.events.some(e => e.side === -1) && both.events.every(e => e.side === 1 || e.side === -1), `fuzz ${seed}: both sides tag their events`);
 }
 console.log(fails.length ? `${fails.length} FAILED of ${checks} checks` : `spike-radar2 synthetic test ok (${checks} checks)`); process.exit(fails.length ? 1 : 0);

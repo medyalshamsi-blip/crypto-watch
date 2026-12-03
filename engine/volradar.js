@@ -1,11 +1,13 @@
-// Volume-candle radar (round 14). Rules only, no network. Not financial advice.
+// Volume-candle radar (round 14, red side added in round 15). Rules only, no network. Not financial advice.
+// Round 15 (spot only): every step also runs mirrored. A heavy-volume group can lead to a RED confirmation: -5% or worse inside one hourly
+// candle and a 15m burst of -5% across 3 candles or -10% in one candle. A red circle means heavy selling: not a buy, and a warning for a holding.
 // Stage 1, Watch: a 15m candle whose taker-BUY volume (or taker-SELL volume) is 2.5x or more the mean of the previous 20 candles'
 //   buy (or sell) volume. Volume candles at most 4 candles apart form one group. A group stays on the watch list for 24 hours
 //   after its last volume candle.
 // Stage 2, 1H +5%: after the volume candle (from the hour that holds it), the coin gains 5% or more inside one hourly candle
 //   (measured from the hour's open at each 15m close, so a forming hour counts).
 // Stage 3, Confirmed: a fast 15m burst inside the same hour as well: +5% or more across 3 candles (first open to third close)
-//   or +10% or more in one candle. Confirmed coins get the green circle, sized by the gain.
+//   or +10% or more in one candle. Confirmed coins get the green circle, sized by the gain. The same with the signs reversed gives the red circle.
 // Point in time: every check at candle j uses candles up to the close of j.
 const VR = (() => {
   const M15 = 900e3, H1 = 3600e3;
@@ -33,20 +35,20 @@ const VR = (() => {
     return G;
   }
   // stages 2 and 3 for one group, walking forward candle by candle
-  function stages(d, n, g, p = P) {
+  function stages(d, n, g, p = P, dir = 1) {          // dir 1: gains (green), -1: falls (red); gains below are magnitudes in that direction
     const end = Math.min(n - 1, g.last + Math.round(p.watchHours * H1 / M15)), hs = Math.floor(d.t[g.first] / H1) * H1;
     let i0 = g.first; while (i0 > 0 && d.t[i0 - 1] >= hs) i0--;
     let hour = -1, hOpen = NaN, burst = null, hourBest = 0, hourAt = -1, conf = null;
     for (let j = i0; j <= end; j++) {
       const hk = Math.floor(d.t[j] / H1);
       if (hk !== hour) { hour = hk; hOpen = d.o[j]; burst = null; }
-      const hg = d.c[j] / hOpen - 1;
+      const hg = dir * (d.c[j] / hOpen - 1);
       if (hg > hourBest) hourBest = hg;
       if (hg >= p.hourGain && hourAt < 0) hourAt = j;
-      const run = j - p.burstRun + 1 >= i0 ? d.c[j] / d.o[j - p.burstRun + 1] - 1 : NaN, one = d.c[j] / d.o[j] - 1;
+      const run = j - p.burstRun + 1 >= i0 ? dir * (d.c[j] / d.o[j - p.burstRun + 1] - 1) : NaN, one = dir * (d.c[j] / d.o[j] - 1);
       if (ok(run) && run >= p.burstGain && (!burst || run > burst.g)) burst = { g: run, kind: 'run', j };
       if (one >= p.singleGain && (!burst || one >= burst.g)) burst = { g: one, kind: 'one', j };
-      if (hg >= p.hourGain && burst) { conf = { j, t: d.t[j] + M15, hg, burst: burst.g, burstKind: burst.kind, gain: Math.max(hg, burst.g) }; break; }
+      if (hg >= p.hourGain && burst) { conf = { j, t: d.t[j] + M15, hg, burst: burst.g, burstKind: burst.kind, gain: Math.max(hg, burst.g), dir }; break; }
     }
     return { hourBest, hourAt, conf };
   }
@@ -54,7 +56,9 @@ const VR = (() => {
   function scan(d, n, p = P) {
     const G = groups(events(d, n, p), p), now = d.t[n - 1] + M15;
     for (const g of G) {
-      const s = stages(d, n, g, p); g.hourBest = s.hourBest; g.hourAt = s.hourAt; g.conf = s.conf;
+      const u = stages(d, n, g, p, 1), w = stages(d, n, g, p, -1);        // the earlier confirmation wins; with none, the side with the bigger hourly move
+      const s = u.conf && (!w.conf || u.conf.j <= w.conf.j) ? u : w.conf ? w : w.hourBest > u.hourBest ? w : u;
+      g.hourBest = s.hourBest; g.hourAt = s.hourAt; g.conf = s.conf; g.dir = s === w ? -1 : 1;
       g.expires = g.tLast + p.watchHours * H1;
       g.status = g.conf ? 'confirmed' : now > g.expires ? 'expired' : g.hourAt >= 0 ? 'hour' : 'watch';
       g.sinceFirst = d.c[n - 1] / d.o[g.first] - 1;
@@ -63,17 +67,17 @@ const VR = (() => {
   }
   // what a confirmation has meant: after the confirming close, the next outBars candles against any hour of the same coins
   function track(items, p = P) {
-    const z = () => ({ n: 0, up: 0, dn: 0, close: 0 }), C = z(), B = z(), add = (b, d, j) => {
+    const z = () => ({ n: 0, up: 0, dn: 0, close: 0 }), C = z(), Cd = z(), B = z(), add = (b, d, j) => {
       let hi = -Infinity, lo = Infinity; const c0 = d.c[j];
       for (let k = j + 1; k <= j + p.outBars; k++) { if (d.h[k] > hi) hi = d.h[k]; if (d.l[k] < lo) lo = d.l[k]; }
       b.n++; if (hi / c0 - 1 >= p.outThr) b.up++; if (lo / c0 - 1 <= -p.outThr) b.dn++; if (d.c[j + p.outBars] > c0) b.close++;
     };
     for (const { d, n, res } of items) {
       for (let j = 100; j < n - p.outBars - 1; j += 4) add(B, d, j);
-      for (const g of res.groups) if (g.conf && g.conf.j < n - p.outBars - 1) add(C, d, g.conf.j);
+      for (const g of res.groups) if (g.conf && g.conf.j < n - p.outBars - 1) add(g.conf.dir < 0 ? Cd : C, d, g.conf.j);
     }
     const pc = (a, b) => b ? Math.round(a / b * 1000) / 10 : null, f = b => ({ n: b.n, up5Pct: pc(b.up, b.n), dn5Pct: pc(b.dn, b.n), closeUpPct: pc(b.close, b.n) });
-    return { confirmed: f(C), base: f(B) };
+    return { confirmed: f(C), confirmedDn: f(Cd), base: f(B) };
   }
   const api = { P, M15, H1, events, groups, stages, scan, track };
   return api;

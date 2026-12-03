@@ -58,6 +58,19 @@ const scan = (d, n = d.t.length) => VR.scan(d, n);
     for (const n of [150, 260, 399]) { const a = scan(d, n), b = scan(cut(d, n), n); eq('S13 fuzz ' + r + ' n' + n, a.groups.map(g => [g.first, g.status, g.conf && g.conf.j]), b.groups.map(g => [g.first, g.status, g.conf && g.conf.j])); }
   } }
 // S14 tracking runs and returns the same keys for confirmed and base
-{ const d = flat(400); set(d, 41, 100, 100, 1500, 500); set(d, 45, 100, 111, 900, 500); const res = scan(d), t = VR.track([{ d, n: 400, res }]); eq('S14 keys', Object.keys(t), ['confirmed', 'base']); eq('S14 one confirmed', t.confirmed.n, 1); }
+{ const d = flat(400); set(d, 41, 100, 100, 1500, 500); set(d, 45, 100, 111, 900, 500); const res = scan(d), t = VR.track([{ d, n: 400, res }]); eq('S14 keys', Object.keys(t), ['confirmed', 'confirmedDn', 'base']); eq('S14 one confirmed', t.confirmed.n, 1); }
+// round 15: the red side, spot only. R1 a sell-volume candle then -1.7% x3 in one hour confirms RED (3-candle run -5.0%, hour -5.0% or worse)
+{ const d = flat(100); set(d, 41, 100, 100, 500, 1500); let p = 100; for (const i of [44, 45, 46]) { set(d, i, p, p * .983, 500, 900); p *= .983; }
+  const g = scan(d).groups[0]; eq('R1 status', g.status, 'confirmed'); eq('R1 direction', g.conf.dir, -1); eq('R1 group direction', g.dir, -1); eq('R1 kind', g.conf.burstKind, 'run'); eq('R1 gain is a positive size', g.conf.gain >= 0.05, true); }
+// R2 one -10% candle confirms red
+{ const d = flat(100); set(d, 41, 100, 100, 500, 1500); set(d, 45, 100, 89, 500, 1200); const g = scan(d).groups[0]; eq('R2 status', g.status, 'confirmed'); eq('R2 direction', g.conf.dir, -1); eq('R2 kind', g.conf.burstKind, 'one'); }
+// R3 a fall of 5.3% in the hour without a burst stays "hour", direction down
+{ const d = flat(100); set(d, 41, 100, 100, 500, 1500); let p = 100; for (const i of [44, 45, 46, 47]) { set(d, i, p, p * .987, 500, 900); p *= .987; }
+  const g = scan(d).groups[0]; eq('R3 status', g.status, 'hour'); eq('R3 direction', g.dir, -1); eq('R3 conf', g.conf, null); }
+// R4 a green case stays green and has dir 1; the red tracker is separate
+{ const d = flat(400); set(d, 41, 100, 100, 1500, 500); set(d, 45, 100, 111, 900, 500); set(d, 201, 100, 100, 500, 1500); set(d, 205, 100, 89, 500, 1200);
+  const res = scan(d), dirs = res.groups.map(g => g.conf && g.conf.dir); eq('R4 directions', dirs, [1, -1]); const t = VR.track([{ d, n: 400, res }]); eq('R4 one each', [t.confirmed.n, t.confirmedDn.n], [1, 1]); }
+// R5 the red side does not fire on a quiet drop of 5% with no volume candle
+{ const d = flat(100); let p = 100; for (const i of [44, 45, 46]) { set(d, i, p, p * .983, 500, 500); p *= .983; } eq('R5 no volume candle, no group', scan(d).groups.length, 0); }
 console.log(fails ? `volume radar test FAILED (${fails} of ${checks})` : `volume radar synthetic test ok (${checks} checks)`);
 process.exit(fails ? 1 : 0);

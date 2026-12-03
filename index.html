@@ -277,6 +277,7 @@ dialog form{padding:18px;display:grid;gap:12px;overflow:auto;max-height:88vh}
   .stack td.wrap{margin:0;max-width:none;min-width:0}.stack .rtag{white-space:normal}
 }
 /* ---- round 14: updated-X-ago labels, market charts, zones loop, new test radars ---- */
+.bkfilter{margin:6px 0 10px}.bkfilter summary{cursor:pointer;font-size:13px;color:var(--ink2)}.bkchecks{display:flex;flex-wrap:wrap;gap:6px 16px;margin:8px 0}.bkchecks label{display:flex;gap:6px;align-items:center;font-size:13px;color:var(--ink2)}.bkchecks input{width:20px;height:20px;min-height:0;padding:0;flex:none}
 .card[data-upd]{position:relative;padding-bottom:28px}
 .card[data-upd]::after{content:attr(data-upd);position:absolute;right:14px;bottom:7px;font-size:11.5px;color:var(--ink3);pointer-events:none}
 .card.updold[data-upd]::after{color:var(--orange)}
@@ -462,22 +463,25 @@ tr.hit{background:var(--upbg)}
   <div class="tsgrid" style="margin-top:14px">
     <section class="card radar ts" id="vrCard" hidden>
       <div class="head"><h2>Volume-candle radar</h2><p class="note" id="vrStatus"></p></div>
-      <p class="note">A 15-minute candle with buy (or sell) volume of 2.5× or more the average of the 20 before it puts the coin on the watch list for 24 hours; a group of such candles counts once. If the coin then gains 5% or more in one hour, the radar looks in the same hour for a 15-minute burst: +5% over 3 candles or +10% in one candle. Both met = a green circle, bigger the bigger the gain.</p>
-      <div class="rcbox"><canvas id="vrCan" aria-label="Volume-candle radar: closer to the centre = a newer confirmation; angle is the coin group; green circles are coins that passed both tests, bigger for a bigger gain"></canvas><div class="rctip" id="vrTip" hidden></div></div>
-      <div class="rclegend"><span><i style="background:var(--up)"></i>passed: +5% in 1 h and a 15m burst</span><span>rings: 1 h, 3 h, 6 h, edge 24 h</span><span>size: gain</span></div>
+      <p class="note">A 15-minute candle with buy (or sell) volume of 2.5× or more the average of the 20 before it puts the coin on the watch list for 24 hours; a group of such candles counts once. If the coin then moves 5% or more in one hour, the radar looks in the same hour for a 15-minute burst of the same kind: 5% over 3 candles or 10% in one candle. Both met = a circle, bigger the bigger the move: <b>green</b> for a rise, <b>red</b> for a fall. Spot trading only: a red circle is heavy selling, not a buy, and a warning if you hold the coin.</p>
+      <div class="tstools"><label>Candle colour <select id="vrCol"><option value="all">Green and red</option><option value="green">Green only (rises)</option><option value="red">Red only (falls)</option></select></label></div>
+      <div class="rcbox"><canvas id="vrCan" aria-label="Volume-candle radar: closer to the centre = a newer confirmation; angle is the coin group; green circles are coins that rose and passed both tests, red circles coins that fell and passed both, bigger for a bigger move"></canvas><div class="rctip" id="vrTip" hidden></div></div>
+      <div class="rclegend"><span><i style="background:var(--up)"></i>rise: +5% in 1 h and a 15m burst</span><span><i style="background:var(--down)"></i>fall: −5% in 1 h and a 15m burst (not a buy)</span><span>rings: 1 h, 3 h, 6 h, edge 24 h</span><span>size: move</span></div>
       <div class="tsbrief" id="vrBrief"></div>
     </section>
     <section class="card radar ts" id="bkCard" hidden>
       <div class="head"><h2>Book-strategy radar</h2><p class="note" id="bkStatus"></p></div>
-      <p class="note">Each coin's daily chart is checked against six strategy checklists from your trading books. The centre is a 100% match; the further out, the weaker the match. Each sector is one strategy, and a coin sits in the sector of its best match. A match to a checklist, not odds of winning.</p>
-      <div class="tstools"><label>Coins <select id="bkShow"><option value="all">All tracked coins</option><option value="focus">Focus list only</option></select></label><label>Show matches of <select id="bkMin"><option value="20">20% or more</option><option value="40">40% or more</option><option value="60">60% or more</option><option value="80">80% or more</option></select></label></div>
-      <div class="rcbox"><canvas id="bkCan" aria-label="Book-strategy radar: the centre is a 100% match to a strategy checklist; each sector is one strategy; green leans long, red leans short, grey direction open"></canvas><div class="rctip" id="bkTip" hidden></div></div>
-      <div class="rclegend"><span><i style="background:var(--up)"></i>long setup</span><span><i style="background:var(--down)"></i>short setup</span><span><i style="background:var(--ink3)"></i>direction still open</span><span>rings: 75%, 50%, 20% match</span></div>
+      <p class="note">Each coin's chart is checked against the strategy checklists from your trading books (spot trading only). The centre is a 100% match; the further out, the weaker the match. Each sector is one strategy, and a coin sits in the sector of its best match among the strategies you switch on. <b>Green</b> = a bullish setup, a spot buy to consider. <b>Red</b> = a bearish read: not a buy, and for a coin you hold a reason to check your exit rules. There are no short trades here. A match to a checklist, not odds of winning.</p>
+      <div class="tstools"><label>Coins <select id="bkShow"><option value="all">All tracked coins</option><option value="focus">Focus list only</option><option value="binance">All Binance coins</option></select></label><label>Chart <select id="bkTf"><option value="1d">Daily</option><option value="4h">4 hours</option><option value="1h">1 hour</option></select></label><label>Colour <select id="bkCol"><option value="all">Green and red</option><option value="green">Green only (bullish)</option><option value="red">Red only (bearish)</option></select></label><label>Show matches of <select id="bkMin"><option value="20">20% or more</option><option value="40">40% or more</option><option value="60">60% or more</option><option value="80">80% or more</option></select></label></div>
+      <details class="bkfilter" id="bkFilter"><summary>Strategies used: <span id="bkFilterN"></span></summary><div class="bkchecks" id="bkStrats"></div><p class="k"><button class="lnk" id="bkAllOn">All on</button> · <button class="lnk" id="bkAllOff">All off</button></p></details>
+      <div class="rcbox"><canvas id="bkCan" aria-label="Book-strategy radar: the centre is a 100% match to a strategy checklist; each sector is one strategy; green is a bullish setup, red a bearish read (not a buy), grey direction open"></canvas><div class="rctip" id="bkTip" hidden></div></div>
+      <div class="rclegend"><span><i style="background:var(--up)"></i>bullish: a buy setup</span><span><i style="background:var(--down)"></i>bearish: not a buy</span><span><i style="background:var(--ink3)"></i>direction still open</span><span>rings: 75%, 50%, 20% match</span></div>
       <div class="tsbrief" id="bkBrief"></div>
     </section>
   </div>
   <section class="card ts" id="spCard" hidden style="margin-top:14px">
-    <div class="head"><h2>Spike radar: 15-minute volume spikes</h2><p class="note">Nine coins, the cleaned Notification. Activity, not direction.</p></div>
+    <div class="head"><h2>Spike radar: 15-minute volume spikes</h2><p class="note">Nine coins, the cleaned Notification, green (heavy buying) and red (heavy selling). Activity, not direction; spot only, so a red one is a warning, not a short.</p></div>
+    <div class="tstools"><label>Candle colour <select id="spCol"><option value="all">Green and red</option><option value="green">Green only (buying)</option><option value="red">Red only (selling)</option></select></label></div>
     <div class="tsbrief" id="spBrief"></div>
   </section>
   <p class="note">The test radars are being tested: a hit marks a coin to look at, not an entry. "What a hit has meant" compares the hits of the last 20 days with every hour of the same coins. Read-only; not financial advice.</p>
@@ -582,7 +586,7 @@ tr.hit{background:var(--upbg)}
 </main>
 
 <footer class="band foot"><div class="wrap">
-  <p><b>How it reads.</b> Main read: close vs EMA200, EMA20 vs EMA50, MACD vs its signal and vs zero, RSI above 55 or below 45 (+3 or more Bullish, −3 or less Bearish). Playbook: the rules of your trading books, the same scanner as the Python version. <b>WAIT</b> when no key level is at price, or when R:R is below 1:3 on both sides. Triggers count on a daily close (00:00 UTC, 04:00 UAE time); an intraday touch only highlights the row. Odds come from a zero-drift block bootstrap (20,000 paths, volatility 0.6×RV30 + 0.4×RV90): they measure how far normal volatility can carry price, not where it will go.</p>
+  <p><b>How it reads.</b> Main read: close vs EMA200, EMA20 vs EMA50, MACD vs its signal and vs zero, RSI above 55 or below 45 (+3 or more Bullish, −3 or less Bearish). Playbook: the rules of your trading books, the same scanner as the Python version. <b>WAIT</b> when no key level is at price, or when the buy-side R:R is below 1:3 (spot only: a bearish read at a level shows AVOID, with no short trade). Triggers count on a daily close (00:00 UTC, 04:00 UAE time); an intraday touch only highlights the row. Odds come from a zero-drift block bootstrap (20,000 paths, volatility 0.6×RV30 + 0.4×RV90): they measure how far normal volatility can carry price, not where it will go.</p>
   <p id="srcNote"></p>
   <p>Read-only: no orders, no exchange keys, nothing sent to TradingView beyond reading data. Not financial advice.</p>
 </div></footer>
@@ -1966,7 +1970,9 @@ const PAT = (() => {
 })();
 
 // <<engine:bookradar>> generated by engine/embed.py from engine/bookradar.js: edit that file, then run the script
-// Book-strategy radar (round 14). Rules only, no network. Not financial advice.
+// Book-strategy radar (round 14, extended in round 15). Rules only, no network. Not financial advice.
+// Spot only (round 15): there is no short side. Each strategy has a BULLISH reading (a spot buy setup, green) and a BEARISH reading
+// (not a buy: avoid, or consider selling a holding; red). Neither carries an entry, stop, target or R:R for a short.
 // For one coin's daily chart it scores how closely the chart matches each strategy of the trading playbook (the five books):
 // the share of the strategy's checklist that is true right now, each item weighted. 100% = every item is true (the centre of
 // the circle). It measures how much the chart LOOKS LIKE the book setup, not how often that setup wins: the playbook's own tests
@@ -1979,7 +1985,12 @@ const BK = (() => {
     { id: 'ob', name: 'Order block', book: 'SMC §6' },
     { id: 'sweep', name: 'Liquidity sweep', book: 'SMC §6' },
     { id: 'pattern', name: 'Chart pattern', book: 'ALC/PT §8' },
-    { id: 'wyckoff', name: 'Wyckoff / effort', book: 'TAD §3' }
+    { id: 'wyckoff', name: 'Wyckoff / effort', book: 'TAD §3' },
+    { id: 'fib', name: 'Fibonacci 50-61.8%', book: 'SMC §7' },
+    { id: 'rsi', name: 'RSI regime', book: 'SMC §7' },
+    { id: 'vwap', name: 'VWAP pullback', book: 'DT §7' },
+    { id: 'pin', name: 'Pin bar at a level', book: 'DT §7' },
+    { id: 'cup', name: 'Cup & handle', book: 'ALC/PT §8' }
   ];
   const ok = x => typeof x === 'number' && isFinite(x);
   const mean = a => { let s = 0, k = 0; for (const x of a) if (ok(x)) { s += x; k++; } return k ? s / k : NaN; };
@@ -1995,16 +2006,21 @@ const BK = (() => {
     const avg = (a, i0, i1) => mean(a.slice(Math.max(0, i0), i1 + 1));
     const volRel = i => v[i] / avg(v, i - 20, i - 1), rngRel = i => rng[i] / avg(rng, i - 20, i - 1);
     const clv = i => rng[i] ? (c[i] - l[i]) / rng[i] : .5;
-    const rsi = x.rsi, e20 = E20[n - 1], e50 = E50[n - 1], e200 = E200[n - 1];
+    const rs = PB.rsi(c, 14), rsi = x.rsi, e20 = E20[n - 1], e50 = E50[n - 1], e200 = E200[n - 1];
     const stack = c0 > e20 && e20 > e50 && e50 > e200 ? 1 : c0 < e20 && e20 < e50 && e50 < e200 ? -1 : 0;
     const note = (re, k) => { for (const t of x.notes || []) { const m = re.exec(t); if (m) return +m[k]; } return 0; };
-    return { n, c0, a0, c, h, l, v, o, rng, e20, e50, e200, rsi, stack, volRel, rngRel, clv, avg,
+    return { n, c0, a0, c, h, l, v, o, rng, e20, e50, e200, rsi, rs, stack, volRel, rngRel, clv, avg,
       testsUp: note(/bull trigger tested (\d+)x/, 1), testsDn: note(/bear trigger tested (\d+)x/, 1),
       compress: avg(rng, n - 8, n - 1) / avg(rng, n - 28, n - 9), quiet: avg(v, n - 8, n - 1) / avg(v, n - 28, n - 9) };
   }
   const lastEv = (x, side, within) => { const e = (x.events || [])[(x.events || []).length - 1]; return e && e.kind.endsWith(side > 0 ? 'up' : 'down') && x.events.length && (within == null || (x._n - 1 - e.t) <= within) ? e : null; };
 
-  // ------------------------------------------------------------ the six strategies, one side at a time (side +1 long, -1 short)
+  // ------------------------------------------------------------ the strategies, one side at a time (side +1 bullish, -1 bearish)
+  // a bar that rejects the level: a tail of 2x the body or more, or a genuine bar on volume (same test as the order-block confirmation)
+  function revBar(f, up) {
+    const i = f.n - 1, body = Math.abs(f.c[i] - f.o[i]) || 1e-12, lw = Math.min(f.o[i], f.c[i]) - f.l[i], uw = f.h[i] - Math.max(f.o[i], f.c[i]);
+    return up ? (lw >= 2 * body && lw >= .5 * f.rng[i]) || (f.c[i] > f.o[i] && f.clv(i) > 2 / 3 && f.volRel(i) >= 1.2) : (uw >= 2 * body && uw >= .5 * f.rng[i]) || (f.c[i] < f.o[i] && f.clv(i) < 1 / 3 && f.volRel(i) >= 1.2);
+  }
   function trendPull(f, x, side) {
     const up = side > 0, trend = x.trend === (up ? 'up' : 'down'), q = String(x.quality || ''), pb = String(x.pullback || '');
     const dEma = Math.min(Math.abs(f.c0 - f.e20), Math.abs(f.c0 - f.e50)) / f.a0;
@@ -2046,8 +2062,7 @@ const BK = (() => {
     const up = side > 0, ob = up ? x.demand : x.supply, n = f.n;
     const dist = ob ? (up ? f.c0 - ob.hi : ob.lo - f.c0) / f.a0 : NaN, inside = ob && f.c0 <= ob.hi && f.c0 >= ob.lo;
     const sl = x.bearTrigger, sh = x.bullTrigger, pos = ok(sl) && ok(sh) && sh > sl ? (f.c0 - sl) / (sh - sl) : NaN;
-    const i = n - 1, body = Math.abs(f.c[i] - f.o[i]) || 1e-12, lw = Math.min(f.o[i], f.c[i]) - f.l[i], uw = f.h[i] - Math.max(f.o[i], f.c[i]);
-    const conf = up ? (lw >= 2 * body && lw >= .5 * f.rng[i]) || (f.c[i] > f.o[i] && f.clv(i) > 2 / 3 && f.volRel(i) >= 1.2) : (uw >= 2 * body && uw >= .5 * f.rng[i]) || (f.c[i] < f.o[i] && f.clv(i) < 1 / 3 && f.volRel(i) >= 1.2);
+    const conf = revBar(f, up);
     const ev = lastEv(Object.assign({ _n: n }, x), side);
     return [
       P(3, !ob ? 0 : inside ? 1 : tri(dist, 1, 2), ob ? `untested ${up ? 'demand' : 'supply'} OB ${fmt(ob.lo)}-${fmt(ob.hi)}, ${inside ? 'price inside it' : fmt(Math.abs(dist)) + ' ATR away'}` : `no untested ${up ? 'demand' : 'supply'} OB`),
@@ -2116,6 +2131,104 @@ const BK = (() => {
     ];
   }
 
+  // Fibonacci: the price has given back 50-61.8% of the last swing (78.6% when deep), with confluence and a rejection [SMC p81-92]
+  function fib(f, x, side) {
+    const up = side > 0, sh = x.bullTrigger, sl = x.bearTrigger, ok2 = ok(sh) && ok(sl) && sh > sl;
+    const depth = ok2 ? (up ? (sh - f.c0) / (sh - sl) : (f.c0 - sl) / (sh - sl)) : NaN;               // share of the last swing given back (a bounce, for the bearish side)
+    const dEma = Math.min(Math.abs(f.c0 - f.e20), Math.abs(f.c0 - f.e50)) / f.a0;
+    return [
+      P(2, x.trend === (up ? 'up' : 'down') ? 1 : 0, `daily structure ${up ? 'HH + HL' : 'LH + LL'} (${x.trend || 'none'})`),
+      P(3, depth >= .5 && depth <= .618 ? 1 : depth >= .382 && depth <= .786 ? .5 : 0, ok2 ? `${Math.round(depth * 100)}% of the last swing ${up ? 'given back' : 'bounced'} (key band 50-61.8%)` : 'no clear last swing to measure'),
+      P(2, x.atLevel ? 1 : tri(dEma, 1, 2), `confluence: ${x.atLevel ? 'a key level at price' : fmt(dEma) + ' ATR from the 20/50 EMA'}`),
+      P(1.5, revBar(f, up) ? 1 : 0, `${up ? 'bullish' : 'bearish'} rejection candle at the band`),
+      P(1, up ? (f.rsi >= 40 && f.rsi <= 58 ? 1 : f.rsi >= 35 && f.rsi <= 65 ? .5 : 0) : (f.rsi >= 42 && f.rsi <= 60 ? 1 : f.rsi >= 35 && f.rsi <= 65 ? .5 : 0), `RSI ${fmt(f.rsi)} in the pullback band`),
+      P(1, tri(f.quiet, .9, 1.1), `pullback volume ${fmt(f.quiet)}x the previous 20 (quiet < 0.9x)`)
+    ];
+  }
+  // RSI regime: in an uptrend RSI holds 40-80 and the 40-50 band is support; in a downtrend 20-60 with 50-60 as resistance [SMC p93-97]
+  function rsiRegime(f, x, side) {
+    const up = side > 0, n = f.n, r = f.rs, w = r.slice(n - 20).filter(ok), w5 = r.slice(n - 5).filter(ok), last = r[n - 1], prev = r[n - 3], lo = Math.min(...w), hi = Math.max(...w);
+    return [
+      P(2, up ? (lo >= 40 ? 1 : lo >= 35 ? .5 : 0) : (hi <= 60 ? 1 : hi <= 65 ? .5 : 0), up ? `RSI low of the last 20 bars ${fmt(lo)} (bull regime stays above 40)` : `RSI high of the last 20 bars ${fmt(hi)} (bear regime stays below 60)`),
+      P(2.5, up ? (last >= 40 && last <= 50 ? 1 : last > 50 && last <= 58 ? .6 : 0) : (last >= 50 && last <= 60 ? 1 : last >= 42 && last < 50 ? .6 : 0), `RSI ${fmt(last)} in the ${up ? '40-50 support' : '50-60 resistance'} band`),
+      P(1.5, ok(prev) && (up ? last > prev : last < prev) ? 1 : 0, `RSI turning ${up ? 'up' : 'down'} against 3 bars ago`),
+      P(1.5, x.trend === (up ? 'up' : 'down') ? 1 : 0, `daily structure agrees (${x.trend || 'none'})`),
+      P(1, up ? (Math.max(...w5) < 75 ? 1 : 0) : (Math.min(...w5) > 25 ? 1 : 0), up ? 'not overbought in the last 5 bars' : 'not oversold in the last 5 bars')
+    ];
+  }
+  // Anchored VWAP pullback: VWAP anchored at the last swing low (high), first pullback to it in a trend, then a bar pushing away [DT p3-10, p81-83]
+  function vwapPull(f, x, side) {
+    const up = side > 0, n = f.n, w = Math.min(30, n - 1); let a = n - w;
+    for (let i = n - w; i < n; i++) if (up ? f.l[i] < f.l[a] : f.h[i] > f.h[a]) a = i;
+    let pv = 0, vv = 0; const vw = [];
+    for (let i = a; i < n; i++) { pv += (f.h[i] + f.l[i] + f.c[i]) / 3 * f.v[i]; vv += f.v[i]; vw.push(vv > 0 ? pv / vv : NaN); }
+    const cur = vw[vw.length - 1], bars = n - 1 - a, dist = Math.abs(f.c0 - cur) / f.a0, right = ok(cur) && (up ? f.c0 > cur : f.c0 < cur);
+    const slope = bars >= 4 && (up ? cur > vw[vw.length - 4] : cur < vw[vw.length - 4]), pushed = up ? f.c0 > f.c[n - 2] && f.c0 > f.o[n - 1] : f.c0 < f.c[n - 2] && f.c0 < f.o[n - 1];
+    return [
+      P(1.5, bars >= 8 ? 1 : bars >= 4 ? .5 : 0, `VWAP anchored ${bars} bars ago at the ${up ? 'swing low' : 'swing high'} (needs 8 or more)`),
+      P(2, right ? (slope ? 1 : .6) : 0, `price ${right ? (up ? 'above' : 'below') : (up ? 'below' : 'above')} a ${slope ? (up ? 'rising' : 'falling') : 'flat'} VWAP`),
+      P(3, right ? tri(dist, 1, 2) : 0, `${fmt(dist)} ATR from the VWAP (a pullback is within 1 ATR)`),
+      P(1.5, pushed ? 1 : 0, `a bar pushing away from the VWAP ${up ? 'up' : 'down'}`),
+      P(1.5, x.trend === (up ? 'up' : 'down') ? 1 : 0, `daily structure agrees (${x.trend || 'none'})`),
+      P(1, tri(f.quiet, .9, 1.1), `pullback volume ${fmt(f.quiet)}x the previous 20 (quiet < 0.9x)`)
+    ];
+  }
+  // Pin bar at a level: tail of 2x the body or more, body at the far end and inside the previous bar, S/R behind it, then a follow-through bar [DT p32-41]
+  function pinBar(f, x, side) {
+    const up = side > 0, n = f.n; let best = null;
+    for (const k of [1, 2]) {                                                   // the last bar, or the one before it
+      const i = n - k, body = Math.abs(f.c[i] - f.o[i]) || 1e-12, tail = up ? Math.min(f.o[i], f.c[i]) - f.l[i] : f.h[i] - Math.max(f.o[i], f.c[i]), far = up ? f.clv(i) >= 2 / 3 : f.clv(i) <= 1 / 3;
+      const m = tail >= 2 * body && tail >= .5 * f.rng[i] && far ? 1 : tail >= 1.5 * body && tail >= .4 * f.rng[i] ? .5 : 0;
+      if (m > (best ? best.m : 0)) best = { i, k, m, inside: Math.max(f.o[i], f.c[i]) <= f.h[i - 1] && Math.min(f.o[i], f.c[i]) >= f.l[i - 1], bigger: f.rngRel(i) >= 1 };
+    }
+    const lv = [x.bearTrigger, x.bullTrigger].filter(ok), near = best && (x.atLevel || lv.some(q => Math.abs((up ? f.l[best.i] : f.h[best.i]) - q) / f.a0 <= 1));
+    const follow = best && best.k === 2 && (up ? f.c0 > f.h[best.i] : f.c0 < f.l[best.i]);
+    return [
+      P(3, best ? best.m : 0, best ? `${up ? 'bullish' : 'bearish'} pin bar ${best.k === 1 ? 'on the last bar' : 'one bar ago'} (tail 2x the body or more, close at the ${up ? 'high' : 'low'} end)` : 'no pin bar in the last 2 bars'),
+      P(2.5, near ? 1 : 0, 'at a key level (a pin bar in the middle of nowhere does not count)'),
+      P(1, best && best.bigger ? 1 : 0, 'range at least the usual of the nearby bars'),
+      P(1, best && best.inside ? 1 : 0, 'body inside the previous bar'),
+      P(2, best ? (best.k === 2 ? (follow ? 1 : 0) : .4) : 0, best && best.k === 2 ? `follow-through ${follow ? 'closed beyond the pin' : 'not yet beyond the pin'}` : 'follow-through bar still to come')
+    ];
+  }
+  // Cup & handle (bullish) and the inverted one (bearish): two rims, a rounded bottom, a shallow handle under the right rim, then a close beyond the rim [ALC p120]
+  function cup(f, x, side) {
+    const up = side > 0, n = f.n, W = Math.min(120, n - 2), i0 = n - W, i1 = n - 25, H = i => up ? f.h[i] : -f.l[i], L = i => up ? f.l[i] : -f.h[i], C = i => up ? f.c[i] : -f.c[i];   // inverted prices turn the inverted cup into the same search
+    let a = i0; for (let i = i0; i <= i1; i++) if (H(i) > H(a)) a = i;
+    let b = a + 1; for (let i = a + 1; i < n - 6; i++) if (L(i) < L(b)) b = i;
+    let r = -1; for (let i = b + 3; i < n - 2; i++) if (H(i) > H(i - 1) && H(i) > H(i - 2) && H(i) >= H(i + 1) && H(i) >= H(i + 2) && (r < 0 || H(i) > H(r))) r = i;     // the right rim is a swing high, so a fresh breakout run is not mistaken for it
+    if (r < 0) { r = b + 1; for (let i = b + 1; i < n; i++) if (H(i) > H(r)) r = i; }
+    const depth = H(a) - L(b), rim = Math.max(H(a), H(r)), rimGap = Math.abs(H(r) - H(a)), shape = (b - a) / Math.max(1, r - a), cupOk = depth >= 3 * f.a0 && rimGap <= .5 * depth && shape >= .2 && shape <= .8;     // no cup unless both rims match and the bottom is not at an end
+    let under = 0; for (let i = a; i <= r; i++) if (C(i) <= L(b) + .35 * depth) under++;
+    let hl = Infinity; for (let i = r; i < n; i++) hl = Math.min(hl, L(i));
+    const hd = (H(r) - hl) / depth, handle = r <= n - 3 ? (hd >= .05 && hd <= .5 ? 1 : hd >= .02 && hd <= .66 ? .5 : 0) : 0;
+    const vCup = mean(f.v.slice(a, r + 1)), vHandle = r < n - 1 ? mean(f.v.slice(r + 1)) : NaN, prog = cupOk ? (C(n - 1) - rim) / depth : 0, close = C(n - 1);
+    return [
+      P(2.5, cupOk ? 1 : 0, cupOk ? `cup ${fmt(depth / f.a0)} ATR deep over ${r - a} bars` : 'no cup (3 ATR deep, rims within half the depth, bottom not at an end) in the last 120 bars'),
+      P(1.5, cupOk ? (rimGap <= .25 * depth ? 1 : rimGap <= .5 * depth ? .5 : 0) : 0, 'right rim within 25% of the cup depth of the left rim'),
+      P(1, cupOk ? (shape >= .3 && shape <= .7 && under >= .2 * (r - a + 1) ? 1 : shape >= .2 && shape <= .8 ? .5 : 0) : 0, 'rounded bottom near the middle (not a V)'),
+      P(2, cupOk ? handle : 0, cupOk && r <= n - 3 ? `handle gave back ${Math.round(Math.max(0, hd) * 100)}% of the cup depth (shallow is 5-50%)` : 'no handle yet'),
+      P(1, cupOk && ok(vHandle) ? (vHandle < vCup ? 1 : 0) : 0, 'handle volume below the cup volume'),
+      P(2.5, cupOk ? (close > rim ? 1 : close > rim - f.a0 ? .6 : 0) : 0, `${up ? 'close above' : 'close below'} the rim ${fmt(up ? rim : -rim)}`),
+      P(1.5, cupOk ? (prog < .4 ? 1 : prog < .8 ? .5 : 0) : 0, `${Math.round(Math.max(0, prog) * 100)}% of the way to the measured target (cup depth beyond the rim)`)
+    ];
+  }
+
+  // the best match among the strategies switched on (`on`: a Set of ids, or null for all) and the colour shown: 'all', 'green' (bullish) or 'red' (bearish).
+  // A pattern whose direction is not decided yet is grey (dir 0) and shows under 'all' only.
+  function pick(out, on, col) {
+    let best = null;
+    for (const s of out) {
+      if (on && !on.has(s.id)) continue;
+      for (const side of ['bull', 'bear']) {
+        if (col === 'green' && side !== 'bull' || col === 'red' && side !== 'bear') continue;
+        const q = s[side], grey = !!q.parts.neutral; if (grey && col && col !== 'all') continue;
+        if (!best || q.m > best.m) best = { id: s.id, name: s.name, side, dir: grey ? 0 : side === 'bull' ? 1 : -1, m: q.m, parts: q.parts, phase: q.phase };
+      }
+    }
+    return best;
+  }
+
   // all strategies, both sides; `best` is the highest match
   function read(d, x, pats, PB) {
     if (!d || !x || d.c.length < 60 || !ok(x.atr) || !(x.atr > 0)) return null;
@@ -2129,29 +2242,30 @@ const BK = (() => {
         else if (S.id === 'ob') parts = orderBlock(f, x, side);
         else if (S.id === 'sweep') parts = sweep(f, x, side);
         else if (S.id === 'pattern') parts = pattern(f, x, side, pats);
-        else parts = wyckoff(f, x, side);
-        sides[side > 0 ? 'long' : 'short'] = Object.assign({ m: extra.m != null ? extra.m : score(parts), parts }, extra);
+        else if (S.id === 'wyckoff') parts = wyckoff(f, x, side);
+        else parts = { fib, rsi: rsiRegime, vwap: vwapPull, pin: pinBar, cup }[S.id](f, x, side);
+        sides[side > 0 ? 'bull' : 'bear'] = Object.assign({ m: extra.m != null ? extra.m : score(parts), parts }, extra);
       }
-      out.push({ id: S.id, name: S.name, book: S.book, long: sides.long, short: sides.short });
+      out.push({ id: S.id, name: S.name, book: S.book, bull: sides.bull, bear: sides.bear });
     }
-    let best = null;
-    for (const s of out) for (const side of ['long', 'short']) { const m = s[side].m; if (!best || m > best.m) best = { id: s.id, name: s.name, side, dir: side === 'long' ? 1 : -1, m, parts: s[side].parts, phase: s[side].phase }; }
-    if (best.parts && best.parts.neutral) best.dir = 0;                   // a pattern whose direction is not decided yet is drawn grey
+    const best = pick(out);
     return { strategies: out, best, close: f.c0, atr: f.a0 };
   }
-  return { STRATS, read, score };
+  return { STRATS, read, pick, score };
 })();
 // <</engine:bookradar>>
 
 // <<engine:volradar>> generated by engine/embed.py from engine/volradar.js: edit that file, then run the script
-// Volume-candle radar (round 14). Rules only, no network. Not financial advice.
+// Volume-candle radar (round 14, red side added in round 15). Rules only, no network. Not financial advice.
+// Round 15 (spot only): every step also runs mirrored. A heavy-volume group can lead to a RED confirmation: -5% or worse inside one hourly
+// candle and a 15m burst of -5% across 3 candles or -10% in one candle. A red circle means heavy selling: not a buy, and a warning for a holding.
 // Stage 1, Watch: a 15m candle whose taker-BUY volume (or taker-SELL volume) is 2.5x or more the mean of the previous 20 candles'
 //   buy (or sell) volume. Volume candles at most 4 candles apart form one group. A group stays on the watch list for 24 hours
 //   after its last volume candle.
 // Stage 2, 1H +5%: after the volume candle (from the hour that holds it), the coin gains 5% or more inside one hourly candle
 //   (measured from the hour's open at each 15m close, so a forming hour counts).
 // Stage 3, Confirmed: a fast 15m burst inside the same hour as well: +5% or more across 3 candles (first open to third close)
-//   or +10% or more in one candle. Confirmed coins get the green circle, sized by the gain.
+//   or +10% or more in one candle. Confirmed coins get the green circle, sized by the gain. The same with the signs reversed gives the red circle.
 // Point in time: every check at candle j uses candles up to the close of j.
 const VR = (() => {
   const M15 = 900e3, H1 = 3600e3;
@@ -2179,20 +2293,20 @@ const VR = (() => {
     return G;
   }
   // stages 2 and 3 for one group, walking forward candle by candle
-  function stages(d, n, g, p = P) {
+  function stages(d, n, g, p = P, dir = 1) {          // dir 1: gains (green), -1: falls (red); gains below are magnitudes in that direction
     const end = Math.min(n - 1, g.last + Math.round(p.watchHours * H1 / M15)), hs = Math.floor(d.t[g.first] / H1) * H1;
     let i0 = g.first; while (i0 > 0 && d.t[i0 - 1] >= hs) i0--;
     let hour = -1, hOpen = NaN, burst = null, hourBest = 0, hourAt = -1, conf = null;
     for (let j = i0; j <= end; j++) {
       const hk = Math.floor(d.t[j] / H1);
       if (hk !== hour) { hour = hk; hOpen = d.o[j]; burst = null; }
-      const hg = d.c[j] / hOpen - 1;
+      const hg = dir * (d.c[j] / hOpen - 1);
       if (hg > hourBest) hourBest = hg;
       if (hg >= p.hourGain && hourAt < 0) hourAt = j;
-      const run = j - p.burstRun + 1 >= i0 ? d.c[j] / d.o[j - p.burstRun + 1] - 1 : NaN, one = d.c[j] / d.o[j] - 1;
+      const run = j - p.burstRun + 1 >= i0 ? dir * (d.c[j] / d.o[j - p.burstRun + 1] - 1) : NaN, one = dir * (d.c[j] / d.o[j] - 1);
       if (ok(run) && run >= p.burstGain && (!burst || run > burst.g)) burst = { g: run, kind: 'run', j };
       if (one >= p.singleGain && (!burst || one >= burst.g)) burst = { g: one, kind: 'one', j };
-      if (hg >= p.hourGain && burst) { conf = { j, t: d.t[j] + M15, hg, burst: burst.g, burstKind: burst.kind, gain: Math.max(hg, burst.g) }; break; }
+      if (hg >= p.hourGain && burst) { conf = { j, t: d.t[j] + M15, hg, burst: burst.g, burstKind: burst.kind, gain: Math.max(hg, burst.g), dir }; break; }
     }
     return { hourBest, hourAt, conf };
   }
@@ -2200,7 +2314,9 @@ const VR = (() => {
   function scan(d, n, p = P) {
     const G = groups(events(d, n, p), p), now = d.t[n - 1] + M15;
     for (const g of G) {
-      const s = stages(d, n, g, p); g.hourBest = s.hourBest; g.hourAt = s.hourAt; g.conf = s.conf;
+      const u = stages(d, n, g, p, 1), w = stages(d, n, g, p, -1);        // the earlier confirmation wins; with none, the side with the bigger hourly move
+      const s = u.conf && (!w.conf || u.conf.j <= w.conf.j) ? u : w.conf ? w : w.hourBest > u.hourBest ? w : u;
+      g.hourBest = s.hourBest; g.hourAt = s.hourAt; g.conf = s.conf; g.dir = s === w ? -1 : 1;
       g.expires = g.tLast + p.watchHours * H1;
       g.status = g.conf ? 'confirmed' : now > g.expires ? 'expired' : g.hourAt >= 0 ? 'hour' : 'watch';
       g.sinceFirst = d.c[n - 1] / d.o[g.first] - 1;
@@ -2209,17 +2325,17 @@ const VR = (() => {
   }
   // what a confirmation has meant: after the confirming close, the next outBars candles against any hour of the same coins
   function track(items, p = P) {
-    const z = () => ({ n: 0, up: 0, dn: 0, close: 0 }), C = z(), B = z(), add = (b, d, j) => {
+    const z = () => ({ n: 0, up: 0, dn: 0, close: 0 }), C = z(), Cd = z(), B = z(), add = (b, d, j) => {
       let hi = -Infinity, lo = Infinity; const c0 = d.c[j];
       for (let k = j + 1; k <= j + p.outBars; k++) { if (d.h[k] > hi) hi = d.h[k]; if (d.l[k] < lo) lo = d.l[k]; }
       b.n++; if (hi / c0 - 1 >= p.outThr) b.up++; if (lo / c0 - 1 <= -p.outThr) b.dn++; if (d.c[j + p.outBars] > c0) b.close++;
     };
     for (const { d, n, res } of items) {
       for (let j = 100; j < n - p.outBars - 1; j += 4) add(B, d, j);
-      for (const g of res.groups) if (g.conf && g.conf.j < n - p.outBars - 1) add(C, d, g.conf.j);
+      for (const g of res.groups) if (g.conf && g.conf.j < n - p.outBars - 1) add(g.conf.dir < 0 ? Cd : C, d, g.conf.j);
     }
     const pc = (a, b) => b ? Math.round(a / b * 1000) / 10 : null, f = b => ({ n: b.n, up5Pct: pc(b.up, b.n), dn5Pct: pc(b.dn, b.n), closeUpPct: pc(b.close, b.n) });
-    return { confirmed: f(C), base: f(B) };
+    return { confirmed: f(C), confirmedDn: f(Cd), base: f(B) };
   }
   const api = { P, M15, H1, events, groups, stages, scan, track };
   return api;
@@ -2341,50 +2457,60 @@ function gridCoin(m, t0, N) {
 
 // ---------------------------------------------------------------- the radar for one coin
 // m: { t, o, h, l, c, q, tq } 15m candles (q = quote volume, tq = taker-buy quote volume). A0 = first grid index to record events from.
-function analyseCoin(sym, m, grid, cfg, A0, N) {
+// sides: [1] is the original green radar (heavy taker BUYING, a close above the recent highs). Round 15 (spot only) adds -1, the red radar, with every
+// rule mirrored: heavy taker SELLING, a close below the previous 8 lows and below VWAP, in the bottom share of the range, 1H RSI at or below 100 - rsiMin
+// and 1H MACD histogram below the minimum. A red Notification is a warning (not a buy; consider the holding), never a short entry.
+function analyseCoin(sym, m, grid, cfg, A0, N, sides = [1]) {
   const R = cfg.rules, X = cfg.outcomes, g = gridCoin(m, grid.t0, N), { C, O, Hh, Ll, Q, TQ, ok } = g, t0 = grid.t0;
-  const cpv = new Float64Array(N + 1), cv = new Float64Array(N + 1);
-  for (let i = 0; i < N; i++) { const q = ok[i] ? Q[i] : 0; cpv[i + 1] = cpv[i] + (ok[i] ? (Hh[i] + Ll[i] + C[i]) / 3 * q : 0); cv[i + 1] = cv[i] + q; }
+  const cpv = new Float64Array(N + 1), cv = new Float64Array(N + 1), SQ = new Float64Array(N).fill(NaN);
+  for (let i = 0; i < N; i++) { const q = ok[i] ? Q[i] : 0; cpv[i + 1] = cpv[i] + (ok[i] ? (Hh[i] + Ll[i] + C[i]) / 3 * q : 0); cv[i + 1] = cv[i] + q; if (ok[i]) SQ[i] = Math.max(0, Q[i] - TQ[i]); }
   const vwap = i => { const a = grid.anchor[i], v = cv[i + 1] - cv[a]; return v > 0 ? (cpv[i + 1] - cpv[a]) / v : NaN; };
-  // baseline: median taker-buy quote volume of the previous N matching slots (same session label and local clock time, or the same UTC time off-session)
-  const base = new Float64Array(N).fill(NaN), hist = new Map(), maxAge = R.baselineMaxAgeDays * DAY, K = R.baselineSlots, scratch = new Float64Array(K);
-  for (let i = 0; i < N; i++) {
-    if (!ok[i]) continue;
-    const kid = grid.key[i], t = t0 + i * M15; let H = hist.get(kid); if (!H) { H = []; hist.set(kid, H); }
-    if (H.length >= K && t - H[H.length - K].t <= maxAge) { for (let q = 0; q < K; q++) scratch[q] = H[H.length - K + q].v; scratch.sort(); base[i] = K % 2 ? scratch[K >> 1] : (scratch[K / 2 - 1] + scratch[K / 2]) / 2; }
-    if (!(grid.early[i] && cfg.sessions.excludeEarlyCloseFromBaseline)) { H.push({ t, v: TQ[i] }); if (H.length > K * 2) H.shift(); }
-  }
-  const hr = hourly(C, ok, N, R, R.macd), NH = hr.rsi.length;
-  const h1 = (i, rule) => { const k = (rule === 'beforeOpen' ? Math.floor((t0 + i * M15 - t0) / H1) : Math.floor((i * M15 + M15) / H1)) - 1; return k >= 0 && k < NH ? { rsi: hr.rsi[k], hist: hr.hist[k] } : { rsi: NaN, hist: NaN }; };
-  const pass = x => !R.h1Filter || (x.rsi >= R.rsiMin && x.hist > R.macdHistMin);
-  const row = (stage, i, extra) => {
-    const oc = outcomesAt(g, i, N, X.gain, X.horizon);
-    return Object.assign({ sym, stage, i, t: t0 + i * M15, lab: grid.lab[i], tags: grid.tags[i], mult: base[i] > 0 ? TQ[i] / base[i] : NaN, base: base[i], tq: TQ[i], close: C[i], vwap: vwap(i),
-      late: C[i] / O[i] - 1 > R.lateSpikeReturn, out: Array.from(oc.o), first: oc.first }, extra);
-  };
-  const ev = []; let watches = [], pend = null;
-  for (let i = 0; i < N; i++) {
-    if (!ok[i]) continue;
-    const rec = i >= A0;
-    if (pend) {                                           // 1. the pending Priority: Fade, Retest or Expired on the next closes
-      pend.n++; const bos = pend.bos, c = C[i]; let st = null;
-      if (c <= bos) st = 'Fade'; else if (Ll[i] <= bos && c > bos && c > vwap(i)) st = 'Retest'; else if (pend.n >= R.stageWindow) st = 'Expired';
-      if (st) { if (pend.rec) { const p = pend.row; ev.push(row(st, i, { bos, k: pend.n, pi: p.i, pNotified: p.notified, pNotifiedB: p.notifiedB, pLate: p.late, pBase: p.base })); } pend = null; }
+  // baseline: median taker-buy (red side: taker-sell) quote volume of the previous N matching slots (same session label and local clock time, or the same UTC time off-session)
+  const baseOf = V => {
+    const base = new Float64Array(N).fill(NaN), hist = new Map(), maxAge = R.baselineMaxAgeDays * DAY, K = R.baselineSlots, scratch = new Float64Array(K);
+    for (let i = 0; i < N; i++) {
+      if (!ok[i]) continue;
+      const kid = grid.key[i], t = t0 + i * M15; let H = hist.get(kid); if (!H) { H = []; hist.set(kid, H); }
+      if (H.length >= K && t - H[H.length - K].t <= maxAge) { for (let q = 0; q < K; q++) scratch[q] = H[H.length - K + q].v; scratch.sort(); base[i] = K % 2 ? scratch[K >> 1] : (scratch[K / 2 - 1] + scratch[K / 2]) / 2; }
+      if (!(grid.early[i] && cfg.sessions.excludeEarlyCloseFromBaseline)) { H.push({ t, v: V[i] }); if (H.length > K * 2) H.shift(); }
     }
-    const tq = TQ[i], b = base[i], watch = b > 0 && b >= R.minBaselineUSDT && tq / b >= R.watchMult;   // 2. Watch
-    watches = watches.filter(w => w >= i - R.priorityWindowAfterWatch);
-    if (watch) watches.push(i);
-    let hi = NaN;                                         // 3. Priority: close above the highest high of the previous 8 candles and above VWAP, in the top share of the range
-    if (watches.length) { hi = -Infinity; for (let q = i - R.priorityLookback; q < i; q++) { if (q < 0 || !ok[q]) { hi = NaN; break; } if (Hh[q] > hi) hi = Hh[q]; } }
-    if (watch && rec) ev.push(row('Watch', i, { bos: hi }));
-    if (watches.length && hi === hi) {
-      const vw = vwap(i), range = Hh[i] - Ll[i];
-      if (C[i] > hi && C[i] > vw && range > 0 && (C[i] - Ll[i]) / range >= 1 - R.closeInTopShare) {
-        const a = h1(i, 'latestClosed'), bb = h1(i, 'beforeOpen'), same = watch, tracked = !pend || R.newPriorityWhilePending === 'replace';
-        const p = row('Priority', i, { bos: hi, same, watchAge: i - watches[0], notified: same && pass(a), notifiedB: same && pass(bb), rsi: a.rsi, macdHist: a.hist, rsiB: bb.rsi, macdHistB: bb.hist, tracked });
-        if (rec) ev.push(p);
-        watches = [];
-        if (tracked) pend = { n: 0, bos: hi, rec, row: p };
+    return base;
+  };
+  const hr = hourly(C, ok, N, R, R.macd), NH = hr.rsi.length, baseUp = baseOf(TQ);
+  const h1 = (i, rule) => { const k = (rule === 'beforeOpen' ? Math.floor((t0 + i * M15 - t0) / H1) : Math.floor((i * M15 + M15) / H1)) - 1; return k >= 0 && k < NH ? { rsi: hr.rsi[k], hist: hr.hist[k] } : { rsi: NaN, hist: NaN }; };
+  const ev = [], base = baseUp;                           // `base` is the taker-buy baseline the coverage numbers below use
+  for (const side of sides) {
+    const V = side > 0 ? TQ : SQ, bs = side > 0 ? baseUp : baseOf(SQ), ext = side > 0 ? Hh : Ll;
+    const pass = x => !R.h1Filter || (side > 0 ? x.rsi >= R.rsiMin && x.hist > R.macdHistMin : x.rsi <= 100 - R.rsiMin && x.hist < -R.macdHistMin);
+    const row = (stage, i, extra) => {
+      const oc = outcomesAt(g, i, N, X.gain, X.horizon);
+      return Object.assign({ sym, stage, side, i, t: t0 + i * M15, lab: grid.lab[i], tags: grid.tags[i], mult: bs[i] > 0 ? V[i] / bs[i] : NaN, base: bs[i], tq: V[i], close: C[i], vwap: vwap(i),
+        late: side * (C[i] / O[i] - 1) > R.lateSpikeReturn, out: Array.from(oc.o), first: oc.first }, extra);
+    };
+    let watches = [], pend = null;
+    for (let i = 0; i < N; i++) {
+      if (!ok[i]) continue;
+      const rec = i >= A0;
+      if (pend) {                                         // 1. the pending Priority: Fade, Retest or Expired on the next closes
+        pend.n++; const bos = pend.bos, c = C[i]; let st = null;
+        if (side > 0 ? c <= bos : c >= bos) st = 'Fade'; else if (side > 0 ? Ll[i] <= bos && c > bos && c > vwap(i) : Hh[i] >= bos && c < bos && c < vwap(i)) st = 'Retest'; else if (pend.n >= R.stageWindow) st = 'Expired';
+        if (st) { if (pend.rec) { const p = pend.row; ev.push(row(st, i, { bos, k: pend.n, pi: p.i, pNotified: p.notified, pNotifiedB: p.notifiedB, pLate: p.late, pBase: p.base })); } pend = null; }
+      }
+      const tq = V[i], b = bs[i], watch = b > 0 && b >= R.minBaselineUSDT && tq / b >= R.watchMult;   // 2. Watch
+      watches = watches.filter(w => w >= i - R.priorityWindowAfterWatch);
+      if (watch) watches.push(i);
+      let hi = NaN;                                       // 3. Priority: close beyond the extreme of the previous 8 candles and beyond VWAP, in the outer share of the range
+      if (watches.length) { hi = side > 0 ? -Infinity : Infinity; for (let q = i - R.priorityLookback; q < i; q++) { if (q < 0 || !ok[q]) { hi = NaN; break; } if (side > 0 ? ext[q] > hi : ext[q] < hi) hi = ext[q]; } }
+      if (watch && rec) ev.push(row('Watch', i, { bos: hi }));
+      if (watches.length && hi === hi) {
+        const vw = vwap(i), range = Hh[i] - Ll[i];
+        if ((side > 0 ? C[i] > hi && C[i] > vw : C[i] < hi && C[i] < vw) && range > 0 && (side > 0 ? C[i] - Ll[i] : Hh[i] - C[i]) / range >= 1 - R.closeInTopShare) {
+          const a = h1(i, 'latestClosed'), bb = h1(i, 'beforeOpen'), same = watch, tracked = !pend || R.newPriorityWhilePending === 'replace';
+          const p = row('Priority', i, { bos: hi, same, watchAge: i - watches[0], notified: same && pass(a), notifiedB: same && pass(bb), rsi: a.rsi, macdHist: a.hist, rsiB: bb.rsi, macdHistB: bb.hist, tracked });
+          if (rec) ev.push(p);
+          watches = [];
+          if (tracked) pend = { n: 0, bos: hi, rec, row: p };
+        }
       }
     }
   }
@@ -2509,18 +2635,17 @@ function mainRead(d) {
 }
 const agreeOf = (a, b) => a === b ? 'agree' : (a === 'Mixed' || b === 'Mixed') ? 'split' : 'disagree';
 function statusOf(r) {
-  const L = r.rrLong >= 3, Sh = r.rrShort >= 3;
+  const L = r.rrLong >= 3;                   // spot only: the buy side is the only side with numbers
   if (!r.atLevel) return { k: 'wait', t: 'WAIT', why: 'no key level at price' };
-  if (!L && !Sh) return { k: 'wait', t: 'WAIT', why: 'R:R below 1:3 on both sides' };
-  if (L && r.verdict !== 'Bearish') return { k: 'long', t: 'Long setup', why: `at a level, long R:R ${r.rrLong.toFixed(1)}` };
-  if (Sh && r.verdict !== 'Bullish') return { k: 'short', t: 'Bear setup', why: `at a level, short R:R ${r.rrShort.toFixed(1)}; spot only, so avoid buying` };
-  return { k: 'wait', t: 'WAIT', why: 'the side with 1:3 runs against the playbook verdict' };
+  if (r.verdict === 'Bearish') return { k: 'short', t: 'Avoid', why: 'at a level, playbook bearish; spot only, so not a buy (check your exit rules if you hold it)' };
+  if (L) return { k: 'long', t: 'Buy setup', why: `at a level, buy-side R:R ${r.rrLong.toFixed(1)}` };
+  return { k: 'wait', t: 'WAIT', why: 'buy-side R:R below 1:3' };
 }
 function betterEntry(s) {
   const r = s.scan, px = s.price;
-  if (r.demand) return `Better long entry: untested demand OB ${fp(r.demand.lo)}–${fp(r.demand.hi)} (${fpc(r.demand.hi / px - 1)}), validity ${r.demand.score}/5.`;
-  if (ok(r.liqDn)) return `Better long entry: below the equal lows at ${fp(r.liqDn)} (${fpc(r.liqDn / px - 1)}), after the sweep.`;
-  return `Better long entry: a daily close above the bull trigger ${fp(r.bullTrigger)} (${fpc(r.bullTrigger / px - 1)}).`;
+  if (r.demand) return `Better buy entry: untested demand OB ${fp(r.demand.lo)}–${fp(r.demand.hi)} (${fpc(r.demand.hi / px - 1)}), validity ${r.demand.score}/5.`;
+  if (ok(r.liqDn)) return `Better buy entry: below the equal lows at ${fp(r.liqDn)} (${fpc(r.liqDn / px - 1)}), after the sweep.`;
+  return `Better buy entry: a daily close above the bull trigger ${fp(r.bullTrigger)} (${fpc(r.bullTrigger / px - 1)}).`;
 }
 function volInfo(d, main) {
   const rv = P.relPrior(d.v), n = d.c.length; let sp = null;
@@ -2990,7 +3115,7 @@ function intra(c) {
     state: x.side > 0 ? (px <= x.stop ? 'stopped' : ok(x.tgt) && px >= x.tgt ? 'target hit' : 'live') : (px >= x.stop ? 'stopped' : ok(x.tgt) && px <= x.tgt ? 'target hit' : 'live') }));
   const quiet = !s.intraSeen; s.intraSeen = true;   // no toast burst on the first scan after loading
   if (!quiet) for (const x of s.setups) if (x.pass && x.side > 0 && x.age === 0 && x.state === 'live')
-    fire(c, `intra-${x.tf}-${x.t}`, `${c} ${x.tf}: ${x.name} long at ${fp(x.entry)}, stop ${fp(x.stop)}, target ${fp(x.tgt)} (R:R ${x.rr.toFixed(1)})`, false, x.t);
+    fire(c, `intra-${x.tf}-${x.t}`, `${c} ${x.tf}: ${x.name} buy setup at ${fp(x.entry)}, stop ${fp(x.stop)}, target ${fp(x.tgt)} (R:R ${x.rr.toFixed(1)})`, false, x.t);
 }
 let intraBusy = false;
 async function loadIntraday() {
@@ -3010,12 +3135,12 @@ function renderIntra() {
   if (!rows.length) { $('#intra').innerHTML = `<p class="note">${mode === 'live' && !cfg.coins.some(c => S[c] && S[c].tfd && S[c].tfd['1H']) ? 'Loading 1H and 15m candles.' : 'No setup on the last three closed 1H or 15m candles.'}</p>`; return; }
   rows.sort((a, b) => (b.pass - a.pass) || (a.age - b.age) || (b.t - a.t));
   const ago = a => a === 0 ? "last closed candle" : a === 1 ? "1 candle ago" : a + " candles ago";
-  $('#intra').innerHTML = `<div class="scroll"><table class="stack"><thead><tr><th>Coin</th><th>Candle</th><th>Setup</th><th>Side</th><th class="n">Entry</th><th class="n">Stop</th><th class="n">Target</th><th class="n">R:R</th><th>Higher timeframes</th><th>Now</th></tr></thead><tbody>${rows.map(x => {
+  $('#intra').innerHTML = `<div class="scroll"><table class="stack"><thead><tr><th>Coin</th><th>Candle</th><th>Setup</th><th>Read</th><th class="n">Entry</th><th class="n">Stop</th><th class="n">Target</th><th class="n">R:R</th><th>Higher timeframes</th><th>Now</th></tr></thead><tbody>${rows.map(x => {
     const m = S[x.c].mtf || {}, against = x.side > 0 ? m.D === 'down' || m.W === 'down' : m.D === 'up' || m.W === 'up';
     return `<tr data-c="${esc(x.c)}"><td data-l="Coin"><b>${esc(x.c)}</b></td><td data-l="Candle">${x.tf} · ${ftime(x.t)}<small>${ago(x.age)}</small></td><td data-l="Setup">${x.name}</td>
-    <td data-l="Side" class="${x.side > 0 ? 'up' : 'dn'}">${x.side > 0 ? 'long' : 'short'}${x.side < 0 ? '<small>spot: avoid buying</small>' : ''}</td>
-    <td data-l="Entry" class="n">${fp(x.entry)}</td><td data-l="Stop" class="n">${fp(x.stop)}</td><td data-l="Target" class="n">${x.pass || ok(x.tgt) ? fp(x.tgt) : '–'}</td>
-    <td data-l="R:R" class="n">${x.pass ? `<span class="up">${x.rr.toFixed(1)}</span>` : '<span class="mut">below 1:2</span>'}</td>
+    <td data-l="Side" class="${x.side > 0 ? 'up' : 'dn'}">${x.side > 0 ? 'buy setup' : 'bearish'}${x.side < 0 ? '<small>spot: not a buy, no short plan</small>' : ''}</td>
+    <td data-l="Entry" class="n">${x.side > 0 ? fp(x.entry) : '–'}</td><td data-l="Stop" class="n">${x.side > 0 ? fp(x.stop) : '–'}</td><td data-l="Target" class="n">${x.side > 0 && (x.pass || ok(x.tgt)) ? fp(x.tgt) : '–'}</td>
+    <td data-l="R:R" class="n">${x.side < 0 ? '–' : x.pass ? `<span class="up">${x.rr.toFixed(1)}</span>` : '<span class="mut">below 1:2</span>'}</td>
     <td data-l="Higher timeframes"><span class="nw">${mtfChips(m)}</span><small class="${against ? 'tag' : ''}">${against ? 'against the higher trend' : 'not against the higher trend'}</small></td>
     <td data-l="Now">${x.state}</td></tr>`; }).join('')}</tbody></table></div>`;
 }
@@ -4172,7 +4297,7 @@ function oneLiner(s) {
   if (s.mtf && s.mtf.label && s.mtf.label !== 'no clear trend') out.push(cap(s.mtf.label) + '.');
   if (s.vol && s.vol.sp) out.push(`Volume spike ${fdate(s.vol.sp.t)}${s.vol.notBull ? ', not bullish yet' : ''}.`);
   const live = (s.setups || []).filter(x => x.pass && x.state === 'live');
-  if (live.length) out.push(`${live[0].tf} ${live[0].name.toLowerCase()} ${live[0].side > 0 ? 'long' : 'short'} live.`);
+  if (live.length) out.push(`${live[0].tf} ${live[0].name.toLowerCase()} ${live[0].side > 0 ? 'buy setup' : 'bearish read (not a buy)'} live.`);
   if (s.crossed) out.push(`Closed ${s.crossed.dir === 'up' ? 'above the bull' : 'below the bear'} trigger on ${fdate(s.crossed.t)}.`);
   return out.join(' ');
 }
@@ -4252,8 +4377,8 @@ $('#lookAct').addEventListener('click', e => {
   if (a !== 'rm') { store.set('cfg', cfg); toast(`${c} added to ${a === 'focus' ? 'focus' : 'the rest of the watchlist'}.`); } else rewire();
   buildControls(); later();
 });
-const COLS = [['coin', 'Coin'], ['price', 'Price', 1], ['day', 'Today', 1], ['vol', 'Volume'], ['macd', 'RSI · MACD · EMAs'], ['layers', 'Main · Book'], ['mtf', 'Timeframes'], ['trig', 'Triggers (daily close)'], ['rr', 'R:R long/short', 1], ['odds', '7-day odds'], ['status', 'Status']];
-const SORTV = { trig: nearDist, coin: s => tracked().indexOf(s.c), day: s => s.day, macd: s => s.main ? s.main.rsi : NaN, layers: s => s.scan ? s.scan.net : NaN, vol: s => s.vol ? s.vol.rv : NaN, status: s => s.status ? { long: 0, short: 1, wait: 2 }[s.status.k] : 3, rr: s => s.scan ? Math.max(s.scan.rrLong || 0, s.scan.rrShort || 0) : NaN, odds: s => s.odds ? s.odds.up : NaN };
+const COLS = [['coin', 'Coin'], ['price', 'Price', 1], ['day', 'Today', 1], ['vol', 'Volume'], ['macd', 'RSI · MACD · EMAs'], ['layers', 'Main · Book'], ['mtf', 'Timeframes'], ['trig', 'Triggers (daily close)'], ['rr', 'R:R (buy side)', 1], ['odds', '7-day odds'], ['status', 'Status']];
+const SORTV = { trig: nearDist, coin: s => tracked().indexOf(s.c), day: s => s.day, macd: s => s.main ? s.main.rsi : NaN, layers: s => s.scan ? s.scan.net : NaN, vol: s => s.vol ? s.vol.rv : NaN, status: s => s.status ? { long: 0, short: 1, wait: 2 }[s.status.k] : 3, rr: s => s.scan ? s.scan.rrLong || 0 : NaN, odds: s => s.odds ? s.odds.up : NaN };
 function rowHTML(s) {
   const compact = wlView === 'compact', cols = compact ? COLS_C : COLS, L = k => cols.find(x => x[0] === k)[1], c = s.c;
   if (!s.scan && !s.d && s.q) return quickRow(s, cols);
@@ -4286,7 +4411,7 @@ function rowHTML(s) {
     <td data-l="${L('layers')}"><div class="nw">${vpill(m.bias, m.score)} <span class="mut">main</span></div><div class="nw" style="margin-top:3px">${vpill(r.verdict, r.net)} <span class="mut">book</span></div><small class="${ag[0]}">${ag[1] === 'agree' ? 'layers agree' : ag[1] === 'split' ? 'layers split' : 'layers disagree'}</small></td>
     <td data-l="${L('mtf')}" class="w3"><span class="nw">${mtfChips(s.mtf)}</span><small class="${s.mtf.k === 'up' ? 'up' : s.mtf.k === 'dn' ? 'dn' : s.mtf.k === 'hot' ? 'tag' : ''}">${esc(s.mtf.label)}</small></td>
     <td data-l="${L('trig')}" class="w2">${trig}</td>
-    <td data-l="${L('rr')}" class="n">${rr(r.rrLong)} / ${rr(r.rrShort)}</td>
+    <td data-l="${L('rr')}" class="n">${rr(r.rrLong)}</td>
     <td data-l="${L('odds')}">${oddsTxt}</td>
     <td data-l="${L('status')}" class="wrap" title="${esc(st.why)}"><span class="pill ${st.k === 'long' ? 'up' : st.k === 'short' ? 'dn' : ''}">${st.t}</span><small>${esc(st.why)}</small></td></tr>
     <tr data-c="${esc(c)}" class="sumrow ${rc}"><td colspan="${cols.length}" data-l="">${esc(oneLiner(s))}</td></tr>`;
@@ -4523,7 +4648,7 @@ function renderSide() {
     <div class="status"><b class="${st.k === 'long' ? 'up' : st.k === 'short' ? 'dn' : ''}">${st.t}</b>: ${esc(st.why)}.${st.k === 'wait' ? ' ' + esc(betterEntry(s)) : ''}</div>
     <h4>Timeframes</h4><p class="out">${mtfChips(s.mtf || {})} · ${esc((s.mtf || {}).label || '')}</p>
     ${structHTML(s)}
-    ${(s.setups || []).length ? `<h4>Intraday setups</h4><ul class="note" style="padding-left:16px;margin:4px 0">${s.setups.map(x => `<li>${x.tf} ${ftime(x.t)}: ${x.name} ${x.side > 0 ? 'long' : 'short'} at ${fp(x.entry)}, stop ${fp(x.stop)}${x.pass ? `, target ${fp(x.tgt)}, R:R ${x.rr.toFixed(1)}` : ', below 1:2'} (${x.state})</li>`).join('')}</ul>` : ''}
+    ${(s.setups || []).length ? `<h4>Intraday setups</h4><ul class="note" style="padding-left:16px;margin:4px 0">${s.setups.map(x => `<li>${x.tf} ${ftime(x.t)}: ${x.name} ${x.side > 0 ? `buy setup at ${fp(x.entry)}, stop ${fp(x.stop)}${x.pass ? `, target ${fp(x.tgt)}, R:R ${x.rr.toFixed(1)}` : ', below 1:2'}` : 'bearish read, not a buy'} (${x.state})</li>`).join('')}</ul>` : ''}
     ${s.journal ? (g => `<h4>Track record here, last ${g.n} days</h4><p class="out">Bearish book calls right ${g.bookDn.n ? fpa(g.bookDn.hit) + ' of ' + g.bookDn.n : '–'}; bullish ${g.bookUp.n ? fpa(g.bookUp.hit) + ' of ' + g.bookUp.n : '–'}; ${fpa(1 - g.base)} of 7-day windows fell.</p>`)(grade(s.journal)) : ''}
     ${isMacro(sel) ? '' : (() => { const ideas = buyIdeas(s), ex = exitIdeas(s);
       const iRows = ideas.length ? ideas.map(x => `<tr><td><b>${esc(x.kind)}</b><small>${esc(x.why)}</small></td><td>${x.lo < x.hi ? fp(x.lo) + '–' + fp(x.hi) : fp(x.entry)}<small>stop ${fp(x.stop)} · target ${fp(x.tgt)}</small><small class="${x.good ? 'up' : ''}">R:R ${x.rr.toFixed(1)} ${x.good ? '(meets 1:3)' : '(below 1:3: wait)'}</small></td></tr>`).join('') : '<tr><td colspan="2">No buy idea: there is no demand zone, pullback zone or breakout level below the next target.</td></tr>';
@@ -4538,8 +4663,7 @@ function renderSide() {
     <table class="kv"><tbody>
       <tr><td>Bull trigger <small>daily close above</small></td><td class="up">${fp(r.bullTrigger)} <small>${fpc(r.bullTrigger / s.price - 1)}</small></td></tr>
       <tr><td>Bear trigger <small>daily close below</small></td><td class="dn">${fp(r.bearTrigger)} <small>${fpc(r.bearTrigger / s.price - 1)}</small></td></tr>
-      <tr><td>Long</td><td>${rrT(r.rrLong, r.stopLong, r.targetUp)}</td></tr>
-      <tr><td>Short side</td><td>${rrT(r.rrShort, r.stopShort, r.targetDn)}</td></tr>
+      <tr><td>Buy side</td><td>${rrT(r.rrLong, r.stopLong, r.targetUp)}</td></tr>
       <tr><td>Untested demand OB</td><td>${ob(r.demand)}</td></tr>
       <tr><td>Untested supply OB</td><td>${ob(r.supply)}</td></tr>
       <tr><td>Liquidity <small>equal highs / lows</small></td><td>${fp(r.liqUp)} / ${fp(r.liqDn)}</td></tr>
@@ -4865,7 +4989,7 @@ function buyIdeas(s) {
   const lv = [r.supply ? r.supply.lo : null, r.liqUp, r.bullTrigger, r.targetUp];
   const next = from => lv.filter(x => ok(x) && x > from * 1.002).sort((a, b) => a - b)[0];
   const add = (kind, why, lo, hi, stop, tgt) => { if (!ok(stop) || !ok(tgt) || !(hi > stop) || !(tgt > hi)) return; const rr = (tgt - hi) / (hi - stop); out.push({ kind, why, lo, hi, entry: hi, stop, tgt, rr, good: rr >= 3 }); };
-  if (s.status && s.status.k === 'long') add('Buy now', 'price is at a key level and the long side pays 1:3 or better', px, px, r.stopLong, r.targetUp);
+  if (s.status && s.status.k === 'long') add('Buy now', 'price is at a key level and the buy side pays 1:3 or better', px, px, r.stopLong, r.targetUp);
   if (r.demand && r.demand.hi < px) add('Buy the demand zone', `untested order block, validity ${r.demand.score}/5`, r.demand.lo, r.demand.hi, r.demand.lo - .5 * a0, next(r.demand.hi));
   const fz = fibZone(d, r);
   if (fz && fz.up && fz.hi < px) add('Buy the pullback', '50–61.8% of the current up leg', fz.lo, fz.hi, r.strongLevel - .5 * a0, fz.ext);
@@ -5568,8 +5692,8 @@ setInterval(() => { if (tab === 'market' && mode === 'live' && RD.on && !documen
 // ======================================================================= round 14, part B: new radars in the Test tab
 const rhash = str => { let x = 2166136261; for (const ch of str) x = Math.imul(x ^ ch.charCodeAt(0), 16777619); return ((x >>> 0) % 1000) / 1000; };
 const VR_RINGS = [['1 h', .25], ['3 h', .5], ['6 h', .8]], BK_RINGS = [['75%', .25], ['50%', .5], ['20%', .8]];
-const VRS = { res: {}, busy: false, at: 0, track: null, sel: null, blips: [], groups: [], sect: [], more: false };
-const BKS = { res: {}, busy: false, at: 0, blips: [], groups: BK.STRATS.map(x => x.name), sect: BK.STRATS.map((x, k) => ({ g: x.name, a0: k / BK.STRATS.length, a1: (k + 1) / BK.STRATS.length })), sel: null, show: store.get('bkShow', 'all'), min: +store.get('bkMin', 40) };
+const VRS = { res: {}, busy: false, at: 0, track: null, sel: null, blips: [], groups: [], sect: [], more: false, col: store.get('vrCol', 'all') };
+const BKS = { res: {}, d: {}, runs: {}, busy: false, at: 0, err: '', prog: '', blips: [], groups: [], sect: [], rows: [], sel: null, show: store.get('bkShow', 'all'), tf: store.get('bkTf', '1d'), col: store.get('bkCol', 'all'), min: +store.get('bkMin', 60), on: new Set((store.get('bkOn', null) || BK.STRATS.map(x => x.id)).filter(id => BK.STRATS.some(x => x.id === id))) };
 function sectorize(st, B) {                  // sectors sized by how many coins each group has (square root), as the other test radars
   const groups = [...new Set(B.map(b => b.g))].sort((a, z) => a === 'Other' ? 1 : z === 'Other' ? -1 : a.localeCompare(z));
   const cnt = g => B.filter(b => b.g === g).length, wts = groups.map(g => Math.sqrt(Math.max(1, cnt(g)))), tot = wts.reduce((x, y) => x + y, 0) || 1; let acc = 0;
@@ -5591,64 +5715,100 @@ function vrRows() {                          // every group still on the watch l
   for (const [s, r] of Object.entries(VRS.res)) { if (!r) continue; for (const g of r.groups) { if (g.conf ? now - g.conf.t > 864e5 : g.expires < now) continue; out.push({ s, c: rdBase(s), g }); } }
   return out;
 }
+const vrOk = dir => VRS.col === 'all' || dir === 0 || (VRS.col === 'green') === (dir > 0);              // dir 0: two-sided volume, shown under both colours
+const vrDir = x => x.g.conf ? x.g.conf.dir : x.g.status === 'hour' ? x.g.dir : { buy: 1, sell: -1, two: 0 }[vrSide(x.g, x.s)];
+const dsg = d => d > 0 ? '+' : '−';
 function vrBuild() {
-  const by = new Map(); for (const x of vrRows()) if (x.g.conf && (!by.has(x.s) || x.g.conf.t > by.get(x.s).g.conf.t)) by.set(x.s, x);
-  const now = Date.now(); vrBuildB([...by.values()].map(({ s, c, g }) => { const age = Math.max(0, now - g.conf.t); return { s, c, g: rcGroup(c), r: tsAgeR(age), up: true, size: 3.5 + Math.min(9, g.conf.gain * 100 * .5), wl: RD.wl.has(s), fresh: age <= 36e5, h: g }; }));
+  const by = new Map(); for (const x of vrRows()) if (x.g.conf && vrOk(x.g.conf.dir) && (!by.has(x.s) || x.g.conf.t > by.get(x.s).g.conf.t)) by.set(x.s, x);
+  const now = Date.now(); vrBuildB([...by.values()].map(({ s, c, g }) => { const age = Math.max(0, now - g.conf.t); return { s, c, g: rcGroup(c), r: tsAgeR(age), up: g.conf.dir > 0, size: 3.5 + Math.min(9, g.conf.gain * 100 * .5), wl: RD.wl.has(s), fresh: age <= 36e5, h: g }; }));
 }
 const vrBuildB = B => sectorize(VRS, B);
 const vrShare = (g, s) => { const d = RD.d15[s]; if (!d || !d.tb) return NaN; let tb = 0, v = 0; for (const e of g.ev) { tb += d.tb[e.i]; v += d.v[e.i]; } return v > 0 ? tb / v : NaN; };     // taker-buy share of the volume candles
 const vrSide = (g, s) => { const sh = vrShare(g, s); return g.kind === 'buy' ? 'buy' : g.kind === 'sell' ? 'sell' : !ok(sh) ? 'two' : sh >= .58 ? 'buy' : sh <= .42 ? 'sell' : 'two'; };
 const vrKind = (g, s) => { const sh = vrShare(g, s), side = vrSide(g, s); return `${side === 'buy' ? 'Buy-led volume' : side === 'sell' ? 'Sell-led volume' : 'Two-sided volume'} ×${g.peak.toFixed(1)}${g.n > 1 ? ` (group of ${g.n})` : ''}${ok(sh) ? `, ${Math.round(sh * 100)}% taker buys` : ''}`; };
 function vrHtml() {
-  const rows = vrRows(), now = Date.now(), confAll = rows.filter(x => x.g.conf).sort((a, z) => z.g.conf.t - a.g.conf.t), conf = [...new Map(confAll.map(x => [x.s, x])).values()], hour = rows.filter(x => !x.g.conf && x.g.status === 'hour'), wat = rows.filter(x => !x.g.conf && x.g.status === 'watch');
+  const rows = vrRows().filter(x => vrOk(vrDir(x))), now = Date.now(), confAll = rows.filter(x => x.g.conf).sort((a, z) => z.g.conf.t - a.g.conf.t), conf = [...new Map(confAll.map(x => [x.s, x])).values()], hour = rows.filter(x => !x.g.conf && x.g.status === 'hour'), wat = rows.filter(x => !x.g.conf && x.g.status === 'watch');
   const open = rows.filter(x => !x.g.conf), coinN = new Set(open.map(x => x.s)).size, buyN = new Set(open.filter(x => vrSide(x.g, x.s) === 'buy').map(x => x.s)).size, sellN = new Set(open.filter(x => vrSide(x.g, x.s) === 'sell').map(x => x.s)).size, hourN = new Set(hour.map(x => x.s)).size;
   const age = t => { const a = now - t; return a < 36e5 ? Math.max(1, Math.round(a / 6e4)) + ' min' : (a / 36e5).toFixed(1) + ' h'; };
-  const burst = c => c.burstKind === 'one' ? `one 15m candle +${(c.burst * 100).toFixed(1)}%` : `+${(c.burst * 100).toFixed(1)}% in 3 candles`;
-  const confLi = x => `<li><button class="lnk" data-vr="${esc(x.s)}">${esc(x.c)}</button> <b class="up">+${(x.g.conf.gain * 100).toFixed(1)}%</b> <span class="k">1H +${(x.g.conf.hg * 100).toFixed(1)}% · ${burst(x.g.conf)} · ${age(x.g.conf.t)} ago · ${esc(vrKind(x.g, x.s))} · now ${fpc(RD.d15[x.s].c[RD.d15[x.s].c.length - 1] / RD.d15[x.s].c[x.g.conf.j] - 1)} since</span></li>`;
+  const burst = c => c.burstKind === 'one' ? `one 15m candle ${dsg(c.dir)}${(c.burst * 100).toFixed(1)}%` : `${dsg(c.dir)}${(c.burst * 100).toFixed(1)}% in 3 candles`;
+  const confLi = x => `<li><button class="lnk" data-vr="${esc(x.s)}">${esc(x.c)}</button> <b class="${x.g.conf.dir > 0 ? 'up' : 'dn'}">${dsg(x.g.conf.dir)}${(x.g.conf.gain * 100).toFixed(1)}%</b> <span class="k">${x.g.conf.dir > 0 ? 'green' : 'red, heavy selling (not a buy)'} · 1H ${dsg(x.g.conf.dir)}${(x.g.conf.hg * 100).toFixed(1)}% · ${burst(x.g.conf)} · ${age(x.g.conf.t)} ago · ${esc(vrKind(x.g, x.s))} · now ${fpc(RD.d15[x.s].c[RD.d15[x.s].c.length - 1] / RD.d15[x.s].c[x.g.conf.j] - 1)} since</span></li>`;
   const ord = rows.filter(x => !x.g.conf).sort((a, z) => (z.g.status === 'hour') - (a.g.status === 'hour') || z.g.tLast - a.g.tLast), lim = VRS.more ? 200 : 25;
-  const tr = x => { const g = x.g; return `<tr><td><button class="lnk" data-vr="${esc(x.s)}">${esc(x.c)}</button></td><td>${esc(vrKind(g, x.s))}</td><td>${tmz(g.tFirst)}${g.n > 1 ? '–' + tmz(g.tLast) : ''}</td><td>${g.status === 'hour' ? `<b class="up">1H +${(g.hourBest * 100).toFixed(1)}%</b> waiting for the 15m burst` : 'watching'}</td><td class="n ${cls(g.sinceFirst)}">${fpc(g.sinceFirst)}</td><td class="n">${Math.max(0, Math.round((g.expires - now) / 36e5))} h</td></tr>`; };
-  const T = VRS.track, tt = T && T.confirmed.n ? `<p class="k">What a confirmation has meant (the 20 loaded days, ${T.confirmed.n} confirmations): +5% more within 6 h <b>${T.confirmed.up5Pct}%</b>, −5% <b>${T.confirmed.dn5Pct}%</b>, higher 6 h later <b>${T.confirmed.closeUpPct}%</b>; any hour of the same coins: +5% ${T.base.up5Pct}%, −5% ${T.base.dn5Pct}%, higher ${T.base.closeUpPct}%.</p>` : '<p class="k">What a confirmation has meant: worked out once there are confirmations in the loaded days.</p>';
-  const vs = VRS.sel && VRS.res[VRS.sel], vg = vs && vs.groups.filter(g => g.conf).sort((p, q) => q.conf.t - p.conf.t)[0];
-  const selTxt = vg ? `<div class="rcsel"><b>${esc(rdBase(VRS.sel))}</b>: ${esc(vrKind(vg, VRS.sel))} at ${tmz(vg.tFirst)}; 1H +${(vg.conf.hg * 100).toFixed(1)}%, ${burst(vg.conf)} at ${tmz(vg.conf.t)} (UAE time). <button class="btn sm" data-vr="${esc(VRS.sel)}">Chart</button></div>` : '';
-  return `<p><b>Watch list:</b> ${pl(coinN, 'coin', 'coins')} (${buyN} buy-led, ${sellN} sell-led, ${coinN - new Set(open.filter(x => vrSide(x.g, x.s) !== 'two').map(x => x.s)).size} two-sided), ${hourN} already up 5% in an hour and waiting for the 15m burst · <b>Confirmed in 24 h:</b> ${pl(conf.length, 'coin', 'coins')}</p>
-    ${conf.length ? `<h4>Confirmed: green circles</h4><ul>${conf.slice(0, 8).map(confLi).join('')}</ul>` : '<p class="k">Nothing confirmed in the last 24 hours.</p>'}
+  const tr = x => { const g = x.g; return `<tr><td><button class="lnk" data-vr="${esc(x.s)}">${esc(x.c)}</button></td><td>${esc(vrKind(g, x.s))}</td><td>${tmz(g.tFirst)}${g.n > 1 ? '–' + tmz(g.tLast) : ''}</td><td>${g.status === 'hour' ? `<b class="${g.dir > 0 ? 'up' : 'dn'}">1H ${dsg(g.dir)}${(g.hourBest * 100).toFixed(1)}%</b> waiting for the 15m burst` : 'watching'}</td><td class="n ${cls(g.sinceFirst)}">${fpc(g.sinceFirst)}</td><td class="n">${Math.max(0, Math.round((g.expires - now) / 36e5))} h</td></tr>`; };
+  const T = VRS.track, tl = (t, n, w) => t && t.n ? `${w} (${t.n}): ${'+5% more within 6 h'} <b>${t.up5Pct}%</b>, −5% <b>${t.dn5Pct}%</b>, higher 6 h later <b>${t.closeUpPct}%</b>` : '', tg = T ? tl(T.confirmed, 0, 'after a green confirmation') : '', tdn = T ? tl(T.confirmedDn, 0, 'after a red one') : '';
+  const tt = T && (tg || tdn) ? `<p class="k">What a confirmation has meant (the 20 loaded days): ${[tg, tdn].filter(Boolean).join('; ')}; any hour of the same coins: +5% ${T.base.up5Pct}%, −5% ${T.base.dn5Pct}%, higher ${T.base.closeUpPct}%.</p>` : '<p class="k">What a confirmation has meant: worked out once there are confirmations in the loaded days.</p>';
+  const vs = VRS.sel && VRS.res[VRS.sel], vg = vs && vs.groups.filter(g => g.conf && vrOk(g.conf.dir)).sort((p, q) => q.conf.t - p.conf.t)[0];
+  const selTxt = vg ? `<div class="rcsel"><b>${esc(rdBase(VRS.sel))}</b>: ${esc(vrKind(vg, VRS.sel))} at ${tmz(vg.tFirst)}; 1H ${dsg(vg.conf.dir)}${(vg.conf.hg * 100).toFixed(1)}%, ${burst(vg.conf)} at ${tmz(vg.conf.t)} (UAE time). <button class="btn sm" data-vr="${esc(VRS.sel)}">Chart</button></div>` : '';
+  const cn = VRS.col === 'all' ? 'green and red' : VRS.col === 'green' ? 'green only' : 'red only';
+  return `<p><b>Watch list</b> (${cn}): ${pl(coinN, 'coin', 'coins')} (${buyN} buy-led, ${sellN} sell-led, ${coinN - new Set(open.filter(x => vrSide(x.g, x.s) !== 'two').map(x => x.s)).size} two-sided), ${hourN} already moved 5% in an hour and waiting for the 15m burst · <b>Confirmed in 24 h:</b> ${pl(conf.length, 'coin', 'coins')}</p>
+    ${conf.length ? `<h4>Confirmed: ${VRS.col === 'red' ? 'red' : VRS.col === 'green' ? 'green' : 'green and red'} circles</h4><ul>${conf.slice(0, 8).map(confLi).join('')}</ul>` : '<p class="k">Nothing confirmed in the last 24 hours.</p>'}
     ${selTxt}<h4>Watch box</h4><div class="vrbox">${ord.length ? `<table class="board"><thead><tr><th>Coin</th><th>Volume candle</th><th>Time (UAE)</th><th>Stage</th><th class="n">Since</th><th class="n">Left</th></tr></thead><tbody>${ord.slice(0, lim).map(tr).join('')}</tbody></table>${ord.length > lim ? `<p class="k"><button class="btn sm" id="vrMore">Show all ${ord.length}</button></p>` : ''}` : '<p class="k">No coin on the watch list.</p>'}</div>${tt}`;
 }
-// ---- 2. book-strategy radar
-function bkCompute(c) {
-  const s = S[c]; if (!s || !s.d || !s.scan || s.d.c.length < 120) return;
-  try { const d = s.d, n = d.c.length, nc = Date.now() < d.t[n - 1] + DAY ? n - 1 : n, pats = nc > 80 ? PAT.find(d, nc) : [], r = BK.read(d, s.scan, pats, P); if (r) r.at = Date.now(); BKS.res[c] = r; }
-  catch (e) { console.error('book radar', c, e); BKS.res[c] = null; }
+// ---- 2. book-strategy radar (round 15: 11 strategies, daily / 4H / 1H charts, tracked or all Binance coins, strategy and colour filters; spot only)
+const BK_MS = { '1d': DAY, '4h': 4 * 36e5, '1h': 36e5 }, BK_TTL = { '1d': 30 * 60e3, '4h': 15 * 60e3, '1h': 10 * 60e3 }, BK_LIM = { '1d': 400, '4h': 500, '1h': 500 }, BK_TFN = { '1d': 'daily', '4h': '4-hour', '1h': '1-hour' };
+const bkKey = () => BKS.tf + ':' + BKS.show;
+function bkList() {                          // base names of the coins in view
+  if (BKS.show === 'focus') return cfg.coins.slice();
+  const tr = tracked().filter(c => !isMacro(c));
+  return BKS.show === 'binance' ? [...new Set([...tr, ...RD.syms.map(rdBase)])] : tr;
 }
-async function bkAll() {
-  if (BKS.busy || mode !== 'live') return; BKS.busy = true;
-  const list = tracked().filter(c => !isMacro(c) && S[c] && S[c].d && S[c].scan);
-  for (const c of list) { bkCompute(c); await new Promise(r => setTimeout(r, 0)); }
-  BKS.busy = false; BKS.at = Date.now(); renderTest();
+function bkRead(c, tf, d, x) {
+  const n = d.c.length, nc = Date.now() < d.t[n - 1] + BK_MS[tf] ? n - 1 : n, pats = nc > 80 ? PAT.find(d, nc) : [], r = BK.read(d, x, pats, P);
+  if (r) r.at = Date.now(); (BKS.res[tf] || (BKS.res[tf] = {}))[c] = r;
+}
+function bkCompute(c) {                      // the daily chart of a tracked coin the page already loaded and scanned
+  const s = S[c]; if (!s || !s.d || !s.scan || s.d.c.length < 120) return;
+  try { bkRead(c, '1d', s.d, s.scan); } catch (e) { console.error('book radar', c, e); (BKS.res['1d'] || (BKS.res['1d'] = {}))[c] = null; }
+}
+const bkOwn = (tf, c) => tf === '1d' && S[c] && S[c].d && S[c].scan;
+async function bkRun() {
+  if (BKS.busy || mode !== 'live') return; BKS.busy = true; BKS.err = ''; BKS.prog = ''; const tf = BKS.tf, key = bkKey();
+  try {
+    const list = bkList(), D = BKS.d[tf] || (BKS.d[tf] = {}), need = list.filter(c => !bkOwn(tf, c) && (!D[c] || Date.now() - D[c].at > BK_TTL[tf])); let k = 0;
+    for (let i = 0; i < need.length; i += 6) {
+      await Promise.all(need.slice(i, i + 6).map(async c => { try { const d = await klines(c + 'USDT', tf, BK_LIM[tf]); D[c] = { at: Date.now(), d: d.c.length >= 120 ? d : null }; } catch (e) { D[c] = { at: Date.now(), d: null }; } k++; }));
+      BKS.prog = `${k} of ${need.length} charts`; if (tab === 'test') renderTest();
+    }
+    for (let i = 0; i < list.length; i++) {
+      const c = list[i];
+      if (bkOwn(tf, c)) bkCompute(c); else { const e = D[c]; if (e && e.d) { try { bkRead(c, tf, e.d, P.scan(e.d, c)); } catch (er) { console.error('book radar', c, er); } } }
+      if (i % 12 === 11) await new Promise(r => setTimeout(r, 0));
+    }
+    BKS.runs[key] = BKS.at = Date.now();
+  } catch (e) { BKS.err = e.message || 'failed'; }
+  BKS.busy = false; renderTest();
+}
+const bkAll = bkRun;
+const bkReady = () => BKS.show === 'binance' ? RD.on && RD.syms.length > 0 : BKS.tf !== '1d' ? tracked().length > 0 : tracked().some(c => S[c] && S[c].scan);
+function bkRows() {                          // the coins in view with their best match among the strategies switched on, in the colour chosen
+  const R = BKS.res[BKS.tf] || {}, out = [];
+  for (const c of bkList()) { const r = R[c]; if (!r) continue; const best = BK.pick(r.strategies, BKS.on, BKS.col); if (best) out.push({ c, r, best }); }
+  return out.sort((a, z) => z.best.m - a.best.m);
 }
 function bkBuild() {
-  const B = [], list = BKS.show === 'focus' ? cfg.coins : tracked().filter(c => !isMacro(c)), n = BK.STRATS.length;
-  for (const c of list) { const r = BKS.res[c]; if (!r || !r.best || r.best.m < BKS.min / 100) continue; const si = BK.STRATS.findIndex(x => x.id === r.best.id);
-    B.push({ s: c, c, g: r.best.name, r: Math.min(.97, 1 - r.best.m), up: r.best.dir > 0 ? true : r.best.dir < 0 ? false : null, size: 3 + 5 * r.best.m, wl: true, fresh: r.best.m >= .8, a: (si + .12 + .76 * rhash(c)) / n * 2 * Math.PI - Math.PI / 2, h: r }); }
-  BKS.blips = B;
+  const on = BK.STRATS.filter(x => BKS.on.has(x.id)), n = on.length; BKS.rows = bkRows();
+  BKS.groups = on.map(x => x.name); BKS.sect = on.map((x, k) => ({ g: x.name, a0: k / n, a1: (k + 1) / n }));
+  BKS.blips = BKS.rows.filter(q => q.best.m >= BKS.min / 100).map(({ c, r, best }) => { const si = on.findIndex(x => x.id === best.id); return { s: c, c, g: best.name, r: Math.min(.97, 1 - best.m), up: best.dir > 0 ? true : best.dir < 0 ? false : null, size: 3 + 5 * best.m, wl: true, fresh: best.m >= .8, a: (si + .12 + .76 * rhash(c)) / n * 2 * Math.PI - Math.PI / 2, h: { r, best } }; });
 }
 const bkPct = m => Math.round(m * 100) + '%';
+const bkSide = b => b.dir > 0 ? 'bullish' : b.dir < 0 ? 'bearish' : 'direction open';
 function bkHtml() {
-  const all = Object.entries(BKS.res).filter(([c, r]) => r && r.best && (BKS.show !== 'focus' || cfg.coins.includes(c))).sort((a, z) => z[1].best.m - a[1].best.m), shown = all.filter(([, r]) => r.best.m >= BKS.min / 100);
-  if (!all.length) return `<p class="k">${BKS.busy ? 'Reading the daily charts…' : 'Waiting for the daily candles of your watchlist coins.'}</p>`;
-  const side = r => r.best.dir > 0 ? '<b class="up">long</b>' : r.best.dir < 0 ? '<b class="dn">short</b>' : '<b>direction open</b>';
-  const li = ([c, r]) => `<li><button class="lnk" data-bk="${esc(c)}">${esc(c)}</button> <b>${bkPct(r.best.m)}</b> ${esc(r.best.name)} ${side(r)} <span class="k">${r.best.phase ? esc(r.best.phase) : ''}</span></li>`;
-  let sel = ''; const r = BKS.sel && BKS.res[BKS.sel];
+  const all = BKS.rows || [], shown = all.filter(q => q.best.m >= BKS.min / 100), tfn = BK_TFN[BKS.tf];
+  if (!BKS.on.size) return '<p class="k">No strategy is switched on. Open “Strategies used” above and tick at least one.</p>';
+  if (!all.length) return `<p class="k">${BKS.busy ? 'Reading the ' + tfn + ' charts… ' + esc(BKS.prog) : BKS.err ? 'Could not load (' + esc(BKS.err) + ').' : 'Waiting for the ' + tfn + ' candles.'}</p>`;
+  const side = b => b.dir > 0 ? '<b class="up">bullish</b>' : b.dir < 0 ? '<b class="dn">bearish</b>' : '<b>direction open</b>';
+  const li = q => `<li><button class="lnk" data-bk="${esc(q.c)}">${esc(q.c)}</button> <b>${bkPct(q.best.m)}</b> ${esc(q.best.name)} ${side(q.best)} <span class="k">${q.best.phase ? esc(q.best.phase) : ''}</span></li>`;
+  let sel = ''; const q = BKS.sel && all.find(x => x.c === BKS.sel), r = q && q.r;
   if (r) {
-    const rows = r.strategies.map(s => { const best = r.best.id === s.id; return `<tr${best ? ' class="hit"' : ''}><td>${esc(s.name)} <small>${esc(s.book)}</small></td><td class="n ${s.long.m >= s.short.m ? 'up' : ''}">${bkPct(s.long.m)}</td><td class="n ${s.short.m > s.long.m ? 'dn' : ''}">${bkPct(s.short.m)}</td></tr>`; }).join('');
-    const parts = r.best.parts.map(q => `<li>${q.v >= .75 ? '<b class="up">✓</b>' : q.v >= .3 ? '<b>~</b>' : '<b class="dn">✗</b>'} ${esc(q.text)} <span class="k">(weight ${q.w})</span></li>`).join('');
-    sel = `<div class="rcsel"><b>${esc(BKS.sel)}</b> ${fp(r.close)} · best: ${esc(r.best.name)} ${r.best.dir > 0 ? 'long' : r.best.dir < 0 ? 'short' : ''} ${bkPct(r.best.m)}<table class="kv"><thead><tr><th>Strategy</th><th class="n">Long</th><th class="n">Short</th></tr></thead><tbody>${rows}</tbody></table><h4>Checklist of the best match</h4><ul class="bkp">${parts}</ul></div>`;
+    const rows = r.strategies.filter(x => BKS.on.has(x.id)).map(x => `<tr${q.best.id === x.id ? ' class="hit"' : ''}><td>${esc(x.name)} <small>${esc(x.book)}</small></td><td class="n ${x.bull.m >= x.bear.m ? 'up' : ''}">${bkPct(x.bull.m)}</td><td class="n ${x.bear.m > x.bull.m ? 'dn' : ''}">${bkPct(x.bear.m)}</td></tr>`).join('');
+    const parts = q.best.parts.map(p => `<li>${p.v >= .75 ? '<b class="up">✓</b>' : p.v >= .3 ? '<b>~</b>' : '<b class="dn">✗</b>'} ${esc(p.text)} <span class="k">(weight ${p.w})</span></li>`).join('');
+    sel = `<div class="rcsel"><b>${esc(q.c)}</b> ${fp(r.close)} · best: ${esc(q.best.name)} ${bkSide(q.best)} ${bkPct(q.best.m)}<table class="kv"><thead><tr><th>Strategy</th><th class="n">Bullish</th><th class="n">Bearish</th></tr></thead><tbody>${rows}</tbody></table><h4>Checklist of the best match</h4><ul class="bkp">${parts}</ul><p class="k">${q.best.dir < 0 ? 'Bearish read: not a buy. If you hold this coin, check your exit rules; there is no short plan here (spot only).' : q.best.dir > 0 ? 'Bullish read: a setup to consider for a spot buy after you check the chart; not a signal.' : 'Direction not decided yet.'}</p></div>`;
   }
-  return `<p><b>${all.length} coins read</b> on their daily charts (${shown.length} at ${BKS.min}% or more). Today's candle is still forming.</p><h4>Closest to a book setup</h4><ul>${all.slice(0, 10).map(li).join('')}</ul>${sel || '<p class="k">Click a coin for its checklist.</p>'}`;
+  const cn = BKS.col === 'all' ? 'green and red' : BKS.col === 'green' ? 'green (bullish) only' : 'red (bearish) only';
+  return `<p><b>${all.length} coins read</b> on their ${tfn} charts with ${BKS.on.size} of ${BK.STRATS.length} strategies, ${cn} (${shown.length} at ${BKS.min}% or more). The latest candle is still forming.</p><h4>Closest to a book setup</h4><ul>${all.slice(0, 10).map(li).join('')}</ul>${sel || '<p class="k">Click a coin for its checklist.</p>'}`;
 }
 // ---- 3. coins on several radars at once
 const CF = { min: store.get('cfMin', 'all'), seen: store.get('cfSeen', {}), list: [], green: [], amber: [], dismissed: {} };
-const CF_NAMES = { early: 'Early moves', ping: '15m pings', setup: 'Breakout setups', sweep: 'Sweep & Wyckoff', flow: 'Order flow', vol: 'Volume candle', book: 'Book match', spike: 'Spike radar' };
+const CF_NAMES = { early: 'Early moves', ping: '15m pings', setup: 'Breakout setups', sweep: 'Sweep & Wyckoff', flow: 'Order flow', vol: 'Volume candle', book: 'Book match (bullish)', spike: 'Spike radar' };
 function cfCompute() {
   const now = Date.now(), F = {}, add = (s, k, info) => { const f = F[s] || (F[s] = { s, c: s.replace(/USDT$/, ''), flags: {}, info: {} }); f.flags[k] = 1; f.info[k] = info; };
   for (const h of RD.hits || []) if (h.x && h.x.score >= 3 && now - h.t < 6 * 36e5) add(h.s, 'early', `${h.tf} score ${h.x.score}`);
@@ -5656,10 +5816,11 @@ function cfCompute() {
   for (const [s, r] of Object.entries(RD.su || {})) if (r && ['warn', 'await', 'armed', 'entry'].includes(r.status)) add(s, 'setup', r.status);
   for (const h of tsHits('sw', 6 * 36e5)) add(h.s, 'sweep', `${h.tf} ${tsName(h)}`);
   for (const h of tsHits('fl', 6 * 36e5)) add(h.s, 'flow', `${h.tf} ${tsName(h)}`);
-  for (const [s, r] of Object.entries(VRS.res)) if (r) { const g = r.groups.filter(x => x.conf && now - x.conf.t < 864e5).sort((a, z) => z.conf.t - a.conf.t)[0]; if (g) { add(s, 'vol', `+${(g.conf.gain * 100).toFixed(1)}%`); F[s].volT = g.conf.t; F[s].volGain = g.conf.gain; } }
-  for (const [c, r] of Object.entries(BKS.res)) if (r && r.best && r.best.m >= .6) add(c + 'USDT', 'book', `${bkPct(r.best.m)} ${r.best.name}`);
-  for (const e of SPK.recent) add(e.sym, 'spike', `×${e.mult.toFixed(1)} ${e.labName}`);
-  const out = Object.values(F).map(f => { f.n = Object.keys(f.flags).length; f.possible = 6 + (BKS.res[f.c] ? 1 : 0) + (SPK.cov.has(f.s) ? 1 : 0); return f; });
+  // green confirmations only: this box lists coins to look at for a spot buy
+  for (const [s, r] of Object.entries(VRS.res)) if (r) { const g = r.groups.filter(x => x.conf && x.conf.dir > 0 && now - x.conf.t < 864e5).sort((a, z) => z.conf.t - a.conf.t)[0]; if (g) { add(s, 'vol', `+${(g.conf.gain * 100).toFixed(1)}%`); F[s].volT = g.conf.t; F[s].volGain = g.conf.gain; } }
+  const BK1 = BKS.res['1d'] || {}; for (const [c, r] of Object.entries(BK1)) { const b = r && BK.pick(r.strategies, null, 'green'); if (b && b.m >= .6) add(c + 'USDT', 'book', `${bkPct(b.m)} ${b.name} (bullish, daily)`); }
+  for (const e of SPK.recent) if (e.side > 0) add(e.sym, 'spike', `×${e.mult.toFixed(1)} ${e.labName}`);
+  const out = Object.values(F).map(f => { f.n = Object.keys(f.flags).length; f.possible = 6 + (BK1[f.c] ? 1 : 0) + (SPK.cov.has(f.s) ? 1 : 0); return f; });
   const need = f => CF.min === 'all' ? f.n >= Math.max(3, f.possible) : f.n >= +CF.min;
   CF.list = out.filter(f => f.n >= 2).sort((a, z) => z.n / z.possible - a.n / a.possible || z.n - a.n || (z.volT || 0) - (a.volT || 0));
   CF.green = CF.list.filter(f => need(f) && f.flags.vol); CF.amber = CF.list.filter(f => need(f) && !f.flags.vol);
@@ -5686,7 +5847,7 @@ function cfHtml() {
     <div class="cfbox"><h4>Closest</h4><ul>${near.length ? near.map(f => li(f)).join('') : '<li class="k">No coin is on two radars at once.</li>'}</ul><p class="k">A radar counts a coin while its hit is fresh: early moves 6 h, 15m pings 2 h, breakout setups while active, sweep and order-flow 6 h, volume candle 24 h, book match 60% or more, spike radar 6 h. Each coin is compared with the radars that can see it (the book radar reads your watchlist, the spike radar its nine coins).</p></div>`;
 }
 // ---- 4. spike radar (the cleaned Notification of the 15-minute volume-spike replay)
-const SPK = { at: 0, busy: false, err: '', events: [], recent: [], cov: new Set(), data: {}, asked: false, prog: '' };
+const SPK = { at: 0, busy: false, err: '', events: [], recent: [], cov: new Set(), data: {}, asked: false, prog: '', col: store.get('spCol', 'all') };
 const SPK_COINS = ['ETHFI', 'ENA', 'FET', 'ZEC', 'ORDI', 'MUBARAK', 'INIT', 'ORCA', 'KERNEL'];
 async function spkFetch(sym, from, end) {
   const d = SPK.data[sym] || (SPK.data[sym] = { t: [], o: [], h: [], l: [], c: [], q: [], tq: [] }); let s = d.t.length ? d.t[d.t.length - 1] + 9e5 : from;
@@ -5702,9 +5863,9 @@ async function spkRun() {
     for (let i = 0; i < SPK_COINS.length; i += 3) await Promise.all(SPK_COINS.slice(i, i + 3).map(async c => { const sym = c + 'USDT'; try { await spkFetch(sym, T0, end); k++; SPK.prog = `${k} of ${SPK_COINS.length} coins`; if (tab === 'test') renderTest(); } catch (e) { /* not on Binance spot right now */ } }));
     for (const c of SPK_COINS) {
       const sym = c + 'USDT', m = SPK.data[sym]; if (!m || m.t.length < 2000) continue; cov.add(sym);
-      const r = SR2.analyseCoin(sym, m, grid, cfg0, A0, N); let ev = r.events;
+      const r = SR2.analyseCoin(sym, m, grid, cfg0, A0, N, [1, -1]); let ev = r.events;
       const last = new Map(), keptP = new Set();                                    // the cleaned variant: one Watch / Priority per 4 candles, no Notification on a late spike
-      ev = ev.filter(e => { if (e.stage === 'Watch' || e.stage === 'Priority') { const l = last.get(e.stage); if (l !== undefined && e.i - l <= 4) return false; last.set(e.stage, e.i); if (e.stage === 'Priority') keptP.add(e.i); return true; } return keptP.has(e.pi); });
+      ev = ev.filter(e => { if (e.stage === 'Watch' || e.stage === 'Priority') { const k = e.stage + e.side, l = last.get(k); if (l !== undefined && e.i - l <= 4) return false; last.set(k, e.i); if (e.stage === 'Priority') keptP.add(e.side + ':' + e.i); return true; } return keptP.has(e.side + ':' + e.pi); });
       for (const e of ev) if (e.stage === 'Priority') { e.notif = !!e.notifiedB && !e.late; }
       for (const e of ev) if (e.stage === 'Priority' && e.notif) evs.push(e);
     }
@@ -5715,10 +5876,11 @@ async function spkRun() {
 }
 function spkHtml() {
   if (!SPK.at) return `<p class="k">${SPK.busy ? 'Loading 100 days of 15-minute candles for the nine coins… ' + esc(SPK.prog) : SPK.err ? 'Could not load (' + esc(SPK.err) + ').' : 'Starts when this tab is open.'}</p>`;
-  const now = Date.now(), px = s => SPK.data[s].c[SPK.data[s].c.length - 1], rows = SPK.events.filter(e => now - e.closeT < 3 * 864e5).slice(0, 12);
-  return `<p><b>${SPK.recent.length}</b> Notifications in the last 6 hours, ${SPK.events.filter(e => now - e.closeT < 864e5).length} in 24 hours, on ${SPK.cov.size} coins.</p>
-    ${rows.length ? `<ul>${rows.map(e => `<li><b>${esc(e.sym.replace('USDT', ''))}</b> <span class="k">${dtz(e.closeT)} · volume ×${e.mult.toFixed(1)} the usual for ${esc(e.labName)} · now ${fpc(px(e.sym) / e.close - 1)} since the alert close</span></li>`).join('')}</ul>` : '<p class="k">No Notification in the last 3 days.</p>'}
-    <p class="k"><b>Activity, not direction.</b> Replay of these nine coins, 1 May to 28 Nov 2026, with the cleaned rules (this card): 561 Notifications, 3.2% followed by +5% on one of the next four closes (95% range 2.0–5.0%), against 0.6% after an ordinary candle. With the rules as first written the same test gave 3.8% for +5% and 2.7% for −5%, about the same lift (×4.8 and ×5.2), so a Notification marks a coin in play, not which way it goes. A third of the +5% hits came from one coin (MUBARAK, 33 of 93) and the London–New York overlap did far better (9.0% of 178) than Tokyo hours (1.3% of 375). The holiday calendar inside the rules covers 2026 only.</p>`;
+  const now = Date.now(), px = s => SPK.data[s].c[SPK.data[s].c.length - 1], vis = e => SPK.col === 'all' || (SPK.col === 'green') === (e.side > 0), ev = SPK.events.filter(vis), rec = SPK.recent.filter(vis), rows = ev.filter(e => now - e.closeT < 3 * 864e5).slice(0, 12);
+  const gN = SPK.recent.filter(e => e.side > 0).length, rN = SPK.recent.length - gN, cn = SPK.col === 'all' ? 'green and red' : SPK.col === 'green' ? 'green only' : 'red only';
+  return `<p><b>${rec.length}</b> Notifications in the last 6 hours (${cn}${SPK.col === 'all' ? `: ${gN} green, ${rN} red` : ''}), ${ev.filter(e => now - e.closeT < 864e5).length} in 24 hours, on ${SPK.cov.size} coins.</p>
+    ${rows.length ? `<ul>${rows.map(e => `<li><b class="${e.side > 0 ? 'up' : 'dn'}">${esc(e.sym.replace('USDT', ''))}</b> <span class="k">${e.side > 0 ? 'green' : 'red (heavy selling, not a buy)'} · ${dtz(e.closeT)} · ${e.side > 0 ? 'buy' : 'sell'} volume ×${e.mult.toFixed(1)} the usual for ${esc(e.labName)} · now ${fpc(px(e.sym) / e.close - 1)} since the alert close</span></li>`).join('')}</ul>` : '<p class="k">No Notification in the last 3 days.</p>'}
+    <p class="k"><b>Activity, not direction.</b> Replay of these nine coins, 1 May to 28 Nov 2026, with the cleaned rules, green side: 561 Notifications, 3.2% followed by +5% on one of the next four closes (95% range 2.0–5.0%), against 0.6% after an ordinary candle. With the rules as first written the same test gave 3.8% for +5% and 2.7% for −5%, about the same lift (×4.8 and ×5.2), so a Notification marks a coin in play, not which way it goes. A third of the +5% hits came from one coin (MUBARAK, 33 of 93) and the London–New York overlap did far better (9.0% of 178) than Tokyo hours (1.3% of 375). The holiday calendar inside the rules covers 2026 only. <b>The red side</b> (heavy taker selling, a close below the previous eight lows and VWAP, 1H RSI at or below 50 and MACD negative) is the same rules mirrored: a mirror test on synthetic candles proves it behaves exactly as the green side does, but it has not been replayed on the 100 days yet, so it has no hit rates of its own.</p>`;
 }
 // ---- the cards, canvases and wiring
 function r14Test() {
@@ -5728,8 +5890,9 @@ function r14Test() {
   const set = (id, html) => { const e = $(id); if (e && e._h !== html) { e._h = html; e.innerHTML = html; } };
   $('#vrStatus').textContent = VRS.busy ? 'Scanning the coins…' : VRS.at ? `${Object.keys(VRS.res).length} coins scanned · ${VRS.blips.length} confirmed in 24 h · updated on every closed 15m candle` : RD.back === 'done' ? 'Starting…' : 'Waiting for the radar’s 15m candles.';
   set('#vrBrief', VRS.at ? vrHtml() : '<p class="k">Waiting for the radar’s candles.</p>');
-  $('#bkStatus').textContent = BKS.at ? `${Object.keys(BKS.res).length} coins read from their daily candles` : 'Reading your watchlist coins…';
-  set('#bkBrief', bkHtml()); $('#bkShow').value = BKS.show; $('#bkMin').value = String(BKS.min);
+  $('#bkStatus').textContent = BKS.busy ? `Reading the ${BK_TFN[BKS.tf]} charts… ${BKS.prog}` : BKS.runs[bkKey()] ? `${(BKS.rows || []).length} coins read from their ${BK_TFN[BKS.tf]} candles` : 'Reading the charts…';
+  set('#bkBrief', bkHtml()); $('#bkShow').value = BKS.show; $('#bkMin').value = String(BKS.min); $('#bkTf').value = BKS.tf; $('#bkCol').value = BKS.col; $('#vrCol').value = VRS.col; $('#spCol').value = SPK.col;
+  $('#bkFilterN').textContent = `${BKS.on.size} of ${BK.STRATS.length} on`; for (const b of $('#bkStrats').querySelectorAll('input')) b.checked = BKS.on.has(b.dataset.bks);
   set('#spBrief', spkHtml());
   cfCompute(); set('#cfBody', cfHtml()); const sm = $('#cfMin'); if (sm) { sm.value = CF.min; sm.onchange = e => { CF.min = e.target.value; store.set('cfMin', CF.min); cfCompute(); $('#cfBody')._h = ''; renderTest(); }; }
   const vm = $('#vrMore'); if (vm) vm.onclick = () => { VRS.more = true; $('#vrBrief')._h = ''; renderTest(); };
@@ -5740,7 +5903,7 @@ setInterval(() => {
   if (mode !== 'live' || document.hidden) return;
   if (RD.back === 'done' && !VRS.at && !VRS.busy) vrAll();
   if (VRS.at && Date.now() - (VRS.trackAt || 0) > 300e3) { VRS.trackAt = Date.now(); vrTrack(); }
-  if (!BKS.busy && (!BKS.at ? tracked().some(c => S[c] && S[c].scan) : Date.now() - BKS.at > 15 * 60e3)) bkAll();
+  if (!BKS.busy && bkReady() && (!BKS.runs[bkKey()] || Date.now() - BKS.runs[bkKey()] > BK_TTL[BKS.tf])) bkRun();
 }, 10e3);
 function bindRadarCanvas(id, tipId, st, tipHtml, pickKey) {
   const cv = $(id), tip = $(tipId); if (!cv) return;
@@ -5749,9 +5912,18 @@ function bindRadarCanvas(id, tipId, st, tipHtml, pickKey) {
   cv.addEventListener('mouseleave', () => { tip.hidden = true; });
   cv.addEventListener('click', e => { const { best } = pick(e); if (best) { st.sel = best.b.s; if (pickKey === 'bk') { $('#bkBrief')._h = ''; } renderTest(); } });
 }
-bindRadarCanvas('#vrCan', '#vrTip', VRS, b => `<b>${esc(b.c)}</b> +${(b.h.conf.gain * 100).toFixed(1)}% · ${esc(vrKind(b.h, b.s))} · ${Math.round((Date.now() - b.h.conf.t) / 6e4)} min ago`, 'vr');
-bindRadarCanvas('#bkCan', '#bkTip', BKS, b => `<b>${esc(b.c)}</b> ${bkPct(b.h.best.m)} ${esc(b.h.best.name)} ${b.h.best.dir > 0 ? 'long' : b.h.best.dir < 0 ? 'short' : ''}`, 'bk');
-$('#bkShow').addEventListener('change', e => { BKS.show = e.target.value; store.set('bkShow', BKS.show); $('#bkBrief')._h = ''; renderTest(); });
+bindRadarCanvas('#vrCan', '#vrTip', VRS, b => `<b>${esc(b.c)}</b> ${dsg(b.h.conf.dir)}${(b.h.conf.gain * 100).toFixed(1)}% ${b.h.conf.dir > 0 ? '' : '(heavy selling) '}· ${esc(vrKind(b.h, b.s))} · ${Math.round((Date.now() - b.h.conf.t) / 6e4)} min ago`, 'vr');
+bindRadarCanvas('#bkCan', '#bkTip', BKS, b => `<b>${esc(b.c)}</b> ${bkPct(b.h.best.m)} ${esc(b.h.best.name)} ${bkSide(b.h.best)}`, 'bk');
+const bkRefresh = () => { $('#bkBrief')._h = ''; renderTest(); };
+$('#bkShow').addEventListener('change', e => { BKS.show = e.target.value; store.set('bkShow', BKS.show); bkRefresh(); if (bkReady()) bkRun(); });
+$('#bkTf').addEventListener('change', e => { BKS.tf = e.target.value; store.set('bkTf', BKS.tf); bkRefresh(); if (bkReady()) bkRun(); });
+$('#bkCol').addEventListener('change', e => { BKS.col = e.target.value; store.set('bkCol', BKS.col); bkRefresh(); });
+$('#vrCol').addEventListener('change', e => { VRS.col = e.target.value; store.set('vrCol', VRS.col); $('#vrBrief')._h = ''; renderTest(); });
+$('#spCol').addEventListener('change', e => { SPK.col = e.target.value; store.set('spCol', SPK.col); $('#spBrief')._h = ''; renderTest(); });
+$('#bkStrats').innerHTML = BK.STRATS.map(x => `<label title="${esc(x.book)}"><input type="checkbox" data-bks="${x.id}"> ${esc(x.name)}</label>`).join('');
+$('#bkStrats').addEventListener('change', e => { const id = e.target.dataset.bks; if (!id) return; if (e.target.checked) BKS.on.add(id); else BKS.on.delete(id); store.set('bkOn', [...BKS.on]); bkRefresh(); });
+$('#bkAllOn').onclick = () => { BKS.on = new Set(BK.STRATS.map(x => x.id)); store.set('bkOn', [...BKS.on]); bkRefresh(); };
+$('#bkAllOff').onclick = () => { BKS.on = new Set(); store.set('bkOn', []); bkRefresh(); };
 $('#bkMin').addEventListener('change', e => { BKS.min = +e.target.value; store.set('bkMin', BKS.min); $('#bkBrief')._h = ''; renderTest(); });
 for (const id of ['#vrCard', '#bkCard', '#cfCard']) $(id).addEventListener('click', e => {
   const v = e.target.closest('[data-vr]'); if (v) { VRS.sel = v.dataset.vr; lookCoin(rdBase(v.dataset.vr), true); return; }
