@@ -1,6 +1,6 @@
 # Volume-spike radar replay (15m, Binance USDT spot)
 
-Run 2026-11-28T17:24Z. Paper only, not financial advice. Rules: engine/spike-radar2.config.json. Data window: 2026-02-15 to 2026-11-28 (events from 2026-05-01; the earlier weeks only build the baselines). Times are Berlin time in the CSV files.
+Run 2026-12-03T08:34Z. Paper only, not financial advice. Rules: engine/spike-radar2.config.json. Data window: 2026-02-15 to 2026-11-28 (events from 2026-05-01; the earlier weeks only build the baselines). Times are Berlin time in the CSV files.
 
 ## Read this first
 
