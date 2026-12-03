@@ -125,3 +125,15 @@
 {"id":"ORCA|ping-result|1796238900000","coin":"ORCA","wl":true,"type":"ping-result","t":1796238900000,"of":"ORCA|ping|1796238900000","spikeAt":null,"maxUp":0.0054,"seen":1796247733788}
 {"id":"ZEN|ping|1796243400000","coin":"ZEN","wl":true,"type":"ping","t":1796243400000,"price":3.824,"r":0.0084,"vm":2.25,"buy":0.73,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1796247733788}
 {"id":"NEAR|warn-simple|1796243400000","coin":"NEAR","type":"warn-simple","t":1796243400000,"lv":3.357,"dist":0.636,"seen":1796247733788}
+{"id":"ESP|warn-simple|1796184000000","coin":"ESP","type":"warn-simple","t":1796184000000,"lv":0.08082,"dist":0.532,"seen":1796333783438}
+{"id":"ESP|breakout|1796199300000","coin":"ESP","type":"breakout","t":1796199300000,"lv":0.08082,"close":0.08132,"vm":4.6,"tb":0.386,"atr4":0.002241583646638947,"simpleAt":1796184000000,"fullAt":null,"seen":1796333783438}
+{"id":"ESP|breakout-result|1796199300000","coin":"ESP","type":"breakout-result","t":1796199300000,"of":"ESP|breakout|1796199300000","spike":true,"spikeAt":1796222700000,"retest":"failed","seen":1796333783438}
+{"id":"ESP|retest-fail|1796200200000","coin":"ESP","type":"retest-fail","t":1796200200000,"of":"ESP|breakout|1796199300000","lv":0.08082,"seen":1796333783438}
+{"id":"SHELL|breakout|1796202000000","coin":"SHELL","type":"breakout","t":1796202000000,"lv":0.02981,"close":0.02982,"vm":1.97,"tb":0.758,"atr4":0.0008306185854925831,"simpleAt":1796141700000,"fullAt":null,"seen":1796333783438}
+{"id":"SHELL|breakout-result|1796202000000","coin":"SHELL","type":"breakout-result","t":1796202000000,"of":"SHELL|breakout|1796202000000","spike":false,"spikeAt":null,"retest":"failed","seen":1796333783438}
+{"id":"SHELL|retest-fail|1796202900000","coin":"SHELL","type":"retest-fail","t":1796202900000,"of":"SHELL|breakout|1796202000000","lv":0.02981,"seen":1796333783438}
+{"id":"BOME|breakout-result|1796215500000","coin":"BOME","type":"breakout-result","t":1796215500000,"of":"BOME|breakout|1796215500000","spike":false,"spikeAt":null,"retest":"failed","seen":1796333783438}
+{"id":"NEIRO|breakout-result|1796219100000","coin":"NEIRO","wl":true,"type":"breakout-result","t":1796219100000,"of":"NEIRO|breakout|1796219100000","spike":false,"spikeAt":null,"retest":"failed","seen":1796333783438}
+{"id":"SENT|breakout-result|1796219100000","coin":"SENT","type":"breakout-result","t":1796219100000,"of":"SENT|breakout|1796219100000","spike":false,"spikeAt":null,"retest":"failed","seen":1796333783438}
+{"id":"ORCA|breakout-result|1796223600000","coin":"ORCA","wl":true,"type":"breakout-result","t":1796223600000,"of":"ORCA|breakout|1796223600000","spike":false,"spikeAt":null,"retest":"failed","seen":1796333783438}
+{"id":"ZEN|ping-result|1796243400000","coin":"ZEN","wl":true,"type":"ping-result","t":1796243400000,"of":"ZEN|ping|1796243400000","spikeAt":null,"maxUp":0.0031,"seen":1796333783438}
