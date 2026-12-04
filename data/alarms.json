@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-04T07:52:43.085Z",
+ "heartbeat": "2026-12-04T13:32:08.870Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,33 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-04T13:32:08.870Z",
+   "focus": true,
+   "key": "ENA|touch-down|2026-12-04",
+   "coin": "ENA",
+   "type": "touch-down",
+   "text": "ENA dipped below the bear trigger 0.09620 today (low 0.09540) and is back above it (now 0.09860); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T13:32:08.870Z",
+   "focus": false,
+   "key": "NOT|touch-down|2026-12-04",
+   "coin": "NOT",
+   "type": "touch-down",
+   "text": "NOT dipped below the bear trigger 0.0002550 today (low 0.0002520) and is back above it (now 0.0002570); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T13:32:08.870Z",
+   "focus": false,
+   "key": "KERNEL|touch-down|2026-12-04",
+   "coin": "KERNEL",
+   "type": "touch-down",
+   "text": "KERNEL is trading below the bear trigger 0.03840 (now 0.03780); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-04T07:52:43.085Z",
    "focus": true,
@@ -2758,7 +2785,10 @@
   "DOGE|touch-down|2026-12-04": 1796370763085,
   "BONK|touch-down|2026-12-04": 1796370763085,
   "SUI|touch-down|2026-12-04": 1796370763085,
-  "CGPT|touch-down|2026-12-04": 1796370763085
+  "CGPT|touch-down|2026-12-04": 1796370763085,
+  "ENA|touch-down|2026-12-04": 1796391128870,
+  "NOT|touch-down|2026-12-04": 1796391128870,
+  "KERNEL|touch-down|2026-12-04": 1796391128870
  },
- "lastSuccess": "2026-12-04T07:52:43.085Z"
+ "lastSuccess": "2026-12-04T13:32:08.870Z"
 }
