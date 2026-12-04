@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-04T16:57:50.893Z",
+ "heartbeat": "2026-12-04T23:53:30.561Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,150 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-04T23:53:30.561Z",
+   "focus": true,
+   "key": "FLOKI|touch-down|2026-12-04",
+   "coin": "FLOKI",
+   "type": "touch-down",
+   "text": "FLOKI is trading below the bear trigger 0.00001454 (now 0.00001332); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T23:53:30.561Z",
+   "focus": true,
+   "key": "ETHFI|touch-down|2026-12-04",
+   "coin": "ETHFI",
+   "type": "touch-down",
+   "text": "ETHFI is trading below the bear trigger 0.4059 (now 0.3578); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T23:53:30.561Z",
+   "focus": true,
+   "key": "TRUMP|touch-down|2026-12-04",
+   "coin": "TRUMP",
+   "type": "touch-down",
+   "text": "TRUMP dipped below the bear trigger 0.6850 today (low 0.6250) and is back above it (now 0.6890); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T23:53:30.561Z",
+   "focus": true,
+   "key": "ILV|touch-down|2026-12-04",
+   "coin": "ILV",
+   "type": "touch-down",
+   "text": "ILV is trading below the bear trigger 1.980 (now 1.840); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T23:53:30.561Z",
+   "focus": false,
+   "key": "SOL|touch-down|2026-12-04",
+   "coin": "SOL",
+   "type": "touch-down",
+   "text": "SOL is trading below the bear trigger 62.350 (now 57.620); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T23:53:30.561Z",
+   "focus": false,
+   "key": "LDO|touch-down|2026-12-04",
+   "coin": "LDO",
+   "type": "touch-down",
+   "text": "LDO is trading below the bear trigger 0.2110 (now 0.1812); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T23:53:30.561Z",
+   "focus": false,
+   "key": "KAITO|touch-down|2026-12-04",
+   "coin": "KAITO",
+   "type": "touch-down",
+   "text": "KAITO is trading below the bear trigger 0.1380 (now 0.1149); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T23:53:30.561Z",
+   "focus": false,
+   "key": "FTT|touch-down|2026-12-04",
+   "coin": "FTT",
+   "type": "touch-down",
+   "text": "FTT is trading below the bear trigger 0.1545 (now 0.1433); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T23:53:30.561Z",
+   "focus": false,
+   "key": "NEIRO|touch-down|2026-12-04",
+   "coin": "NEIRO",
+   "type": "touch-down",
+   "text": "NEIRO is trading below the bear trigger 0.00004410 (now 0.00003645); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T23:53:30.561Z",
+   "focus": false,
+   "key": "NEWT|touch-down|2026-12-04",
+   "coin": "NEWT",
+   "type": "touch-down",
+   "text": "NEWT is trading below the bear trigger 0.03079 (now 0.02786); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T23:53:30.561Z",
+   "focus": false,
+   "key": "SAHARA|touch-down|2026-12-04",
+   "coin": "SAHARA",
+   "type": "touch-down",
+   "text": "SAHARA is trading below the bear trigger 0.004240 (now 0.003470); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T23:53:30.561Z",
+   "focus": false,
+   "key": "ZEN|touch-down|2026-12-04",
+   "coin": "ZEN",
+   "type": "touch-down",
+   "text": "ZEN is trading below the bear trigger 3.549 (now 3.166); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T23:53:30.561Z",
+   "focus": false,
+   "key": "ZEC|touch-up|2026-12-04",
+   "coin": "ZEC",
+   "type": "touch-up",
+   "text": "ZEC pushed above the bull trigger 979.78 today (high 984.18) and is back below it (now 908.30); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T23:53:30.561Z",
+   "focus": false,
+   "key": "DASH|touch-down|2026-12-04",
+   "coin": "DASH",
+   "type": "touch-down",
+   "text": "DASH is trading below the bear trigger 30.010 (now 27.970); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T23:53:30.561Z",
+   "focus": false,
+   "key": "CFX|touch-down|2026-12-04",
+   "coin": "CFX",
+   "type": "touch-down",
+   "text": "CFX is trading below the bear trigger 0.02836 (now 0.02514); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T23:53:30.561Z",
+   "focus": false,
+   "key": "PUMP|touch-down|2026-12-04",
+   "coin": "PUMP",
+   "type": "touch-down",
+   "text": "PUMP is trading below the bear trigger 0.002472 (now 0.002177); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-04T16:57:50.893Z",
    "focus": true,
@@ -2868,7 +3012,23 @@
   "MAGIC|touch-down|2026-12-04": 1796403470893,
   "ORCA|touch-down|2026-12-04": 1796403470893,
   "ZEN|touch-up|2026-12-04": 1796403470893,
-  "VIRTUAL|touch-down|2026-12-04": 1796403470893
+  "VIRTUAL|touch-down|2026-12-04": 1796403470893,
+  "FLOKI|touch-down|2026-12-04": 1796428410561,
+  "ETHFI|touch-down|2026-12-04": 1796428410561,
+  "TRUMP|touch-down|2026-12-04": 1796428410561,
+  "ILV|touch-down|2026-12-04": 1796428410561,
+  "SOL|touch-down|2026-12-04": 1796428410561,
+  "LDO|touch-down|2026-12-04": 1796428410561,
+  "KAITO|touch-down|2026-12-04": 1796428410561,
+  "FTT|touch-down|2026-12-04": 1796428410561,
+  "NEIRO|touch-down|2026-12-04": 1796428410561,
+  "NEWT|touch-down|2026-12-04": 1796428410561,
+  "SAHARA|touch-down|2026-12-04": 1796428410561,
+  "ZEN|touch-down|2026-12-04": 1796428410561,
+  "ZEC|touch-up|2026-12-04": 1796428410561,
+  "DASH|touch-down|2026-12-04": 1796428410561,
+  "CFX|touch-down|2026-12-04": 1796428410561,
+  "PUMP|touch-down|2026-12-04": 1796428410561
  },
- "lastSuccess": "2026-12-04T16:57:50.893Z"
+ "lastSuccess": "2026-12-04T23:53:30.561Z"
 }
