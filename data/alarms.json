@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-04T00:56:30.150Z",
+ "heartbeat": "2026-12-04T07:52:43.085Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,132 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-04T07:52:43.085Z",
+   "focus": true,
+   "key": "BTC|touch-down|2026-12-04",
+   "coin": "BTC",
+   "type": "touch-down",
+   "text": "BTC is trading below the bear trigger 50,855 (now 50,602); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T07:52:43.085Z",
+   "focus": true,
+   "key": "ETH|touch-down|2026-12-04",
+   "coin": "ETH",
+   "type": "touch-down",
+   "text": "ETH is trading below the bear trigger 1,603.23 (now 1,543.78); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T07:52:43.085Z",
+   "focus": true,
+   "key": "JASMY|touch-down|2026-12-04",
+   "coin": "JASMY",
+   "type": "touch-down",
+   "text": "JASMY is trading below the bear trigger 0.002930 (now 0.002890); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T07:52:43.085Z",
+   "focus": true,
+   "key": "PEPE|touch-down|2026-12-04",
+   "coin": "PEPE",
+   "type": "touch-down",
+   "text": "PEPE is trading below the bear trigger 0.000003260 (now 0.000003250); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T07:52:43.085Z",
+   "focus": true,
+   "key": "ZRO|touch-down|2026-12-04",
+   "coin": "ZRO",
+   "type": "touch-down",
+   "text": "ZRO is trading below the bear trigger 0.8930 (now 0.8800); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T07:52:43.085Z",
+   "focus": false,
+   "key": "XRP|touch-down|2026-12-04",
+   "coin": "XRP",
+   "type": "touch-down",
+   "text": "XRP is trading below the bear trigger 0.8359 (now 0.8300); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T07:52:43.085Z",
+   "focus": false,
+   "key": "FET|touch-down|2026-12-04",
+   "coin": "FET",
+   "type": "touch-down",
+   "text": "FET is trading below the bear trigger 0.1161 (now 0.1160); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T07:52:43.085Z",
+   "focus": false,
+   "key": "IO|touch-down|2026-12-04",
+   "coin": "IO",
+   "type": "touch-down",
+   "text": "IO is trading below the bear trigger 0.08400 (now 0.08280); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T07:52:43.085Z",
+   "focus": false,
+   "key": "DOT|touch-down|2026-12-04",
+   "coin": "DOT",
+   "type": "touch-down",
+   "text": "DOT is trading below the bear trigger 0.6140 (now 0.5990); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T07:52:43.085Z",
+   "focus": false,
+   "key": "TRB|touch-down|2026-12-04",
+   "coin": "TRB",
+   "type": "touch-down",
+   "text": "TRB is trading below the bear trigger 12.520 (now 12.500); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T07:52:43.085Z",
+   "focus": false,
+   "key": "DOGE|touch-down|2026-12-04",
+   "coin": "DOGE",
+   "type": "touch-down",
+   "text": "DOGE dipped below the bear trigger 0.05533 today (low 0.05511) and is back above it (now 0.05535); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T07:52:43.085Z",
+   "focus": false,
+   "key": "BONK|touch-down|2026-12-04",
+   "coin": "BONK",
+   "type": "touch-down",
+   "text": "BONK is trading below the bear trigger 0.000002000 (now 0.000001990); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T07:52:43.085Z",
+   "focus": false,
+   "key": "SUI|touch-down|2026-12-04",
+   "coin": "SUI",
+   "type": "touch-down",
+   "text": "SUI is trading below the bear trigger 0.6358 (now 0.6340); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T07:52:43.085Z",
+   "focus": false,
+   "key": "CGPT|touch-down|2026-12-04",
+   "coin": "CGPT",
+   "type": "touch-down",
+   "text": "CGPT is trading below the bear trigger 0.01155 (now 0.01140); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-04T00:56:30.150Z",
    "focus": true,
@@ -2618,7 +2744,21 @@
   "PUMP|brk-down|2026-12-03": 1796345790150,
   "VIRTUAL|close-down|2026-12-03": 1796345790150,
   "VIRTUAL|spike|2026-12-03": 1796345790150,
-  "VIRTUAL|struct-down|2026-12-03": 1796345790150
+  "VIRTUAL|struct-down|2026-12-03": 1796345790150,
+  "BTC|touch-down|2026-12-04": 1796370763085,
+  "ETH|touch-down|2026-12-04": 1796370763085,
+  "JASMY|touch-down|2026-12-04": 1796370763085,
+  "PEPE|touch-down|2026-12-04": 1796370763085,
+  "ZRO|touch-down|2026-12-04": 1796370763085,
+  "XRP|touch-down|2026-12-04": 1796370763085,
+  "FET|touch-down|2026-12-04": 1796370763085,
+  "IO|touch-down|2026-12-04": 1796370763085,
+  "DOT|touch-down|2026-12-04": 1796370763085,
+  "TRB|touch-down|2026-12-04": 1796370763085,
+  "DOGE|touch-down|2026-12-04": 1796370763085,
+  "BONK|touch-down|2026-12-04": 1796370763085,
+  "SUI|touch-down|2026-12-04": 1796370763085,
+  "CGPT|touch-down|2026-12-04": 1796370763085
  },
- "lastSuccess": "2026-12-04T00:56:30.150Z"
+ "lastSuccess": "2026-12-04T07:52:43.085Z"
 }
