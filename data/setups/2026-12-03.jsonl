@@ -291,3 +291,6 @@
 {"id":"INIT|ping|1796336100000","coin":"INIT","wl":true,"type":"ping","t":1796336100000,"price":0.11233,"r":0.0304,"vm":4.18,"buy":0.594,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1796382341537}
 {"id":"INIT|ping-result|1796336100000","coin":"INIT","wl":true,"type":"ping-result","t":1796336100000,"of":"INIT|ping|1796336100000","spikeAt":null,"maxUp":0.0515,"seen":1796382341537}
 {"id":"INIT|spike5|1796336100000","coin":"INIT","wl":true,"type":"spike5","t":1796336100000,"gain":0.0636,"seen":1796382341537}
+{"id":"CKB|entry|1796299200000","coin":"CKB","type":"entry","t":1796299200000,"of":"CKB|breakout|1796298300000","entry":0.00094,"stop":0.0008948604792856406,"target":0.001038751750492314,"rr":null,"costR":0.057,"full":false,"plain":true,"paper":false,"btc":"down","seen":1796413588708}
+{"id":"CKB|exit|1796300100000","coin":"CKB","type":"exit","t":1796300100000,"of":"CKB|entry|1796299200000","why":"stop","px":0.0008948604792856406,"r":-1,"r2":-1,"plain":true,"paper":false,"seen":1796413588708}
+{"id":"NEAR|breakout-result|1796308200000","coin":"NEAR","type":"breakout-result","t":1796308200000,"of":"NEAR|breakout|1796308200000","spike":false,"spikeAt":null,"retest":"failed","seen":1796413588708}
