@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-04T13:32:08.870Z",
+ "heartbeat": "2026-12-04T16:57:50.893Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,78 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-04T16:57:50.893Z",
+   "focus": true,
+   "key": "ORDI|touch-down|2026-12-04",
+   "coin": "ORDI",
+   "type": "touch-down",
+   "text": "ORDI dipped below the bear trigger 2.442 today (low 2.427) and is back above it (now 2.469); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T16:57:50.893Z",
+   "focus": false,
+   "key": "TIA|touch-down|2026-12-04",
+   "coin": "TIA",
+   "type": "touch-down",
+   "text": "TIA dipped below the bear trigger 0.2879 today (low 0.2852) and is back above it (now 0.2904); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T16:57:50.893Z",
+   "focus": false,
+   "key": "GRT|touch-down|2026-12-04",
+   "coin": "GRT",
+   "type": "touch-down",
+   "text": "GRT dipped below the bear trigger 0.01449 today (low 0.01448) and is back above it (now 0.01464); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T16:57:50.893Z",
+   "focus": false,
+   "key": "AIXBT|touch-down|2026-12-04",
+   "coin": "AIXBT",
+   "type": "touch-down",
+   "text": "AIXBT dipped below the bear trigger 0.01177 today (low 0.01170) and is back above it (now 0.01183); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T16:57:50.893Z",
+   "focus": false,
+   "key": "MAGIC|touch-down|2026-12-04",
+   "coin": "MAGIC",
+   "type": "touch-down",
+   "text": "MAGIC dipped below the bear trigger 0.06290 today (low 0.06260) and is back above it (now 0.06370); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T16:57:50.893Z",
+   "focus": false,
+   "key": "ORCA|touch-down|2026-12-04",
+   "coin": "ORCA",
+   "type": "touch-down",
+   "text": "ORCA dipped below the bear trigger 1.159 today (low 1.147) and is back above it (now 1.159); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T16:57:50.893Z",
+   "focus": false,
+   "key": "ZEN|touch-up|2026-12-04",
+   "coin": "ZEN",
+   "type": "touch-up",
+   "text": "ZEN is trading above the bull trigger 3.890 (now 3.922); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-04T16:57:50.893Z",
+   "focus": false,
+   "key": "VIRTUAL|touch-down|2026-12-04",
+   "coin": "VIRTUAL",
+   "type": "touch-down",
+   "text": "VIRTUAL dipped below the bear trigger 0.3127 today (low 0.3087) and is back above it (now 0.3147); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-04T13:32:08.870Z",
    "focus": true,
@@ -2788,7 +2860,15 @@
   "CGPT|touch-down|2026-12-04": 1796370763085,
   "ENA|touch-down|2026-12-04": 1796391128870,
   "NOT|touch-down|2026-12-04": 1796391128870,
-  "KERNEL|touch-down|2026-12-04": 1796391128870
+  "KERNEL|touch-down|2026-12-04": 1796391128870,
+  "ORDI|touch-down|2026-12-04": 1796403470893,
+  "TIA|touch-down|2026-12-04": 1796403470893,
+  "GRT|touch-down|2026-12-04": 1796403470893,
+  "AIXBT|touch-down|2026-12-04": 1796403470893,
+  "MAGIC|touch-down|2026-12-04": 1796403470893,
+  "ORCA|touch-down|2026-12-04": 1796403470893,
+  "ZEN|touch-up|2026-12-04": 1796403470893,
+  "VIRTUAL|touch-down|2026-12-04": 1796403470893
  },
- "lastSuccess": "2026-12-04T13:32:08.870Z"
+ "lastSuccess": "2026-12-04T16:57:50.893Z"
 }
