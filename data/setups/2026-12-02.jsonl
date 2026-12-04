@@ -137,3 +137,4 @@
 {"id":"SENT|breakout-result|1796219100000","coin":"SENT","type":"breakout-result","t":1796219100000,"of":"SENT|breakout|1796219100000","spike":false,"spikeAt":null,"retest":"failed","seen":1796333783438}
 {"id":"ORCA|breakout-result|1796223600000","coin":"ORCA","wl":true,"type":"breakout-result","t":1796223600000,"of":"ORCA|breakout|1796223600000","spike":false,"spikeAt":null,"retest":"failed","seen":1796333783438}
 {"id":"ZEN|ping-result|1796243400000","coin":"ZEN","wl":true,"type":"ping-result","t":1796243400000,"of":"ZEN|ping|1796243400000","spikeAt":null,"maxUp":0.0031,"seen":1796333783438}
+{"id":"MARSCOIN|retest-skip|1796231700000","coin":"MARSCOIN","type":"retest-skip","t":1796231700000,"of":"MARSCOIN|breakout|1796230800000","why":"R:R 1.2 to the 19-day high","seen":1796382341537}
