@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-05T07:27:35.811Z",
+ "heartbeat": "2026-12-05T10:39:52.344Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,15 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-05T10:39:52.344Z",
+   "focus": true,
+   "key": "ILV|touch-down|2026-12-05",
+   "coin": "ILV",
+   "type": "touch-down",
+   "text": "ILV dipped below the bear trigger 1.760 today (low 1.750) and is back above it (now 1.830); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-05T07:27:35.811Z",
    "focus": true,
@@ -2699,15 +2708,6 @@
    "type": "touch-down",
    "text": "AIXBT dipped below the bear trigger 0.01177 today (low 0.01163) and is back above it (now 0.01188); it needs a daily close to count",
    "strong": false
-  },
-  {
-   "at": "2026-12-03T12:03:26.925Z",
-   "focus": false,
-   "key": "MAGIC|touch-down|2026-12-03",
-   "coin": "MAGIC",
-   "type": "touch-down",
-   "text": "MAGIC dipped below the bear trigger 0.06290 today (low 0.06230) and is back above it (now 0.06480); it needs a daily close to count",
-   "strong": false
   }
  ],
  "fired": {
@@ -3164,7 +3164,8 @@
   "PUMP|brk-down|2026-12-04": 1796455655811,
   "VIRTUAL|close-down|2026-12-04": 1796455655811,
   "VIRTUAL|spike|2026-12-04": 1796455655811,
-  "VIRTUAL|brk-down|2026-12-04": 1796455655811
+  "VIRTUAL|brk-down|2026-12-04": 1796455655811,
+  "ILV|touch-down|2026-12-05": 1796467192344
  },
- "lastSuccess": "2026-12-05T07:27:35.811Z"
+ "lastSuccess": "2026-12-05T10:39:52.344Z"
 }
