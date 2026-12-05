@@ -289,3 +289,4 @@
 {"id":"VIRTUAL|ping|1796427000000","coin":"VIRTUAL","wl":true,"type":"ping","t":1796427000000,"price":0.2665,"r":0.0187,"vm":2.57,"buy":0.582,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1796437870352}
 {"id":"VIRTUAL|ping-result|1796427000000","coin":"VIRTUAL","wl":true,"type":"ping-result","t":1796427000000,"of":"VIRTUAL|ping|1796427000000","spikeAt":null,"maxUp":0.012,"seen":1796437870352}
 {"id":"SOMI|warn-simple|1796427900000","coin":"SOMI","type":"warn-simple","t":1796427900000,"lv":0.1293,"dist":0.923,"seen":1796437870352}
+{"id":"SOMI|breakout-result|1796379300000","coin":"SOMI","type":"breakout-result","t":1796379300000,"of":"SOMI|breakout|1796379300000","spike":false,"spikeAt":null,"retest":"failed","seen":1796472745986}
