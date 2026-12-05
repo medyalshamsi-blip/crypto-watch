@@ -290,3 +290,5 @@
 {"id":"VIRTUAL|ping-result|1796427000000","coin":"VIRTUAL","wl":true,"type":"ping-result","t":1796427000000,"of":"VIRTUAL|ping|1796427000000","spikeAt":null,"maxUp":0.012,"seen":1796437870352}
 {"id":"SOMI|warn-simple|1796427900000","coin":"SOMI","type":"warn-simple","t":1796427900000,"lv":0.1293,"dist":0.923,"seen":1796437870352}
 {"id":"SOMI|breakout-result|1796379300000","coin":"SOMI","type":"breakout-result","t":1796379300000,"of":"SOMI|breakout|1796379300000","spike":false,"spikeAt":null,"retest":"failed","seen":1796472745986}
+{"id":"ZEN|breakout-result|1796400900000","coin":"ZEN","wl":true,"type":"breakout-result","t":1796400900000,"of":"ZEN|breakout|1796400900000","spike":false,"spikeAt":null,"retest":"retest","seen":1796503192244}
+{"id":"ARB|breakout-result|1796404500000","coin":"ARB","type":"breakout-result","t":1796404500000,"of":"ARB|breakout|1796404500000","spike":false,"spikeAt":null,"retest":"failed","seen":1796503192244}
