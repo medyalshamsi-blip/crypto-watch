@@ -1,0 +1,5 @@
+{"id":"JASMY|spike5|1796429700000","coin":"JASMY","wl":true,"type":"spike5","t":1796429700000,"gain":0.0515,"seen":1796437870352}
+{"id":"ZRO|spike5|1796429700000","coin":"ZRO","wl":true,"type":"spike5","t":1796429700000,"gain":0.0703,"seen":1796437870352}
+{"id":"KAITO|ping|1796430600000","coin":"KAITO","wl":true,"type":"ping","t":1796430600000,"price":0.1144,"r":0.0097,"vm":2.43,"buy":0.408,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1796437870352}
+{"id":"KAITO|ping-result|1796430600000","coin":"KAITO","wl":true,"type":"ping-result","t":1796430600000,"of":"KAITO|ping|1796430600000","spikeAt":null,"maxUp":0.0079,"seen":1796437870352}
+{"id":"ORDI|ping|1796436000000","coin":"ORDI","wl":true,"type":"ping","t":1796436000000,"price":2.037,"r":0.0104,"vm":2.8,"buy":0.545,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1796437870352}

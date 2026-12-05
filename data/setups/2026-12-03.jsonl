@@ -294,3 +294,5 @@
 {"id":"CKB|entry|1796299200000","coin":"CKB","type":"entry","t":1796299200000,"of":"CKB|breakout|1796298300000","entry":0.00094,"stop":0.0008948604792856406,"target":0.001038751750492314,"rr":null,"costR":0.057,"full":false,"plain":true,"paper":false,"btc":"down","seen":1796413588708}
 {"id":"CKB|exit|1796300100000","coin":"CKB","type":"exit","t":1796300100000,"of":"CKB|entry|1796299200000","why":"stop","px":0.0008948604792856406,"r":-1,"r2":-1,"plain":true,"paper":false,"seen":1796413588708}
 {"id":"NEAR|breakout-result|1796308200000","coin":"NEAR","type":"breakout-result","t":1796308200000,"of":"NEAR|breakout|1796308200000","spike":false,"spikeAt":null,"retest":"failed","seen":1796413588708}
+{"id":"MOVR|warn-simple|1796313600000","coin":"MOVR","type":"warn-simple","t":1796313600000,"lv":0.877,"dist":0.809,"seen":1796437870352}
+{"id":"ARB|breakout-result|1796333400000","coin":"ARB","type":"breakout-result","t":1796333400000,"of":"ARB|breakout|1796333400000","spike":false,"spikeAt":null,"retest":"failed","seen":1796437870352}
