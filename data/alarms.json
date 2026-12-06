@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-06T10:19:28.866Z",
+ "heartbeat": "2026-12-06T18:52:40.110Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,15 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-06T18:52:40.110Z",
+   "focus": false,
+   "key": "MAGIC|touch-up|2026-12-06",
+   "coin": "MAGIC",
+   "type": "touch-up",
+   "text": "MAGIC pushed above the bull trigger 0.07080 today (high 0.07130) and is back below it (now 0.06930); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-06T00:57:42.380Z",
    "focus": true,
@@ -2699,15 +2708,6 @@
    "type": "spike",
    "text": "ZEN daily volume 2.0× its 20-day average on 2026-12-03, 48% taker buys, red candle",
    "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "ZEC|spike|2026-12-03",
-   "coin": "ZEC",
-   "type": "spike",
-   "text": "ZEC daily volume 3.3× its 20-day average on 2026-12-03, 53% taker buys, green candle; not bullish yet",
-   "strong": false
   }
  ],
  "fired": {
@@ -3214,7 +3214,8 @@
   "CFX|spike|2026-12-05": 1796518662380,
   "ONDO|spike|2026-12-05": 1796518662380,
   "PUMP|spike|2026-12-05": 1796518662380,
-  "VIRTUAL|spike|2026-12-05": 1796518662380
+  "VIRTUAL|spike|2026-12-05": 1796518662380,
+  "MAGIC|touch-up|2026-12-06": 1796583160110
  },
- "lastSuccess": "2026-12-06T10:19:28.866Z"
+ "lastSuccess": "2026-12-06T18:52:40.110Z"
 }
