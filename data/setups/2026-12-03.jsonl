@@ -297,3 +297,4 @@
 {"id":"MOVR|warn-simple|1796313600000","coin":"MOVR","type":"warn-simple","t":1796313600000,"lv":0.877,"dist":0.809,"seen":1796437870352}
 {"id":"ARB|breakout-result|1796333400000","coin":"ARB","type":"breakout-result","t":1796333400000,"of":"ARB|breakout|1796333400000","spike":false,"spikeAt":null,"retest":"failed","seen":1796437870352}
 {"id":"PIXEL|warn-simple|1796270400000","coin":"PIXEL","type":"warn-simple","t":1796270400000,"lv":0.00314,"dist":0.977,"seen":1796503192244}
+{"id":"ESP|breakout-result|1796314500000","coin":"ESP","type":"breakout-result","t":1796314500000,"of":"ESP|breakout|1796314500000","spike":false,"spikeAt":null,"retest":"failed","seen":1796558995054}
