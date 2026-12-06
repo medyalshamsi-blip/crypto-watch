@@ -1,0 +1,11 @@
+{"id":"ILV|ping|1796515200000","coin":"ILV","wl":true,"type":"ping","t":1796515200000,"price":1.83,"r":0.0223,"vm":2.78,"buy":0.999,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1796523950085}
+{"id":"ILV|ping-result|1796515200000","coin":"ILV","wl":true,"type":"ping-result","t":1796515200000,"of":"ILV|ping|1796515200000","spikeAt":null,"maxUp":0.0109,"seen":1796523950085}
+{"id":"HBAR|warn-simple|1796515200000","coin":"HBAR","type":"warn-simple","t":1796515200000,"lv":0.05596,"dist":0.974,"seen":1796523950085}
+{"id":"ZRO|ping|1796517000000","coin":"ZRO","wl":true,"type":"ping","t":1796517000000,"price":0.682,"r":0.0089,"vm":7.36,"buy":0.644,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1796523950085}
+{"id":"SAHARA|ping|1796517000000","coin":"SAHARA","wl":true,"type":"ping","t":1796517000000,"price":0.00343,"r":0.0148,"vm":7.57,"buy":0.749,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1796523950085}
+{"id":"FTT|ping|1796517900000","coin":"FTT","wl":true,"type":"ping","t":1796517900000,"price":0.1412,"r":0.021,"vm":2.42,"buy":0.984,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1796523950085}
+{"id":"INIT|ping|1796520600000","coin":"INIT","wl":true,"type":"ping","t":1796520600000,"price":0.1102,"r":0.012,"vm":2.35,"buy":0.311,"aboveVwap":true,"above16":true,"confirmed":false,"seen":1796523950085}
+{"id":"ZK|breakout|1796521500000","coin":"ZK","type":"breakout","t":1796521500000,"lv":0.00665,"close":0.00691,"vm":4.63,"tb":0.414,"atr4":0.0004460789096434483,"simpleAt":null,"fullAt":null,"seen":1796523950085}
+{"id":"ORCA|ping|1796522400000","coin":"ORCA","wl":true,"type":"ping","t":1796522400000,"price":1.076,"r":0.0084,"vm":2.11,"buy":0.749,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1796523950085}
+{"id":"ZK|retest-fail|1796522400000","coin":"ZK","type":"retest-fail","t":1796522400000,"of":"ZK|breakout|1796521500000","lv":0.00665,"seen":1796523950085}
+{"id":"币安人生|warn-simple|1796522400000","coin":"币安人生","type":"warn-simple","t":1796522400000,"lv":0.4992,"dist":0.901,"seen":1796523950085}
