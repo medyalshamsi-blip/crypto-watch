@@ -220,3 +220,4 @@
 {"id":"NOT|ping-result|1796598900000","coin":"NOT","wl":true,"type":"ping-result","t":1796598900000,"of":"NOT|ping|1796598900000","spikeAt":null,"maxUp":0.0133,"seen":1796611183456}
 {"id":"MAGIC|ping|1796600700000","coin":"MAGIC","wl":true,"type":"ping","t":1796600700000,"price":0.0711,"r":0.0172,"vm":4.49,"buy":0.561,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1796611183456}
 {"id":"MAGIC|ping-result|1796600700000","coin":"MAGIC","wl":true,"type":"ping-result","t":1796600700000,"of":"MAGIC|ping|1796600700000","spikeAt":1796602500000,"maxUp":0.0774,"seen":1796611183456}
+{"id":"SOMI|breakout-result|1796561100000","coin":"SOMI","type":"breakout-result","t":1796561100000,"of":"SOMI|breakout|1796561100000","spike":true,"spikeAt":1796614200000,"retest":"failed","seen":1796651188430}
