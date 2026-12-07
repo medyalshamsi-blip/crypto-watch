@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-06T18:52:40.110Z",
+ "heartbeat": "2026-12-07T01:11:35.623Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,96 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-07T01:11:35.623Z",
+   "focus": false,
+   "key": "MAGIC|close-up|2026-12-06",
+   "coin": "MAGIC",
+   "type": "close-up",
+   "text": "MAGIC closed 2026-12-06 at 0.07250, above the bull trigger 0.07080",
+   "strong": true
+  },
+  {
+   "at": "2026-12-07T01:11:35.623Z",
+   "focus": false,
+   "key": "MAGIC|struct-up|2026-12-06",
+   "coin": "MAGIC",
+   "type": "struct-up",
+   "text": "MAGIC daily CHoCH up: closed 2026-12-06 at 0.07250 above the swing at 0.07080",
+   "strong": true
+  },
+  {
+   "at": "2026-12-07T01:11:35.623Z",
+   "focus": true,
+   "key": "JASMY|spike|2026-12-06",
+   "coin": "JASMY",
+   "type": "spike",
+   "text": "JASMY daily volume 6.2× its 20-day average on 2026-12-06, 51% taker buys, green candle; not bullish yet",
+   "strong": false
+  },
+  {
+   "at": "2026-12-07T01:11:35.623Z",
+   "focus": true,
+   "key": "PEPE|spike|2026-12-06",
+   "coin": "PEPE",
+   "type": "spike",
+   "text": "PEPE daily volume 2.5× its 20-day average on 2026-12-06, 54% taker buys, green candle; not bullish yet",
+   "strong": false
+  },
+  {
+   "at": "2026-12-07T01:11:35.623Z",
+   "focus": true,
+   "key": "PEPE|brk-up|2026-12-06",
+   "coin": "PEPE",
+   "type": "brk-up",
+   "text": "PEPE daily breakout up through a support / resistance area on 2026-12-06, volume 2.5× average",
+   "strong": false
+  },
+  {
+   "at": "2026-12-07T01:11:35.623Z",
+   "focus": true,
+   "key": "ENA|brk-up|2026-12-06",
+   "coin": "ENA",
+   "type": "brk-up",
+   "text": "ENA daily breakout up through a support / resistance area on 2026-12-06, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-07T01:11:35.623Z",
+   "focus": false,
+   "key": "MAGIC|touch-up|2026-12-07",
+   "coin": "MAGIC",
+   "type": "touch-up",
+   "text": "MAGIC pushed above the bull trigger 0.07570 today (high 0.07660) and is back below it (now 0.07220); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-07T01:11:35.623Z",
+   "focus": false,
+   "key": "MAGIC|spike|2026-12-06",
+   "coin": "MAGIC",
+   "type": "spike",
+   "text": "MAGIC daily volume 2.3× its 20-day average on 2026-12-06, 48% taker buys, green candle; not bullish yet",
+   "strong": false
+  },
+  {
+   "at": "2026-12-07T01:11:35.623Z",
+   "focus": false,
+   "key": "MAGIC|brk-up|2026-12-06",
+   "coin": "MAGIC",
+   "type": "brk-up",
+   "text": "MAGIC daily breakout up through a support / resistance area on 2026-12-06, volume 2.3× average",
+   "strong": false
+  },
+  {
+   "at": "2026-12-07T01:11:35.623Z",
+   "focus": false,
+   "key": "PUMP|brk-up|2026-12-06",
+   "coin": "PUMP",
+   "type": "brk-up",
+   "text": "PUMP daily breakout up through a support / resistance area on 2026-12-06, on low volume",
+   "strong": false
+  },
   {
    "at": "2026-12-06T18:52:40.110Z",
    "focus": false,
@@ -2618,96 +2708,6 @@
    "type": "spike",
    "text": "NEIRO daily volume 2.4× its 20-day average on 2026-12-03, 50% taker buys, red candle",
    "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "NEWT|spike|2026-12-03",
-   "coin": "NEWT",
-   "type": "spike",
-   "text": "NEWT daily volume 2.3× its 20-day average on 2026-12-03, 48% taker buys, red candle",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "NEWT|struct-down|2026-12-03",
-   "coin": "NEWT",
-   "type": "struct-down",
-   "text": "NEWT daily BoS down: closed 2026-12-03 at 0.03287 below the swing at 0.03297",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "SAHARA|spike|2026-12-03",
-   "coin": "SAHARA",
-   "type": "spike",
-   "text": "SAHARA daily volume 2.7× its 20-day average on 2026-12-03, 48% taker buys, red candle",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "SUI|spike|2026-12-03",
-   "coin": "SUI",
-   "type": "spike",
-   "text": "SUI daily volume 2.8× its 20-day average on 2026-12-03, 50% taker buys, red candle; not bullish yet",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "GRT|spike|2026-12-03",
-   "coin": "GRT",
-   "type": "spike",
-   "text": "GRT daily volume 2.8× its 20-day average on 2026-12-03, 54% taker buys, red candle; not bullish yet",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "GRT|struct-down|2026-12-03",
-   "coin": "GRT",
-   "type": "struct-down",
-   "text": "GRT daily BoS down: closed 2026-12-03 at 0.01554 below the swing at 0.01563",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "GRT|brk-down|2026-12-03",
-   "coin": "GRT",
-   "type": "brk-down",
-   "text": "GRT daily breakout down through a support / resistance area on 2026-12-03, volume 2.8× average",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "MAGIC|brk-down|2026-12-03",
-   "coin": "MAGIC",
-   "type": "brk-down",
-   "text": "MAGIC daily breakout down through a support / resistance area on 2026-12-03, volume 1.6× average",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "ORCA|brk-down|2026-12-03",
-   "coin": "ORCA",
-   "type": "brk-down",
-   "text": "ORCA daily breakout down through a support / resistance area on 2026-12-03, on low volume",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "ZEN|spike|2026-12-03",
-   "coin": "ZEN",
-   "type": "spike",
-   "text": "ZEN daily volume 2.0× its 20-day average on 2026-12-03, 48% taker buys, red candle",
-   "strong": false
   }
  ],
  "fired": {
@@ -3215,7 +3215,17 @@
   "ONDO|spike|2026-12-05": 1796518662380,
   "PUMP|spike|2026-12-05": 1796518662380,
   "VIRTUAL|spike|2026-12-05": 1796518662380,
-  "MAGIC|touch-up|2026-12-06": 1796583160110
+  "MAGIC|touch-up|2026-12-06": 1796583160110,
+  "JASMY|spike|2026-12-06": 1796605895623,
+  "PEPE|spike|2026-12-06": 1796605895623,
+  "PEPE|brk-up|2026-12-06": 1796605895623,
+  "ENA|brk-up|2026-12-06": 1796605895623,
+  "MAGIC|close-up|2026-12-06": 1796605895623,
+  "MAGIC|touch-up|2026-12-07": 1796605895623,
+  "MAGIC|spike|2026-12-06": 1796605895623,
+  "MAGIC|struct-up|2026-12-06": 1796605895623,
+  "MAGIC|brk-up|2026-12-06": 1796605895623,
+  "PUMP|brk-up|2026-12-06": 1796605895623
  },
- "lastSuccess": "2026-12-06T18:52:40.110Z"
+ "lastSuccess": "2026-12-07T01:11:35.623Z"
 }
