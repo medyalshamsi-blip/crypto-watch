@@ -1,0 +1,12 @@
+{"id":"SOMI|warn-simple|1796688000000","coin":"SOMI","type":"warn-simple","t":1796688000000,"lv":0.1461,"dist":0.775,"seen":1796701079960}
+{"id":"KAITO|ping|1796688900000","coin":"KAITO","wl":true,"type":"ping","t":1796688900000,"price":0.1351,"r":0.0457,"vm":5.54,"buy":0.61,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1796701079960}
+{"id":"KAITO|ping-result|1796688900000","coin":"KAITO","wl":true,"type":"ping-result","t":1796688900000,"of":"KAITO|ping|1796688900000","spikeAt":null,"maxUp":0.0052,"seen":1796701079960}
+{"id":"TRUMP|ping|1796696100000","coin":"TRUMP","wl":true,"type":"ping","t":1796696100000,"price":0.764,"r":0.0173,"vm":2.05,"buy":0.376,"aboveVwap":true,"above16":true,"confirmed":false,"seen":1796701079960}
+{"id":"FTT|ping|1796696100000","coin":"FTT","wl":true,"type":"ping","t":1796696100000,"price":0.1511,"r":0.0182,"vm":6.42,"buy":0.731,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1796701079960}
+{"id":"KERNEL|ping|1796696100000","coin":"KERNEL","wl":true,"type":"ping","t":1796696100000,"price":0.0355,"r":0.0085,"vm":2.01,"buy":0.933,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1796701079960}
+{"id":"SAHARA|ping|1796696100000","coin":"SAHARA","wl":true,"type":"ping","t":1796696100000,"price":0.00372,"r":0.0109,"vm":3.68,"buy":0.851,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1796701079960}
+{"id":"ZEN|ping|1796696100000","coin":"ZEN","wl":true,"type":"ping","t":1796696100000,"price":3.341,"r":0.0078,"vm":3.12,"buy":0.319,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1796701079960}
+{"id":"DASH|ping|1796696100000","coin":"DASH","wl":true,"type":"ping","t":1796696100000,"price":29.94,"r":0.0101,"vm":4.14,"buy":0.479,"aboveVwap":true,"above16":true,"confirmed":false,"seen":1796701079960}
+{"id":"ZK|warn-simple|1796696100000","coin":"ZK","type":"warn-simple","t":1796696100000,"lv":0.00711,"dist":0.987,"seen":1796701079960}
+{"id":"1000CHEEMS|warn-simple|1796698800000","coin":"1000CHEEMS","type":"warn-simple","t":1796698800000,"lv":0.00038,"dist":0.97,"seen":1796701079960}
+{"id":"SOMI|breakout|1796700600000","coin":"SOMI","type":"breakout","t":1796700600000,"lv":0.1461,"close":0.1469,"vm":2.9,"tb":0.381,"atr4":0.006320665601697409,"simpleAt":1796688000000,"fullAt":null,"seen":1796701079960}

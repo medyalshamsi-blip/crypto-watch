@@ -221,3 +221,6 @@
 {"id":"MAGIC|ping|1796600700000","coin":"MAGIC","wl":true,"type":"ping","t":1796600700000,"price":0.0711,"r":0.0172,"vm":4.49,"buy":0.561,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1796611183456}
 {"id":"MAGIC|ping-result|1796600700000","coin":"MAGIC","wl":true,"type":"ping-result","t":1796600700000,"of":"MAGIC|ping|1796600700000","spikeAt":1796602500000,"maxUp":0.0774,"seen":1796611183456}
 {"id":"SOMI|breakout-result|1796561100000","coin":"SOMI","type":"breakout-result","t":1796561100000,"of":"SOMI|breakout|1796561100000","spike":true,"spikeAt":1796614200000,"retest":"failed","seen":1796651188430}
+{"id":"STRK|breakout-result|1796565600000","coin":"STRK","type":"breakout-result","t":1796565600000,"of":"STRK|breakout|1796565600000","spike":false,"spikeAt":null,"retest":"failed","seen":1796701079960}
+{"id":"ALGO|breakout-result|1796573700000","coin":"ALGO","type":"breakout-result","t":1796573700000,"of":"ALGO|breakout|1796573700000","spike":false,"spikeAt":null,"retest":"failed","seen":1796701079960}
+{"id":"ACT|breakout-result|1796590800000","coin":"ACT","type":"breakout-result","t":1796590800000,"of":"ACT|breakout|1796590800000","spike":false,"spikeAt":null,"retest":"failed","seen":1796701079960}
