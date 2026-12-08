@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-07T11:29:48.293Z",
+ "heartbeat": "2026-12-08T00:47:50.812Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,87 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-08T00:47:50.812Z",
+   "focus": true,
+   "key": "JASMY|spike|2026-12-07",
+   "coin": "JASMY",
+   "type": "spike",
+   "text": "JASMY daily volume 2.3× its 20-day average on 2026-12-07, 50% taker buys, red candle",
+   "strong": false
+  },
+  {
+   "at": "2026-12-08T00:47:50.812Z",
+   "focus": true,
+   "key": "JASMY|brk-down|2026-12-07",
+   "coin": "JASMY",
+   "type": "brk-down",
+   "text": "JASMY daily breakout down through a support / resistance area on 2026-12-07, volume 2.3× average",
+   "strong": false
+  },
+  {
+   "at": "2026-12-08T00:47:50.812Z",
+   "focus": true,
+   "key": "PEPE|brk-up|2026-12-07",
+   "coin": "PEPE",
+   "type": "brk-up",
+   "text": "PEPE daily breakout up through a support / resistance area on 2026-12-07, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-08T00:47:50.812Z",
+   "focus": true,
+   "key": "ENA|brk-down|2026-12-07",
+   "coin": "ENA",
+   "type": "brk-down",
+   "text": "ENA daily breakout down through a support / resistance area on 2026-12-07, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-08T00:47:50.812Z",
+   "focus": true,
+   "key": "ETHFI|brk-down|2026-12-07",
+   "coin": "ETHFI",
+   "type": "brk-down",
+   "text": "ETHFI daily breakout down through a support / resistance area on 2026-12-07, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-08T00:47:50.812Z",
+   "focus": false,
+   "key": "GRT|brk-up|2026-12-07",
+   "coin": "GRT",
+   "type": "brk-up",
+   "text": "GRT daily breakout up through a support / resistance area on 2026-12-07, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-08T00:47:50.812Z",
+   "focus": false,
+   "key": "AIXBT|spike|2026-12-07",
+   "coin": "AIXBT",
+   "type": "spike",
+   "text": "AIXBT daily volume 2.1× its 20-day average on 2026-12-07, 56% taker buys, green candle; not bullish yet",
+   "strong": false
+  },
+  {
+   "at": "2026-12-08T00:47:50.812Z",
+   "focus": false,
+   "key": "ORCA|brk-down|2026-12-07",
+   "coin": "ORCA",
+   "type": "brk-down",
+   "text": "ORCA daily breakout down through a support / resistance area on 2026-12-07, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-08T00:47:50.812Z",
+   "focus": false,
+   "key": "ZEC|brk-down|2026-12-07",
+   "coin": "ZEC",
+   "type": "brk-down",
+   "text": "ZEC daily breakout down through a support / resistance area on 2026-12-07, on low volume",
+   "strong": false
+  },
   {
    "at": "2026-12-07T01:11:35.623Z",
    "focus": false,
@@ -2627,87 +2708,6 @@
    "type": "spike",
    "text": "TIA daily volume 3.1× its 20-day average on 2026-12-03, 47% taker buys, red candle",
    "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "TIA|struct-down|2026-12-03",
-   "coin": "TIA",
-   "type": "struct-down",
-   "text": "TIA daily BoS down: closed 2026-12-03 at 0.3076 below the swing at 0.3168",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "TIA|brk-down|2026-12-03",
-   "coin": "TIA",
-   "type": "brk-down",
-   "text": "TIA daily breakout down through a support / resistance area on 2026-12-03, volume 3.1× average",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "KAITO|spike|2026-12-03",
-   "coin": "KAITO",
-   "type": "spike",
-   "text": "KAITO daily volume 2.5× its 20-day average on 2026-12-03, 51% taker buys, red candle; not bullish yet",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "TRB|spike|2026-12-03",
-   "coin": "TRB",
-   "type": "spike",
-   "text": "TRB daily volume 3.6× its 20-day average on 2026-12-03, 45% taker buys, red candle",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "TRB|brk-down|2026-12-03",
-   "coin": "TRB",
-   "type": "brk-down",
-   "text": "TRB daily breakout down through a support / resistance area on 2026-12-03, volume 3.6× average",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "DOGE|spike|2026-12-03",
-   "coin": "DOGE",
-   "type": "spike",
-   "text": "DOGE daily volume 2.6× its 20-day average on 2026-12-03, 50% taker buys, red candle",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "FTT|struct-down|2026-12-03",
-   "coin": "FTT",
-   "type": "struct-down",
-   "text": "FTT daily BoS down: closed 2026-12-03 at 0.1699 below the swing at 0.1767",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "KERNEL|brk-down|2026-12-03",
-   "coin": "KERNEL",
-   "type": "brk-down",
-   "text": "KERNEL daily breakout down through a support / resistance area on 2026-12-03, on low volume",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "NEIRO|spike|2026-12-03",
-   "coin": "NEIRO",
-   "type": "spike",
-   "text": "NEIRO daily volume 2.4× its 20-day average on 2026-12-03, 50% taker buys, red candle",
-   "strong": false
   }
  ],
  "fired": {
@@ -3225,7 +3225,16 @@
   "MAGIC|spike|2026-12-06": 1796605895623,
   "MAGIC|struct-up|2026-12-06": 1796605895623,
   "MAGIC|brk-up|2026-12-06": 1796605895623,
-  "PUMP|brk-up|2026-12-06": 1796605895623
+  "PUMP|brk-up|2026-12-06": 1796605895623,
+  "JASMY|spike|2026-12-07": 1796690870812,
+  "JASMY|brk-down|2026-12-07": 1796690870812,
+  "PEPE|brk-up|2026-12-07": 1796690870812,
+  "ENA|brk-down|2026-12-07": 1796690870812,
+  "ETHFI|brk-down|2026-12-07": 1796690870812,
+  "GRT|brk-up|2026-12-07": 1796690870812,
+  "AIXBT|spike|2026-12-07": 1796690870812,
+  "ORCA|brk-down|2026-12-07": 1796690870812,
+  "ZEC|brk-down|2026-12-07": 1796690870812
  },
- "lastSuccess": "2026-12-07T11:29:48.293Z"
+ "lastSuccess": "2026-12-08T00:47:50.812Z"
 }
