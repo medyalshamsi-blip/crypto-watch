@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-08T00:47:50.812Z",
+ "heartbeat": "2026-12-08T10:46:35.898Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,24 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-08T10:46:35.898Z",
+   "focus": true,
+   "key": "INIT|touch-up|2026-12-08",
+   "coin": "INIT",
+   "type": "touch-up",
+   "text": "INIT is trading above the bull trigger 0.1245 (now 0.1297); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-08T10:46:35.898Z",
+   "focus": false,
+   "key": "MAGIC|touch-up|2026-12-08",
+   "coin": "MAGIC",
+   "type": "touch-up",
+   "text": "MAGIC pushed above the bull trigger 0.07700 today (high 0.07760) and is back below it (now 0.07580); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-08T00:47:50.812Z",
    "focus": true,
@@ -2690,24 +2708,6 @@
    "type": "struct-down",
    "text": "LDO daily BoS down: closed 2026-12-03 at 0.2250 below the swing at 0.2260",
    "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "LDO|brk-down|2026-12-03",
-   "coin": "LDO",
-   "type": "brk-down",
-   "text": "LDO daily breakout down through a support / resistance area on 2026-12-03, volume 2.4× average",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "TIA|spike|2026-12-03",
-   "coin": "TIA",
-   "type": "spike",
-   "text": "TIA daily volume 3.1× its 20-day average on 2026-12-03, 47% taker buys, red candle",
-   "strong": false
   }
  ],
  "fired": {
@@ -3234,7 +3234,9 @@
   "GRT|brk-up|2026-12-07": 1796690870812,
   "AIXBT|spike|2026-12-07": 1796690870812,
   "ORCA|brk-down|2026-12-07": 1796690870812,
-  "ZEC|brk-down|2026-12-07": 1796690870812
+  "ZEC|brk-down|2026-12-07": 1796690870812,
+  "INIT|touch-up|2026-12-08": 1796726795898,
+  "MAGIC|touch-up|2026-12-08": 1796726795898
  },
- "lastSuccess": "2026-12-08T00:47:50.812Z"
+ "lastSuccess": "2026-12-08T10:46:35.898Z"
 }
