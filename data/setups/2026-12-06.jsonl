@@ -224,3 +224,4 @@
 {"id":"STRK|breakout-result|1796565600000","coin":"STRK","type":"breakout-result","t":1796565600000,"of":"STRK|breakout|1796565600000","spike":false,"spikeAt":null,"retest":"failed","seen":1796701079960}
 {"id":"ALGO|breakout-result|1796573700000","coin":"ALGO","type":"breakout-result","t":1796573700000,"of":"ALGO|breakout|1796573700000","spike":false,"spikeAt":null,"retest":"failed","seen":1796701079960}
 {"id":"ACT|breakout-result|1796590800000","coin":"ACT","type":"breakout-result","t":1796590800000,"of":"ACT|breakout|1796590800000","spike":false,"spikeAt":null,"retest":"failed","seen":1796701079960}
+{"id":"BTTC|warn-simple|1796587200000","coin":"BTTC","type":"warn-simple","t":1796587200000,"lv":2.9e-7,"dist":0.754,"seen":1796828540514}

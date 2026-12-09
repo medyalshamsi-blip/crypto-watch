@@ -163,3 +163,5 @@
 {"id":"SAGA|breakout|1796769000000","coin":"SAGA","type":"breakout","t":1796769000000,"lv":0.0143,"close":0.01434,"vm":1.68,"tb":0.468,"atr4":0.0005345356705483891,"simpleAt":1796764500000,"fullAt":null,"seen":1796781349643}
 {"id":"SAGA|breakout-result|1796769000000","coin":"SAGA","type":"breakout-result","t":1796769000000,"of":"SAGA|breakout|1796769000000","spike":true,"spikeAt":1796770800000,"retest":"failed","seen":1796781349643}
 {"id":"SAGA|retest-fail|1796769900000","coin":"SAGA","type":"retest-fail","t":1796769900000,"of":"SAGA|breakout|1796769000000","lv":0.0143,"seen":1796781349643}
+{"id":"MAGIC|breakout-result|1796706900000","coin":"MAGIC","wl":true,"type":"breakout-result","t":1796706900000,"of":"MAGIC|breakout|1796706900000","spike":false,"spikeAt":null,"retest":"failed","seen":1796828540514}
+{"id":"BTTC|warn-simple|1796728500000","coin":"BTTC","type":"warn-simple","t":1796728500000,"lv":3.1e-7,"dist":0.78,"seen":1796828540514}
