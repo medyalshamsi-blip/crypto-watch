@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-08T10:46:35.898Z",
+ "heartbeat": "2026-12-09T00:04:17.415Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,96 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-09T00:04:17.415Z",
+   "focus": true,
+   "key": "INIT|close-up|2026-12-08",
+   "coin": "INIT",
+   "type": "close-up",
+   "text": "INIT closed 2026-12-08 at 0.1428, above the bull trigger 0.1245",
+   "strong": true
+  },
+  {
+   "at": "2026-12-09T00:04:17.415Z",
+   "focus": true,
+   "key": "INIT|spike|2026-12-08",
+   "coin": "INIT",
+   "type": "spike",
+   "text": "INIT daily volume 2.1× its 20-day average on 2026-12-08, 49% taker buys, green candle",
+   "strong": false
+  },
+  {
+   "at": "2026-12-09T00:04:17.415Z",
+   "focus": true,
+   "key": "INIT|struct-up|2026-12-08",
+   "coin": "INIT",
+   "type": "struct-up",
+   "text": "INIT daily BoS up: closed 2026-12-08 at 0.1428 above the swing at 0.1245",
+   "strong": false
+  },
+  {
+   "at": "2026-12-09T00:04:17.415Z",
+   "focus": true,
+   "key": "INIT|brk-up|2026-12-08",
+   "coin": "INIT",
+   "type": "brk-up",
+   "text": "INIT daily breakout up through a support / resistance area on 2026-12-08, volume 2.1× average",
+   "strong": false
+  },
+  {
+   "at": "2026-12-09T00:04:17.415Z",
+   "focus": true,
+   "key": "ENA|spike|2026-12-08",
+   "coin": "ENA",
+   "type": "spike",
+   "text": "ENA daily volume 3.3× its 20-day average on 2026-12-08, 49% taker buys, green candle; not bullish yet",
+   "strong": false
+  },
+  {
+   "at": "2026-12-09T00:04:17.415Z",
+   "focus": true,
+   "key": "ENA|brk-up|2026-12-08",
+   "coin": "ENA",
+   "type": "brk-up",
+   "text": "ENA daily breakout up through a support / resistance area on 2026-12-08, volume 3.3× average",
+   "strong": false
+  },
+  {
+   "at": "2026-12-09T00:04:17.415Z",
+   "focus": false,
+   "key": "KAITO|spike|2026-12-08",
+   "coin": "KAITO",
+   "type": "spike",
+   "text": "KAITO daily volume 4.0× its 20-day average on 2026-12-08, 51% taker buys, red candle; not bullish yet",
+   "strong": false
+  },
+  {
+   "at": "2026-12-09T00:04:17.415Z",
+   "focus": false,
+   "key": "GRT|brk-down|2026-12-08",
+   "coin": "GRT",
+   "type": "brk-down",
+   "text": "GRT daily breakout down through a support / resistance area on 2026-12-08, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-09T00:04:17.415Z",
+   "focus": false,
+   "key": "MAGIC|brk-down|2026-12-08",
+   "coin": "MAGIC",
+   "type": "brk-down",
+   "text": "MAGIC daily breakout down through a support / resistance area on 2026-12-08, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-09T00:04:17.415Z",
+   "focus": false,
+   "key": "CFX|spike|2026-12-08",
+   "coin": "CFX",
+   "type": "spike",
+   "text": "CFX daily volume 2.4× its 20-day average on 2026-12-08, 51% taker buys, green candle; not bullish yet",
+   "strong": false
+  },
   {
    "at": "2026-12-08T10:46:35.898Z",
    "focus": true,
@@ -2618,96 +2708,6 @@
    "type": "struct-down",
    "text": "XRP daily BoS down: closed 2026-12-03 at 0.8506 below the swing at 0.9148",
    "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "XRP|brk-down|2026-12-03",
-   "coin": "XRP",
-   "type": "brk-down",
-   "text": "XRP daily breakout down out of the 20-day range on 2026-12-03, volume 3.6× average",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "NOT|struct-down|2026-12-03",
-   "coin": "NOT",
-   "type": "struct-down",
-   "text": "NOT daily BoS down: closed 2026-12-03 at 0.0002680 below the swing at 0.0002710",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "TAO|touch-down|2026-12-04",
-   "coin": "TAO",
-   "type": "touch-down",
-   "text": "TAO dipped below the bear trigger 175.70 today (low 175.50) and is back above it (now 176.20); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "TAO|spike|2026-12-03",
-   "coin": "TAO",
-   "type": "spike",
-   "text": "TAO daily volume 3.0× its 20-day average on 2026-12-03, 49% taker buys, red candle",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "IO|spike|2026-12-03",
-   "coin": "IO",
-   "type": "spike",
-   "text": "IO daily volume 2.3× its 20-day average on 2026-12-03, 48% taker buys, red candle",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "IO|struct-down|2026-12-03",
-   "coin": "IO",
-   "type": "struct-down",
-   "text": "IO daily BoS down: closed 2026-12-03 at 0.08810 below the swing at 0.09140",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "IO|brk-down|2026-12-03",
-   "coin": "IO",
-   "type": "brk-down",
-   "text": "IO daily breakout down out of the 20-day range on 2026-12-03, volume 2.3× average",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "DOT|spike|2026-12-03",
-   "coin": "DOT",
-   "type": "spike",
-   "text": "DOT daily volume 4.3× its 20-day average on 2026-12-03, 46% taker buys, red candle",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "LDO|spike|2026-12-03",
-   "coin": "LDO",
-   "type": "spike",
-   "text": "LDO daily volume 2.4× its 20-day average on 2026-12-03, 52% taker buys, red candle; not bullish yet",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "LDO|struct-down|2026-12-03",
-   "coin": "LDO",
-   "type": "struct-down",
-   "text": "LDO daily BoS down: closed 2026-12-03 at 0.2250 below the swing at 0.2260",
-   "strong": false
   }
  ],
  "fired": {
@@ -3236,7 +3236,17 @@
   "ORCA|brk-down|2026-12-07": 1796690870812,
   "ZEC|brk-down|2026-12-07": 1796690870812,
   "INIT|touch-up|2026-12-08": 1796726795898,
-  "MAGIC|touch-up|2026-12-08": 1796726795898
+  "MAGIC|touch-up|2026-12-08": 1796726795898,
+  "INIT|close-up|2026-12-08": 1796774657415,
+  "INIT|spike|2026-12-08": 1796774657415,
+  "INIT|struct-up|2026-12-08": 1796774657415,
+  "INIT|brk-up|2026-12-08": 1796774657415,
+  "ENA|spike|2026-12-08": 1796774657415,
+  "ENA|brk-up|2026-12-08": 1796774657415,
+  "KAITO|spike|2026-12-08": 1796774657415,
+  "GRT|brk-down|2026-12-08": 1796774657415,
+  "MAGIC|brk-down|2026-12-08": 1796774657415,
+  "CFX|spike|2026-12-08": 1796774657415
  },
- "lastSuccess": "2026-12-08T10:46:35.898Z"
+ "lastSuccess": "2026-12-09T00:04:17.415Z"
 }
