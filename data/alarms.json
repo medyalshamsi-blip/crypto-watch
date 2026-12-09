@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-09T11:02:05.351Z",
+ "heartbeat": "2026-12-09T14:46:54.546Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,24 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-09T14:46:54.546Z",
+   "focus": false,
+   "key": "XRP|touch-up|2026-12-09",
+   "coin": "XRP",
+   "type": "touch-up",
+   "text": "XRP is trading above the bull trigger 0.8162 (now 0.8200); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-09T14:46:54.546Z",
+   "focus": false,
+   "key": "SUI|touch-up|2026-12-09",
+   "coin": "SUI",
+   "type": "touch-up",
+   "text": "SUI is trading above the bull trigger 0.6051 (now 0.6078); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-09T11:02:05.351Z",
    "focus": true,
@@ -2690,24 +2708,6 @@
    "type": "spike",
    "text": "ORDI daily volume 2.2× its 20-day average on 2026-12-03, 50% taker buys, red candle",
    "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": true,
-   "key": "ORDI|brk-down|2026-12-03",
-   "coin": "ORDI",
-   "type": "brk-down",
-   "text": "ORDI daily breakout down through a support / resistance area on 2026-12-03, volume 2.2× average",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": true,
-   "key": "ILV|struct-down|2026-12-03",
-   "coin": "ILV",
-   "type": "struct-down",
-   "text": "ILV daily BoS down: closed 2026-12-03 at 2.100 below the swing at 2.130",
-   "strong": false
   }
  ],
  "fired": {
@@ -3250,7 +3250,9 @@
   "BTC|touch-up|2026-12-09": 1796814125351,
   "ENA|touch-up|2026-12-09": 1796814125351,
   "FET|touch-down|2026-12-09": 1796814125351,
-  "ONDO|touch-up|2026-12-09": 1796814125351
+  "ONDO|touch-up|2026-12-09": 1796814125351,
+  "XRP|touch-up|2026-12-09": 1796827614546,
+  "SUI|touch-up|2026-12-09": 1796827614546
  },
- "lastSuccess": "2026-12-09T11:02:05.351Z"
+ "lastSuccess": "2026-12-09T14:46:54.546Z"
 }
