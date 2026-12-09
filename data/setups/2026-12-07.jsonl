@@ -156,3 +156,4 @@
 {"id":"ZEC|ping|1796686200000","coin":"ZEC","wl":true,"type":"ping","t":1796686200000,"price":758.44,"r":0.0112,"vm":2.36,"buy":0.811,"aboveVwap":false,"above16":true,"confirmed":false,"seen":1796701079960}
 {"id":"ZEC|ping-result|1796686200000","coin":"ZEC","wl":true,"type":"ping-result","t":1796686200000,"of":"ZEC|ping|1796686200000","spikeAt":null,"maxUp":0.0007,"seen":1796701079960}
 {"id":"币安人生|breakout-result|1796626800000","coin":"币安人生","type":"breakout-result","t":1796626800000,"of":"币安人生|breakout|1796626800000","spike":false,"spikeAt":null,"retest":"retest","seen":1796744340416}
+{"id":"MEGA|breakout-result|1796658300000","coin":"MEGA","type":"breakout-result","t":1796658300000,"of":"MEGA|breakout|1796658300000","spike":false,"spikeAt":null,"retest":"retest","seen":1796781349643}
