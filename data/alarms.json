@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-09T00:04:17.415Z",
+ "heartbeat": "2026-12-09T11:02:05.351Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,42 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-09T11:02:05.351Z",
+   "focus": true,
+   "key": "BTC|touch-up|2026-12-09",
+   "coin": "BTC",
+   "type": "touch-up",
+   "text": "BTC pushed above the bull trigger 48,767 today (high 49,242) and is back below it (now 48,695); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-09T11:02:05.351Z",
+   "focus": true,
+   "key": "ENA|touch-up|2026-12-09",
+   "coin": "ENA",
+   "type": "touch-up",
+   "text": "ENA pushed above the bull trigger 0.1112 today (high 0.1127) and is back below it (now 0.1031); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-09T11:02:05.351Z",
+   "focus": false,
+   "key": "FET|touch-down|2026-12-09",
+   "coin": "FET",
+   "type": "touch-down",
+   "text": "FET is trading below the bear trigger 0.08670 (now 0.08160); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-09T11:02:05.351Z",
+   "focus": false,
+   "key": "ONDO|touch-up|2026-12-09",
+   "coin": "ONDO",
+   "type": "touch-up",
+   "text": "ONDO pushed above the bull trigger 0.2386 today (high 0.2387) and is back below it (now 0.2307); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-09T00:04:17.415Z",
    "focus": true,
@@ -2672,42 +2708,6 @@
    "type": "struct-down",
    "text": "ILV daily BoS down: closed 2026-12-03 at 2.100 below the swing at 2.130",
    "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "SOL|spike|2026-12-03",
-   "coin": "SOL",
-   "type": "spike",
-   "text": "SOL daily volume 3.2× its 20-day average on 2026-12-03, 54% taker buys, red candle; not bullish yet",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "SOL|struct-down|2026-12-03",
-   "coin": "SOL",
-   "type": "struct-down",
-   "text": "SOL daily BoS down: closed 2026-12-03 at 68.760 below the swing at 69.120",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "XRP|spike|2026-12-03",
-   "coin": "XRP",
-   "type": "spike",
-   "text": "XRP daily volume 3.6× its 20-day average on 2026-12-03, 40% taker buys, red candle",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T00:56:30.150Z",
-   "focus": false,
-   "key": "XRP|struct-down|2026-12-03",
-   "coin": "XRP",
-   "type": "struct-down",
-   "text": "XRP daily BoS down: closed 2026-12-03 at 0.8506 below the swing at 0.9148",
-   "strong": false
   }
  ],
  "fired": {
@@ -3246,7 +3246,11 @@
   "KAITO|spike|2026-12-08": 1796774657415,
   "GRT|brk-down|2026-12-08": 1796774657415,
   "MAGIC|brk-down|2026-12-08": 1796774657415,
-  "CFX|spike|2026-12-08": 1796774657415
+  "CFX|spike|2026-12-08": 1796774657415,
+  "BTC|touch-up|2026-12-09": 1796814125351,
+  "ENA|touch-up|2026-12-09": 1796814125351,
+  "FET|touch-down|2026-12-09": 1796814125351,
+  "ONDO|touch-up|2026-12-09": 1796814125351
  },
- "lastSuccess": "2026-12-09T00:04:17.415Z"
+ "lastSuccess": "2026-12-09T11:02:05.351Z"
 }
