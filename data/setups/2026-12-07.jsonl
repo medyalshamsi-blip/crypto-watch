@@ -157,3 +157,7 @@
 {"id":"ZEC|ping-result|1796686200000","coin":"ZEC","wl":true,"type":"ping-result","t":1796686200000,"of":"ZEC|ping|1796686200000","spikeAt":null,"maxUp":0.0007,"seen":1796701079960}
 {"id":"币安人生|breakout-result|1796626800000","coin":"币安人生","type":"breakout-result","t":1796626800000,"of":"币安人生|breakout|1796626800000","spike":false,"spikeAt":null,"retest":"retest","seen":1796744340416}
 {"id":"MEGA|breakout-result|1796658300000","coin":"MEGA","type":"breakout-result","t":1796658300000,"of":"MEGA|breakout|1796658300000","spike":false,"spikeAt":null,"retest":"retest","seen":1796781349643}
+{"id":"XVG|warn-simple|1796649300000","coin":"XVG","type":"warn-simple","t":1796649300000,"lv":0.001668,"dist":0.704,"seen":1796881672051}
+{"id":"XVG|breakout|1796658300000","coin":"XVG","type":"breakout","t":1796658300000,"lv":0.001668,"close":0.001678,"vm":1.56,"tb":0.483,"atr4":0.00010234095782875105,"simpleAt":1796649300000,"fullAt":null,"seen":1796881672051}
+{"id":"XVG|breakout-result|1796658300000","coin":"XVG","type":"breakout-result","t":1796658300000,"of":"XVG|breakout|1796658300000","spike":false,"spikeAt":null,"retest":"failed","seen":1796881672051}
+{"id":"XVG|retest-fail|1796659200000","coin":"XVG","type":"retest-fail","t":1796659200000,"of":"XVG|breakout|1796658300000","lv":0.001668,"seen":1796881672051}
