@@ -79,7 +79,32 @@ const VR = (() => {
     const pc = (a, b) => b ? Math.round(a / b * 1000) / 10 : null, f = b => ({ n: b.n, up5Pct: pc(b.up, b.n), dn5Pct: pc(b.dn, b.n), closeUpPct: pc(b.close, b.n) });
     return { confirmed: f(C), confirmedDn: f(Cd), base: f(B) };
   }
-  const api = { P, M15, H1, events, groups, stages, scan, track };
+  // Round 16. Which +/-5% came first inside the next outBars candles after candle j: 1 up, -1 down, 0 both inside one candle, null neither.
+  function firstHit(d, j, p = P) {
+    const c0 = d.c[j];
+    for (let k = j + 1; k <= j + p.outBars; k++) { const u = d.h[k] / c0 - 1 >= p.outThr, w = d.l[k] / c0 - 1 <= -p.outThr; if (u && w) return 0; if (u) return 1; if (w) return -1; }
+    return null;
+  }
+  // The honest version of track(): one confirmation per coin, day and colour, days with more than crashMin confirmations of one colour left out
+  // (a market-wide sell-off or squeeze is one event, not hundreds of signals), and "right first" against "wrong first" instead of "+5% sometime".
+  // items: [{ s, d, n, res }]. Base: every 4th candle of the same coins, up first and down first.
+  function trackClean(items, p = P, crashMin = 60) {
+    const rows = [], base = { n: 0, up: 0, dn: 0 }, DAYMS = 864e5;
+    for (const { s, d, n, res } of items) {
+      for (let j = 100; j < n - p.outBars - 1; j += 4) { const f = firstHit(d, j, p); base.n++; if (f === 1) base.up++; if (f === -1) base.dn++; }
+      for (const g of res.groups) if (g.conf && g.conf.j < n - p.outBars - 1) rows.push({ s, day: Math.floor(d.t[g.conf.j] / DAYMS), dir: g.conf.dir, f: firstHit(d, g.conf.j, p), up: d.c[g.conf.j + p.outBars] > d.c[g.conf.j] });
+    }
+    const perDay = {}; for (const r of rows) { const k = r.day + '|' + r.dir; perDay[k] = (perDay[k] || 0) + 1; }
+    const crash = Object.entries(perDay).filter(([, c]) => c > crashMin).map(([k, c]) => { const [day, dir] = k.split('|'); return { day: new Date(day * DAYMS).toISOString().slice(0, 10), dir: +dir, n: c }; });
+    const bad = new Set(crash.map(c => Date.parse(c.day) / DAYMS + '|' + c.dir)), seen = new Set(), out = { 1: { n: 0, right: 0, wrong: 0, close: 0 }, '-1': { n: 0, right: 0, wrong: 0, close: 0 } };
+    for (const r of rows) {
+      const k = r.day + '|' + r.dir, id = r.s + '|' + k; if (bad.has(k) || seen.has(id)) continue; seen.add(id);
+      const b = out[r.dir]; b.n++; if (r.f === r.dir) b.right++; if (r.f === -r.dir) b.wrong++; if (r.dir > 0 ? r.up : !r.up) b.close++;
+    }
+    const pc = (a, b) => b ? Math.round(a / b * 1000) / 10 : null, f = b => ({ n: b.n, rightPct: pc(b.right, b.n), wrongPct: pc(b.wrong, b.n), closeDirPct: pc(b.close, b.n) });
+    return { green: f(out[1]), red: f(out[-1]), base: { n: base.n, upFirstPct: pc(base.up, base.n), dnFirstPct: pc(base.dn, base.n) }, crash, raw: rows.length };
+  }
+  const api = { P, M15, H1, events, groups, stages, scan, track, firstHit, trackClean };
   return api;
 })();
 if (typeof module !== 'undefined' && module.exports) module.exports = VR;

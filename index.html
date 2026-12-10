@@ -440,6 +440,7 @@ tr.hit{background:var(--upbg)}
 
 <div id="p-test" class="tabp" role="tabpanel" aria-labelledby="tab-test" hidden>
   <p class="note" id="tsStatus">The test radars read the same 20 days of Binance candles as the Radar tab.</p>
+  <p class="strip" id="regimeStrip"></p>
   <section class="card ts" id="cfCard" hidden>
     <div class="head"><h2>On several radars at once</h2><p class="note">Coins more than one radar flags; green when the volume-candle test is passed</p></div>
     <div id="cfBody"></div>
@@ -553,6 +554,7 @@ tr.hit{background:var(--upbg)}
       <div id="chartMain" class="chart"></div>
       <div id="chartRsi" class="chart subc"></div>
       <div id="chartMacd" class="chart subc"></div>
+      <div class="chips layerchips" id="drawBar" role="group" aria-label="Measure tools"></div>
       <div class="chips layerchips" id="layerChips" role="group" aria-label="Chart layers"></div>
     </div>
     <div id="tvChart" class="chart tv" hidden></div>
@@ -2337,7 +2339,32 @@ const VR = (() => {
     const pc = (a, b) => b ? Math.round(a / b * 1000) / 10 : null, f = b => ({ n: b.n, up5Pct: pc(b.up, b.n), dn5Pct: pc(b.dn, b.n), closeUpPct: pc(b.close, b.n) });
     return { confirmed: f(C), confirmedDn: f(Cd), base: f(B) };
   }
-  const api = { P, M15, H1, events, groups, stages, scan, track };
+  // Round 16. Which +/-5% came first inside the next outBars candles after candle j: 1 up, -1 down, 0 both inside one candle, null neither.
+  function firstHit(d, j, p = P) {
+    const c0 = d.c[j];
+    for (let k = j + 1; k <= j + p.outBars; k++) { const u = d.h[k] / c0 - 1 >= p.outThr, w = d.l[k] / c0 - 1 <= -p.outThr; if (u && w) return 0; if (u) return 1; if (w) return -1; }
+    return null;
+  }
+  // The honest version of track(): one confirmation per coin, day and colour, days with more than crashMin confirmations of one colour left out
+  // (a market-wide sell-off or squeeze is one event, not hundreds of signals), and "right first" against "wrong first" instead of "+5% sometime".
+  // items: [{ s, d, n, res }]. Base: every 4th candle of the same coins, up first and down first.
+  function trackClean(items, p = P, crashMin = 60) {
+    const rows = [], base = { n: 0, up: 0, dn: 0 }, DAYMS = 864e5;
+    for (const { s, d, n, res } of items) {
+      for (let j = 100; j < n - p.outBars - 1; j += 4) { const f = firstHit(d, j, p); base.n++; if (f === 1) base.up++; if (f === -1) base.dn++; }
+      for (const g of res.groups) if (g.conf && g.conf.j < n - p.outBars - 1) rows.push({ s, day: Math.floor(d.t[g.conf.j] / DAYMS), dir: g.conf.dir, f: firstHit(d, g.conf.j, p), up: d.c[g.conf.j + p.outBars] > d.c[g.conf.j] });
+    }
+    const perDay = {}; for (const r of rows) { const k = r.day + '|' + r.dir; perDay[k] = (perDay[k] || 0) + 1; }
+    const crash = Object.entries(perDay).filter(([, c]) => c > crashMin).map(([k, c]) => { const [day, dir] = k.split('|'); return { day: new Date(day * DAYMS).toISOString().slice(0, 10), dir: +dir, n: c }; });
+    const bad = new Set(crash.map(c => Date.parse(c.day) / DAYMS + '|' + c.dir)), seen = new Set(), out = { 1: { n: 0, right: 0, wrong: 0, close: 0 }, '-1': { n: 0, right: 0, wrong: 0, close: 0 } };
+    for (const r of rows) {
+      const k = r.day + '|' + r.dir, id = r.s + '|' + k; if (bad.has(k) || seen.has(id)) continue; seen.add(id);
+      const b = out[r.dir]; b.n++; if (r.f === r.dir) b.right++; if (r.f === -r.dir) b.wrong++; if (r.dir > 0 ? r.up : !r.up) b.close++;
+    }
+    const pc = (a, b) => b ? Math.round(a / b * 1000) / 10 : null, f = b => ({ n: b.n, rightPct: pc(b.right, b.n), wrongPct: pc(b.wrong, b.n), closeDirPct: pc(b.close, b.n) });
+    return { green: f(out[1]), red: f(out[-1]), base: { n: base.n, upFirstPct: pc(base.up, base.n), dnFirstPct: pc(base.dn, base.n) }, crash, raw: rows.length };
+  }
+  const api = { P, M15, H1, events, groups, stages, scan, track, firstHit, trackClean };
   return api;
 })();
 // <</engine:volradar>>
@@ -2590,7 +2617,8 @@ const PRIOR = [                                           // weekly-close basis,
   { y: '2017', halv: HALV[1], peak: Date.parse('2017-12-17'), low: Date.parse('2018-12-15'), next: HALV[2], dd: -0.841 },
   { y: '2021', halv: HALV[2], peak: Date.parse('2021-11-10'), low: Date.parse('2022-11-21'), next: HALV[3], dd: -0.776 }];
 let PEAK = { t: Date.parse('2025-10-06'), p: 126272 };
-const TFS = ['1W', '1D', '1H', '15m'], BN_TF = { '1W': '1w', '1D': '1d', '1H': '1h', '15m': '15m' }, TV_TF = { '1W': '1W', '1D': '1D', '1H': '1h', '15m': '15m' };
+const TFS = ['1W', '1D', '4H', '1H', '15m', '5m'], BN_TF = { '1W': '1w', '1D': '1d', '4H': '4h', '1H': '1h', '15m': '15m', '5m': '5m' }, TV_TF = { '1W': '1W', '1D': '1D', '4H': '4h', '1H': '1h', '15m': '15m', '5m': '5m' };
+const INTRA_TF = ['4H', '1H', '15m', '5m'], FINE_TF = ['1H', '15m', '5m'];   // intraday frames; the fine ones also get the forecast and the session bands
 const TVS = 'tradingview';                                 // connector display name
 
 // ---------------------------------------------------------------- state
@@ -3876,7 +3904,7 @@ function tsTrackText(k) {
 }
 function tsLogText(k) {
   const L = TS.log && TS.log[k === 'sw' ? 'sweep' : 'flow']; if (!L) return '';
-  const f = (lab, b) => b && b.n ? `${lab} ${b.n}: +5% first ${b.upFirstPct}%, −5% first ${b.dnFirstPct}%, higher after ${b.closeUpPct}%` : '';
+  const f = (lab, b) => b && b.n ? `${lab} ${b.n}${b.n < 100 ? ' (few)' : ''}: +5% first ${b.upFirstPct}%${ciTxt(b.upFirstPct, b.n)}, −5% first ${b.dnFirstPct}%${ciTxt(b.dnFirstPct, b.n)}, higher after ${b.closeUpPct}%` : '';
   return `<p class="k">24/7 log on GitHub since ${fdate(Date.parse(TS.log.since))}: ${[f('bullish', L.bull), f('bearish', L.bear)].filter(Boolean).join(' · ') || 'no finished hits yet'}${L.base && L.base.n ? ` (any hour: higher after ${L.base.closeUpPct}%)` : ''}.</p>`;
 }
 function renderTest() {
@@ -3884,6 +3912,7 @@ function renderTest() {
   for (const id of ['#swCard', '#flCard', '#vrCard', '#bkCard', '#spCard', '#cfCard']) $(id).hidden = mode !== 'live';
   if (mode === 'tv') { st.innerHTML = `The test radars read all of Binance live, which this Claude link cannot reach. ${siteLink()}`; return; }
   if (mode !== 'live') return;
+  try { renderRegime(); } catch (e) { console.error('regime strip', e); }
   try { r14Test(); } catch (e) { console.error('round 14 radars', e); }
   if (!TS.logAsked) { TS.logAsked = true; loadRadarsLog(); setInterval(loadRadarsLog, 10 * 60e3); loadReplay(); }
   if (!RD.on || RD.back !== 'done') { st.textContent = RD.busy || RD.on ? `Waiting for the radar's candles: ${RD.back === 'done' ? '' : (RD.backN || 0) + ' of ' + (RD.syms.length || '…') + ' coins (20 days)'}…` : 'Starts with the radar.'; if (!RD.on && tab === 'test') rdStart(); return; }
@@ -4687,12 +4716,12 @@ function sizer() {
 $('#side').addEventListener('input', e => { if (e.target.id === 'pzE' || e.target.id === 'pzS') sizer(); });
 
 // ---------------------------------------------------------------- charts
-let CH = null, chartKey = '', keepRange = null;
-const LAYERS = [['plan', 'Buy and exit ideas', 'b', '--up', 'Plan'], ['fc', 'Forecast, next 6 bars (1H, 15m)', 'b', '--blue', 'Plan'], ['trig', 'Triggers', 'd', '--up', 'Plan'], ['setups', 'Setups (2R or better)', 'l', '--up', 'Plan'],
+let CH = null, chartKey = '', keepRange = null, drawMode = '', drawPend = null, drawRef = null;
+const LAYERS = [['plan', 'Buy and exit ideas', 'b', '--up', 'Plan'], ['fc', 'Forecast, next 6 bars (1H, 15m, 5m)', 'b', '--blue', 'Plan'], ['trig', 'Triggers', 'd', '--up', 'Plan'], ['setups', 'Setups (2R or better)', 'l', '--up', 'Plan'],
   ['struct', 'BoS / CHoCH', 'l', '--down', 'Structure'], ['swing', 'Swings HH HL LH LL', 'l', '--ink2', 'Structure'], ['range', 'Range, EQ 50%, premium / discount', 'b', '--ink3', 'Structure'], ['tl', 'Trendlines and breaks', 'l', '--down', 'Structure'], ['pat', 'Chart patterns (playbook §8)', 'l', '--orange', 'Structure'],
   ['sr', 'Support / resistance areas', 'b', '--violet', 'Levels'], ['eqhl', 'Equal highs / lows (EQH EQL)', 'o', '--ink3', 'Levels'], ['zones', 'Order blocks', 'b', '--up', 'Levels'], ['fib', 'Fib 50–61.8%', 'b', '--blue', 'Levels'], ['buy', 'Buy zones', 'b', '--violet', 'Levels'], ['liq', 'Liquidity (daily scan)', 'o', '--ink3', 'Levels'], ['prior', 'PDH PDL PWH PWL', 'o', '--ink3', 'Levels'], ['avwap', 'Anchored VWAP', 'd', '--ink2', 'Levels'],
   ['brk', 'Price breakouts', 'l', '--up', 'Signals'], ['rsisig', 'RSI signals and divergences', 'l', '--violet', 'Signals'], ['macdsig', 'MACD signals and divergences', 'l', '--blue', 'Signals'], ['spikes', 'Volume spikes', 'b', '--orange', 'Signals'], ['rej', 'Candle rejections at levels (✓ followed through)', 'o', '--violet', 'Signals'],
-  ['ema', 'EMAs 20/50/200', 'l', '--blue', 'Base'], ['vol', 'Volume (green up, red down; glowing = spike)', 'b', '--up', 'Base'], ['sess', 'Sessions (1H, 15m)', 'b', '--violet', 'Base']];
+  ['ema', 'EMAs 20/50/200', 'l', '--blue', 'Base'], ['vol', 'Volume (green up, red down; glowing = spike)', 'b', '--up', 'Base'], ['sess', 'Sessions (1H, 15m, 5m)', 'b', '--violet', 'Base']];
 const LGROUPS = ['Plan', 'Structure', 'Levels', 'Signals', 'Base'];
 const PRESETS = { clean: ['plan', 'fc', 'trig', 'ema', 'vol', 'sess'], structure: ['struct', 'swing', 'range', 'tl', 'pat', 'sr', 'eqhl', 'trig', 'ema', 'vol', 'fc'], signals: ['brk', 'rsisig', 'macdsig', 'tl', 'rej', 'ema', 'vol', 'fc'] };
 const LEAN = ['fib', 'avwap', 'prior', 'liq', 'struct', 'zones', 'swing', 'range', 'tl', 'sr', 'eqhl', 'brk', 'rsisig', 'macdsig'];   // off by default on a phone; one tap turns them on
@@ -4717,6 +4746,110 @@ $('#layerChips').addEventListener('click', e => {
   chartKey = ''; later();
 });
 renderLayerChips();
+// ---- measure tools on my chart: price range (gain or loss), Fibonacci retracement, regression channel. Stored on this device only; nothing is sent anywhere.
+const DRAW = store.get('draw', {}), DR_TOOLS = [['range', 'Range: gain / loss'], ['fib', 'Fib retracement'], ['chan', 'Regression channel']];
+const FIB_LV = [0, .236, .382, .5, .618, .786, 1], FIB_EX = [1.272, 1.618];
+function renderDrawBar() {
+  const el = $('#drawBar'); if (!el) return;
+  const cnt = (DRAW[sel] || []).length, hint = drawMode ? (drawPend ? 'Now tap the end point.' : 'Tap the start point on the chart (it snaps to a candle high or low).') : cnt ? cnt + ' drawn on ' + nameOf(sel) + '.' : '';
+  el.innerHTML = `<div class="lgrp"><span class="lg">Measure</span>${DR_TOOLS.map(([k, lab]) => `<button class="chip" data-dr="${k}" aria-pressed="${drawMode === k}">${lab}</button>`).join('')}<label class="chip">Amount <input id="drawAmt" type="number" min="0" step="any" value="${+store.get('drawAmt', 1000) || 0}" aria-label="Amount in USDT for the gain / loss" style="width:76px;border:0;background:transparent;color:inherit;font:inherit;text-align:right"> USDT</label><button class="chip" data-dr="*undo">Undo</button><button class="chip" data-dr="*clear">Clear</button><span class="mut" id="drawHint">${hint}</span></div>`;
+}
+$('#drawBar').addEventListener('click', e => {
+  const b = e.target.closest('[data-dr]'); if (!b) return; const k = b.dataset.dr;
+  if (k === '*undo') { const l = DRAW[sel]; if (l) { l.pop(); if (!l.length) delete DRAW[sel]; store.set('draw', DRAW); } drawPend = null; }
+  else if (k === '*clear') { delete DRAW[sel]; store.set('draw', DRAW); drawPend = null; }
+  else { drawMode = drawMode === k ? '' : k; drawPend = null; }
+  renderDrawBar(); if (drawRef) drawRef();
+});
+$('#drawBar').addEventListener('change', e => { if (e.target.id === 'drawAmt') { store.set('drawAmt', Math.max(0, +e.target.value || 0)); if (drawRef) drawRef(); } });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && (drawMode || drawPend)) { drawMode = ''; drawPend = null; renderDrawBar(); if (drawRef) drawRef(); } });
+renderDrawBar();
+function drawSnap(p) {                      // the bar under the tap, and a price that snaps to that bar's high or low when close
+  if (!p || !p.point || !CH) return null;
+  const d = chartData(), T = CH.T, n = T.length; let t = p.time, px = CH.cs.coordinateToPrice(p.point.y); if (!ok(px) || !d || n < 2) return null;
+  if (t == null) { const L = CH.main.timeScale().coordinateToLogical(p.point.x); if (L == null) return null; t = L >= n ? T[n - 1] + Math.round(L - (n - 1)) * (T[n - 1] - T[n - 2]) : T[Math.max(0, Math.round(L))]; }   // a tap in the empty space right of the last candle counts as a future time
+  const i = T.indexOf(t);
+  if (i >= 0) for (const v of [d.h[i], d.l[i]]) { const y = CH.cs.priceToCoordinate(v); if (y != null && Math.abs(y - p.point.y) < 14) { px = v; break; } }
+  return { t, p: px };
+}
+function drawClick(p) {
+  if (!drawMode || !CH) return; const q = drawSnap(p); if (!q) return;
+  if (!drawPend) drawPend = { k: drawMode, a: q, b: q };
+  else { const l = DRAW[sel] || (DRAW[sel] = []); l.push({ k: drawPend.k, a: drawPend.a, b: q }); if (l.length > 12) l.shift(); store.set('draw', DRAW); drawPend = null; drawMode = ''; }
+  renderDrawBar(); if (drawRef) drawRef();
+}
+function drawMove(p) { if (!drawPend) return; const q = drawSnap(p); if (q) { drawPend.b = q; if (drawRef) drawRef(); } }
+function nearIdx(T, t) { let lo = 0, hi = T.length - 1; while (hi - lo > 1) { const m = (lo + hi) >> 1; if (T[m] <= t) lo = m; else hi = m; } return Math.abs(T[lo] - t) <= Math.abs(T[hi] - t) ? lo : hi; }
+function linReg(c, i0, i1) {                // straight-line fit of the closes i0..i1: mid line, residual deviation, R squared
+  const m = i1 - i0 + 1; let sx = 0, sy = 0, sxx = 0, sxy = 0;
+  for (let j = 0; j < m; j++) { const y = c[i0 + j]; sx += j; sy += y; sxx += j * j; sxy += j * y; }
+  const den = m * sxx - sx * sx, b = den ? (m * sxy - sx * sy) / den : 0, a = (sy - b * sx) / m, my = sy / m; let se = 0, st = 0;
+  for (let j = 0; j < m; j++) { const y = c[i0 + j], e = y - (a + b * j); se += e * e; st += (y - my) * (y - my); }
+  return { a, b, sd: Math.sqrt(se / m), r2: st ? 1 - se / st : 0, mean: my, m };
+}
+class DrawTools {
+  constructor(getD, T, k, font) { this.getD = getD; this.T = T; this.k = k; this.font = font; this.at = null; const me = this; this.view = { zOrder: () => 'top', renderer: () => ({ draw: t => me.paint(t) }) }; }
+  attached(a) { this.at = a; this.ru = a.requestUpdate; drawRef = a.requestUpdate; } detached() { this.at = null; if (drawRef === this.ru) drawRef = null; } paneViews() { return [this.view]; } updateAllViews() {}
+  paint(target) {
+    if (!this.at) return; const { chart, series } = this.at, ts = chart.timeScale(), d = this.getD(), T = this.T, k = this.k, n = T.length;
+    const list = [...(DRAW[sel] || [])]; if (drawPend) list.push(Object.assign({ pend: 1 }, drawPend));
+    if (!list.length || !d || n < 3) return;
+    const amt = +store.get('drawAmt', 1000) || 0, step = T[n - 1] - T[n - 2], lastC = d.c[n - 1];
+    const dur = sec => { const h = sec / 3600; return h >= 48 ? (h / 24).toFixed(1) + ' days' : h >= 1 ? h.toFixed(1) + ' h' : Math.max(1, Math.round(sec / 60)) + ' min'; };
+    const xi = i => xAt(ts, T, i < n ? T[Math.max(0, i)] : T[n - 1] + (i - n + 1) * step);
+    target.useMediaCoordinateSpace(({ context: ctx, mediaSize }) => {
+      const W = mediaSize.width, tag = (lines, x, y, col) => {
+        ctx.font = '600 12px ' + this.font; const w = Math.max(...lines.map(t => ctx.measureText(t).width)) + 12, h = lines.length * 15 + 6;
+        x = Math.max(2, Math.min(x, W - w - 2)); y = Math.max(2, y);
+        ctx.fillStyle = alpha(k.bg, .88); ctx.fillRect(x, y, w, h); ctx.strokeStyle = col; ctx.lineWidth = 1; ctx.setLineDash([]); ctx.strokeRect(x + .5, y + .5, w - 1, h - 1);
+        ctx.fillStyle = col; lines.forEach((t, j) => { ctx.font = (j ? '12px ' : '600 12px ') + this.font; ctx.fillText(t, x + 6, y + 15 + j * 15 - 1); });
+      };
+      for (const q of list) {
+        const xa = xAt(ts, T, q.a.t), xb = xAt(ts, T, q.b.t), ya = series.priceToCoordinate(q.a.p), yb = series.priceToCoordinate(q.b.p);
+        if ([xa, xb, ya, yb].some(v => v == null)) continue;
+        const x0 = Math.min(xa, xb), x1 = Math.max(xa, xb), y0 = Math.min(ya, yb), y1 = Math.max(ya, yb);
+        ctx.setLineDash(q.pend ? [5, 4] : []); ctx.lineWidth = 1.5;
+        if (q.k === 'range') {
+          const chg = q.b.p / q.a.p - 1, col = chg >= 0 ? k.up : k.dn, bars = Math.abs(nearIdx(T, q.b.t) - nearIdx(T, q.a.t));
+          ctx.fillStyle = alpha(col, .14); ctx.fillRect(x0, y0, x1 - x0, y1 - y0); ctx.strokeStyle = col; ctx.strokeRect(x0, y0, x1 - x0, y1 - y0);
+          ctx.beginPath(); ctx.moveTo(xa, ya); ctx.lineTo(xb, yb); ctx.stroke(); ctx.beginPath(); ctx.arc(xb, yb, 3.5, 0, 7); ctx.fillStyle = col; ctx.fill();
+          const l1 = `${fpc(chg, 2)}  ${sign(chg)}${fp(Math.abs(q.b.p - q.a.p))}`, l2 = `${fp(q.a.p)} → ${fp(q.b.p)} · ${bars} bars · ${dur(Math.abs(q.b.t - q.a.t))}`, l3 = amt ? `${chg >= 0 ? 'Gain' : 'Loss'} ${sign(chg)}${nf(Math.abs(chg) * amt, 2)} USDT on ${nf(amt, 0)} USDT` : '';
+          tag([l1, l2].concat(l3 ? [l3] : []), xb >= xa ? x1 + 8 : x0 - 220, chg >= 0 ? y0 - 4 : y1 - 40, col);
+        } else if (q.k === 'fib') {
+          const A = q.a.p, B = q.b.p, at = L => B + (A - B) * L, xr = W, xl = x0;     // 0 sits on the end point, 1 on the start point; lines run to the right edge
+          const g1 = series.priceToCoordinate(at(.5)), g2 = series.priceToCoordinate(at(.618));
+          if (g1 != null && g2 != null) { ctx.fillStyle = alpha(k.blue, .14); ctx.fillRect(xl, Math.min(g1, g2), xr - xl, Math.abs(g2 - g1)); }
+          ctx.font = '12px ' + this.font;
+          for (const L of FIB_LV) {
+            const y = series.priceToCoordinate(at(L)); if (y == null) continue; const gold = L === .5 || L === .618, col = gold ? k.blue : k.ink3;
+            ctx.strokeStyle = col; ctx.lineWidth = gold ? 1.6 : 1; ctx.beginPath(); ctx.moveTo(xl, y); ctx.lineTo(xr, y); ctx.stroke();
+            ctx.fillStyle = gold ? k.blue : k.ink; ctx.fillText(`${L} · ${fp(at(L))} (${fpc(at(L) / lastC - 1)} from now)`, xl + 4, y - 3);
+          }
+          for (const E of FIB_EX) {
+            const pr = A + (B - A) * E, y = series.priceToCoordinate(pr); if (y == null) continue;
+            ctx.setLineDash([4, 4]); ctx.strokeStyle = k.ink3; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(xl, y); ctx.lineTo(xr, y); ctx.stroke(); ctx.setLineDash([]);
+            ctx.fillStyle = k.ink; ctx.fillText(`${E} extension · ${fp(pr)} (${fpc(pr / lastC - 1)} from now)`, xl + 4, y - 3);
+          }
+          ctx.setLineDash(q.pend ? [5, 4] : [2, 3]); ctx.strokeStyle = k.ink; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(xa, ya); ctx.lineTo(xb, yb); ctx.stroke(); ctx.setLineDash([]);
+          if (!q.pend) { const leg = B / A - 1; tag([`Fib ${leg >= 0 ? 'up' : 'down'} leg ${fpc(leg, 1)}`, 'Blue band = the 50–61.8% zone of the playbook'], x0 + 4, Math.min(y0, series.priceToCoordinate(at(1)) ?? y0) - 40, k.blue); }
+        } else if (q.k === 'chan') {
+          let i0 = nearIdx(T, Math.min(q.a.t, q.b.t)), i1 = nearIdx(T, Math.max(q.a.t, q.b.t));
+          if (i1 - i0 < 4) { tag(['Pick two points at least 5 bars apart'], x0 + 6, y0, k.ink3); continue; }
+          const r = linReg(d.c, i0, i1), mid = i => r.a + r.b * (i - i0), end = n - 1 + 6, band = 2 * r.sd;
+          const pts = (f) => { const o = []; for (let i = i0; i <= end; i += Math.max(1, Math.floor((end - i0) / 60))) { const x = xi(i), y = series.priceToCoordinate(f(i)); if (x == null || y == null) return null; o.push([x, y]); } const xe = xi(end), ye = series.priceToCoordinate(f(end)); if (xe != null && ye != null) o.push([xe, ye]); return o; };
+          const M = pts(mid), U = pts(i => mid(i) + band), D = pts(i => mid(i) - band); if (!M || !U || !D) continue;
+          const col = r.b >= 0 ? k.up : k.dn, trace = a => { ctx.beginPath(); a.forEach(([x, y], j) => j ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); };
+          ctx.fillStyle = alpha(col, .08); ctx.beginPath(); U.forEach(([x, y], j) => j ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); [...D].reverse().forEach(([x, y]) => ctx.lineTo(x, y)); ctx.closePath(); ctx.fill();
+          ctx.strokeStyle = col; ctx.lineWidth = 1.8; ctx.setLineDash(q.pend ? [5, 4] : []); trace(M); ctx.stroke();
+          ctx.lineWidth = 1.2; ctx.setLineDash([6, 4]); trace(U); ctx.stroke(); trace(D); ctx.stroke(); ctx.setLineDash([]);
+          const slope = r.b / r.mean, z = r.sd ? (lastC - mid(n - 1)) / r.sd : 0, perDay = step < 86400 ? ` · ${sign(slope)}${Math.abs(slope * 86400 / step * 100).toFixed(2)}% a day` : '';
+          const x2 = Math.min(xi(i0) ?? x0, W - 20);
+          tag([`Regression channel ${i1 - i0 + 1} bars: ${r.b >= 0 ? 'up' : 'down'}trend`, `Slope ${sign(slope)}${Math.abs(slope * 100).toFixed(2)}% a bar${perDay}`, `Fit R² ${r.r2.toFixed(2)} · band ±2σ = ±${(band / r.mean * 100).toFixed(1)}%`, `Now ${z >= 0 ? '+' : '−'}${Math.abs(z).toFixed(1)}σ ${z >= 0 ? 'above' : 'below'} the line`], x2 + 6, (series.priceToCoordinate(mid(i0) + band) ?? y0) - 82, col);
+        }
+      }
+    });
+  }
+}
 // shaded horizontal bands drawn under the candles (order blocks, Fibonacci zone, buy zones)
 class Bands {
   constructor(bands, font) { this.bands = bands; this.font = font; this.p = null; const me = this; this.view = { zOrder: () => 'bottom', renderer: () => ({ draw: t => me.paint(t) }) }; }
@@ -4895,7 +5028,7 @@ class Draw {
   }
 }
 // ---------------------------------------------------------------- 6-bar forecast on 1H and 15m: neutral block bootstrap with wicks
-const FC_H = 6, TF_SEC = { '1H': 3600, '15m': 900 };
+const FC_H = 6, TF_SEC = { '1H': 3600, '15m': 900, '5m': 300 };
 function fcPrep(d, upto) {                 // closed bars up to index upto: demeaned moves at current volatility, plus wick sizes
   const lo = Math.max(1, upto - 499), r = [], hu = [], ld = [];
   for (let i = lo; i <= upto; i++) { r.push(Math.log(d.c[i] / d.c[i - 1])); hu.push(Math.log(d.h[i] / Math.max(d.o[i], d.c[i]))); ld.push(Math.log(Math.min(d.o[i], d.c[i]) / d.l[i])); }
@@ -4965,19 +5098,19 @@ class FanFill {                             // shaded 50% and 80% bands after th
 function fcPoints(F) { const pts = [{ time: Math.floor(F.t0), p10: F.c0, p25: F.c0, p50: F.c0, p75: F.c0, p90: F.c0 }]; F.band.forEach((b, j) => pts.push({ time: Math.floor(F.t0) + (j + 1) * F.step, p10: F.c0 * Math.exp(b.p10), p25: F.c0 * Math.exp(b.p25), p50: F.c0 * Math.exp(b.p50), p75: F.c0 * Math.exp(b.p75), p90: F.c0 * Math.exp(b.p90) })); return pts; }
 function renderFc(F) {
   const el = $('#fcBox'); if (!el) return;
-  if (!(tf === '1H' || tf === '15m')) { el.innerHTML = layers.fc ? '<span class="mut">Forecast for the next 6 bars: switch to 1H or 15m.</span>' : ''; return; }
+  if (!FINE_TF.includes(tf)) { el.innerHTML = layers.fc ? '<span class="mut">Forecast for the next 6 bars: switch to 1H, 15m or 5m.</span>' : ''; return; }
   if (!layers.fc) { el.innerHTML = ''; return; }
   if (!F) { el.innerHTML = '<span class="mut">Forecast: not enough candles yet.</span>'; return; }
   const e = last(F.band), lo = F.c0 * Math.exp(e.p10), hi = F.c0 * Math.exp(e.p90), end = new Date((F.t0 + (FC_H + 1) * F.step) * 1000).toLocaleTimeString('en-GB', { timeZone: TZ, hour: '2-digit', minute: '2-digit' });
   const pc = p => p < .005 ? '<1%' : Math.round(p * 100) + '%', tr = F.track;
-  el.innerHTML = `<b>Next 6 bars (${tf}, to about ${end})</b> <span class="mut">neutral simulation, 4,000 paths from the last ${tf === '1H' ? '500 hours' : '500 quarter-hours'}; no direction guess</span><br>
+  el.innerHTML = `<b>Next 6 bars (${tf}, to about ${end})</b> <span class="mut">neutral simulation, 4,000 paths from the last ${tf === '1H' ? '500 hours' : tf === '5m' ? '500 five-minute bars' : '500 quarter-hours'}; no direction guess</span><br>
     Higher after 6 bars <b>${pc(F.up)}</b> · lower <b>${pc(1 - F.up)}</b> · likely range (80%) <b>${fp(lo)} – ${fp(hi)}</b> <span class="mut">(${fpc(lo / F.c0 - 1)} / ${fpc(hi / F.c0 - 1)})</span>
     ${F.levels.length ? '<br>Touch within 6 bars: ' + F.levels.map(l => `<span class="nw">${esc(l.name)} ${l.name.includes('trigger') ? fp(l.price) + ' ' : ''}<b class="${l.dir === 'up' ? 'up' : 'dn'}">${pc(l.p)}</b></span>`).join(' · ') : ''}
     ${tr ? `<br><span class="mut">Track record, last ${tr.n} ${tf} bars: the real close landed inside the 80% band ${Math.round(tr.in80 * 100)}% of the time (aim 80%) and inside the 50% band ${Math.round(tr.in50 * 100)}% (aim 50%)${tr.in80 < .72 ? ': the fan has been too narrow lately, so treat it as optimistic' : tr.in80 > .88 ? ': the fan has been wider than needed lately' : ''}.</span>` : ''}`;
 }
 let fcTimer = 0;
 function fcRefresh(force) {                // re-anchor the fan to the live price; called on new bars and every 15 s of ticks
-  if (!CH || !CH.fc || !(tf === '1H' || tf === '15m') || !layers.fc) return;
+  if (!CH || !CH.fc || !FINE_TF.includes(tf) || !layers.fc) return;
   const now = Date.now(); if (!force && now - fcTimer < 15000) return; fcTimer = now;
   const d = chartData(); if (!d) return; const F = forecastFor(sel, tf, d, CH.Z); if (!F) return;
   const pts = fcPoints(F); CH.fc.mid.setData(pts.map(p => ({ time: p.time, value: p.p50 }))); CH.fc.hi.setData(pts.map(p => ({ time: p.time, value: p.p90 }))); CH.fc.lo.setData(pts.map(p => ({ time: p.time, value: p.p10 })));
@@ -5087,7 +5220,7 @@ function avwapFrom(d, i0) {                // anchored VWAP from candle i0 to th
   return out;
 }
 function colors() { const c = getComputedStyle(document.documentElement), v = k => c.getPropertyValue(k).trim(); return { text: v('--ink'), bg: v('--card'), ink: v('--ink2'), ink3: v('--ink3'), grid: v('--grid'), up: v('--up'), dn: v('--down'), blue: v('--blue'), or: v('--orange'), vi: v('--violet') }; }
-function killChart() { if (CH) { try { CH.main.remove(); CH.rsi.remove(); CH.macd.remove(); } catch (e) { /* gone */ } CH = null; } chartKey = ''; }
+function killChart() { drawPend = null; if (CH) { try { CH.main.remove(); CH.rsi.remove(); CH.macd.remove(); } catch (e) { /* gone */ } CH = null; } chartKey = ''; }
 function chartData() { const s = S[sel]; if (!s) return null; return tf === '1D' ? s.d : (s.tfd || {})[tf]; }
 function decimals(p) { return p >= 10000 ? 0 : p >= 100 ? 2 : p >= 1 ? 4 : Math.min(10, Math.ceil(-Math.log10(p)) + 3); }
 function ensureChart() {
@@ -5105,8 +5238,8 @@ function loadTf() {
   const want = sel + tf; if (tfLoading === want) return; tfLoading = want;
   $('#chartNote').textContent = 'Loading ' + sel + ' ' + tf + ' candles';
   const s = S[sel], put = b => { tfLoading = ''; if (!b) return; s.tfd = s.tfd || {}; s.tfd[tf] = b; intra(sel); if (sel + tf === want) ensureChart(); later(); };
-  if (mode === 'live') klines(bnPair(sel), BN_TF[tf], 500).then(put, () => { tfLoading = ''; $('#chartNote').textContent = 'Binance did not return ' + tf + ' candles.'; });
-  else if (mode === 'tv') watchBars('tf:' + sel + ':' + tf, tvIn(tvSym(sel), TV_TF[tf], 300), put, tf === '1W' ? 6 : 0.5);
+  if (mode === 'live') klines(bnPair(sel), BN_TF[tf], tf === '5m' ? 1000 : 500).then(put, () => { tfLoading = ''; $('#chartNote').textContent = 'Binance did not return ' + tf + ' candles.'; });
+  else if (mode === 'tv') watchBars('tf:' + sel + ':' + tf, tvIn(tvSym(sel), TV_TF[tf], tf === '5m' ? 500 : 300), put, tf === '1W' ? 6 : 0.5);
 }
 function rejLevels(Zr, r, dd) {             // levels a rejection candle has to sit on (playbook §3, §5)
   const lv = [];
@@ -5119,13 +5252,14 @@ function rejLevels(Zr, r, dd) {             // levels a rejection candle has to 
 function buildChart() {
   killChart();
   const s = S[sel], d = chartData(), r = s.scan, k = colors(), LW = window.LightweightCharts, n = d.t.length;
-  const intraday = tf === '1H' || tf === '15m', dec = decimals(Math.abs(last(d.c)) || 1);
+  const intraday = INTRA_TF.includes(tf), fine = FINE_TF.includes(tf), dec = decimals(Math.abs(last(d.c)) || 1);
   const base = (h, logo) => ({ autoSize: true, layout: { attributionLogo: !!logo, background: { type: 'solid', color: k.bg }, textColor: k.ink, fontFamily: getComputedStyle(document.body).fontFamily, fontSize: 12 }, grid: { vertLines: { color: k.grid }, horzLines: { color: k.grid } }, rightPriceScale: { borderColor: k.grid, minimumWidth: 78 }, timeScale: { borderColor: k.grid, timeVisible: intraday, visible: h }, crosshair: { mode: 0 } });
   const main = LW.createChart($('#chartMain'), base(false, true)), rsiC = LW.createChart($('#chartRsi'), base(false)), macdC = LW.createChart($('#chartMacd'), base(true));
   const T = d.t.map(t => Math.floor(t / 1000));
   const cs = main.addCandlestickSeries({ upColor: k.up, downColor: k.dn, borderVisible: false, wickUpColor: k.up, wickDownColor: k.dn, priceFormat: { type: 'price', precision: dec, minMove: dec ? 1 / 10 ** dec : 1 } });
   cs.setData(T.map((t, i) => ({ time: t, open: d.o[i], high: d.h[i], low: d.l[i], close: d.c[i] })));
   const rv = P.relPrior(d.v), font = getComputedStyle(document.body).fontFamily;
+  cs.attachPrimitive(new DrawTools(chartData, T, k, font)); main.subscribeClick(drawClick); main.subscribeCrosshairMove(drawMove); renderDrawBar();
   let vol = null;
   if (layers.vol) {
     vol = main.addHistogramSeries({ priceFormat: { type: 'volume' }, priceScaleId: 'vol', lastValueVisible: false, priceLineVisible: false });
@@ -5178,7 +5312,7 @@ function buildChart() {
     if (layers.macdsig) { sig(Z.macdSig, itM, Z.M.macd, q => q.up ? 'above 0' : 'below 0', 'signal'); dv(Z.macdDiv, itM, 'MACD'); }
   }
   // chart patterns (playbook §8) and candle rejections at levels, on closed candles only
-  const TFMS = { '1W': 6048e5, '1D': 864e5, '1H': 36e5, '15m': 9e5 }, nc = Date.now() < d.t[n - 1] + (TFMS[tf] || 864e5) ? n - 1 : n;
+  const TFMS = { '1W': 6048e5, '1D': 864e5, '4H': 144e5, '1H': 36e5, '15m': 9e5, '5m': 3e5 }, nc = Date.now() < d.t[n - 1] + (TFMS[tf] || 864e5) ? n - 1 : n;
   if (layers.pat && nc > 80) {
     for (const p of PAT.find(d, nc).slice(0, 2)) {
       const dir = p.dir || p.bias, col = dir > 0 ? k.up : dir < 0 ? k.dn : k.vi, st = p.status === 'confirmed' ? ' ✓ broke ' + (p.dir > 0 ? 'up' : 'down') : p.status === 'failed' ? ' ✗ failed' : ' (forming)';
@@ -5197,7 +5331,7 @@ function buildChart() {
   }
   if (items.length) cs.attachPrimitive(new Draw(items, T, font));
   let fcS = null, Fc = null;
-  if (layers.fc && intraday && Z) {
+  if (layers.fc && fine && Z) {
     Fc = forecastFor(sel, tf, d, Z);
     if (Fc) {
       const pts = fcPoints(Fc), ln = (color, style, w) => main.addLineSeries({ color, lineWidth: w, lineStyle: style, priceLineVisible: false, lastValueVisible: false, crosshairMarkerVisible: false });
@@ -5209,7 +5343,7 @@ function buildChart() {
   renderFc(Fc);
   if (layers.buy && ZONES[sel]) for (const [nm, lo, hi] of ZONES[sel]) bands.push({ lo: lo === hi ? lo * .997 : lo, hi: lo === hi ? hi * 1.003 : hi, from: null, fill: alpha(k.vi, .10), ink: k.vi, label: 'Buy ' + nm.toLowerCase() });
   if (bands.length) cs.attachPrimitive(new Bands(bands, font));
-  if (layers.sess && intraday) {
+  if (layers.sess && fine) {
     const step = T[n - 1] - T[n - 2], cssv = getComputedStyle(document.documentElement);
     const list = sessionsBetween(d.t[0], d.t[n - 1] + DAY).map(q => Object.assign(q, { fill: alpha(cssv.getPropertyValue(q.col).trim(), .07), ink: cssv.getPropertyValue(q.col).trim() }));
     cs.attachPrimitive(new SessBands(list, T, step, font));
@@ -5270,7 +5404,7 @@ function buildChart() {
   main.timeScale().subscribeVisibleLogicalRangeChange(x => { if (x) { rsiC.timeScale().setVisibleLogicalRange(x); macdC.timeScale().setVisibleLogicalRange(x); } });
   rsiC.timeScale().setVisibleLogicalRange(range); macdC.timeScale().setVisibleLogicalRange(range);
   CH = { main, rsi: rsiC, macd: macdC, cs, vol, T, Z, fc: fcS };
-  $('#chartNote').textContent = `${nameOf(sel)} ${tf} · ${n} candles · the last candle is still forming. Triggers, order blocks and the Fibonacci zone come from the daily playbook scan; structure, range, support / resistance, breakouts, RSI and MACD signals, trendlines, anchored VWAP, setups and spikes come from these ${tf} candles.` + (mode === 'live' ? ' Live from Binance.' : '') + ' Use the buttons below the chart to switch layers on or off.' + (intraday ? ' Shaded columns are the Asia, London and New York sessions.' : '');
+  $('#chartNote').textContent = `${nameOf(sel)} ${tf} · ${n} candles · the last candle is still forming. Triggers, order blocks and the Fibonacci zone come from the daily playbook scan; structure, range, support / resistance, breakouts, RSI and MACD signals, trendlines, anchored VWAP, setups and spikes come from these ${tf} candles.` + (mode === 'live' ? ' Live from Binance.' : '') + ' Use the buttons below the chart to switch layers on or off.' + (fine ? ' Shaded columns are the Asia, London and New York sessions.' : '');
   if (mode === 'live' && tf !== '1D') chartStream(); else if (wsC) { wsC.onclose = null; wsC.close(); wsC = null; }
 }
 function liveChartBar(d) {
@@ -5289,7 +5423,7 @@ function chartStream() {
 }
 function tvWidget() {
   const box = $('#tvChart'); box.innerHTML = '<div id="tvw" style="height:100%"></div>';
-  const go = () => { try { new window.TradingView.widget({ autosize: true, symbol: tvSym(sel), interval: { '1W': 'W', '1D': 'D', '1H': '60', '15m': '15' }[tf], timezone: 'Etc/UTC', theme, style: '1', locale: 'en', container_id: 'tvw', allow_symbol_change: false, save_image: false, studies: ['RSI@tv-basicstudies', 'MACD@tv-basicstudies', { id: 'MAExp@tv-basicstudies', inputs: { length: 200 } }, { id: 'MAExp@tv-basicstudies', inputs: { length: 50 } }, { id: 'MAExp@tv-basicstudies', inputs: { length: 20 } }] }); } catch (e) { box.innerHTML = '<p class="note">The TradingView widget failed to start.</p>'; } };
+  const go = () => { try { new window.TradingView.widget({ autosize: true, symbol: tvSym(sel), interval: { '1W': 'W', '1D': 'D', '4H': '240', '1H': '60', '15m': '15', '5m': '5' }[tf], timezone: 'Etc/UTC', theme, style: '1', locale: 'en', container_id: 'tvw', allow_symbol_change: false, save_image: false, studies: ['RSI@tv-basicstudies', 'MACD@tv-basicstudies', { id: 'MAExp@tv-basicstudies', inputs: { length: 200 } }, { id: 'MAExp@tv-basicstudies', inputs: { length: 50 } }, { id: 'MAExp@tv-basicstudies', inputs: { length: 20 } }] }); } catch (e) { box.innerHTML = '<p class="note">The TradingView widget failed to start.</p>'; } };
   if (window.TradingView) return go();
   const sc = document.createElement('script'); sc.src = 'https://s3.tradingview.com/tv.js'; sc.onload = go;
   sc.onerror = () => { box.innerHTML = '<p class="note">The TradingView widget could not load (it needs internet).</p>'; };
@@ -5701,6 +5835,31 @@ function sectorize(st, B) {                  // sectors sized by how many coins 
   for (const b of B) { const q = st.sect[groups.indexOf(b.g)]; b.a = (q.a0 + (q.a1 - q.a0) * (.08 + .84 * rhash(b.c))) * 2 * Math.PI - Math.PI / 2; }
   st.blips = B; st.groups = groups;
 }
+// ---- round 16: market regime, honest percentages (n and a 95% range), and the replay figures for the book radar
+const wilson = (k, n) => { if (!n) return null; const z = 1.96, p = k / n, d = 1 + z * z / n, c = p + z * z / (2 * n), m = z * Math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)); return [Math.max(0, (c - m) / d) * 100, Math.min(1, (c + m) / d) * 100]; };
+const ciTxt = (pct, n) => { if (!n || pct == null) return ''; const w = wilson(Math.round(pct * n / 100), n); return ` (${w[0].toFixed(0)}–${w[1].toFixed(0)}%)`; };
+function mktRegime() {                      // BTC daily trend on closed candles, and whether today is a market-wide event (more than 60 confirmations of one colour in 24 h, the rule used in the accuracy check)
+  const b = S.BTC && S.BTC.d; if (!b || b.c.length < 60) return null;
+  const n = b.c.length, i = Date.now() < b.t[n - 1] + DAY ? n - 2 : n - 1, e20 = P.ema(b.c, 20), e50 = P.ema(b.c, 50), c = b.c[i];
+  const k = c > e50[i] && e20[i] > e50[i] ? 'up' : c < e50[i] && e20[i] < e50[i] ? 'down' : 'mixed', now = Date.now(); let g = 0, r = 0;
+  for (const x of vrRows()) if (x.g.conf && now - x.g.conf.t < 864e5) (x.g.conf.dir > 0 ? g++ : r++);
+  return { k, chg7: c / b.c[i - 7] - 1, g, r, crash: r > 60, squeeze: g > 60 };
+}
+function regimeTag(dir) { const R = mktRegime(); return !R || R.k === 'mixed' ? '' : (dir > 0) === (R.k === 'up') ? ' · with the BTC trend' : ' · against the BTC trend'; }
+function renderRegime() {
+  const el = $('#regimeStrip'); if (!el) return; const R = mktRegime(); if (!R) { el.textContent = ''; return; }
+  const t = R.k === 'up' ? '<b class="up">rising</b> (BTC above its daily 50-day average, the 20-day over the 50)' : R.k === 'down' ? '<b class="dn">falling</b> (BTC below its daily 50-day average, the 20-day under the 50)' : '<b>mixed</b> (BTC between its daily averages)';
+  el.innerHTML = `<b>Market regime:</b> BTC trend ${t}, ${fpc(R.chg7)} in 7 days. ` + (R.crash ? `<b class="dn">Market-wide sell-off: ${R.r} red confirmations in 24 h.</b> Read them as one market event, not ${R.r} signals: in the replay the red side showed no edge once such days were left out. ` : R.squeeze ? `<b class="up">Market-wide rally: ${R.g} green confirmations in 24 h.</b> Read them as one market event. ` : '') + 'Signals that go against the trend are tagged; the 24/7 log now records the trend with every volume-candle confirmation, so their hit rates will be measured.';
+}
+// What the book radar's match % has meant. Replay of 8,235 daily readings (43 coins, 13 Aug 2024 to 2 Dec 2026, one every 4 days): [windows at 90% or better, % that closed in that direction 7 days later]. A random day closed higher 41.2%, lower 58.5%.
+const BK_CAL = { base: { bull: 41.2, bear: 58.5 }, strat: {
+  trend: { bull: [20, 30.0], bear: [241, 65.1] }, break: { bull: [356, 41.0], bear: [584, 62.5] }, ob: { bull: [22, 68.2], bear: [6, 66.7] }, sweep: { bull: [0, null], bear: [8, 37.5] }, pattern: { bull: [512, 42.2], bear: [258, 60.5] }, wyckoff: { bull: [0, null], bear: [0, null] },
+  fib: { bull: [63, 41.3], bear: [70, 65.7] }, rsi: { bull: [66, 53.0], bear: [38, 47.4] }, vwap: { bull: [481, 40.5], bear: [396, 62.4] }, pin: { bull: [26, 19.2], bear: [41, 73.2] }, cup: { bull: [13, 15.4], bear: [147, 53.7] } } };
+function bkCal(id, side) {
+  const c = BK_CAL.strat[id] && BK_CAL.strat[id][side]; if (!c || !c[0]) return '<span class="k">almost never reaches 90%</span>';
+  if (c[0] < 100) return `<span class="k">n=${c[0]}: too few</span>`;
+  const lift = c[1] - BK_CAL.base[side]; return `${c[1].toFixed(0)}% <span class="k ${lift >= 3 ? 'up' : lift <= -3 ? 'dn' : ''}">${lift >= 0 ? '+' : '−'}${Math.abs(lift).toFixed(0)} pts · n=${c[0]}</span>`;
+}
 // ---- 1. volume-candle radar
 function vrCompute(s) { const d = RD.d15[s]; if (!d || !d.tb || d.c.length < 60) return; try { VRS.res[s] = VR.scan(d, closedN(d)); } catch (e) { console.error('volume radar', s, e); VRS.res[s] = null; } }
 async function vrAll() {
@@ -5709,7 +5868,7 @@ async function vrAll() {
   for (let i = 0; i < syms.length; i++) { vrCompute(syms[i]); if (i % 25 === 24) await new Promise(r => setTimeout(r, 0)); }
   VRS.busy = false; VRS.at = Date.now(); vrTrack(); renderTest();
 }
-function vrTrack() { const items = []; for (const [s, r] of Object.entries(VRS.res)) if (r) items.push({ d: RD.d15[s], n: r.n, res: r }); VRS.track = VR.track(items); }
+function vrTrack() { const items = []; for (const [s, r] of Object.entries(VRS.res)) if (r) items.push({ s, d: RD.d15[s], n: r.n, res: r }); VRS.track = VR.track(items); VRS.clean = VR.trackClean(items); }
 function vrRows() {                          // every group still on the watch list, and every confirmation of the last 24 hours
   const now = Date.now(), out = [];
   for (const [s, r] of Object.entries(VRS.res)) { if (!r) continue; for (const g of r.groups) { if (g.conf ? now - g.conf.t > 864e5 : g.expires < now) continue; out.push({ s, c: rdBase(s), g }); } }
@@ -5731,11 +5890,12 @@ function vrHtml() {
   const open = rows.filter(x => !x.g.conf), coinN = new Set(open.map(x => x.s)).size, buyN = new Set(open.filter(x => vrSide(x.g, x.s) === 'buy').map(x => x.s)).size, sellN = new Set(open.filter(x => vrSide(x.g, x.s) === 'sell').map(x => x.s)).size, hourN = new Set(hour.map(x => x.s)).size;
   const age = t => { const a = now - t; return a < 36e5 ? Math.max(1, Math.round(a / 6e4)) + ' min' : (a / 36e5).toFixed(1) + ' h'; };
   const burst = c => c.burstKind === 'one' ? `one 15m candle ${dsg(c.dir)}${(c.burst * 100).toFixed(1)}%` : `${dsg(c.dir)}${(c.burst * 100).toFixed(1)}% in 3 candles`;
-  const confLi = x => `<li><button class="lnk" data-vr="${esc(x.s)}">${esc(x.c)}</button> <b class="${x.g.conf.dir > 0 ? 'up' : 'dn'}">${dsg(x.g.conf.dir)}${(x.g.conf.gain * 100).toFixed(1)}%</b> <span class="k">${x.g.conf.dir > 0 ? 'green' : 'red, heavy selling (not a buy)'} · 1H ${dsg(x.g.conf.dir)}${(x.g.conf.hg * 100).toFixed(1)}% · ${burst(x.g.conf)} · ${age(x.g.conf.t)} ago · ${esc(vrKind(x.g, x.s))} · now ${fpc(RD.d15[x.s].c[RD.d15[x.s].c.length - 1] / RD.d15[x.s].c[x.g.conf.j] - 1)} since</span></li>`;
+  const confLi = x => `<li><button class="lnk" data-vr="${esc(x.s)}">${esc(x.c)}</button> <b class="${x.g.conf.dir > 0 ? 'up' : 'dn'}">${dsg(x.g.conf.dir)}${(x.g.conf.gain * 100).toFixed(1)}%</b> <span class="k">${x.g.conf.dir > 0 ? 'green' : 'red, heavy selling (not a buy)'}${regimeTag(x.g.conf.dir)} · 1H ${dsg(x.g.conf.dir)}${(x.g.conf.hg * 100).toFixed(1)}% · ${burst(x.g.conf)} · ${age(x.g.conf.t)} ago · ${esc(vrKind(x.g, x.s))} · now ${fpc(RD.d15[x.s].c[RD.d15[x.s].c.length - 1] / RD.d15[x.s].c[x.g.conf.j] - 1)} since</span></li>`;
   const ord = rows.filter(x => !x.g.conf).sort((a, z) => (z.g.status === 'hour') - (a.g.status === 'hour') || z.g.tLast - a.g.tLast), lim = VRS.more ? 200 : 25;
   const tr = x => { const g = x.g; return `<tr><td><button class="lnk" data-vr="${esc(x.s)}">${esc(x.c)}</button></td><td>${esc(vrKind(g, x.s))}</td><td>${tmz(g.tFirst)}${g.n > 1 ? '–' + tmz(g.tLast) : ''}</td><td>${g.status === 'hour' ? `<b class="${g.dir > 0 ? 'up' : 'dn'}">1H ${dsg(g.dir)}${(g.hourBest * 100).toFixed(1)}%</b> waiting for the 15m burst` : 'watching'}</td><td class="n ${cls(g.sinceFirst)}">${fpc(g.sinceFirst)}</td><td class="n">${Math.max(0, Math.round((g.expires - now) / 36e5))} h</td></tr>`; };
   const T = VRS.track, tl = (t, n, w) => t && t.n ? `${w} (${t.n}): ${'+5% more within 6 h'} <b>${t.up5Pct}%</b>, −5% <b>${t.dn5Pct}%</b>, higher 6 h later <b>${t.closeUpPct}%</b>` : '', tg = T ? tl(T.confirmed, 0, 'after a green confirmation') : '', tdn = T ? tl(T.confirmedDn, 0, 'after a red one') : '';
-  const tt = T && (tg || tdn) ? `<p class="k">What a confirmation has meant (the 20 loaded days): ${[tg, tdn].filter(Boolean).join('; ')}; any hour of the same coins: +5% ${T.base.up5Pct}%, −5% ${T.base.dn5Pct}%, higher ${T.base.closeUpPct}%.</p>` : '<p class="k">What a confirmation has meant: worked out once there are confirmations in the loaded days.</p>';
+  const C = VRS.clean, cl = (lab, b) => !b || !b.n ? `${lab}: none yet` : b.n < 30 ? `${lab} (${b.n}): too few to judge` : `${lab} (${b.n}): the signalled ±5% came first <b>${b.rightPct}%</b>${ciTxt(b.rightPct, b.n)}, the opposite one first <b>${b.wrongPct}%</b>`;
+  const tt = C && (C.green.n || C.red.n) ? `<p class="k">What a confirmation has meant (the 20 loaded days, one per coin, day and colour${C.crash.length ? '; left out as market-wide days: ' + C.crash.map(q => (q.dir > 0 ? 'green ' : 'red ') + q.day.slice(5) + ' (' + q.n + ')').join(', ') : ''}; within 6 h): ${cl('green', C.green)}; ${cl('red', C.red)}; a random hour: +5% first ${C.base.upFirstPct}%, −5% first ${C.base.dnFirstPct}%. A confirmation shows a coin that is moving; it has not told which way it goes next. <span class="nw">The old all-signals count is not shown any more: one sell-off day made the red side look far better than it was.</span></p>` : '<p class="k">What a confirmation has meant: worked out once there are confirmations in the loaded days.</p>';
   const vs = VRS.sel && VRS.res[VRS.sel], vg = vs && vs.groups.filter(g => g.conf && vrOk(g.conf.dir)).sort((p, q) => q.conf.t - p.conf.t)[0];
   const selTxt = vg ? `<div class="rcsel"><b>${esc(rdBase(VRS.sel))}</b>: ${esc(vrKind(vg, VRS.sel))} at ${tmz(vg.tFirst)}; 1H ${dsg(vg.conf.dir)}${(vg.conf.hg * 100).toFixed(1)}%, ${burst(vg.conf)} at ${tmz(vg.conf.t)} (UAE time). <button class="btn sm" data-vr="${esc(VRS.sel)}">Chart</button></div>` : '';
   const cn = VRS.col === 'all' ? 'green and red' : VRS.col === 'green' ? 'green only' : 'red only';
@@ -5799,12 +5959,12 @@ function bkHtml() {
   const li = q => `<li><button class="lnk" data-bk="${esc(q.c)}">${esc(q.c)}</button> <b>${bkPct(q.best.m)}</b> ${esc(q.best.name)} ${side(q.best)} <span class="k">${q.best.phase ? esc(q.best.phase) : ''}</span></li>`;
   let sel = ''; const q = BKS.sel && all.find(x => x.c === BKS.sel), r = q && q.r;
   if (r) {
-    const rows = r.strategies.filter(x => BKS.on.has(x.id)).map(x => `<tr${q.best.id === x.id ? ' class="hit"' : ''}><td>${esc(x.name)} <small>${esc(x.book)}</small></td><td class="n ${x.bull.m >= x.bear.m ? 'up' : ''}">${bkPct(x.bull.m)}</td><td class="n ${x.bear.m > x.bull.m ? 'dn' : ''}">${bkPct(x.bear.m)}</td></tr>`).join('');
+    const rows = r.strategies.filter(x => BKS.on.has(x.id)).map(x => `<tr${q.best.id === x.id ? ' class="hit"' : ''}><td>${esc(x.name)} <small>${esc(x.book)}</small></td><td class="n ${x.bull.m >= x.bear.m ? 'up' : ''}">${bkPct(x.bull.m)}</td><td class="n ${x.bear.m > x.bull.m ? 'dn' : ''}">${bkPct(x.bear.m)}</td>${BKS.tf === '1d' ? `<td class="n">${bkCal(x.id, 'bull')}</td><td class="n">${bkCal(x.id, 'bear')}</td>` : ''}</tr>`).join('');
     const parts = q.best.parts.map(p => `<li>${p.v >= .75 ? '<b class="up">✓</b>' : p.v >= .3 ? '<b>~</b>' : '<b class="dn">✗</b>'} ${esc(p.text)} <span class="k">(weight ${p.w})</span></li>`).join('');
-    sel = `<div class="rcsel"><b>${esc(q.c)}</b> ${fp(r.close)} · best: ${esc(q.best.name)} ${bkSide(q.best)} ${bkPct(q.best.m)}<table class="kv"><thead><tr><th>Strategy</th><th class="n">Bullish</th><th class="n">Bearish</th></tr></thead><tbody>${rows}</tbody></table><h4>Checklist of the best match</h4><ul class="bkp">${parts}</ul><p class="k">${q.best.dir < 0 ? 'Bearish read: not a buy. If you hold this coin, check your exit rules; there is no short plan here (spot only).' : q.best.dir > 0 ? 'Bullish read: a setup to consider for a spot buy after you check the chart; not a signal.' : 'Direction not decided yet.'}</p></div>`;
+    sel = `<div class="rcsel"><b>${esc(q.c)}</b> ${fp(r.close)} · best: ${esc(q.best.name)} ${bkSide(q.best)} ${bkPct(q.best.m)}<table class="kv"><thead><tr><th>Strategy</th><th class="n">Bullish</th><th class="n">Bearish</th>${BKS.tf === '1d' ? '<th class="n">Bullish: closed higher 7 d later at 90%+</th><th class="n">Bearish: closed lower 7 d later at 90%+</th>' : ''}</tr></thead><tbody>${rows}</tbody></table><h4>Checklist of the best match</h4><ul class="bkp">${parts}</ul><p class="k">${q.best.dir < 0 ? 'Bearish read: not a buy. If you hold this coin, check your exit rules; there is no short plan here (spot only).' : q.best.dir > 0 ? 'Bullish read: a setup to consider for a spot buy after you check the chart; not a signal.' : 'Direction not decided yet.'}</p></div>`;
   }
   const cn = BKS.col === 'all' ? 'green and red' : BKS.col === 'green' ? 'green (bullish) only' : 'red (bearish) only';
-  return `<p><b>${all.length} coins read</b> on their ${tfn} charts with ${BKS.on.size} of ${BK.STRATS.length} strategies, ${cn} (${shown.length} at ${BKS.min}% or more). The latest candle is still forming.</p><h4>Closest to a book setup</h4><ul>${all.slice(0, 10).map(li).join('')}</ul>${sel || '<p class="k">Click a coin for its checklist.</p>'}`;
+  return `<p><b>${all.length} coins read</b> on their ${tfn} charts with ${BKS.on.size} of ${BK.STRATS.length} strategies, ${cn} (${shown.length} at ${BKS.min}% or more). The latest candle is still forming.</p>${BKS.tf === '1d' ? '<p class="k"><b>The match % is the share of a book’s checklist that is ticked, not a win rate.</b> Replay of 8,235 daily readings (43 coins, Aug 2024 to 2 Dec 2026, checked 10 Dec): after a bullish match of 90% or more the coin closed higher 7 days later 41% of the time, the same as a random day (41%); after a bearish one it closed lower 62% of the time against 59% for a random day. Those coins mostly fell, so a bearish call starts about 9 points ahead. Open a coin for each strategy’s own replay figure; small samples are marked.</p>' : '<p class="k">There is no replay for the 4-hour and 1-hour charts yet: the match % is a checklist score, not a hit rate.</p>'}<h4>Closest to a book setup</h4><ul>${all.slice(0, 10).map(li).join('')}</ul>${sel || '<p class="k">Click a coin for its checklist.</p>'}`;
 }
 // ---- 3. coins on several radars at once
 const CF = { min: store.get('cfMin', 'all'), seen: store.get('cfSeen', {}), list: [], green: [], amber: [], dismissed: {} };
@@ -5880,7 +6040,7 @@ function spkHtml() {
   const gN = SPK.recent.filter(e => e.side > 0).length, rN = SPK.recent.length - gN, cn = SPK.col === 'all' ? 'green and red' : SPK.col === 'green' ? 'green only' : 'red only';
   return `<p><b>${rec.length}</b> Notifications in the last 6 hours (${cn}${SPK.col === 'all' ? `: ${gN} green, ${rN} red` : ''}), ${ev.filter(e => now - e.closeT < 864e5).length} in 24 hours, on ${SPK.cov.size} coins.</p>
     ${rows.length ? `<ul>${rows.map(e => `<li><b class="${e.side > 0 ? 'up' : 'dn'}">${esc(e.sym.replace('USDT', ''))}</b> <span class="k">${e.side > 0 ? 'green' : 'red (heavy selling, not a buy)'} · ${dtz(e.closeT)} · ${e.side > 0 ? 'buy' : 'sell'} volume ×${e.mult.toFixed(1)} the usual for ${esc(e.labName)} · now ${fpc(px(e.sym) / e.close - 1)} since the alert close</span></li>`).join('')}</ul>` : '<p class="k">No Notification in the last 3 days.</p>'}
-    <p class="k"><b>Activity, not direction.</b> Replay of these nine coins, 1 May to 28 Nov 2026, with the cleaned rules, green side: 561 Notifications, 3.2% followed by +5% on one of the next four closes (95% range 2.0–5.0%), against 0.6% after an ordinary candle. With the rules as first written the same test gave 3.8% for +5% and 2.7% for −5%, about the same lift (×4.8 and ×5.2), so a Notification marks a coin in play, not which way it goes. A third of the +5% hits came from one coin (MUBARAK, 33 of 93) and the London–New York overlap did far better (9.0% of 178) than Tokyo hours (1.3% of 375). The holiday calendar inside the rules covers 2026 only. <b>The red side</b> (heavy taker selling, a close below the previous eight lows and VWAP, 1H RSI at or below 50 and MACD negative) is the same rules mirrored: a mirror test on synthetic candles proves it behaves exactly as the green side does, but it has not been replayed on the 100 days yet, so it has no hit rates of its own.</p>`;
+    <p class="k"><b>Activity, not direction.</b> Replay of these nine coins, 1 May to 28 Nov 2026, with the cleaned rules, green side: 561 Notifications, 3.2% followed by +5% on one of the next four closes (95% range 2.0–5.0%), against 0.6% after an ordinary candle. With the rules as first written the same test gave 3.8% for +5% and 2.7% for −5%, about the same lift (×4.8 and ×5.2), so a Notification marks a coin in play, not which way it goes. A third of the +5% hits came from one coin (MUBARAK, 33 of 93) and the London–New York overlap did far better (9.0% of 178) than Tokyo hours (1.3% of 375). The holiday calendar inside the rules covers 2026 only. <b>The red side</b> (heavy taker selling, a close below the previous eight lows and VWAP, 1H RSI at or below 50 and MACD negative) is the same rules mirrored: a mirror test on synthetic candles proves it behaves exactly as the green side does, and it has now been replayed. <b>Check of 10 Dec</b> (22 Sep to 10 Dec, the same cleaned rules, both sides): a move of 5% either way within the next four closes followed 4.0% of green Notifications (101) and 5.6% of red ones (143), against 1.9% after an ordinary candle, so the lift is about ×2 to ×3, down from the ×4.8 above. After green the +5% rise came 1.0% of the time (chance 1.1%); after red the −5% fall 2.1% (chance 0.8%). Treat a Notification as a volatility alert, not a buy or sell signal.</p>`;
 }
 // ---- the cards, canvases and wiring
 function r14Test() {

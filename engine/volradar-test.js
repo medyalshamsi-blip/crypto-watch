@@ -72,5 +72,12 @@ const scan = (d, n = d.t.length) => VR.scan(d, n);
   const res = scan(d), dirs = res.groups.map(g => g.conf && g.conf.dir); eq('R4 directions', dirs, [1, -1]); const t = VR.track([{ d, n: 400, res }]); eq('R4 one each', [t.confirmed.n, t.confirmedDn.n], [1, 1]); }
 // R5 the red side does not fire on a quiet drop of 5% with no volume candle
 { const d = flat(100); let p = 100; for (const i of [44, 45, 46]) { set(d, i, p, p * .983, 500, 500); p *= .983; } eq('R5 no volume candle, no group', scan(d).groups.length, 0); }
+// round 16: firstHit and the clean track
+{ const d = flat(60); set(d, 11, 100, 106, 500, 500); eq('C1 up first', VR.firstHit(d, 10), 1); const e = flat(60); set(e, 11, 100, 93, 500, 500); eq('C1 down first', VR.firstHit(e, 10), -1);
+  const f = flat(60); set(f, 11, 100, 100, 500, 500); f.h[11] = 106; f.l[11] = 93; eq('C1 both in one candle', VR.firstHit(f, 10), 0); eq('C1 neither', VR.firstHit(flat(60), 10), null); }
+{ const mk = () => { const d = flat(400); set(d, 41, 100, 100, 1500, 500); set(d, 45, 100, 111, 900, 500); set(d, 61, 100, 100, 1500, 500); set(d, 65, 100, 111, 900, 500); return d; };
+  const A = mk(), B = mk(), items = [A, B].map((d, i) => ({ s: 'C' + i, d, n: 400, res: scan(d) })), t = VR.trackClean(items);
+  eq('C2 raw confirmations', t.raw >= 4, true); eq('C2 one per coin, day and colour', t.green.n, 2); eq('C2 base has samples', t.base.n > 100, true);
+  const x = VR.trackClean(items, VR.P, 3); eq('C3 a crash day (more than crashMin) is left out', [x.green.n, x.crash.length], [0, 1]); }
 console.log(fails ? `volume radar test FAILED (${fails} of ${checks})` : `volume radar synthetic test ok (${checks} checks)`);
 process.exit(fails ? 1 : 0);

@@ -153,5 +153,6 @@ function score(ev, since) {
       recent: all.filter(e => e.type === 'ping' && e.t >= now - DAY).sort((a, b) => b.t - a.t).slice(0, 60) } };
   fs.writeFileSync(OUT, JSON.stringify(doc, null, 1) + '\n');
   try { require('./radars-log.js').run(data, wl, now); } catch (e) { console.error('radars log failed:', e.message); }   // Test tab radars, same candles
+  try { require('./vr-log.js').run(data, wl, now, trend); } catch (e) { console.error('volume radar log failed:', e.message); }   // volume-candle radar, same candles (round 16)
   console.log(`coins ${doc.coins}, new events ${fresh.length}${first ? ' (first run: backfill of about 20 days)' : ''}, failed ${Object.keys(failed).length}; live trades ${doc.live.trade.plain.n} (plain) / ${doc.live.trade.full.n} (full)`);
 })().catch(e => { console.error(e); process.exit(1); });
