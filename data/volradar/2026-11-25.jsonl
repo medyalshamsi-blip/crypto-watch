@@ -1,0 +1,8 @@
+{"id":"SAHARA|vr|1795566600000|-1","t":1795566600000,"close":1795567500000,"seen":1796943728875,"coin":"SAHARA","wl":true,"dir":-1,"gain":0.0765,"hour":0.0765,"burst":0.0765,"kind":"run","peak":6.7,"btc":"unknown","backfill":true}
+{"id":"INIT|vr|1795583700000|-1","t":1795583700000,"close":1795584600000,"seen":1796943728875,"coin":"INIT","wl":true,"dir":-1,"gain":0.052,"hour":0.0506,"burst":0.052,"kind":"run","peak":7.54,"btc":"unknown","backfill":true}
+{"id":"MMT|vr|1795587300000|-1","t":1795587300000,"close":1795588200000,"seen":1796943728875,"coin":"MMT","dir":-1,"gain":0.0529,"hour":0.0529,"burst":0.0517,"kind":"run","peak":3.9,"btc":"unknown","backfill":true}
+{"id":"WAXP|vr|1795587300000|1","t":1795587300000,"close":1795588200000,"seen":1796943728875,"coin":"WAXP","dir":1,"gain":0.0808,"hour":0.0808,"burst":0.063,"kind":"run","peak":3.48,"btc":"unknown","backfill":true}
+{"id":"DODO|vr|1795599900000|-1","t":1795599900000,"close":1795600800000,"seen":1796943728875,"coin":"DODO","dir":-1,"gain":0.0562,"hour":0.0555,"burst":0.0562,"kind":"run","peak":3.39,"btc":"unknown","backfill":true}
+{"id":"MMT|vr|1795607100000|1","t":1795607100000,"close":1795608000000,"seen":1796943728875,"coin":"MMT","dir":1,"gain":0.058,"hour":0.0504,"burst":0.058,"kind":"run","peak":5.38,"btc":"unknown","backfill":true}
+{"id":"ZEC|vr|1795627800000|1","t":1795627800000,"close":1795628700000,"seen":1796943728875,"coin":"ZEC","wl":true,"dir":1,"gain":0.0561,"hour":0.0561,"burst":0.0561,"kind":"run","peak":4.92,"btc":"unknown","backfill":true}
+{"id":"牛来|vr|1795650300000|1","t":1795650300000,"close":1795651200000,"seen":1796943728875,"coin":"牛来","dir":1,"gain":0.0938,"hour":0.0938,"burst":0.0895,"kind":"run","peak":5.57,"btc":"unknown","backfill":true}

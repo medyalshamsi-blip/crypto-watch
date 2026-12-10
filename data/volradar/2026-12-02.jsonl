@@ -1,0 +1,10 @@
+{"id":"GNS|vr|1796172300000|-1","t":1796172300000,"close":1796173200000,"seen":1796943728875,"coin":"GNS","dir":-1,"gain":0.0893,"hour":0.0893,"burst":0.0595,"kind":"run","peak":4.8,"btc":"down","backfill":true}
+{"id":"EUL|vr|1796178600000|1","t":1796178600000,"close":1796179500000,"seen":1796943728875,"coin":"EUL","dir":1,"gain":0.0822,"hour":0.0822,"burst":0.0822,"kind":"run","peak":2.92,"btc":"down","backfill":true}
+{"id":"SXT|vr|1796199300000|1","t":1796199300000,"close":1796200200000,"seen":1796943728875,"coin":"SXT","dir":1,"gain":0.0581,"hour":0.0581,"burst":0.0546,"kind":"run","peak":5,"btc":"up","backfill":true}
+{"id":"MEME|vr|1796205600000|1","t":1796205600000,"close":1796206500000,"seen":1796943728875,"coin":"MEME","dir":1,"gain":0.8927,"hour":0.8927,"burst":0.8927,"kind":"one","peak":38.44,"btc":"up","backfill":true}
+{"id":"SAHARA|vr|1796225400000|1","t":1796225400000,"close":1796226300000,"seen":1796943728875,"coin":"SAHARA","wl":true,"dir":1,"gain":0.1054,"hour":0.1054,"burst":0.1054,"kind":"run","peak":81.23,"btc":"down","backfill":true}
+{"id":"MARSCOIN|vr|1796229900000|1","t":1796229900000,"close":1796230800000,"seen":1796943728875,"coin":"MARSCOIN","dir":1,"gain":0.117,"hour":0.117,"burst":0.1108,"kind":"run","peak":3.47,"btc":"down","backfill":true}
+{"id":"MMT|vr|1796229900000|1","t":1796229900000,"close":1796230800000,"seen":1796943728875,"coin":"MMT","dir":1,"gain":0.0569,"hour":0.0569,"burst":0.0541,"kind":"run","peak":3.06,"btc":"down","backfill":true}
+{"id":"APE|vr|1796234400000|-1","t":1796234400000,"close":1796235300000,"seen":1796943728875,"coin":"APE","dir":-1,"gain":0.1685,"hour":0.1685,"burst":0.1685,"kind":"one","peak":28.54,"btc":"down","backfill":true}
+{"id":"NEAR|vr|1796242500000|1","t":1796242500000,"close":1796243400000,"seen":1796943728875,"coin":"NEAR","dir":1,"gain":0.0592,"hour":0.0558,"burst":0.0592,"kind":"run","peak":2.59,"btc":"down","backfill":true}
+{"id":"NEAR|vr|1796243400000|1","t":1796243400000,"close":1796244300000,"seen":1796943728875,"coin":"NEAR","dir":1,"gain":0.0737,"hour":0.0737,"burst":0.0737,"kind":"run","peak":22.7,"btc":"down","backfill":true}

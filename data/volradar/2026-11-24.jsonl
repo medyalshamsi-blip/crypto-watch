@@ -1,0 +1,4 @@
+{"id":"SAHARA|vr|1795495500000|1","t":1795495500000,"close":1795496400000,"seen":1796943728875,"coin":"SAHARA","wl":true,"dir":1,"gain":0.0779,"hour":0.0779,"burst":0.0723,"kind":"run","peak":44.26,"btc":"unknown","backfill":true}
+{"id":"MMT|vr|1795498200000|1","t":1795498200000,"close":1795499100000,"seen":1796943728875,"coin":"MMT","dir":1,"gain":0.1246,"hour":0.1246,"burst":0.1246,"kind":"run","peak":2.57,"btc":"unknown","backfill":true}
+{"id":"INIT|vr|1795527900000|1","t":1795527900000,"close":1795528800000,"seen":1796943728875,"coin":"INIT","wl":true,"dir":1,"gain":0.0831,"hour":0.0825,"burst":0.0831,"kind":"run","peak":3.14,"btc":"unknown","backfill":true}
+{"id":"SAHARA|vr|1795527900000|1","t":1795527900000,"close":1795528800000,"seen":1796943728875,"coin":"SAHARA","wl":true,"dir":1,"gain":0.0881,"hour":0.0881,"burst":0.0841,"kind":"run","peak":5.46,"btc":"unknown","backfill":true}

@@ -1,0 +1,7 @@
+{"id":"INIT|vr|1795324500000|1","t":1795324500000,"close":1795325400000,"seen":1796943728875,"coin":"INIT","wl":true,"dir":1,"gain":0.0606,"hour":0.0584,"burst":0.0606,"kind":"run","peak":3.14,"btc":"unknown","backfill":true}
+{"id":"AIGENSYN|vr|1795325400000|1","t":1795325400000,"close":1795326300000,"seen":1796943728875,"coin":"AIGENSYN","dir":1,"gain":0.1193,"hour":0.1193,"burst":0.1193,"kind":"run","peak":11.58,"btc":"unknown","backfill":true}
+{"id":"MMT|vr|1795339800000|1","t":1795339800000,"close":1795340700000,"seen":1796943728875,"coin":"MMT","dir":1,"gain":0.0785,"hour":0.0785,"burst":0.0785,"kind":"run","peak":3.24,"btc":"unknown","backfill":true}
+{"id":"MARSCOIN|vr|1795343400000|1","t":1795343400000,"close":1795344300000,"seen":1796943728875,"coin":"MARSCOIN","dir":1,"gain":0.0505,"hour":0.0505,"burst":0.0505,"kind":"run","peak":5.13,"btc":"unknown","backfill":true}
+{"id":"ALLO|vr|1795371300000|-1","t":1795371300000,"close":1795372200000,"seen":1796943728875,"coin":"ALLO","dir":-1,"gain":0.0585,"hour":0.0585,"burst":0.0557,"kind":"run","peak":19.88,"btc":"unknown","backfill":true}
+{"id":"KAVA|vr|1795385700000|1","t":1795385700000,"close":1795386600000,"seen":1796943728875,"coin":"KAVA","dir":1,"gain":0.0725,"hour":0.0725,"burst":0.0688,"kind":"run","peak":4.48,"btc":"unknown","backfill":true}
+{"id":"KAVA|vr|1795386600000|1","t":1795386600000,"close":1795387500000,"seen":1796943728875,"coin":"KAVA","dir":1,"gain":0.095,"hour":0.095,"burst":0.095,"kind":"run","peak":8.12,"btc":"unknown","backfill":true}

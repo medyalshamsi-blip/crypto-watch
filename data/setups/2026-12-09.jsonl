@@ -210,3 +210,7 @@
 {"id":"TRUMP|ping-result|1796859900000","coin":"TRUMP","wl":true,"type":"ping-result","t":1796859900000,"of":"TRUMP|ping|1796859900000","spikeAt":null,"maxUp":0.0026,"seen":1796881672051}
 {"id":"MAGIC|ping|1796859900000","coin":"MAGIC","wl":true,"type":"ping","t":1796859900000,"price":0.0744,"r":0.0122,"vm":4.61,"buy":0.852,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1796881672051}
 {"id":"MAGIC|ping-result|1796859900000","coin":"MAGIC","wl":true,"type":"ping-result","t":1796859900000,"of":"MAGIC|ping|1796859900000","spikeAt":null,"maxUp":0,"seen":1796881672051}
+{"id":"KAT|breakout-result|1796807700000","coin":"KAT","type":"breakout-result","t":1796807700000,"of":"KAT|breakout|1796807700000","spike":false,"spikeAt":null,"retest":"failed","seen":1796943728875}
+{"id":"ALLO|entry|1796830200000","coin":"ALLO","type":"entry","t":1796830200000,"of":"ALLO|breakout|1796829300000","entry":0.1426,"stop":0.13731983055114172,"target":0.15444566688970457,"rr":null,"costR":0.074,"full":false,"plain":true,"paper":true,"btc":"down","seen":1796943728875}
+{"id":"ALLO|exit|1796834700000","coin":"ALLO","type":"exit","t":1796834700000,"of":"ALLO|entry|1796830200000","why":"target","px":0.15444566688970457,"r":2,"r2":2,"plain":true,"paper":true,"seen":1796943728875}
+{"id":"PORTAL|breakout-result|1796851800000","coin":"PORTAL","type":"breakout-result","t":1796851800000,"of":"PORTAL|breakout|1796851800000","spike":false,"spikeAt":null,"retest":"failed","seen":1796943728875}
