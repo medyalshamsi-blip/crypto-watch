@@ -6,3 +6,8 @@
 {"id":"MMT|vr|1795607100000|1","t":1795607100000,"close":1795608000000,"seen":1796943728875,"coin":"MMT","dir":1,"gain":0.058,"hour":0.0504,"burst":0.058,"kind":"run","peak":5.38,"btc":"unknown","backfill":true}
 {"id":"ZEC|vr|1795627800000|1","t":1795627800000,"close":1795628700000,"seen":1796943728875,"coin":"ZEC","wl":true,"dir":1,"gain":0.0561,"hour":0.0561,"burst":0.0561,"kind":"run","peak":4.92,"btc":"unknown","backfill":true}
 {"id":"牛来|vr|1795650300000|1","t":1795650300000,"close":1795651200000,"seen":1796943728875,"coin":"牛来","dir":1,"gain":0.0938,"hour":0.0938,"burst":0.0895,"kind":"run","peak":5.57,"btc":"unknown","backfill":true}
+{"id":"BLUR|vr|1795601700000|1","t":1795601700000,"close":1795602600000,"seen":1796990825226,"coin":"BLUR","dir":1,"gain":0.0739,"hour":0.0739,"burst":0.0715,"kind":"run","peak":9.17,"btc":"unknown","backfill":true}
+{"id":"BLUR|vr|1795602600000|1","t":1795602600000,"close":1795603500000,"seen":1796990825226,"coin":"BLUR","dir":1,"gain":0.0933,"hour":0.0933,"burst":0.0933,"kind":"run","peak":15.9,"btc":"unknown","backfill":true}
+{"id":"AT|vr|1795623300000|1","t":1795623300000,"close":1795624200000,"seen":1796990825226,"coin":"AT","dir":1,"gain":0.0804,"hour":0.0716,"burst":0.0804,"kind":"run","peak":3.71,"btc":"unknown","backfill":true}
+{"id":"AT|vr|1795624200000|1","t":1795624200000,"close":1795625100000,"seen":1796990825226,"coin":"AT","dir":1,"gain":0.0982,"hour":0.0982,"burst":0.0982,"kind":"run","peak":7.77,"btc":"unknown","backfill":true}
+{"id":"BLUR|vr|1795625100000|1","t":1795625100000,"close":1795626000000,"seen":1796990825226,"coin":"BLUR","dir":1,"gain":0.0783,"hour":0.0783,"burst":0.0561,"kind":"run","peak":2.91,"btc":"unknown","backfill":true}

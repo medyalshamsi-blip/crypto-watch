@@ -7,3 +7,9 @@
 {"id":"EUL|vr|1796034600000|1","t":1796034600000,"close":1796035500000,"seen":1796943728875,"coin":"EUL","dir":1,"gain":0.1816,"hour":0.1816,"burst":0.1816,"kind":"run","peak":2.5,"btc":"down","backfill":true}
 {"id":"MARSCOIN|vr|1796050800000|-1","t":1796050800000,"close":1796051700000,"seen":1796943728875,"coin":"MARSCOIN","dir":-1,"gain":0.0676,"hour":0.0565,"burst":0.0676,"kind":"run","peak":5.12,"btc":"down","backfill":true}
 {"id":"FF|vr|1796052600000|1","t":1796052600000,"close":1796053500000,"seen":1796943728875,"coin":"FF","dir":1,"gain":0.0523,"hour":0.0523,"burst":0.0523,"kind":"run","peak":3.96,"btc":"down","backfill":true}
+{"id":"BLUR|vr|1795997700000|-1","t":1795997700000,"close":1795998600000,"seen":1796990825226,"coin":"BLUR","dir":-1,"gain":0.118,"hour":0.118,"burst":0.0952,"kind":"run","peak":3,"btc":"up","backfill":true}
+{"id":"BLUR|vr|1796005800000|1","t":1796005800000,"close":1796006700000,"seen":1796990825226,"coin":"BLUR","dir":1,"gain":0.0573,"hour":0.0573,"burst":0.0573,"kind":"run","peak":4.65,"btc":"up","backfill":true}
+{"id":"BLUR|vr|1796016600000|1","t":1796016600000,"close":1796017500000,"seen":1796990825226,"coin":"BLUR","dir":1,"gain":0.1043,"hour":0.1043,"burst":0.1043,"kind":"run","peak":4.25,"btc":"up","backfill":true}
+{"id":"BERA|vr|1796045400000|-1","t":1796045400000,"close":1796046300000,"seen":1796990825226,"coin":"BERA","dir":-1,"gain":0.0596,"hour":0.0596,"burst":0.0596,"kind":"run","peak":6.69,"btc":"down","backfill":true}
+{"id":"ACT|vr|1796046300000|-1","t":1796046300000,"close":1796047200000,"seen":1796990825226,"coin":"ACT","dir":-1,"gain":0.1618,"hour":0.1618,"burst":0.1618,"kind":"run","peak":3.69,"btc":"down","backfill":true}
+{"id":"ACT|vr|1796052600000|-1","t":1796052600000,"close":1796053500000,"seen":1796990825226,"coin":"ACT","dir":-1,"gain":0.081,"hour":0.081,"burst":0.081,"kind":"run","peak":4.6,"btc":"down","backfill":true}

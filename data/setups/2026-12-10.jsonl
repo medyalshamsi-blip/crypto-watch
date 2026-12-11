@@ -92,3 +92,6 @@
 {"id":"NOT|ping-result|1796935500000","coin":"NOT","wl":true,"type":"ping-result","t":1796935500000,"of":"NOT|ping|1796935500000","spikeAt":null,"maxUp":0,"seen":1796943728875}
 {"id":"SKL|retest-fail|1796935500000","coin":"SKL","type":"retest-fail","t":1796935500000,"of":"SKL|breakout|1796934600000","lv":0.00277,"seen":1796943728875}
 {"id":"ILV|ping|1796941800000","coin":"ILV","wl":true,"type":"ping","t":1796941800000,"price":1.94,"r":0.0104,"vm":3.86,"buy":0.277,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1796943728875}
+{"id":"EDEN|breakout-result|1796904000000","coin":"EDEN","type":"breakout-result","t":1796904000000,"of":"EDEN|breakout|1796904000000","spike":false,"spikeAt":null,"retest":"failed","seen":1796990825226}
+{"id":"ACT|warn-simple|1796918400000","coin":"ACT","type":"warn-simple","t":1796918400000,"lv":0.0122,"dist":0.965,"seen":1796990825226}
+{"id":"ILV|ping-result|1796941800000","coin":"ILV","wl":true,"type":"ping-result","t":1796941800000,"of":"ILV|ping|1796941800000","spikeAt":null,"maxUp":0,"seen":1796990825226}

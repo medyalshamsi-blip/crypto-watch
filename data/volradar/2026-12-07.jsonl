@@ -20,3 +20,5 @@
 {"id":"EDEN|vr|1796671800000|1","t":1796671800000,"close":1796672700000,"seen":1796943728875,"coin":"EDEN","dir":1,"gain":0.0502,"hour":0.0502,"burst":0.0502,"kind":"run","peak":3.1,"btc":"down","backfill":true}
 {"id":"PORTAL|vr|1796671800000|-1","t":1796671800000,"close":1796672700000,"seen":1796943728875,"coin":"PORTAL","dir":-1,"gain":0.0757,"hour":0.0757,"burst":0.0757,"kind":"run","peak":9.65,"btc":"down","backfill":true}
 {"id":"PORTAL|vr|1796679000000|1","t":1796679000000,"close":1796679900000,"seen":1796943728875,"coin":"PORTAL","dir":1,"gain":0.0602,"hour":0.0602,"burst":0.0602,"kind":"run","peak":4.8,"btc":"down","backfill":true}
+{"id":"PROM|vr|1796624100000|-1","t":1796624100000,"close":1796625000000,"seen":1796990825226,"coin":"PROM","dir":-1,"gain":0.0572,"hour":0.0523,"burst":0.0572,"kind":"run","peak":6.4,"btc":"down","backfill":true}
+{"id":"ACT|vr|1796668200000|1","t":1796668200000,"close":1796669100000,"seen":1796990825226,"coin":"ACT","dir":1,"gain":0.052,"hour":0.052,"burst":0.052,"kind":"run","peak":4.5,"btc":"down","backfill":true}

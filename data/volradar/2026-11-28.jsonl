@@ -8,3 +8,6 @@
 {"id":"WLFI|vr|1795887000000|-1","t":1795887000000,"close":1795887900000,"seen":1796943728875,"coin":"WLFI","dir":-1,"gain":0.0568,"hour":0.0568,"burst":0.0568,"kind":"run","peak":2.77,"btc":"down","backfill":true}
 {"id":"MMT|vr|1795888800000|-1","t":1795888800000,"close":1795889700000,"seen":1796943728875,"coin":"MMT","dir":-1,"gain":0.0736,"hour":0.0531,"burst":0.0736,"kind":"run","peak":2.77,"btc":"down","backfill":true}
 {"id":"INIT|vr|1795898700000|-1","t":1795898700000,"close":1795899600000,"seen":1796943728875,"coin":"INIT","wl":true,"dir":-1,"gain":0.0633,"hour":0.0539,"burst":0.0633,"kind":"run","peak":3.72,"btc":"down","backfill":true}
+{"id":"BLUR|vr|1795830300000|-1","t":1795830300000,"close":1795831200000,"seen":1796990825226,"coin":"BLUR","dir":-1,"gain":0.0952,"hour":0.0762,"burst":0.0952,"kind":"run","peak":2.66,"btc":"unknown","backfill":true}
+{"id":"BLUR|vr|1795834800000|1","t":1795834800000,"close":1795835700000,"seen":1796990825226,"coin":"BLUR","dir":1,"gain":0.0815,"hour":0.0504,"burst":0.0815,"kind":"run","peak":5.33,"btc":"unknown","backfill":true}
+{"id":"BLUR|vr|1795865400000|-1","t":1795865400000,"close":1795866300000,"seen":1796990825226,"coin":"BLUR","dir":-1,"gain":0.0928,"hour":0.0928,"burst":0.0928,"kind":"run","peak":24.46,"btc":"unknown","backfill":true}

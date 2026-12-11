@@ -12,3 +12,5 @@
 {"id":"MARSCOIN|vr|1795965300000|1","t":1795965300000,"close":1795966200000,"seen":1796943728875,"coin":"MARSCOIN","dir":1,"gain":0.0709,"hour":0.0634,"burst":0.0709,"kind":"run","peak":11.43,"btc":"down","backfill":true}
 {"id":"PORTAL|vr|1795986000000|1","t":1795986000000,"close":1795986900000,"seen":1796943728875,"coin":"PORTAL","dir":1,"gain":0.0881,"hour":0.0603,"burst":0.0881,"kind":"run","peak":8.47,"btc":"up","backfill":true}
 {"id":"GNS|vr|1795993200000|1","t":1795993200000,"close":1795994100000,"seen":1796943728875,"coin":"GNS","dir":1,"gain":0.2279,"hour":0.2279,"burst":0.2279,"kind":"one","peak":7.04,"btc":"up","backfill":true}
+{"id":"PROM|vr|1795932900000|1","t":1795932900000,"close":1795933800000,"seen":1796990825226,"coin":"PROM","dir":1,"gain":0.0561,"hour":0.0556,"burst":0.0561,"kind":"run","peak":2.54,"btc":"unknown","backfill":true}
+{"id":"BLUR|vr|1795944600000|-1","t":1795944600000,"close":1795945500000,"seen":1796990825226,"coin":"BLUR","dir":-1,"gain":0.087,"hour":0.087,"burst":0.087,"kind":"run","peak":3.08,"btc":"down","backfill":true}

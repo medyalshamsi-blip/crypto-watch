@@ -5,3 +5,5 @@
 {"id":"INIT|vr|1795674600000|1","t":1795674600000,"close":1795675500000,"seen":1796943728875,"coin":"INIT","wl":true,"dir":1,"gain":0.0543,"hour":0.0543,"burst":0.0543,"kind":"run","peak":2.71,"btc":"unknown","backfill":true}
 {"id":"MMT|vr|1795696200000|-1","t":1795696200000,"close":1795697100000,"seen":1796943728875,"coin":"MMT","dir":-1,"gain":0.0546,"hour":0.0546,"burst":0.0546,"kind":"run","peak":4.69,"btc":"unknown","backfill":true}
 {"id":"MMT|vr|1795710600000|-1","t":1795710600000,"close":1795711500000,"seen":1796943728875,"coin":"MMT","dir":-1,"gain":0.0983,"hour":0.0983,"burst":0.0983,"kind":"run","peak":3.38,"btc":"unknown","backfill":true}
+{"id":"BABY|vr|1795673700000|1","t":1795673700000,"close":1795674600000,"seen":1796990825226,"coin":"BABY","dir":1,"gain":0.0628,"hour":0.0628,"burst":0.0584,"kind":"run","peak":47.13,"btc":"unknown","backfill":true}
+{"id":"BABY|vr|1795679100000|-1","t":1795679100000,"close":1795680000000,"seen":1796990825226,"coin":"BABY","dir":-1,"gain":0.06,"hour":0.0548,"burst":0.06,"kind":"run","peak":4.97,"btc":"unknown","backfill":true}

@@ -32,3 +32,4 @@
 {"id":"DOT|vr|1796311800000|1","t":1796311800000,"close":1796312700000,"seen":1796943728875,"coin":"DOT","wl":true,"dir":1,"gain":0.0545,"hour":0.0545,"burst":0.0545,"kind":"run","peak":5.94,"btc":"down","backfill":true}
 {"id":"STRK|vr|1796318100000|1","t":1796318100000,"close":1796319000000,"seen":1796943728875,"coin":"STRK","dir":1,"gain":0.2192,"hour":0.1893,"burst":0.2192,"kind":"one","peak":4.02,"btc":"down","backfill":true}
 {"id":"KAITO|vr|1796321700000|-1","t":1796321700000,"close":1796322600000,"seen":1796943728875,"coin":"KAITO","wl":true,"dir":-1,"gain":0.0666,"hour":0.0595,"burst":0.0666,"kind":"run","peak":4.83,"btc":"down","backfill":true}
+{"id":"BREV|vr|1796261400000|1","t":1796261400000,"close":1796262300000,"seen":1796990825226,"coin":"BREV","dir":1,"gain":0.0738,"hour":0.0738,"burst":0.0738,"kind":"run","peak":15.32,"btc":"down","backfill":true}

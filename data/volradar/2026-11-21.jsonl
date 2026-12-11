@@ -13,3 +13,7 @@
 {"id":"ORCA|vr|1795267800000|1","t":1795267800000,"close":1795268700000,"seen":1796943728875,"coin":"ORCA","wl":true,"dir":1,"gain":0.0607,"hour":0.0607,"burst":0.0607,"kind":"run","peak":38,"btc":"unknown","backfill":true}
 {"id":"UNI|vr|1795267800000|1","t":1795267800000,"close":1795268700000,"seen":1796943728875,"coin":"UNI","dir":1,"gain":0.0546,"hour":0.0546,"burst":0.0546,"kind":"run","peak":7.49,"btc":"unknown","backfill":true}
 {"id":"INIT|vr|1795296600000|1","t":1795296600000,"close":1795297500000,"seen":1796943728875,"coin":"INIT","wl":true,"dir":1,"gain":0.1164,"hour":0.1164,"burst":0.1164,"kind":"run","peak":3.65,"btc":"unknown","backfill":true}
+{"id":"LUNC|vr|1795224600000|-1","t":1795224600000,"close":1795225500000,"seen":1796990825226,"coin":"LUNC","dir":-1,"gain":0.0696,"hour":0.0696,"burst":0.0696,"kind":"run","peak":7.75,"btc":"unknown","backfill":true}
+{"id":"BREV|vr|1795230900000|1","t":1795230900000,"close":1795231800000,"seen":1796990825226,"coin":"BREV","dir":1,"gain":0.0576,"hour":0.0576,"burst":0.0534,"kind":"run","peak":21.53,"btc":"unknown","backfill":true}
+{"id":"BLUR|vr|1795242600000|1","t":1795242600000,"close":1795243500000,"seen":1796990825226,"coin":"BLUR","dir":1,"gain":0.0549,"hour":0.0549,"burst":0.0549,"kind":"run","peak":2.61,"btc":"unknown","backfill":true}
+{"id":"BARD|vr|1795276800000|1","t":1795276800000,"close":1795277700000,"seen":1796990825226,"coin":"BARD","dir":1,"gain":0.0595,"hour":0.0595,"burst":0.0572,"kind":"run","peak":5.41,"btc":"unknown","backfill":true}

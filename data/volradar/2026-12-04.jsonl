@@ -93,3 +93,12 @@
 {"id":"CKB|vr|1796425200000|-1","t":1796425200000,"close":1796426100000,"seen":1796943728875,"coin":"CKB","dir":-1,"gain":0.0904,"hour":0.0527,"burst":0.0904,"kind":"run","peak":5.55,"btc":"down","backfill":true}
 {"id":"ALGO|vr|1796427000000|1","t":1796427000000,"close":1796427900000,"seen":1796943728875,"coin":"ALGO","dir":1,"gain":0.1019,"hour":0.1019,"burst":0.1019,"kind":"run","peak":4.7,"btc":"down","backfill":true}
 {"id":"STRK|vr|1796427900000|1","t":1796427900000,"close":1796428800000,"seen":1796943728875,"coin":"STRK","dir":1,"gain":0.0872,"hour":0.0586,"burst":0.0872,"kind":"run","peak":4.64,"btc":"down","backfill":true}
+{"id":"BREV|vr|1796344200000|1","t":1796344200000,"close":1796345100000,"seen":1796990825226,"coin":"BREV","dir":1,"gain":0.0803,"hour":0.0803,"burst":0.0803,"kind":"run","peak":7.11,"btc":"down","backfill":true}
+{"id":"ACT|vr|1796365800000|1","t":1796365800000,"close":1796366700000,"seen":1796990825226,"coin":"ACT","dir":1,"gain":0.0563,"hour":0.0563,"burst":0.0563,"kind":"run","peak":6.34,"btc":"down","backfill":true}
+{"id":"PROM|vr|1796398200000|1","t":1796398200000,"close":1796399100000,"seen":1796990825226,"coin":"PROM","dir":1,"gain":0.0523,"hour":0.0523,"burst":0.0523,"kind":"run","peak":2.58,"btc":"down","backfill":true}
+{"id":"ACT|vr|1796411700000|1","t":1796411700000,"close":1796412600000,"seen":1796990825226,"coin":"ACT","dir":1,"gain":0.0613,"hour":0.0613,"burst":0.0571,"kind":"run","peak":2.53,"btc":"down","backfill":true}
+{"id":"ACT|vr|1796412600000|1","t":1796412600000,"close":1796413500000,"seen":1796990825226,"coin":"ACT","dir":1,"gain":0.0813,"hour":0.0813,"burst":0.0813,"kind":"run","peak":4.69,"btc":"down","backfill":true}
+{"id":"ACT|vr|1796423400000|-1","t":1796423400000,"close":1796424300000,"seen":1796990825226,"coin":"ACT","dir":-1,"gain":0.0517,"hour":0.0517,"burst":0.0517,"kind":"run","peak":5.55,"btc":"down","backfill":true}
+{"id":"BREV|vr|1796424300000|-1","t":1796424300000,"close":1796425200000,"seen":1796990825226,"coin":"BREV","dir":-1,"gain":0.0823,"hour":0.0803,"burst":0.0823,"kind":"run","peak":3.7,"btc":"down","backfill":true}
+{"id":"NXPC|vr|1796424300000|-1","t":1796424300000,"close":1796425200000,"seen":1796990825226,"coin":"NXPC","dir":-1,"gain":0.0771,"hour":0.0744,"burst":0.0771,"kind":"run","peak":8.52,"btc":"down","backfill":true}
+{"id":"STX|vr|1796424300000|-1","t":1796424300000,"close":1796425200000,"seen":1796990825226,"coin":"STX","dir":-1,"gain":0.0818,"hour":0.0818,"burst":0.08,"kind":"run","peak":6.26,"btc":"down","backfill":true}

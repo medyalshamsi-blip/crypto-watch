@@ -8,3 +8,5 @@
 {"id":"APE|vr|1796234400000|-1","t":1796234400000,"close":1796235300000,"seen":1796943728875,"coin":"APE","dir":-1,"gain":0.1685,"hour":0.1685,"burst":0.1685,"kind":"one","peak":28.54,"btc":"down","backfill":true}
 {"id":"NEAR|vr|1796242500000|1","t":1796242500000,"close":1796243400000,"seen":1796943728875,"coin":"NEAR","dir":1,"gain":0.0592,"hour":0.0558,"burst":0.0592,"kind":"run","peak":2.59,"btc":"down","backfill":true}
 {"id":"NEAR|vr|1796243400000|1","t":1796243400000,"close":1796244300000,"seen":1796943728875,"coin":"NEAR","dir":1,"gain":0.0737,"hour":0.0737,"burst":0.0737,"kind":"run","peak":22.7,"btc":"down","backfill":true}
+{"id":"BARD|vr|1796187600000|1","t":1796187600000,"close":1796188500000,"seen":1796990825226,"coin":"BARD","dir":1,"gain":0.2612,"hour":0.2612,"burst":0.2612,"kind":"one","peak":31.4,"btc":"down","backfill":true}
+{"id":"AT|vr|1796219100000|1","t":1796219100000,"close":1796220000000,"seen":1796990825226,"coin":"AT","dir":1,"gain":0.0829,"hour":0.0766,"burst":0.0829,"kind":"run","peak":2.61,"btc":"up","backfill":true}

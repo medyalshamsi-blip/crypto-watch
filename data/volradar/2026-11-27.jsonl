@@ -11,3 +11,6 @@
 {"id":"HEI|vr|1795794300000|1","t":1795794300000,"close":1795795200000,"seen":1796943728875,"coin":"HEI","dir":1,"gain":0.1394,"hour":0.1394,"burst":0.1168,"kind":"run","peak":9.57,"btc":"unknown","backfill":true}
 {"id":"PORTAL|vr|1795797000000|1","t":1795797000000,"close":1795797900000,"seen":1796943728875,"coin":"PORTAL","dir":1,"gain":0.2587,"hour":0.2587,"burst":0.2587,"kind":"run","peak":3.42,"btc":"unknown","backfill":true}
 {"id":"INIT|vr|1795800600000|-1","t":1795800600000,"close":1795801500000,"seen":1796943728875,"coin":"INIT","wl":true,"dir":-1,"gain":0.0539,"hour":0.0539,"burst":0.0539,"kind":"run","peak":3.8,"btc":"unknown","backfill":true}
+{"id":"BLUR|vr|1795748400000|1","t":1795748400000,"close":1795749300000,"seen":1796990825226,"coin":"BLUR","dir":1,"gain":0.0865,"hour":0.0865,"burst":0.0725,"kind":"run","peak":2.53,"btc":"unknown","backfill":true}
+{"id":"BLUR|vr|1795750200000|1","t":1795750200000,"close":1795751100000,"seen":1796990825226,"coin":"BLUR","dir":1,"gain":0.0946,"hour":0.0946,"burst":0.0946,"kind":"run","peak":10.8,"btc":"unknown","backfill":true}
+{"id":"BLUR|vr|1795789800000|1","t":1795789800000,"close":1795790700000,"seen":1796990825226,"coin":"BLUR","dir":1,"gain":0.0718,"hour":0.0718,"burst":0.0718,"kind":"run","peak":3.21,"btc":"unknown","backfill":true}

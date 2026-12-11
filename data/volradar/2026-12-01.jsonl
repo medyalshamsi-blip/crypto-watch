@@ -14,3 +14,8 @@
 {"id":"PORTAL|vr|1796128200000|1","t":1796128200000,"close":1796129100000,"seen":1796943728875,"coin":"PORTAL","dir":1,"gain":0.0504,"hour":0.0504,"burst":0.0504,"kind":"run","peak":5.56,"btc":"up","backfill":true}
 {"id":"WLFI|vr|1796135400000|1","t":1796135400000,"close":1796136300000,"seen":1796943728875,"coin":"WLFI","dir":1,"gain":0.0511,"hour":0.0511,"burst":0.0511,"kind":"run","peak":2.53,"btc":"up","backfill":true}
 {"id":"TRUMP|vr|1796139000000|1","t":1796139000000,"close":1796139900000,"seen":1796943728875,"coin":"TRUMP","wl":true,"dir":1,"gain":0.1251,"hour":0.1251,"burst":0.1251,"kind":"run","peak":5.85,"btc":"up","backfill":true}
+{"id":"AT|vr|1796100300000|1","t":1796100300000,"close":1796101200000,"seen":1796990825226,"coin":"AT","dir":1,"gain":0.0726,"hour":0.053,"burst":0.0726,"kind":"run","peak":7.66,"btc":"up","backfill":true}
+{"id":"BERA|vr|1796103900000|1","t":1796103900000,"close":1796104800000,"seen":1796990825226,"coin":"BERA","dir":1,"gain":0.08,"hour":0.08,"burst":0.0708,"kind":"run","peak":14.38,"btc":"up","backfill":true}
+{"id":"BERA|vr|1796117400000|1","t":1796117400000,"close":1796118300000,"seen":1796990825226,"coin":"BERA","dir":1,"gain":0.1028,"hour":0.1028,"burst":0.1028,"kind":"run","peak":4.71,"btc":"up","backfill":true}
+{"id":"BLUR|vr|1796142600000|1","t":1796142600000,"close":1796143500000,"seen":1796990825226,"coin":"BLUR","dir":1,"gain":0.1003,"hour":0.1003,"burst":0.1003,"kind":"run","peak":15.94,"btc":"up","backfill":true}
+{"id":"AT|vr|1796149800000|1","t":1796149800000,"close":1796150700000,"seen":1796990825226,"coin":"AT","dir":1,"gain":0.0752,"hour":0.0752,"burst":0.0752,"kind":"run","peak":5.35,"btc":"up","backfill":true}

@@ -5,3 +5,6 @@
 {"id":"ALLO|vr|1795371300000|-1","t":1795371300000,"close":1795372200000,"seen":1796943728875,"coin":"ALLO","dir":-1,"gain":0.0585,"hour":0.0585,"burst":0.0557,"kind":"run","peak":19.88,"btc":"unknown","backfill":true}
 {"id":"KAVA|vr|1795385700000|1","t":1795385700000,"close":1795386600000,"seen":1796943728875,"coin":"KAVA","dir":1,"gain":0.0725,"hour":0.0725,"burst":0.0688,"kind":"run","peak":4.48,"btc":"unknown","backfill":true}
 {"id":"KAVA|vr|1795386600000|1","t":1795386600000,"close":1795387500000,"seen":1796943728875,"coin":"KAVA","dir":1,"gain":0.095,"hour":0.095,"burst":0.095,"kind":"run","peak":8.12,"btc":"unknown","backfill":true}
+{"id":"PROM|vr|1795347000000|-1","t":1795347000000,"close":1795347900000,"seen":1796990825226,"coin":"PROM","dir":-1,"gain":0.0821,"hour":0.0821,"burst":0.0821,"kind":"run","peak":7.5,"btc":"unknown","backfill":true}
+{"id":"BERA|vr|1795350600000|1","t":1795350600000,"close":1795351500000,"seen":1796990825226,"coin":"BERA","dir":1,"gain":0.0585,"hour":0.0585,"burst":0.0585,"kind":"run","peak":6.6,"btc":"unknown","backfill":true}
+{"id":"PROM|vr|1795362300000|-1","t":1795362300000,"close":1795363200000,"seen":1796990825226,"coin":"PROM","dir":-1,"gain":0.1295,"hour":0.0951,"burst":0.1295,"kind":"run","peak":6.68,"btc":"unknown","backfill":true}

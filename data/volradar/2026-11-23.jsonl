@@ -13,3 +13,6 @@
 {"id":"PENGU|vr|1795441500000|1","t":1795441500000,"close":1795442400000,"seen":1796943728875,"coin":"PENGU","dir":1,"gain":0.0767,"hour":0.0767,"burst":0.0715,"kind":"run","peak":2.89,"btc":"unknown","backfill":true}
 {"id":"CHIP|vr|1795442400000|1","t":1795442400000,"close":1795443300000,"seen":1796943728875,"coin":"CHIP","dir":1,"gain":0.112,"hour":0.0785,"burst":0.112,"kind":"run","peak":4.64,"btc":"unknown","backfill":true}
 {"id":"UNI|vr|1795443300000|1","t":1795443300000,"close":1795444200000,"seen":1796943728875,"coin":"UNI","dir":1,"gain":0.1104,"hour":0.0578,"burst":0.1104,"kind":"run","peak":2.86,"btc":"unknown","backfill":true}
+{"id":"PROM|vr|1795428000000|1","t":1795428000000,"close":1795428900000,"seen":1796990825226,"coin":"PROM","dir":1,"gain":0.1656,"hour":0.1365,"burst":0.1656,"kind":"run","peak":11.45,"btc":"unknown","backfill":true}
+{"id":"BREV|vr|1795433400000|-1","t":1795433400000,"close":1795434300000,"seen":1796990825226,"coin":"BREV","dir":-1,"gain":0.0559,"hour":0.0559,"burst":0.0559,"kind":"run","peak":7.06,"btc":"unknown","backfill":true}
+{"id":"PROM|vr|1795451400000|-1","t":1795451400000,"close":1795452300000,"seen":1796990825226,"coin":"PROM","dir":-1,"gain":0.0932,"hour":0.0932,"burst":0.0932,"kind":"run","peak":4.54,"btc":"unknown","backfill":true}
