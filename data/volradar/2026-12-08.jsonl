@@ -30,3 +30,6 @@
 {"id":"WIN|vr|1796715000000|1","t":1796715000000,"close":1796715900000,"seen":1797055033086,"coin":"WIN","dir":1,"gain":0.1295,"hour":0.1295,"burst":0.1295,"kind":"run","peak":13.82,"btc":"down","backfill":true}
 {"id":"WIN|vr|1796752800000|1","t":1796752800000,"close":1796753700000,"seen":1797055033086,"coin":"WIN","dir":1,"gain":0.0727,"hour":0.0513,"burst":0.0727,"kind":"run","peak":4.38,"btc":"down","backfill":true}
 {"id":"WIN|vr|1796769000000|-1","t":1796769000000,"close":1796769900000,"seen":1797055033086,"coin":"WIN","dir":-1,"gain":0.0517,"hour":0.0517,"burst":0.0517,"kind":"run","peak":3.18,"btc":"down","backfill":true}
+{"id":"SAGA|vr|1796753700000|1","t":1796753700000,"close":1796754600000,"seen":1797114383787,"coin":"SAGA","dir":1,"gain":0.0544,"hour":0.0509,"burst":0.0544,"kind":"run","peak":3.14,"btc":"down","backfill":true}
+{"id":"SAGA|vr|1796754600000|1","t":1796754600000,"close":1796755500000,"seen":1797114383787,"coin":"SAGA","dir":1,"gain":0.0558,"hour":0.0558,"burst":0.0558,"kind":"run","peak":9.74,"btc":"down","backfill":true}
+{"id":"SAGA|vr|1796769900000|1","t":1796769900000,"close":1796770800000,"seen":1797114383787,"coin":"SAGA","dir":1,"gain":0.0738,"hour":0.0738,"burst":0.0607,"kind":"run","peak":4.13,"btc":"down","backfill":true}

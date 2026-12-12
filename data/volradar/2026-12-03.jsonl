@@ -36,3 +36,4 @@
 {"id":"WIN|vr|1796275800000|-1","t":1796275800000,"close":1796276700000,"seen":1797055033086,"coin":"WIN","dir":-1,"gain":0.115,"hour":0.115,"burst":0.115,"kind":"run","peak":5.82,"btc":"down","backfill":true}
 {"id":"WIN|vr|1796290200000|-1","t":1796290200000,"close":1796291100000,"seen":1797055033086,"coin":"WIN","dir":-1,"gain":0.0542,"hour":0.0542,"burst":0.0542,"kind":"run","peak":3.68,"btc":"down","backfill":true}
 {"id":"ROBO|vr|1796291100000|-1","t":1796291100000,"close":1796292000000,"seen":1797055033086,"coin":"ROBO","dir":-1,"gain":0.0614,"hour":0.055,"burst":0.0614,"kind":"run","peak":4.44,"btc":"down","backfill":true}
+{"id":"VANA|vr|1796293800000|1","t":1796293800000,"close":1796294700000,"seen":1797114383787,"coin":"VANA","dir":1,"gain":0.0521,"hour":0.0521,"burst":0.0521,"kind":"run","peak":10.91,"btc":"down","backfill":true}

@@ -105,3 +105,4 @@
 {"id":"GIGGLE|vr|1796424300000|-1","t":1796424300000,"close":1796425200000,"seen":1797055033086,"coin":"GIGGLE","dir":-1,"gain":0.1198,"hour":0.1198,"burst":0.1168,"kind":"run","peak":16.37,"btc":"down","backfill":true}
 {"id":"COMP|vr|1796427000000|-1","t":1796427000000,"close":1796427900000,"seen":1797055033086,"coin":"COMP","dir":-1,"gain":0.0597,"hour":0.0597,"burst":0.0597,"kind":"run","peak":31.34,"btc":"down","backfill":true}
 {"id":"BTTC|vr|1796427900000|-1","t":1796427900000,"close":1796428800000,"seen":1797055033086,"coin":"BTTC","dir":-1,"gain":0.069,"hour":0.069,"burst":0.069,"kind":"run","peak":3.05,"btc":"down","backfill":true}
+{"id":"SAGA|vr|1796424300000|-1","t":1796424300000,"close":1796425200000,"seen":1797114383787,"coin":"SAGA","dir":-1,"gain":0.1192,"hour":0.117,"burst":0.1192,"kind":"run","peak":17.26,"btc":"down","backfill":true}

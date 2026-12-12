@@ -13,3 +13,5 @@
 {"id":"BERA|vr|1796045400000|-1","t":1796045400000,"close":1796046300000,"seen":1796990825226,"coin":"BERA","dir":-1,"gain":0.0596,"hour":0.0596,"burst":0.0596,"kind":"run","peak":6.69,"btc":"down","backfill":true}
 {"id":"ACT|vr|1796046300000|-1","t":1796046300000,"close":1796047200000,"seen":1796990825226,"coin":"ACT","dir":-1,"gain":0.1618,"hour":0.1618,"burst":0.1618,"kind":"run","peak":3.69,"btc":"down","backfill":true}
 {"id":"ACT|vr|1796052600000|-1","t":1796052600000,"close":1796053500000,"seen":1796990825226,"coin":"ACT","dir":-1,"gain":0.081,"hour":0.081,"burst":0.081,"kind":"run","peak":4.6,"btc":"down","backfill":true}
+{"id":"VANA|vr|1796041800000|1","t":1796041800000,"close":1796042700000,"seen":1797114383787,"coin":"VANA","dir":1,"gain":0.2444,"hour":0.2444,"burst":0.2444,"kind":"run","peak":45.14,"btc":"unknown","backfill":true}
+{"id":"VANA|vr|1796068800000|1","t":1796068800000,"close":1796069700000,"seen":1797114383787,"coin":"VANA","dir":1,"gain":0.136,"hour":0.136,"burst":0.136,"kind":"one","peak":5.89,"btc":"down","backfill":true}
