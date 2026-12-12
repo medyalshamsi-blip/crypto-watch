@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-12T04:10:42.566Z",
+ "heartbeat": "2026-12-12T14:39:51.310Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -2711,27 +2711,6 @@
   }
  ],
  "fired": {
-  "ETH|brk-down|2026-11-27": 1795839117373,
-  "PEPE|brk-up|2026-11-27": 1795839117373,
-  "INIT|brk-down|2026-11-27": 1795839117373,
-  "ENA|brk-up|2026-11-27": 1795839117373,
-  "FET|brk-up|2026-11-27": 1795839117373,
-  "IO|brk-down|2026-11-27": 1795839117373,
-  "TIA|brk-up|2026-11-27": 1795839117373,
-  "FTT|close-up|2026-11-27": 1795839117373,
-  "MAGIC|close-up|2026-11-27": 1795839117373,
-  "MAGIC|spike|2026-11-27": 1795839117373,
-  "MAGIC|struct-up|2026-11-27": 1795839117373,
-  "MAGIC|brk-up|2026-11-27": 1795839117373,
-  "ORCA|brk-up|2026-11-27": 1795839117373,
-  "ZEN|brk-down|2026-11-27": 1795839117373,
-  "ZEC|brk-up|2026-11-27": 1795839117373,
-  "CFX|close-up|2026-11-27": 1795839117373,
-  "CFX|struct-up|2026-11-27": 1795839117373,
-  "TRUMP|touch-down|2026-11-28": 1795871760781,
-  "IO|touch-down|2026-11-28": 1795871760781,
-  "KERNEL|touch-down|2026-11-28": 1795871760781,
-  "SAHARA|touch-down|2026-11-28": 1795871760781,
   "KAITO|touch-down|2026-11-28": 1795899793669,
   "PEPE|brk-down|2026-11-28": 1795917524434,
   "ETHFI|brk-down|2026-11-28": 1795917524434,
@@ -3251,5 +3230,5 @@
   "ZEC|close-down|2026-12-11": 1797048642566,
   "ZEC|struct-down|2026-12-11": 1797048642566
  },
- "lastSuccess": "2026-12-12T04:10:42.566Z"
+ "lastSuccess": "2026-12-12T14:39:51.310Z"
 }
