@@ -30,3 +30,4 @@
 {"id":"STRK|vr|1796509800000|1","t":1796509800000,"close":1796510700000,"seen":1796943728875,"coin":"STRK","dir":1,"gain":0.1144,"hour":0.1144,"burst":0.1144,"kind":"run","peak":2.54,"btc":"down","backfill":true}
 {"id":"BREV|vr|1796430600000|1","t":1796430600000,"close":1796431500000,"seen":1796990825226,"coin":"BREV","dir":1,"gain":0.0607,"hour":0.0607,"burst":0.0607,"kind":"run","peak":9.43,"btc":"down","backfill":true}
 {"id":"PROM|vr|1796467500000|1","t":1796467500000,"close":1796468400000,"seen":1796990825226,"coin":"PROM","dir":1,"gain":0.0565,"hour":0.0512,"burst":0.0565,"kind":"run","peak":5.74,"btc":"down","backfill":true}
+{"id":"COMP|vr|1796485500000|-1","t":1796485500000,"close":1796486400000,"seen":1797055033086,"coin":"COMP","dir":-1,"gain":0.0614,"hour":0.0614,"burst":0.0563,"kind":"run","peak":4.93,"btc":"down","backfill":true}

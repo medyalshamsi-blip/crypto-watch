@@ -20,3 +20,4 @@
 {"id":"HEI|vr|1796578200000|-1","t":1796578200000,"close":1796579100000,"seen":1796943728875,"coin":"HEI","dir":-1,"gain":0.0525,"hour":0.0525,"burst":0.0525,"kind":"run","peak":7.04,"btc":"down","backfill":true}
 {"id":"ACT|vr|1796526900000|1","t":1796526900000,"close":1796527800000,"seen":1796990825226,"coin":"ACT","dir":1,"gain":0.0576,"hour":0.0532,"burst":0.0576,"kind":"run","peak":2.73,"btc":"down","backfill":true}
 {"id":"ACT|vr|1796532300000|-1","t":1796532300000,"close":1796533200000,"seen":1796990825226,"coin":"ACT","dir":-1,"gain":0.0516,"hour":0.0506,"burst":0.0516,"kind":"run","peak":2.94,"btc":"down","backfill":true}
+{"id":"ERA|vr|1796581800000|1","t":1796581800000,"close":1796582700000,"seen":1797055033086,"coin":"ERA","dir":1,"gain":0.1176,"hour":0.1176,"burst":0.1176,"kind":"run","peak":28.52,"btc":"down","backfill":true}

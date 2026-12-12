@@ -95,3 +95,5 @@
 {"id":"EDEN|breakout-result|1796904000000","coin":"EDEN","type":"breakout-result","t":1796904000000,"of":"EDEN|breakout|1796904000000","spike":false,"spikeAt":null,"retest":"failed","seen":1796990825226}
 {"id":"ACT|warn-simple|1796918400000","coin":"ACT","type":"warn-simple","t":1796918400000,"lv":0.0122,"dist":0.965,"seen":1796990825226}
 {"id":"ILV|ping-result|1796941800000","coin":"ILV","wl":true,"type":"ping-result","t":1796941800000,"of":"ILV|ping|1796941800000","spikeAt":null,"maxUp":0,"seen":1796990825226}
+{"id":"NOM|warn-full|1796886900000","coin":"NOM","type":"warn-full","t":1796886900000,"lv":0.001233,"dist":0.641,"seen":1797055033086}
+{"id":"BTTC|warn-simple|1796895000000","coin":"BTTC","type":"warn-simple","t":1796895000000,"lv":3.5e-7,"dist":0.771,"seen":1797055033086}

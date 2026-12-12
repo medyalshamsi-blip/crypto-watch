@@ -1,0 +1,7 @@
+{"id":"BABY|vr|1797039000000|-1","t":1797039000000,"close":1797039900000,"seen":1797055033086,"coin":"BABY","dir":-1,"gain":0.0625,"hour":0.0625,"burst":0.0625,"kind":"run","peak":34.17,"btc":"down","backfill":true}
+{"id":"TFUEL|vr|1797041700000|1","t":1797041700000,"close":1797042600000,"seen":1797055033086,"coin":"TFUEL","dir":1,"gain":0.1302,"hour":0.0999,"burst":0.1302,"kind":"run","peak":4.22,"btc":"down","backfill":true}
+{"id":"BERA|vr|1797042600000|1","t":1797042600000,"close":1797043500000,"seen":1797055033086,"coin":"BERA","dir":1,"gain":0.0584,"hour":0.0584,"burst":0.0584,"kind":"run","peak":4.33,"btc":"down","backfill":true}
+{"id":"PORTAL|vr|1797043500000|1","t":1797043500000,"close":1797044400000,"seen":1797055033086,"coin":"PORTAL","dir":1,"gain":0.075,"hour":0.075,"burst":0.0733,"kind":"run","peak":3.03,"btc":"down"}
+{"id":"KITE|vr|1797046200000|-1","t":1797046200000,"close":1797047100000,"seen":1797055033086,"coin":"KITE","dir":-1,"gain":0.0841,"hour":0.0841,"burst":0.0841,"kind":"run","peak":6.57,"btc":"down"}
+{"id":"ENA|vr|1797047100000|1","t":1797047100000,"close":1797048000000,"seen":1797055033086,"coin":"ENA","wl":true,"dir":1,"gain":0.0537,"hour":0.0505,"burst":0.0537,"kind":"run","peak":6.56,"btc":"down"}
+{"id":"EDEN|vr|1797048900000|1","t":1797048900000,"close":1797049800000,"seen":1797055033086,"coin":"EDEN","dir":1,"gain":0.1509,"hour":0.123,"burst":0.1509,"kind":"run","peak":3.43,"btc":"down"}

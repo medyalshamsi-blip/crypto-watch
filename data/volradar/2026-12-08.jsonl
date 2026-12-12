@@ -27,3 +27,6 @@
 {"id":"ENA|vr|1796751900000|1","t":1796751900000,"close":1796752800000,"seen":1796943728875,"coin":"ENA","wl":true,"dir":1,"gain":0.0779,"hour":0.0779,"burst":0.0593,"kind":"run","peak":5.24,"btc":"down","backfill":true}
 {"id":"ENA|vr|1796754600000|1","t":1796754600000,"close":1796755500000,"seen":1796943728875,"coin":"ENA","wl":true,"dir":1,"gain":0.0815,"hour":0.0815,"burst":0.0815,"kind":"run","peak":4.19,"btc":"down","backfill":true}
 {"id":"FF|vr|1796760900000|-1","t":1796760900000,"close":1796761800000,"seen":1796943728875,"coin":"FF","dir":-1,"gain":0.0526,"hour":0.0526,"burst":0.0513,"kind":"run","peak":5.99,"btc":"down","backfill":true}
+{"id":"WIN|vr|1796715000000|1","t":1796715000000,"close":1796715900000,"seen":1797055033086,"coin":"WIN","dir":1,"gain":0.1295,"hour":0.1295,"burst":0.1295,"kind":"run","peak":13.82,"btc":"down","backfill":true}
+{"id":"WIN|vr|1796752800000|1","t":1796752800000,"close":1796753700000,"seen":1797055033086,"coin":"WIN","dir":1,"gain":0.0727,"hour":0.0513,"burst":0.0727,"kind":"run","peak":4.38,"btc":"down","backfill":true}
+{"id":"WIN|vr|1796769000000|-1","t":1796769000000,"close":1796769900000,"seen":1797055033086,"coin":"WIN","dir":-1,"gain":0.0517,"hour":0.0517,"burst":0.0517,"kind":"run","peak":3.18,"btc":"down","backfill":true}

@@ -22,3 +22,6 @@
 {"id":"PORTAL|vr|1796679000000|1","t":1796679000000,"close":1796679900000,"seen":1796943728875,"coin":"PORTAL","dir":1,"gain":0.0602,"hour":0.0602,"burst":0.0602,"kind":"run","peak":4.8,"btc":"down","backfill":true}
 {"id":"PROM|vr|1796624100000|-1","t":1796624100000,"close":1796625000000,"seen":1796990825226,"coin":"PROM","dir":-1,"gain":0.0572,"hour":0.0523,"burst":0.0572,"kind":"run","peak":6.4,"btc":"down","backfill":true}
 {"id":"ACT|vr|1796668200000|1","t":1796668200000,"close":1796669100000,"seen":1796990825226,"coin":"ACT","dir":1,"gain":0.052,"hour":0.052,"burst":0.052,"kind":"run","peak":4.5,"btc":"down","backfill":true}
+{"id":"PORTO|vr|1796641200000|-1","t":1796641200000,"close":1796642100000,"seen":1797055033086,"coin":"PORTO","dir":-1,"gain":0.1231,"hour":0.1231,"burst":0.1231,"kind":"one","peak":3.02,"btc":"down","backfill":true}
+{"id":"ERA|vr|1796649300000|1","t":1796649300000,"close":1796650200000,"seen":1797055033086,"coin":"ERA","dir":1,"gain":0.0812,"hour":0.0812,"burst":0.0791,"kind":"run","peak":3.25,"btc":"down","backfill":true}
+{"id":"STRAX|vr|1796670000000|1","t":1796670000000,"close":1796670900000,"seen":1797055033086,"coin":"STRAX","dir":1,"gain":0.2208,"hour":0.2208,"burst":0.2208,"kind":"one","peak":9.47,"btc":"down","backfill":true}

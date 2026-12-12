@@ -11,3 +11,5 @@
 {"id":"BLUR|vr|1795830300000|-1","t":1795830300000,"close":1795831200000,"seen":1796990825226,"coin":"BLUR","dir":-1,"gain":0.0952,"hour":0.0762,"burst":0.0952,"kind":"run","peak":2.66,"btc":"unknown","backfill":true}
 {"id":"BLUR|vr|1795834800000|1","t":1795834800000,"close":1795835700000,"seen":1796990825226,"coin":"BLUR","dir":1,"gain":0.0815,"hour":0.0504,"burst":0.0815,"kind":"run","peak":5.33,"btc":"unknown","backfill":true}
 {"id":"BLUR|vr|1795865400000|-1","t":1795865400000,"close":1795866300000,"seen":1796990825226,"coin":"BLUR","dir":-1,"gain":0.0928,"hour":0.0928,"burst":0.0928,"kind":"run","peak":24.46,"btc":"unknown","backfill":true}
+{"id":"ROBO|vr|1795833000000|1","t":1795833000000,"close":1795833900000,"seen":1797055033086,"coin":"ROBO","dir":1,"gain":0.0567,"hour":0.0567,"burst":0.0567,"kind":"run","peak":18.73,"btc":"unknown","backfill":true}
+{"id":"ROBO|vr|1795843800000|-1","t":1795843800000,"close":1795844700000,"seen":1797055033086,"coin":"ROBO","dir":-1,"gain":0.0961,"hour":0.0686,"burst":0.0961,"kind":"run","peak":4.53,"btc":"unknown","backfill":true}

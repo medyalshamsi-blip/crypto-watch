@@ -14,3 +14,5 @@
 {"id":"GNS|vr|1795993200000|1","t":1795993200000,"close":1795994100000,"seen":1796943728875,"coin":"GNS","dir":1,"gain":0.2279,"hour":0.2279,"burst":0.2279,"kind":"one","peak":7.04,"btc":"up","backfill":true}
 {"id":"PROM|vr|1795932900000|1","t":1795932900000,"close":1795933800000,"seen":1796990825226,"coin":"PROM","dir":1,"gain":0.0561,"hour":0.0556,"burst":0.0561,"kind":"run","peak":2.54,"btc":"unknown","backfill":true}
 {"id":"BLUR|vr|1795944600000|-1","t":1795944600000,"close":1795945500000,"seen":1796990825226,"coin":"BLUR","dir":-1,"gain":0.087,"hour":0.087,"burst":0.087,"kind":"run","peak":3.08,"btc":"down","backfill":true}
+{"id":"ERA|vr|1795912200000|1","t":1795912200000,"close":1795913100000,"seen":1797055033086,"coin":"ERA","dir":1,"gain":0.0505,"hour":0.0505,"burst":0.0505,"kind":"run","peak":5.24,"btc":"unknown","backfill":true}
+{"id":"ROBO|vr|1795969800000|1","t":1795969800000,"close":1795970700000,"seen":1797055033086,"coin":"ROBO","dir":1,"gain":0.1048,"hour":0.1048,"burst":0.1048,"kind":"run","peak":5.29,"btc":"unknown","backfill":true}

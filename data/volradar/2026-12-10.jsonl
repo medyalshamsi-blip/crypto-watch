@@ -34,3 +34,4 @@
 {"id":"XPL|vr|1796923800000|1","t":1796923800000,"close":1796924700000,"seen":1796943728875,"coin":"XPL","dir":1,"gain":0.052,"hour":0.052,"burst":0.052,"kind":"run","peak":3.36,"btc":"down","backfill":true}
 {"id":"JTO|vr|1796923800000|-1","t":1796923800000,"close":1796924700000,"seen":1796943728875,"coin":"JTO","dir":-1,"gain":0.0602,"hour":0.0602,"burst":0.0602,"kind":"run","peak":9.08,"btc":"down","backfill":true}
 {"id":"SKL|vr|1796927400000|1","t":1796927400000,"close":1796928300000,"seen":1796943728875,"coin":"SKL","dir":1,"gain":0.0797,"hour":0.0797,"burst":0.0797,"kind":"run","peak":22.83,"btc":"down","backfill":true}
+{"id":"PORTO|vr|1796893200000|1","t":1796893200000,"close":1796894100000,"seen":1797055033086,"coin":"PORTO","dir":1,"gain":0.1708,"hour":0.1708,"burst":0.1708,"kind":"one","peak":4.48,"btc":"down","backfill":true}

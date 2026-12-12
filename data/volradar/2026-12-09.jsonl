@@ -34,3 +34,4 @@
 {"id":"PORTAL|vr|1796850900000|1","t":1796850900000,"close":1796851800000,"seen":1796943728875,"coin":"PORTAL","dir":1,"gain":0.0711,"hour":0.0638,"burst":0.0711,"kind":"run","peak":2.99,"btc":"down","backfill":true}
 {"id":"KAT|vr|1796851800000|1","t":1796851800000,"close":1796852700000,"seen":1796943728875,"coin":"KAT","dir":1,"gain":0.0502,"hour":0.0502,"burst":0.0502,"kind":"run","peak":3.07,"btc":"down","backfill":true}
 {"id":"PORTAL|vr|1796855400000|-1","t":1796855400000,"close":1796856300000,"seen":1796943728875,"coin":"PORTAL","dir":-1,"gain":0.0571,"hour":0.0571,"burst":0.0571,"kind":"run","peak":5,"btc":"down","backfill":true}
+{"id":"WIN|vr|1796778900000|-1","t":1796778900000,"close":1796779800000,"seen":1797055033086,"coin":"WIN","dir":-1,"gain":0.0564,"hour":0.0564,"burst":0.0561,"kind":"run","peak":3.15,"btc":"down","backfill":true}

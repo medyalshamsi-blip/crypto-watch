@@ -33,3 +33,6 @@
 {"id":"STRK|vr|1796318100000|1","t":1796318100000,"close":1796319000000,"seen":1796943728875,"coin":"STRK","dir":1,"gain":0.2192,"hour":0.1893,"burst":0.2192,"kind":"one","peak":4.02,"btc":"down","backfill":true}
 {"id":"KAITO|vr|1796321700000|-1","t":1796321700000,"close":1796322600000,"seen":1796943728875,"coin":"KAITO","wl":true,"dir":-1,"gain":0.0666,"hour":0.0595,"burst":0.0666,"kind":"run","peak":4.83,"btc":"down","backfill":true}
 {"id":"BREV|vr|1796261400000|1","t":1796261400000,"close":1796262300000,"seen":1796990825226,"coin":"BREV","dir":1,"gain":0.0738,"hour":0.0738,"burst":0.0738,"kind":"run","peak":15.32,"btc":"down","backfill":true}
+{"id":"WIN|vr|1796275800000|-1","t":1796275800000,"close":1796276700000,"seen":1797055033086,"coin":"WIN","dir":-1,"gain":0.115,"hour":0.115,"burst":0.115,"kind":"run","peak":5.82,"btc":"down","backfill":true}
+{"id":"WIN|vr|1796290200000|-1","t":1796290200000,"close":1796291100000,"seen":1797055033086,"coin":"WIN","dir":-1,"gain":0.0542,"hour":0.0542,"burst":0.0542,"kind":"run","peak":3.68,"btc":"down","backfill":true}
+{"id":"ROBO|vr|1796291100000|-1","t":1796291100000,"close":1796292000000,"seen":1797055033086,"coin":"ROBO","dir":-1,"gain":0.0614,"hour":0.055,"burst":0.0614,"kind":"run","peak":4.44,"btc":"down","backfill":true}
