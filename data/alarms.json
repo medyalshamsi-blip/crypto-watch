@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-13T08:11:36.220Z",
+ "heartbeat": "2026-12-13T13:10:29.977Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,15 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-13T13:10:29.977Z",
+   "focus": false,
+   "key": "CFX|touch-up|2026-12-13",
+   "coin": "CFX",
+   "type": "touch-up",
+   "text": "CFX pushed above the bull trigger 0.02994 today (high 0.03486) and is back below it (now 0.02873); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-13T08:11:36.220Z",
    "focus": true,
@@ -2699,21 +2708,9 @@
    "type": "touch-down",
    "text": "DOT is trading below the bear trigger 0.6140 (now 0.5990); it needs a daily close to count",
    "strong": false
-  },
-  {
-   "at": "2026-12-04T07:52:43.085Z",
-   "focus": false,
-   "key": "TRB|touch-down|2026-12-04",
-   "coin": "TRB",
-   "type": "touch-down",
-   "text": "TRB is trading below the bear trigger 12.520 (now 12.500); it needs a daily close to count",
-   "strong": false
   }
  ],
  "fired": {
-  "ETHFI|touch-down|2026-11-29": 1795947129824,
-  "ORDI|touch-down|2026-11-29": 1795947129824,
-  "KAITO|touch-down|2026-11-29": 1795947129824,
   "ETH|touch-down|2026-11-29": 1795977908329,
   "TRUMP|touch-down|2026-11-29": 1795977908329,
   "LDO|touch-up|2026-11-29": 1795977908329,
@@ -3200,7 +3197,8 @@
   "ZEC|struct-down|2026-12-11": 1797048642566,
   "ETHFI|brk-down|2026-12-12": 1797149496220,
   "ILV|touch-up|2026-12-13": 1797149496220,
-  "DOT|touch-up|2026-12-13": 1797149496220
+  "DOT|touch-up|2026-12-13": 1797149496220,
+  "CFX|touch-up|2026-12-13": 1797167429977
  },
- "lastSuccess": "2026-12-13T08:11:36.220Z"
+ "lastSuccess": "2026-12-13T13:10:29.977Z"
 }
