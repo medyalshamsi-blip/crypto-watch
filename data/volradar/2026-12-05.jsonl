@@ -34,3 +34,4 @@
 {"id":"VANA|vr|1796430600000|1","t":1796430600000,"close":1796431500000,"seen":1797114383787,"coin":"VANA","dir":1,"gain":0.0511,"hour":0.0511,"burst":0.0511,"kind":"run","peak":7.23,"btc":"down","backfill":true}
 {"id":"VANA|vr|1796454000000|1","t":1796454000000,"close":1796454900000,"seen":1797114383787,"coin":"VANA","dir":1,"gain":0.0824,"hour":0.0824,"burst":0.0662,"kind":"run","peak":9.54,"btc":"down","backfill":true}
 {"id":"TNSR|vr|1796474700000|-1","t":1796474700000,"close":1796475600000,"seen":1797114383787,"coin":"TNSR","dir":-1,"gain":0.0567,"hour":0.0567,"burst":0.05,"kind":"run","peak":3.07,"btc":"down","backfill":true}
+{"id":"MUBARAK|vr|1796492700000|1","t":1796492700000,"close":1796493600000,"seen":1797156235687,"coin":"MUBARAK","dir":1,"gain":0.0589,"hour":0.0509,"burst":0.0589,"kind":"run","peak":11.67,"btc":"down","backfill":true}

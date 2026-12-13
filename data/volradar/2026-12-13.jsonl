@@ -1,0 +1,11 @@
+{"id":"TNSR|vr|1797121800000|1","t":1797121800000,"close":1797122700000,"seen":1797156235687,"coin":"TNSR","dir":1,"gain":0.1824,"hour":0.1824,"burst":0.1824,"kind":"run","peak":3.97,"btc":"down","backfill":true}
+{"id":"EDEN|vr|1797132600000|1","t":1797132600000,"close":1797133500000,"seen":1797156235687,"coin":"EDEN","dir":1,"gain":0.1192,"hour":0.1093,"burst":0.1192,"kind":"one","peak":3.75,"btc":"down","backfill":true}
+{"id":"PORTO|vr|1797132600000|-1","t":1797132600000,"close":1797133500000,"seen":1797156235687,"coin":"PORTO","dir":-1,"gain":0.0815,"hour":0.0815,"burst":0.0815,"kind":"run","peak":3.57,"btc":"down","backfill":true}
+{"id":"JOE|vr|1797132600000|1","t":1797132600000,"close":1797133500000,"seen":1797156235687,"coin":"JOE","dir":1,"gain":0.0596,"hour":0.0596,"burst":0.0596,"kind":"run","peak":9.7,"btc":"down","backfill":true}
+{"id":"KAIA|vr|1797136200000|1","t":1797136200000,"close":1797137100000,"seen":1797156235687,"coin":"KAIA","dir":1,"gain":0.1224,"hour":0.1224,"burst":0.1224,"kind":"run","peak":5.93,"btc":"down","backfill":true}
+{"id":"BARD|vr|1797140700000|1","t":1797140700000,"close":1797141600000,"seen":1797156235687,"coin":"BARD","dir":1,"gain":0.0916,"hour":0.0916,"burst":0.0859,"kind":"run","peak":8.14,"btc":"down","backfill":true}
+{"id":"PORTO|vr|1797145200000|1","t":1797145200000,"close":1797146100000,"seen":1797156235687,"coin":"PORTO","dir":1,"gain":0.2725,"hour":0.2725,"burst":0.2725,"kind":"one","peak":9.43,"btc":"down"}
+{"id":"CITY|vr|1797145200000|1","t":1797145200000,"close":1797146100000,"seen":1797156235687,"coin":"CITY","dir":1,"gain":0.0647,"hour":0.0647,"burst":0.0647,"kind":"run","peak":4.3,"btc":"down"}
+{"id":"AT|vr|1797147900000|-1","t":1797147900000,"close":1797148800000,"seen":1797156235687,"coin":"AT","dir":-1,"gain":0.2186,"hour":0.2186,"burst":0.21,"kind":"run","peak":2.96,"btc":"down"}
+{"id":"ARK|vr|1797150600000|1","t":1797150600000,"close":1797151500000,"seen":1797156235687,"coin":"ARK","dir":1,"gain":0.1649,"hour":0.1649,"burst":0.1649,"kind":"run","peak":3.54,"btc":"down"}
+{"id":"ACT|vr|1797150600000|-1","t":1797150600000,"close":1797151500000,"seen":1797156235687,"coin":"ACT","dir":-1,"gain":0.0913,"hour":0.0913,"burst":0.0913,"kind":"run","peak":9.58,"btc":"down"}

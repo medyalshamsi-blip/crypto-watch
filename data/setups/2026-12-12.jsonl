@@ -94,3 +94,8 @@
 {"id":"FTT|ping-result|1797106500000","coin":"FTT","wl":true,"type":"ping-result","t":1797106500000,"of":"FTT|ping|1797106500000","spikeAt":null,"maxUp":0.0068,"seen":1797114383787}
 {"id":"ZRO|ping|1797111900000","coin":"ZRO","wl":true,"type":"ping","t":1797111900000,"price":0.668,"r":0.0183,"vm":8.21,"buy":0.695,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1797114383787}
 {"id":"BONK|ping|1797111900000","coin":"BONK","wl":true,"type":"ping","t":1797111900000,"price":0.0000019,"r":0.0106,"vm":2.08,"buy":0.973,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1797114383787}
+{"id":"BTTC|warn-simple|1797062400000","coin":"BTTC","type":"warn-simple","t":1797062400000,"lv":3.8e-7,"dist":0.74,"seen":1797156235687}
+{"id":"ZRO|ping-result|1797111900000","coin":"ZRO","wl":true,"type":"ping-result","t":1797111900000,"of":"ZRO|ping|1797111900000","spikeAt":null,"maxUp":0,"seen":1797156235687}
+{"id":"BONK|ping-result|1797111900000","coin":"BONK","wl":true,"type":"ping-result","t":1797111900000,"of":"BONK|ping|1797111900000","spikeAt":null,"maxUp":0,"seen":1797156235687}
+{"id":"DASH|ping|1797118200000","coin":"DASH","wl":true,"type":"ping","t":1797118200000,"price":28.09,"r":0.0075,"vm":4.1,"buy":0.386,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1797156235687}
+{"id":"DASH|ping-result|1797118200000","coin":"DASH","wl":true,"type":"ping-result","t":1797118200000,"of":"DASH|ping|1797118200000","spikeAt":null,"maxUp":0.0203,"seen":1797156235687}
