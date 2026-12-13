@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-13T13:10:29.977Z",
+ "heartbeat": "2026-12-13T23:45:04.183Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,33 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-13T23:45:04.183Z",
+   "focus": true,
+   "key": "INIT|touch-up|2026-12-13",
+   "coin": "INIT",
+   "type": "touch-up",
+   "text": "INIT pushed above the bull trigger 0.1713 today (high 0.2380) and is back below it (now 0.1616); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-13T23:45:04.183Z",
+   "focus": false,
+   "key": "LDO|touch-down|2026-12-13",
+   "coin": "LDO",
+   "type": "touch-down",
+   "text": "LDO dipped below the bear trigger 0.1847 today (low 0.1846) and is back above it (now 0.1870); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-13T23:45:04.183Z",
+   "focus": false,
+   "key": "ONDO|touch-down|2026-12-13",
+   "coin": "ONDO",
+   "type": "touch-down",
+   "text": "ONDO dipped below the bear trigger 0.2112 today (low 0.2111) and is back above it (now 0.2135); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-13T13:10:29.977Z",
    "focus": false,
@@ -2681,40 +2708,9 @@
    "type": "touch-down",
    "text": "XRP is trading below the bear trigger 0.8359 (now 0.8300); it needs a daily close to count",
    "strong": false
-  },
-  {
-   "at": "2026-12-04T07:52:43.085Z",
-   "focus": false,
-   "key": "FET|touch-down|2026-12-04",
-   "coin": "FET",
-   "type": "touch-down",
-   "text": "FET is trading below the bear trigger 0.1161 (now 0.1160); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T07:52:43.085Z",
-   "focus": false,
-   "key": "IO|touch-down|2026-12-04",
-   "coin": "IO",
-   "type": "touch-down",
-   "text": "IO is trading below the bear trigger 0.08400 (now 0.08280); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T07:52:43.085Z",
-   "focus": false,
-   "key": "DOT|touch-down|2026-12-04",
-   "coin": "DOT",
-   "type": "touch-down",
-   "text": "DOT is trading below the bear trigger 0.6140 (now 0.5990); it needs a daily close to count",
-   "strong": false
   }
  ],
  "fired": {
-  "ETH|touch-down|2026-11-29": 1795977908329,
-  "TRUMP|touch-down|2026-11-29": 1795977908329,
-  "LDO|touch-up|2026-11-29": 1795977908329,
-  "PUMP|touch-up|2026-11-29": 1795977908329,
   "INIT|brk-up|2026-11-29": 1796000043631,
   "ZRO|brk-up|2026-11-29": 1796000043631,
   "TRUMP|close-down|2026-11-29": 1796000043631,
@@ -3198,7 +3194,10 @@
   "ETHFI|brk-down|2026-12-12": 1797149496220,
   "ILV|touch-up|2026-12-13": 1797149496220,
   "DOT|touch-up|2026-12-13": 1797149496220,
-  "CFX|touch-up|2026-12-13": 1797167429977
+  "CFX|touch-up|2026-12-13": 1797167429977,
+  "INIT|touch-up|2026-12-13": 1797205504183,
+  "LDO|touch-down|2026-12-13": 1797205504183,
+  "ONDO|touch-down|2026-12-13": 1797205504183
  },
- "lastSuccess": "2026-12-13T13:10:29.977Z"
+ "lastSuccess": "2026-12-13T23:45:04.183Z"
 }
