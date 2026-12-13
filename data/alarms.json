@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-12T19:36:26.385Z",
+ "heartbeat": "2026-12-13T08:11:36.220Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,33 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-13T08:11:36.220Z",
+   "focus": true,
+   "key": "ETHFI|brk-down|2026-12-12",
+   "coin": "ETHFI",
+   "type": "brk-down",
+   "text": "ETHFI daily breakout down through a support / resistance area on 2026-12-12, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-13T08:11:36.220Z",
+   "focus": true,
+   "key": "ILV|touch-up|2026-12-13",
+   "coin": "ILV",
+   "type": "touch-up",
+   "text": "ILV pushed above the bull trigger 2.020 today (high 2.040) and is back below it (now 2.010); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-13T08:11:36.220Z",
+   "focus": false,
+   "key": "DOT|touch-up|2026-12-13",
+   "coin": "DOT",
+   "type": "touch-up",
+   "text": "DOT is trading above the bull trigger 0.5580 (now 0.5590); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-12T04:10:42.566Z",
    "focus": false,
@@ -2681,67 +2708,9 @@
    "type": "touch-down",
    "text": "TRB is trading below the bear trigger 12.520 (now 12.500); it needs a daily close to count",
    "strong": false
-  },
-  {
-   "at": "2026-12-04T07:52:43.085Z",
-   "focus": false,
-   "key": "DOGE|touch-down|2026-12-04",
-   "coin": "DOGE",
-   "type": "touch-down",
-   "text": "DOGE dipped below the bear trigger 0.05533 today (low 0.05511) and is back above it (now 0.05535); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T07:52:43.085Z",
-   "focus": false,
-   "key": "BONK|touch-down|2026-12-04",
-   "coin": "BONK",
-   "type": "touch-down",
-   "text": "BONK is trading below the bear trigger 0.000002000 (now 0.000001990); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-04T07:52:43.085Z",
-   "focus": false,
-   "key": "SUI|touch-down|2026-12-04",
-   "coin": "SUI",
-   "type": "touch-down",
-   "text": "SUI is trading below the bear trigger 0.6358 (now 0.6340); it needs a daily close to count",
-   "strong": false
   }
  ],
  "fired": {
-  "KAITO|touch-down|2026-11-28": 1795899793669,
-  "PEPE|brk-down|2026-11-28": 1795917524434,
-  "ETHFI|brk-down|2026-11-28": 1795917524434,
-  "TRUMP|close-down|2026-11-28": 1795917524434,
-  "TRUMP|spike|2026-11-28": 1795917524434,
-  "TRUMP|struct-down|2026-11-28": 1795917524434,
-  "TRUMP|brk-down|2026-11-28": 1795917524434,
-  "ORDI|brk-down|2026-11-28": 1795917524434,
-  "SOL|brk-down|2026-11-28": 1795917524434,
-  "TAO|brk-down|2026-11-28": 1795917524434,
-  "IO|close-down|2026-11-28": 1795917524434,
-  "IO|struct-down|2026-11-28": 1795917524434,
-  "IO|brk-down|2026-11-28": 1795917524434,
-  "TIA|brk-down|2026-11-28": 1795917524434,
-  "KAITO|close-down|2026-11-28": 1795917524434,
-  "KAITO|struct-down|2026-11-28": 1795917524434,
-  "TRB|brk-down|2026-11-28": 1795917524434,
-  "FTT|brk-down|2026-11-28": 1795917524434,
-  "KERNEL|close-down|2026-11-28": 1795917524434,
-  "KERNEL|struct-down|2026-11-28": 1795917524434,
-  "KERNEL|brk-down|2026-11-28": 1795917524434,
-  "BONK|brk-down|2026-11-28": 1795917524434,
-  "SAHARA|close-down|2026-11-28": 1795917524434,
-  "SAHARA|touch-down|2026-11-29": 1795917524434,
-  "SAHARA|struct-down|2026-11-28": 1795917524434,
-  "SAHARA|brk-down|2026-11-28": 1795917524434,
-  "SUI|brk-down|2026-11-28": 1795917524434,
-  "MAGIC|brk-down|2026-11-28": 1795917524434,
-  "ORCA|brk-down|2026-11-28": 1795917524434,
-  "ONDO|touch-up|2026-11-29": 1795917524434,
-  "PUMP|brk-down|2026-11-28": 1795917524434,
   "ETHFI|touch-down|2026-11-29": 1795947129824,
   "ORDI|touch-down|2026-11-29": 1795947129824,
   "KAITO|touch-down|2026-11-29": 1795947129824,
@@ -3228,7 +3197,10 @@
   "GRT|close-down|2026-12-11": 1797048642566,
   "MAGIC|brk-up|2026-12-11": 1797048642566,
   "ZEC|close-down|2026-12-11": 1797048642566,
-  "ZEC|struct-down|2026-12-11": 1797048642566
+  "ZEC|struct-down|2026-12-11": 1797048642566,
+  "ETHFI|brk-down|2026-12-12": 1797149496220,
+  "ILV|touch-up|2026-12-13": 1797149496220,
+  "DOT|touch-up|2026-12-13": 1797149496220
  },
- "lastSuccess": "2026-12-12T19:36:26.385Z"
+ "lastSuccess": "2026-12-13T08:11:36.220Z"
 }
