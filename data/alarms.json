@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-14T11:00:35.325Z",
+ "heartbeat": "2026-12-14T13:50:56.390Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,15 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-14T13:50:56.390Z",
+   "focus": true,
+   "key": "INIT|touch-up|2026-12-14",
+   "coin": "INIT",
+   "type": "touch-up",
+   "text": "INIT is trading above the bull trigger 0.1713 (now 0.1753); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-14T11:00:35.325Z",
    "focus": true,
@@ -2699,15 +2708,6 @@
    "type": "touch-down",
    "text": "GRT dipped below the bear trigger 0.01449 today (low 0.01448) and is back above it (now 0.01464); it needs a daily close to count",
    "strong": false
-  },
-  {
-   "at": "2026-12-04T16:57:50.893Z",
-   "focus": false,
-   "key": "AIXBT|touch-down|2026-12-04",
-   "coin": "AIXBT",
-   "type": "touch-down",
-   "text": "AIXBT dipped below the bear trigger 0.01177 today (low 0.01170) and is back above it (now 0.01183); it needs a daily close to count",
-   "strong": false
   }
  ],
  "fired": {
@@ -3202,7 +3202,8 @@
   "MAGIC|brk-up|2026-12-13": 1797246035325,
   "ORCA|touch-down|2026-12-14": 1797246035325,
   "CFX|touch-up|2026-12-14": 1797246035325,
-  "CFX|spike|2026-12-13": 1797246035325
+  "CFX|spike|2026-12-13": 1797246035325,
+  "INIT|touch-up|2026-12-14": 1797256256390
  },
- "lastSuccess": "2026-12-14T11:00:35.325Z"
+ "lastSuccess": "2026-12-14T13:50:56.390Z"
 }
