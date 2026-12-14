@@ -36,3 +36,4 @@
 {"id":"TNSR|vr|1796474700000|-1","t":1796474700000,"close":1796475600000,"seen":1797114383787,"coin":"TNSR","dir":-1,"gain":0.0567,"hour":0.0567,"burst":0.05,"kind":"run","peak":3.07,"btc":"down","backfill":true}
 {"id":"MUBARAK|vr|1796492700000|1","t":1796492700000,"close":1796493600000,"seen":1797156235687,"coin":"MUBARAK","dir":1,"gain":0.0589,"hour":0.0509,"burst":0.0589,"kind":"run","peak":11.67,"btc":"down","backfill":true}
 {"id":"BOME|vr|1796491800000|1","t":1796491800000,"close":1796492700000,"seen":1797213589067,"coin":"BOME","dir":1,"gain":0.0689,"hour":0.0621,"burst":0.0689,"kind":"run","peak":3.97,"btc":"down","backfill":true}
+{"id":"BEAMX|vr|1796477400000|1","t":1796477400000,"close":1796478300000,"seen":1797269960159,"coin":"BEAMX","dir":1,"gain":0.0534,"hour":0.0534,"burst":0.0534,"kind":"run","peak":18.51,"btc":"down","backfill":true}

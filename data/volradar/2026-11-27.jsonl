@@ -14,3 +14,4 @@
 {"id":"BLUR|vr|1795748400000|1","t":1795748400000,"close":1795749300000,"seen":1796990825226,"coin":"BLUR","dir":1,"gain":0.0865,"hour":0.0865,"burst":0.0725,"kind":"run","peak":2.53,"btc":"unknown","backfill":true}
 {"id":"BLUR|vr|1795750200000|1","t":1795750200000,"close":1795751100000,"seen":1796990825226,"coin":"BLUR","dir":1,"gain":0.0946,"hour":0.0946,"burst":0.0946,"kind":"run","peak":10.8,"btc":"unknown","backfill":true}
 {"id":"BLUR|vr|1795789800000|1","t":1795789800000,"close":1795790700000,"seen":1796990825226,"coin":"BLUR","dir":1,"gain":0.0718,"hour":0.0718,"burst":0.0718,"kind":"run","peak":3.21,"btc":"unknown","backfill":true}
+{"id":"MANTRA|vr|1795746600000|1","t":1795746600000,"close":1795747500000,"seen":1797269960159,"coin":"MANTRA","dir":1,"gain":0.0512,"hour":0.0512,"burst":0.0512,"kind":"run","peak":5.81,"btc":"unknown","backfill":true}

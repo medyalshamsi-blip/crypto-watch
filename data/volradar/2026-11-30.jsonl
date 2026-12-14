@@ -15,3 +15,5 @@
 {"id":"ACT|vr|1796052600000|-1","t":1796052600000,"close":1796053500000,"seen":1796990825226,"coin":"ACT","dir":-1,"gain":0.081,"hour":0.081,"burst":0.081,"kind":"run","peak":4.6,"btc":"down","backfill":true}
 {"id":"VANA|vr|1796041800000|1","t":1796041800000,"close":1796042700000,"seen":1797114383787,"coin":"VANA","dir":1,"gain":0.2444,"hour":0.2444,"burst":0.2444,"kind":"run","peak":45.14,"btc":"unknown","backfill":true}
 {"id":"VANA|vr|1796068800000|1","t":1796068800000,"close":1796069700000,"seen":1797114383787,"coin":"VANA","dir":1,"gain":0.136,"hour":0.136,"burst":0.136,"kind":"one","peak":5.89,"btc":"down","backfill":true}
+{"id":"BEAMX|vr|1796045400000|1","t":1796045400000,"close":1796046300000,"seen":1797269960159,"coin":"BEAMX","dir":1,"gain":0.0718,"hour":0.0718,"burst":0.0718,"kind":"run","peak":54.72,"btc":"unknown","backfill":true}
+{"id":"MANTRA|vr|1796073300000|1","t":1796073300000,"close":1796074200000,"seen":1797269960159,"coin":"MANTRA","dir":1,"gain":0.3668,"hour":0.3668,"burst":0.3532,"kind":"one","peak":13.58,"btc":"unknown","backfill":true}

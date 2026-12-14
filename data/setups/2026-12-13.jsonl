@@ -130,3 +130,8 @@
 {"id":"JASMY|ping-result|1797202800000","coin":"JASMY","wl":true,"type":"ping-result","t":1797202800000,"of":"JASMY|ping|1797202800000","spikeAt":null,"maxUp":0.0112,"seen":1797213589067}
 {"id":"FLOKI|ping|1797203700000","coin":"FLOKI","wl":true,"type":"ping","t":1797203700000,"price":0.00001439,"r":0.0227,"vm":151.28,"buy":0.505,"aboveVwap":true,"above16":true,"confirmed":false,"seen":1797213589067}
 {"id":"FLOKI|ping-result|1797203700000","coin":"FLOKI","wl":true,"type":"ping-result","t":1797203700000,"of":"FLOKI|ping|1797203700000","spikeAt":null,"maxUp":0.0271,"seen":1797213589067}
+{"id":"JST|breakout-result|1797144300000","coin":"JST","type":"breakout-result","t":1797144300000,"of":"JST|breakout|1797144300000","spike":false,"spikeAt":null,"retest":"retest","seen":1797269960159}
+{"id":"XLM|breakout-result|1797149700000","coin":"XLM","type":"breakout-result","t":1797149700000,"of":"XLM|breakout|1797149700000","spike":false,"spikeAt":null,"retest":"failed","seen":1797269960159}
+{"id":"BEAMX|breakout|1797150600000","coin":"BEAMX","type":"breakout","t":1797150600000,"lv":0.003609,"close":0.003624,"vm":6.33,"tb":0.89,"atr4":0.00007381326273402022,"simpleAt":null,"fullAt":null,"seen":1797269960159}
+{"id":"BEAMX|breakout-result|1797150600000","coin":"BEAMX","type":"breakout-result","t":1797150600000,"of":"BEAMX|breakout|1797150600000","spike":true,"spikeAt":1797160500000,"retest":"failed","seen":1797269960159}
+{"id":"BEAMX|retest-fail|1797151500000","coin":"BEAMX","type":"retest-fail","t":1797151500000,"of":"BEAMX|breakout|1797150600000","lv":0.003609,"seen":1797269960159}

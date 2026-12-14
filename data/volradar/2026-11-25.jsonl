@@ -11,3 +11,8 @@
 {"id":"AT|vr|1795623300000|1","t":1795623300000,"close":1795624200000,"seen":1796990825226,"coin":"AT","dir":1,"gain":0.0804,"hour":0.0716,"burst":0.0804,"kind":"run","peak":3.71,"btc":"unknown","backfill":true}
 {"id":"AT|vr|1795624200000|1","t":1795624200000,"close":1795625100000,"seen":1796990825226,"coin":"AT","dir":1,"gain":0.0982,"hour":0.0982,"burst":0.0982,"kind":"run","peak":7.77,"btc":"unknown","backfill":true}
 {"id":"BLUR|vr|1795625100000|1","t":1795625100000,"close":1795626000000,"seen":1796990825226,"coin":"BLUR","dir":1,"gain":0.0783,"hour":0.0783,"burst":0.0561,"kind":"run","peak":2.91,"btc":"unknown","backfill":true}
+{"id":"MANTRA|vr|1795584600000|1","t":1795584600000,"close":1795585500000,"seen":1797269960159,"coin":"MANTRA","dir":1,"gain":0.0785,"hour":0.0785,"burst":0.0785,"kind":"run","peak":10.44,"btc":"unknown","backfill":true}
+{"id":"MANTRA|vr|1795606200000|1","t":1795606200000,"close":1795607100000,"seen":1797269960159,"coin":"MANTRA","dir":1,"gain":0.0784,"hour":0.0784,"burst":0.0784,"kind":"run","peak":6.26,"btc":"unknown","backfill":true}
+{"id":"MANTRA|vr|1795613400000|1","t":1795613400000,"close":1795614300000,"seen":1797269960159,"coin":"MANTRA","dir":1,"gain":0.0737,"hour":0.0737,"burst":0.0737,"kind":"run","peak":3.72,"btc":"unknown","backfill":true}
+{"id":"MANTRA|vr|1795632300000|1","t":1795632300000,"close":1795633200000,"seen":1797269960159,"coin":"MANTRA","dir":1,"gain":0.2576,"hour":0.2576,"burst":0.2528,"kind":"run","peak":4.92,"btc":"unknown","backfill":true}
+{"id":"MANTRA|vr|1795648500000|-1","t":1795648500000,"close":1795649400000,"seen":1797269960159,"coin":"MANTRA","dir":-1,"gain":0.0636,"hour":0.0554,"burst":0.0636,"kind":"run","peak":3.38,"btc":"unknown","backfill":true}

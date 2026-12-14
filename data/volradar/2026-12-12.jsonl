@@ -39,3 +39,5 @@
 {"id":"QNT|vr|1797104700000|1","t":1797104700000,"close":1797105600000,"seen":1797114383787,"coin":"QNT","dir":1,"gain":0.0994,"hour":0.0994,"burst":0.0948,"kind":"run","peak":5.27,"btc":"down"}
 {"id":"TNSR|vr|1797107400000|1","t":1797107400000,"close":1797108300000,"seen":1797114383787,"coin":"TNSR","dir":1,"gain":0.0921,"hour":0.0921,"burst":0.0921,"kind":"run","peak":35,"btc":"down"}
 {"id":"PORTO|vr|1797111000000|1","t":1797111000000,"close":1797111900000,"seen":1797114383787,"coin":"PORTO","dir":1,"gain":0.054,"hour":0.054,"burst":0.054,"kind":"run","peak":3.33,"btc":"down"}
+{"id":"PREDICT|vr|1797067800000|1","t":1797067800000,"close":1797068700000,"seen":1797269960159,"coin":"PREDICT","dir":1,"gain":0.0651,"hour":0.0651,"burst":0.0651,"kind":"run","peak":2.53,"btc":"down","backfill":true}
+{"id":"PREDICT|vr|1797089400000|-1","t":1797089400000,"close":1797090300000,"seen":1797269960159,"coin":"PREDICT","dir":-1,"gain":0.0503,"hour":0.0503,"burst":0.0503,"kind":"run","peak":2.86,"btc":"down","backfill":true}

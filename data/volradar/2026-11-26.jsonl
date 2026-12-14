@@ -9,3 +9,5 @@
 {"id":"BABY|vr|1795679100000|-1","t":1795679100000,"close":1795680000000,"seen":1796990825226,"coin":"BABY","dir":-1,"gain":0.06,"hour":0.0548,"burst":0.06,"kind":"run","peak":4.97,"btc":"unknown","backfill":true}
 {"id":"TFUEL|vr|1795680000000|1","t":1795680000000,"close":1795680900000,"seen":1797055033086,"coin":"TFUEL","dir":1,"gain":0.3678,"hour":0.3678,"burst":0.3678,"kind":"one","peak":8.48,"btc":"unknown","backfill":true}
 {"id":"TFUEL|vr|1795699800000|1","t":1795699800000,"close":1795700700000,"seen":1797055033086,"coin":"TFUEL","dir":1,"gain":0.0587,"hour":0.0587,"burst":0.0587,"kind":"run","peak":13.33,"btc":"unknown","backfill":true}
+{"id":"MANTRA|vr|1795681800000|-1","t":1795681800000,"close":1795682700000,"seen":1797269960159,"coin":"MANTRA","dir":-1,"gain":0.0742,"hour":0.0742,"burst":0.0742,"kind":"run","peak":2.86,"btc":"unknown","backfill":true}
+{"id":"MANTRA|vr|1795727700000|1","t":1795727700000,"close":1795728600000,"seen":1797269960159,"coin":"MANTRA","dir":1,"gain":0.0579,"hour":0.0535,"burst":0.0579,"kind":"run","peak":2.84,"btc":"unknown","backfill":true}
