@@ -1,0 +1,9 @@
+{"id":"DOT|warn-simple|1797206400000","coin":"DOT","wl":true,"type":"warn-simple","t":1797206400000,"lv":0.562,"dist":0.474,"seen":1797213589067}
+{"id":"LTC|warn-simple|1797206400000","coin":"LTC","type":"warn-simple","t":1797206400000,"lv":40.79,"dist":0.723,"seen":1797213589067}
+{"id":"FLOKI|ping|1797207300000","coin":"FLOKI","wl":true,"type":"ping","t":1797207300000,"price":0.00001448,"r":0.0154,"vm":2.25,"buy":0.522,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1797213589067}
+{"id":"PEPE|ping|1797208200000","coin":"PEPE","wl":true,"type":"ping","t":1797208200000,"price":0.00000366,"r":0.0083,"vm":2.76,"buy":0.551,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1797213589067}
+{"id":"ENA|ping|1797208200000","coin":"ENA","wl":true,"type":"ping","t":1797208200000,"price":0.1022,"r":0.0089,"vm":2.92,"buy":0.772,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1797213589067}
+{"id":"ZRO|ping|1797208200000","coin":"ZRO","wl":true,"type":"ping","t":1797208200000,"price":0.644,"r":0.0142,"vm":2.56,"buy":0.58,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1797213589067}
+{"id":"TIA|ping|1797208200000","coin":"TIA","wl":true,"type":"ping","t":1797208200000,"price":0.2381,"r":0.0102,"vm":2.93,"buy":0.57,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1797213589067}
+{"id":"NEWT|ping|1797210000000","coin":"NEWT","wl":true,"type":"ping","t":1797210000000,"price":0.02848,"r":0.0099,"vm":3.89,"buy":0.834,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1797213589067}
+{"id":"TIA|ping|1797212700000","coin":"TIA","wl":true,"type":"ping","t":1797212700000,"price":0.2389,"r":0.0076,"vm":7.99,"buy":0.655,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1797213589067}

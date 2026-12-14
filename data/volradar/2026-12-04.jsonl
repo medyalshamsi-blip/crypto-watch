@@ -108,3 +108,4 @@
 {"id":"SAGA|vr|1796424300000|-1","t":1796424300000,"close":1796425200000,"seen":1797114383787,"coin":"SAGA","dir":-1,"gain":0.1192,"hour":0.117,"burst":0.1192,"kind":"run","peak":17.26,"btc":"down","backfill":true}
 {"id":"ETC|vr|1796424300000|-1","t":1796424300000,"close":1796425200000,"seen":1797156235687,"coin":"ETC","dir":-1,"gain":0.0844,"hour":0.0844,"burst":0.0844,"kind":"run","peak":8.48,"btc":"down","backfill":true}
 {"id":"MUBARAK|vr|1796424300000|-1","t":1796424300000,"close":1796425200000,"seen":1797156235687,"coin":"MUBARAK","dir":-1,"gain":0.0968,"hour":0.0944,"burst":0.0968,"kind":"run","peak":4.31,"btc":"down","backfill":true}
+{"id":"BOME|vr|1796424300000|-1","t":1796424300000,"close":1796425200000,"seen":1797213589067,"coin":"BOME","dir":-1,"gain":0.1081,"hour":0.1081,"burst":0.1051,"kind":"run","peak":9.92,"btc":"down","backfill":true}

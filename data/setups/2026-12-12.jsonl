@@ -99,3 +99,5 @@
 {"id":"BONK|ping-result|1797111900000","coin":"BONK","wl":true,"type":"ping-result","t":1797111900000,"of":"BONK|ping|1797111900000","spikeAt":null,"maxUp":0,"seen":1797156235687}
 {"id":"DASH|ping|1797118200000","coin":"DASH","wl":true,"type":"ping","t":1797118200000,"price":28.09,"r":0.0075,"vm":4.1,"buy":0.386,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1797156235687}
 {"id":"DASH|ping-result|1797118200000","coin":"DASH","wl":true,"type":"ping-result","t":1797118200000,"of":"DASH|ping|1797118200000","spikeAt":null,"maxUp":0.0203,"seen":1797156235687}
+{"id":"SENT|breakout-result|1797095700000","coin":"SENT","type":"breakout-result","t":1797095700000,"of":"SENT|breakout|1797095700000","spike":false,"spikeAt":null,"retest":"retest","seen":1797213589067}
+{"id":"GIGGLE|breakout-result|1797097500000","coin":"GIGGLE","type":"breakout-result","t":1797097500000,"of":"GIGGLE|breakout|1797097500000","spike":false,"spikeAt":null,"retest":"retest","seen":1797213589067}

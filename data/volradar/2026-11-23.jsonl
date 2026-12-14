@@ -19,3 +19,4 @@
 {"id":"SKY|vr|1795422600000|-1","t":1795422600000,"close":1795423500000,"seen":1797114383787,"coin":"SKY","dir":-1,"gain":0.0633,"hour":0.0633,"burst":0.0633,"kind":"run","peak":3.35,"btc":"unknown","backfill":true}
 {"id":"SKY|vr|1795443300000|1","t":1795443300000,"close":1795444200000,"seen":1797114383787,"coin":"SKY","dir":1,"gain":0.1528,"hour":0.0871,"burst":0.1528,"kind":"run","peak":18.18,"btc":"unknown","backfill":true}
 {"id":"MUBARAK|vr|1795422600000|1","t":1795422600000,"close":1795423500000,"seen":1797156235687,"coin":"MUBARAK","dir":1,"gain":0.0576,"hour":0.0576,"burst":0.0576,"kind":"run","peak":17,"btc":"unknown","backfill":true}
+{"id":"PROM|vr|1795433400000|1","t":1795433400000,"close":1795434300000,"seen":1797213589067,"coin":"PROM","dir":1,"gain":0.0916,"hour":0.0916,"burst":0.0916,"kind":"run","peak":5.99,"btc":"unknown","backfill":true}
