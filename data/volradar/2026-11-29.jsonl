@@ -18,3 +18,4 @@
 {"id":"ROBO|vr|1795969800000|1","t":1795969800000,"close":1795970700000,"seen":1797055033086,"coin":"ROBO","dir":1,"gain":0.1048,"hour":0.1048,"burst":0.1048,"kind":"run","peak":5.29,"btc":"unknown","backfill":true}
 {"id":"JUV|vr|1795910400000|1","t":1795910400000,"close":1795911300000,"seen":1797114383787,"coin":"JUV","dir":1,"gain":0.1182,"hour":0.1182,"burst":0.1182,"kind":"one","peak":3.13,"btc":"unknown","backfill":true}
 {"id":"JUV|vr|1795947300000|1","t":1795947300000,"close":1795948200000,"seen":1797114383787,"coin":"JUV","dir":1,"gain":0.2441,"hour":0.2441,"burst":0.2269,"kind":"one","peak":25.74,"btc":"unknown","backfill":true}
+{"id":"CFG|vr|1795912200000|1","t":1795912200000,"close":1795913100000,"seen":1797343612636,"coin":"CFG","dir":1,"gain":0.1458,"hour":0.1458,"burst":0.1458,"kind":"run","peak":4.91,"btc":"unknown","backfill":true}

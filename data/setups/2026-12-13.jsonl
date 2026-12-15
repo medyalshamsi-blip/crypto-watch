@@ -135,3 +135,4 @@
 {"id":"BEAMX|breakout|1797150600000","coin":"BEAMX","type":"breakout","t":1797150600000,"lv":0.003609,"close":0.003624,"vm":6.33,"tb":0.89,"atr4":0.00007381326273402022,"simpleAt":null,"fullAt":null,"seen":1797269960159}
 {"id":"BEAMX|breakout-result|1797150600000","coin":"BEAMX","type":"breakout-result","t":1797150600000,"of":"BEAMX|breakout|1797150600000","spike":true,"spikeAt":1797160500000,"retest":"failed","seen":1797269960159}
 {"id":"BEAMX|retest-fail|1797151500000","coin":"BEAMX","type":"retest-fail","t":1797151500000,"of":"BEAMX|breakout|1797150600000","lv":0.003609,"seen":1797269960159}
+{"id":"SENT|breakout-result|1797188400000","coin":"SENT","type":"breakout-result","t":1797188400000,"of":"SENT|breakout|1797188400000","spike":false,"spikeAt":null,"retest":"retest","seen":1797343612636}

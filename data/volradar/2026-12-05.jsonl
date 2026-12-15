@@ -37,3 +37,8 @@
 {"id":"MUBARAK|vr|1796492700000|1","t":1796492700000,"close":1796493600000,"seen":1797156235687,"coin":"MUBARAK","dir":1,"gain":0.0589,"hour":0.0509,"burst":0.0589,"kind":"run","peak":11.67,"btc":"down","backfill":true}
 {"id":"BOME|vr|1796491800000|1","t":1796491800000,"close":1796492700000,"seen":1797213589067,"coin":"BOME","dir":1,"gain":0.0689,"hour":0.0621,"burst":0.0689,"kind":"run","peak":3.97,"btc":"down","backfill":true}
 {"id":"BEAMX|vr|1796477400000|1","t":1796477400000,"close":1796478300000,"seen":1797269960159,"coin":"BEAMX","dir":1,"gain":0.0534,"hour":0.0534,"burst":0.0534,"kind":"run","peak":18.51,"btc":"down","backfill":true}
+{"id":"MITO|vr|1796449500000|1","t":1796449500000,"close":1796450400000,"seen":1797343612636,"coin":"MITO","dir":1,"gain":0.0805,"hour":0.0706,"burst":0.0805,"kind":"run","peak":4.06,"btc":"down","backfill":true}
+{"id":"MITO|vr|1796463000000|1","t":1796463000000,"close":1796463900000,"seen":1797343612636,"coin":"MITO","dir":1,"gain":0.1271,"hour":0.1271,"burst":0.1271,"kind":"run","peak":6.63,"btc":"down","backfill":true}
+{"id":"USUAL|vr|1796474700000|-1","t":1796474700000,"close":1796475600000,"seen":1797343612636,"coin":"USUAL","dir":-1,"gain":0.054,"hour":0.054,"burst":0.0534,"kind":"run","peak":8.34,"btc":"down","backfill":true}
+{"id":"YB|vr|1796502600000|-1","t":1796502600000,"close":1796503500000,"seen":1797343612636,"coin":"YB","dir":-1,"gain":0.0661,"hour":0.0661,"burst":0.0661,"kind":"run","peak":2.83,"btc":"down","backfill":true}
+{"id":"MEGA|vr|1796506200000|1","t":1796506200000,"close":1796507100000,"seen":1797343612636,"coin":"MEGA","dir":1,"gain":0.0591,"hour":0.0591,"burst":0.0591,"kind":"run","peak":6.08,"btc":"down","backfill":true}

@@ -39,3 +39,11 @@
 {"id":"CHIP|vr|1797265800000|-1","t":1797265800000,"close":1797266700000,"seen":1797269960159,"coin":"CHIP","dir":-1,"gain":0.0529,"hour":0.0529,"burst":0.0529,"kind":"run","peak":19.55,"btc":"down"}
 {"id":"INIT|vr|1797267600000|-1","t":1797267600000,"close":1797268500000,"seen":1797269960159,"coin":"INIT","wl":true,"dir":-1,"gain":0.1037,"hour":0.1037,"burst":0.1037,"kind":"one","peak":2.51,"btc":"down"}
 {"id":"SHELL|vr|1797268500000|-1","t":1797268500000,"close":1797269400000,"seen":1797269960159,"coin":"SHELL","dir":-1,"gain":0.076,"hour":0.076,"burst":0.0686,"kind":"run","peak":3.55,"btc":"down"}
+{"id":"STRK|vr|1797271200000|1","t":1797271200000,"close":1797272100000,"seen":1797343612636,"coin":"STRK","dir":1,"gain":0.0855,"hour":0.068,"burst":0.0855,"kind":"run","peak":11.55,"btc":"down","backfill":true}
+{"id":"AXL|vr|1797273900000|1","t":1797273900000,"close":1797274800000,"seen":1797343612636,"coin":"AXL","dir":1,"gain":0.0627,"hour":0.0545,"burst":0.0627,"kind":"run","peak":4.9,"btc":"down","backfill":true}
+{"id":"PREDICT|vr|1797276600000|1","t":1797276600000,"close":1797277500000,"seen":1797343612636,"coin":"PREDICT","dir":1,"gain":0.0598,"hour":0.0598,"burst":0.0598,"kind":"run","peak":2.52,"btc":"down","backfill":true}
+{"id":"HEI|vr|1797276600000|1","t":1797276600000,"close":1797277500000,"seen":1797343612636,"coin":"HEI","dir":1,"gain":0.0916,"hour":0.0916,"burst":0.0916,"kind":"run","peak":2.9,"btc":"down","backfill":true}
+{"id":"MITO|vr|1797278400000|1","t":1797278400000,"close":1797279300000,"seen":1797343612636,"coin":"MITO","dir":1,"gain":0.1365,"hour":0.1365,"burst":0.1365,"kind":"one","peak":5.37,"btc":"down","backfill":true}
+{"id":"ZEC|vr|1797280200000|-1","t":1797280200000,"close":1797281100000,"seen":1797343612636,"coin":"ZEC","wl":true,"dir":-1,"gain":0.0509,"hour":0.0509,"burst":0.0509,"kind":"run","peak":4,"btc":"down","backfill":true}
+{"id":"SENT|vr|1797283800000|1","t":1797283800000,"close":1797284700000,"seen":1797343612636,"coin":"SENT","dir":1,"gain":0.0836,"hour":0.0836,"burst":0.0836,"kind":"run","peak":6.44,"btc":"down","backfill":true}
+{"id":"EDEN|vr|1797285600000|1","t":1797285600000,"close":1797286500000,"seen":1797343612636,"coin":"EDEN","dir":1,"gain":0.1527,"hour":0.1527,"burst":0.1527,"kind":"one","peak":6.34,"btc":"down","backfill":true}

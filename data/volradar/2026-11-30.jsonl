@@ -17,3 +17,8 @@
 {"id":"VANA|vr|1796068800000|1","t":1796068800000,"close":1796069700000,"seen":1797114383787,"coin":"VANA","dir":1,"gain":0.136,"hour":0.136,"burst":0.136,"kind":"one","peak":5.89,"btc":"down","backfill":true}
 {"id":"BEAMX|vr|1796045400000|1","t":1796045400000,"close":1796046300000,"seen":1797269960159,"coin":"BEAMX","dir":1,"gain":0.0718,"hour":0.0718,"burst":0.0718,"kind":"run","peak":54.72,"btc":"unknown","backfill":true}
 {"id":"MANTRA|vr|1796073300000|1","t":1796073300000,"close":1796074200000,"seen":1797269960159,"coin":"MANTRA","dir":1,"gain":0.3668,"hour":0.3668,"burst":0.3532,"kind":"one","peak":13.58,"btc":"unknown","backfill":true}
+{"id":"YB|vr|1796002200000|1","t":1796002200000,"close":1796003100000,"seen":1797343612636,"coin":"YB","dir":1,"gain":0.0578,"hour":0.0578,"burst":0.0578,"kind":"run","peak":2.69,"btc":"unknown","backfill":true}
+{"id":"YB|vr|1796021100000|1","t":1796021100000,"close":1796022000000,"seen":1797343612636,"coin":"YB","dir":1,"gain":0.0729,"hour":0.0729,"burst":0.0667,"kind":"run","peak":9.13,"btc":"unknown","backfill":true}
+{"id":"YB|vr|1796034600000|-1","t":1796034600000,"close":1796035500000,"seen":1797343612636,"coin":"YB","dir":-1,"gain":0.0673,"hour":0.05,"burst":0.0673,"kind":"run","peak":2.85,"btc":"unknown","backfill":true}
+{"id":"YB|vr|1796045400000|-1","t":1796045400000,"close":1796046300000,"seen":1797343612636,"coin":"YB","dir":-1,"gain":0.0792,"hour":0.0521,"burst":0.0792,"kind":"run","peak":6.76,"btc":"unknown","backfill":true}
+{"id":"OPG|vr|1796049900000|1","t":1796049900000,"close":1796050800000,"seen":1797343612636,"coin":"OPG","dir":1,"gain":0.0634,"hour":0.0589,"burst":0.0634,"kind":"run","peak":3.37,"btc":"unknown","backfill":true}

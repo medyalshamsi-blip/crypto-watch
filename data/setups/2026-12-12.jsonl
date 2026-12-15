@@ -101,3 +101,5 @@
 {"id":"DASH|ping-result|1797118200000","coin":"DASH","wl":true,"type":"ping-result","t":1797118200000,"of":"DASH|ping|1797118200000","spikeAt":null,"maxUp":0.0203,"seen":1797156235687}
 {"id":"SENT|breakout-result|1797095700000","coin":"SENT","type":"breakout-result","t":1797095700000,"of":"SENT|breakout|1797095700000","spike":false,"spikeAt":null,"retest":"retest","seen":1797213589067}
 {"id":"GIGGLE|breakout-result|1797097500000","coin":"GIGGLE","type":"breakout-result","t":1797097500000,"of":"GIGGLE|breakout|1797097500000","spike":false,"spikeAt":null,"retest":"retest","seen":1797213589067}
+{"id":"GIGGLE|entry|1797098400000","coin":"GIGGLE","type":"entry","t":1797098400000,"of":"GIGGLE|breakout|1797097500000","entry":21.7,"stop":21.12147334831635,"target":23.052646693452424,"rr":null,"costR":0.1,"full":false,"plain":true,"paper":true,"btc":"down","seen":1797343612636}
+{"id":"GIGGLE|exit|1797100200000","coin":"GIGGLE","type":"exit","t":1797100200000,"of":"GIGGLE|entry|1797098400000","why":"stop","px":21.12147334831635,"r":-1,"r2":-1,"plain":true,"paper":true,"seen":1797343612636}
