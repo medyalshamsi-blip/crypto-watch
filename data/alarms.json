@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-15T08:38:22.315Z",
+ "heartbeat": "2026-12-15T19:24:57.503Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,42 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-15T19:24:57.503Z",
+   "focus": true,
+   "key": "ENA|touch-up|2026-12-15",
+   "coin": "ENA",
+   "type": "touch-up",
+   "text": "ENA pushed above the bull trigger 0.1059 today (high 0.1079) and is back below it (now 0.1017); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-15T19:24:57.503Z",
+   "focus": false,
+   "key": "KERNEL|touch-up|2026-12-15",
+   "coin": "KERNEL",
+   "type": "touch-up",
+   "text": "KERNEL pushed above the bull trigger 0.03970 today (high 0.03980) and is back below it (now 0.03970); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-15T19:24:57.503Z",
+   "focus": false,
+   "key": "MAGIC|touch-down|2026-12-15",
+   "coin": "MAGIC",
+   "type": "touch-down",
+   "text": "MAGIC dipped below the bear trigger 0.07020 today (low 0.06820) and is back above it (now 0.07390); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-15T19:24:57.503Z",
+   "focus": false,
+   "key": "ZEC|touch-down|2026-12-15",
+   "coin": "ZEC",
+   "type": "touch-down",
+   "text": "ZEC dipped below the bear trigger 607.80 today (low 595.01) and is back above it (now 629.22); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-15T08:38:22.315Z",
    "focus": true,
@@ -2672,67 +2708,9 @@
    "type": "spike",
    "text": "IO daily volume 2.5× its 20-day average on 2026-12-04, 47% taker buys, red candle",
    "strong": false
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": false,
-   "key": "DOT|spike|2026-12-04",
-   "coin": "DOT",
-   "type": "spike",
-   "text": "DOT daily volume 4.8× its 20-day average on 2026-12-04, 48% taker buys, red candle",
-   "strong": false
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": false,
-   "key": "DOT|struct-down|2026-12-04",
-   "coin": "DOT",
-   "type": "struct-down",
-   "text": "DOT daily BoS down: closed 2026-12-04 at 0.5080 below the swing at 0.6140",
-   "strong": false
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": false,
-   "key": "DOT|brk-down|2026-12-04",
-   "coin": "DOT",
-   "type": "brk-down",
-   "text": "DOT daily breakout down out of the 20-day range on 2026-12-04, volume 4.8× average",
-   "strong": false
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": false,
-   "key": "LDO|spike|2026-12-04",
-   "coin": "LDO",
-   "type": "spike",
-   "text": "LDO daily volume 2.6× its 20-day average on 2026-12-04, 51% taker buys, red candle; not bullish yet",
-   "strong": false
   }
  ],
  "fired": {
-  "JASMY|brk-up|2026-11-30": 1796125098591,
-  "PEPE|touch-up|2026-12-01": 1796125098591,
-  "ENA|touch-up|2026-12-01": 1796125098591,
-  "ETHFI|brk-up|2026-11-30": 1796125098591,
-  "TRUMP|spike|2026-11-30": 1796125098591,
-  "ORDI|brk-up|2026-11-30": 1796125098591,
-  "SOL|touch-up|2026-12-01": 1796125098591,
-  "SOL|brk-up|2026-11-30": 1796125098591,
-  "KAITO|spike|2026-11-30": 1796125098591,
-  "TRB|brk-down|2026-11-30": 1796125098591,
-  "DOGE|close-up|2026-11-30": 1796125098591,
-  "DOGE|struct-up|2026-11-30": 1796125098591,
-  "KERNEL|brk-down|2026-11-30": 1796125098591,
-  "NEIRO|touch-up|2026-12-01": 1796125098591,
-  "SUI|brk-up|2026-11-30": 1796125098591,
-  "MAGIC|brk-up|2026-11-30": 1796125098591,
-  "ORCA|touch-up|2026-12-01": 1796125098591,
-  "ORCA|brk-up|2026-11-30": 1796125098591,
-  "ZEC|brk-up|2026-11-30": 1796125098591,
-  "ONDO|brk-up|2026-11-30": 1796125098591,
-  "PUMP|touch-up|2026-12-01": 1796125098591,
-  "PUMP|brk-up|2026-11-30": 1796125098591,
   "ENA|brk-up|2026-12-01": 1796203599568,
   "TRUMP|spike|2026-12-01": 1796203599568,
   "TAO|brk-down|2026-12-01": 1796203599568,
@@ -3266,7 +3244,11 @@
   "CGPT|touch-down|2026-12-15": 1797323902315,
   "PUMP|touch-down|2026-12-15": 1797323902315,
   "VIRTUAL|close-down|2026-12-14": 1797323902315,
-  "VIRTUAL|struct-down|2026-12-14": 1797323902315
+  "VIRTUAL|struct-down|2026-12-14": 1797323902315,
+  "ENA|touch-up|2026-12-15": 1797362697503,
+  "KERNEL|touch-up|2026-12-15": 1797362697503,
+  "MAGIC|touch-down|2026-12-15": 1797362697503,
+  "ZEC|touch-down|2026-12-15": 1797362697503
  },
- "lastSuccess": "2026-12-15T08:38:22.315Z"
+ "lastSuccess": "2026-12-15T19:24:57.503Z"
 }
