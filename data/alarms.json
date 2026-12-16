@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-16T03:57:06.511Z",
+ "heartbeat": "2026-12-16T11:40:09.425Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,15 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-16T11:40:09.425Z",
+   "focus": false,
+   "key": "ONDO|touch-down|2026-12-16",
+   "coin": "ONDO",
+   "type": "touch-down",
+   "text": "ONDO dipped below the bear trigger 0.1978 today (low 0.1949) and is back above it (now 0.1997); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-16T03:57:06.511Z",
    "focus": true,
@@ -2699,29 +2708,9 @@
    "type": "spike",
    "text": "ZRO daily volume 2.5× its 20-day average on 2026-12-04, 48% taker buys, red candle",
    "strong": false
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": true,
-   "key": "ZRO|brk-down|2026-12-04",
-   "coin": "ZRO",
-   "type": "brk-down",
-   "text": "ZRO daily breakout down through a support / resistance area on 2026-12-04, volume 2.5× average",
-   "strong": false
   }
  ],
  "fired": {
-  "ENA|brk-up|2026-12-01": 1796203599568,
-  "TRUMP|spike|2026-12-01": 1796203599568,
-  "TAO|brk-down|2026-12-01": 1796203599568,
-  "DOGE|brk-down|2026-12-01": 1796203599568,
-  "NEIRO|touch-up|2026-12-02": 1796203599568,
-  "ORCA|touch-up|2026-12-02": 1796203599568,
-  "DASH|brk-down|2026-12-01": 1796203599568,
-  "CGPT|spike|2026-12-01": 1796203599568,
-  "PUMP|close-up|2026-12-01": 1796203599568,
-  "PUMP|struct-up|2026-12-01": 1796203599568,
-  "PUMP|brk-up|2026-12-01": 1796203599568,
   "ENA|touch-up|2026-12-02": 1796246551557,
   "ORDI|touch-up|2026-12-02": 1796246551557,
   "BTC|touch-down|2026-12-03": 1796299406925,
@@ -3265,7 +3254,8 @@
   "ORCA|close-down|2026-12-15": 1797393426511,
   "CFX|spike|2026-12-15": 1797393426511,
   "ONDO|close-down|2026-12-15": 1797393426511,
-  "CGPT|touch-down|2026-12-16": 1797393426511
+  "CGPT|touch-down|2026-12-16": 1797393426511,
+  "ONDO|touch-down|2026-12-16": 1797421209425
  },
- "lastSuccess": "2026-12-16T03:57:06.511Z"
+ "lastSuccess": "2026-12-16T11:40:09.425Z"
 }
