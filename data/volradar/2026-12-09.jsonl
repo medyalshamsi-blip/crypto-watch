@@ -38,3 +38,5 @@
 {"id":"JOE|vr|1796815800000|-1","t":1796815800000,"close":1796816700000,"seen":1797114383787,"coin":"JOE","dir":-1,"gain":0.0523,"hour":0.0523,"burst":0.0523,"kind":"run","peak":11.75,"btc":"down","backfill":true}
 {"id":"OPG|vr|1796833800000|-1","t":1796833800000,"close":1796834700000,"seen":1797343612636,"coin":"OPG","dir":-1,"gain":0.0581,"hour":0.0581,"burst":0.0581,"kind":"run","peak":4.07,"btc":"up","backfill":true}
 {"id":"OPG|vr|1796847300000|-1","t":1796847300000,"close":1796848200000,"seen":1797343612636,"coin":"OPG","dir":-1,"gain":0.0629,"hour":0.0603,"burst":0.0629,"kind":"run","peak":10.49,"btc":"down","backfill":true}
+{"id":"HOME|vr|1796826600000|1","t":1796826600000,"close":1796827500000,"seen":1797404501078,"coin":"HOME","dir":1,"gain":0.0588,"hour":0.0588,"burst":0.0588,"kind":"run","peak":13.79,"btc":"down","backfill":true}
+{"id":"CATI|vr|1796841900000|-1","t":1796841900000,"close":1796842800000,"seen":1797404501078,"coin":"CATI","dir":-1,"gain":0.0797,"hour":0.0797,"burst":0.0782,"kind":"run","peak":2.65,"btc":"up","backfill":true}

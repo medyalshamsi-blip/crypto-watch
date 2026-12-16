@@ -22,3 +22,7 @@
 {"id":"YB|vr|1796034600000|-1","t":1796034600000,"close":1796035500000,"seen":1797343612636,"coin":"YB","dir":-1,"gain":0.0673,"hour":0.05,"burst":0.0673,"kind":"run","peak":2.85,"btc":"unknown","backfill":true}
 {"id":"YB|vr|1796045400000|-1","t":1796045400000,"close":1796046300000,"seen":1797343612636,"coin":"YB","dir":-1,"gain":0.0792,"hour":0.0521,"burst":0.0792,"kind":"run","peak":6.76,"btc":"unknown","backfill":true}
 {"id":"OPG|vr|1796049900000|1","t":1796049900000,"close":1796050800000,"seen":1797343612636,"coin":"OPG","dir":1,"gain":0.0634,"hour":0.0589,"burst":0.0634,"kind":"run","peak":3.37,"btc":"unknown","backfill":true}
+{"id":"PARTI|vr|1796033700000|1","t":1796033700000,"close":1796034600000,"seen":1797404501078,"coin":"PARTI","dir":1,"gain":0.09,"hour":0.0873,"burst":0.09,"kind":"run","peak":3.4,"btc":"unknown","backfill":true}
+{"id":"RE|vr|1796034600000|1","t":1796034600000,"close":1796035500000,"seen":1797404501078,"coin":"RE","dir":1,"gain":0.0834,"hour":0.0834,"burst":0.0834,"kind":"run","peak":10,"btc":"unknown","backfill":true}
+{"id":"PARTI|vr|1796034600000|1","t":1796034600000,"close":1796035500000,"seen":1797404501078,"coin":"PARTI","dir":1,"gain":0.0798,"hour":0.0798,"burst":0.0798,"kind":"run","peak":3.94,"btc":"unknown","backfill":true}
+{"id":"RE|vr|1796039100000|1","t":1796039100000,"close":1796040000000,"seen":1797404501078,"coin":"RE","dir":1,"gain":0.2165,"hour":0.2015,"burst":0.2165,"kind":"run","peak":5.29,"btc":"unknown","backfill":true}

@@ -18,3 +18,4 @@
 {"id":"YB|vr|1795757400000|1","t":1795757400000,"close":1795758300000,"seen":1797343612636,"coin":"YB","dir":1,"gain":0.0771,"hour":0.0771,"burst":0.0771,"kind":"run","peak":6.31,"btc":"unknown","backfill":true}
 {"id":"CFG|vr|1795768200000|1","t":1795768200000,"close":1795769100000,"seen":1797343612636,"coin":"CFG","dir":1,"gain":0.05,"hour":0.05,"burst":0.05,"kind":"run","peak":11.72,"btc":"unknown","backfill":true}
 {"id":"MITO|vr|1795806900000|1","t":1795806900000,"close":1795807800000,"seen":1797343612636,"coin":"MITO","dir":1,"gain":0.1762,"hour":0.1762,"burst":0.1663,"kind":"one","peak":18.08,"btc":"unknown","backfill":true}
+{"id":"THE|vr|1795806000000|1","t":1795806000000,"close":1795806900000,"seen":1797404501078,"coin":"THE","dir":1,"gain":0.3623,"hour":0.3623,"burst":0.3623,"kind":"one","peak":17.87,"btc":"unknown","backfill":true}

@@ -27,3 +27,5 @@
 {"id":"STRAX|vr|1796670000000|1","t":1796670000000,"close":1796670900000,"seen":1797055033086,"coin":"STRAX","dir":1,"gain":0.2208,"hour":0.2208,"burst":0.2208,"kind":"one","peak":9.47,"btc":"down","backfill":true}
 {"id":"ATM|vr|1796664600000|-1","t":1796664600000,"close":1796665500000,"seen":1797114383787,"coin":"ATM","dir":-1,"gain":0.1049,"hour":0.1049,"burst":0.1049,"kind":"run","peak":7.84,"btc":"down","backfill":true}
 {"id":"MUBARAK|vr|1796607900000|1","t":1796607900000,"close":1796608800000,"seen":1797156235687,"coin":"MUBARAK","dir":1,"gain":0.0701,"hour":0.0701,"burst":0.0582,"kind":"run","peak":5.2,"btc":"down","backfill":true}
+{"id":"THE|vr|1796623200000|1","t":1796623200000,"close":1796624100000,"seen":1797404501078,"coin":"THE","dir":1,"gain":0.1354,"hour":0.1354,"burst":0.1354,"kind":"one","peak":8.57,"btc":"down","backfill":true}
+{"id":"THE|vr|1796632200000|1","t":1796632200000,"close":1796633100000,"seen":1797404501078,"coin":"THE","dir":1,"gain":0.1133,"hour":0.1133,"burst":0.1133,"kind":"run","peak":3.95,"btc":"down","backfill":true}

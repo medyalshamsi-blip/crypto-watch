@@ -199,3 +199,10 @@
 {"id":"FTT|ping-result|1797286500000","coin":"FTT","wl":true,"type":"ping-result","t":1797286500000,"of":"FTT|ping|1797286500000","spikeAt":null,"maxUp":0.0021,"seen":1797343612636}
 {"id":"DOT|ping|1797290100000","coin":"DOT","wl":true,"type":"ping","t":1797290100000,"price":0.536,"r":0.0075,"vm":2.06,"buy":0.507,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1797343612636}
 {"id":"DOT|ping-result|1797290100000","coin":"DOT","wl":true,"type":"ping-result","t":1797290100000,"of":"DOT|ping|1797290100000","spikeAt":null,"maxUp":0.0149,"seen":1797343612636}
+{"id":"PARTI|warn-simple|1797206400000","coin":"PARTI","type":"warn-simple","t":1797206400000,"lv":0.0325,"dist":0.797,"seen":1797404501078}
+{"id":"LSK|warn-simple|1797215400000","coin":"LSK","type":"warn-simple","t":1797215400000,"lv":0.1186,"dist":0.885,"seen":1797404501078}
+{"id":"BEAMX|warn-full|1797218100000","coin":"BEAMX","type":"warn-full","t":1797218100000,"lv":0.0037,"dist":0.508,"seen":1797404501078}
+{"id":"TRUMP|warn-full|1797221700000","coin":"TRUMP","wl":true,"type":"warn-full","t":1797221700000,"lv":0.784,"dist":0.906,"seen":1797404501078}
+{"id":"JOE|breakout-result|1797259500000","coin":"JOE","type":"breakout-result","t":1797259500000,"of":"JOE|breakout|1797259500000","spike":false,"spikeAt":null,"retest":"retest","seen":1797404501078}
+{"id":"PARTI|warn-simple|1797264000000","coin":"PARTI","type":"warn-simple","t":1797264000000,"lv":0.0331,"dist":0.776,"seen":1797404501078}
+{"id":"KERNEL|breakout-result|1797266700000","coin":"KERNEL","wl":true,"type":"breakout-result","t":1797266700000,"of":"KERNEL|breakout|1797266700000","spike":false,"spikeAt":null,"retest":"failed","seen":1797404501078}

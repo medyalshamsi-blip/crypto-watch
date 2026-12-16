@@ -15,3 +15,5 @@
 {"id":"ROBO|vr|1795843800000|-1","t":1795843800000,"close":1795844700000,"seen":1797055033086,"coin":"ROBO","dir":-1,"gain":0.0961,"hour":0.0686,"burst":0.0961,"kind":"run","peak":4.53,"btc":"unknown","backfill":true}
 {"id":"ATM|vr|1795879800000|1","t":1795879800000,"close":1795880700000,"seen":1797114383787,"coin":"ATM","dir":1,"gain":0.0574,"hour":0.0574,"burst":0.0574,"kind":"run","peak":3.05,"btc":"unknown","backfill":true}
 {"id":"CFG|vr|1795828500000|1","t":1795828500000,"close":1795829400000,"seen":1797343612636,"coin":"CFG","dir":1,"gain":0.0974,"hour":0.0641,"burst":0.0974,"kind":"run","peak":3.39,"btc":"unknown","backfill":true}
+{"id":"THE|vr|1795861800000|1","t":1795861800000,"close":1795862700000,"seen":1797404501078,"coin":"THE","dir":1,"gain":0.2129,"hour":0.2129,"burst":0.2129,"kind":"run","peak":44.31,"btc":"unknown","backfill":true}
+{"id":"PARTI|vr|1795879800000|1","t":1795879800000,"close":1795880700000,"seen":1797404501078,"coin":"PARTI","dir":1,"gain":0.1686,"hour":0.1686,"burst":0.1686,"kind":"run","peak":13.63,"btc":"unknown","backfill":true}
