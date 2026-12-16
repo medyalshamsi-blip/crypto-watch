@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-16T15:22:02.597Z",
+ "heartbeat": "2026-12-16T22:47:11.416Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,60 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-16T22:47:11.416Z",
+   "focus": false,
+   "key": "DOT|touch-down|2026-12-16",
+   "coin": "DOT",
+   "type": "touch-down",
+   "text": "DOT dipped below the bear trigger 0.5250 today (low 0.5190) and is back above it (now 0.5260); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-16T22:47:11.416Z",
+   "focus": false,
+   "key": "KAITO|touch-down|2026-12-16",
+   "coin": "KAITO",
+   "type": "touch-down",
+   "text": "KAITO dipped below the bear trigger 0.09990 today (low 0.09860) and is back above it (now 0.1033); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-16T22:47:11.416Z",
+   "focus": false,
+   "key": "MAGIC|touch-down|2026-12-16",
+   "coin": "MAGIC",
+   "type": "touch-down",
+   "text": "MAGIC is trading below the bear trigger 0.07020 (now 0.06950); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-16T22:47:11.416Z",
+   "focus": false,
+   "key": "ZEC|touch-down|2026-12-16",
+   "coin": "ZEC",
+   "type": "touch-down",
+   "text": "ZEC dipped below the bear trigger 595.01 today (low 593.60) and is back above it (now 642.92); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-16T22:47:11.416Z",
+   "focus": false,
+   "key": "DASH|touch-down|2026-12-16",
+   "coin": "DASH",
+   "type": "touch-down",
+   "text": "DASH dipped below the bear trigger 25.510 today (low 25.470) and is back above it (now 26.460); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-16T22:47:11.416Z",
+   "focus": false,
+   "key": "PUMP|touch-down|2026-12-16",
+   "coin": "PUMP",
+   "type": "touch-down",
+   "text": "PUMP dipped below the bear trigger 0.002264 today (low 0.002258) and is back above it (now 0.002380); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-16T15:22:02.597Z",
    "focus": true,
@@ -2654,65 +2708,9 @@
    "type": "brk-down",
    "text": "JASMY daily breakout down out of the 20-day range on 2026-12-04, volume 5.0× average",
    "strong": false
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": true,
-   "key": "PEPE|spike|2026-12-04",
-   "coin": "PEPE",
-   "type": "spike",
-   "text": "PEPE daily volume 2.5× its 20-day average on 2026-12-04, 46% taker buys, red candle",
-   "strong": false
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": true,
-   "key": "PEPE|struct-down|2026-12-04",
-   "coin": "PEPE",
-   "type": "struct-down",
-   "text": "PEPE daily BoS down: closed 2026-12-04 at 0.000002790 below the swing at 0.000003260",
-   "strong": false
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": true,
-   "key": "PEPE|brk-down|2026-12-04",
-   "coin": "PEPE",
-   "type": "brk-down",
-   "text": "PEPE daily breakout down out of the 20-day range on 2026-12-04, volume 2.5× average",
-   "strong": false
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": true,
-   "key": "ENA|spike|2026-12-04",
-   "coin": "ENA",
-   "type": "spike",
-   "text": "ENA daily volume 2.4× its 20-day average on 2026-12-04, 49% taker buys, red candle",
-   "strong": false
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": true,
-   "key": "ENA|struct-down|2026-12-04",
-   "coin": "ENA",
-   "type": "struct-down",
-   "text": "ENA daily BoS down: closed 2026-12-04 at 0.08520 below the swing at 0.09620",
-   "strong": false
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": true,
-   "key": "ENA|brk-down|2026-12-04",
-   "coin": "ENA",
-   "type": "brk-down",
-   "text": "ENA daily breakout down out of the 20-day range on 2026-12-04, volume 2.4× average",
-   "strong": false
   }
  ],
  "fired": {
-  "ENA|touch-up|2026-12-02": 1796246551557,
-  "ORDI|touch-up|2026-12-02": 1796246551557,
   "BTC|touch-down|2026-12-03": 1796299406925,
   "BTC|brk-down|2026-12-02": 1796299406925,
   "ETH|touch-down|2026-12-03": 1796299406925,
@@ -3259,7 +3257,13 @@
   "FLOKI|touch-up|2026-12-16": 1797434522597,
   "SOL|touch-down|2026-12-16": 1797434522597,
   "ORCA|touch-down|2026-12-16": 1797434522597,
-  "CFX|touch-up|2026-12-16": 1797434522597
+  "CFX|touch-up|2026-12-16": 1797434522597,
+  "DOT|touch-down|2026-12-16": 1797461231416,
+  "KAITO|touch-down|2026-12-16": 1797461231416,
+  "MAGIC|touch-down|2026-12-16": 1797461231416,
+  "ZEC|touch-down|2026-12-16": 1797461231416,
+  "DASH|touch-down|2026-12-16": 1797461231416,
+  "PUMP|touch-down|2026-12-16": 1797461231416
  },
- "lastSuccess": "2026-12-16T15:22:02.597Z"
+ "lastSuccess": "2026-12-16T22:47:11.416Z"
 }
