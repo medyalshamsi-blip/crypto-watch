@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-16T11:40:09.425Z",
+ "heartbeat": "2026-12-16T15:22:02.597Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,42 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-16T15:22:02.597Z",
+   "focus": true,
+   "key": "FLOKI|touch-up|2026-12-16",
+   "coin": "FLOKI",
+   "type": "touch-up",
+   "text": "FLOKI pushed above the bull trigger 0.00001486 today (high 0.00001513) and is back below it (now 0.00001443); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-16T15:22:02.597Z",
+   "focus": false,
+   "key": "SOL|touch-down|2026-12-16",
+   "coin": "SOL",
+   "type": "touch-down",
+   "text": "SOL is trading below the bear trigger 54.620 (now 54.430); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-16T15:22:02.597Z",
+   "focus": false,
+   "key": "ORCA|touch-down|2026-12-16",
+   "coin": "ORCA",
+   "type": "touch-down",
+   "text": "ORCA is trading below the bear trigger 0.9170 (now 0.9110); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-16T15:22:02.597Z",
+   "focus": false,
+   "key": "CFX|touch-up|2026-12-16",
+   "coin": "CFX",
+   "type": "touch-up",
+   "text": "CFX pushed above the bull trigger 0.03486 today (high 0.03500) and is back below it (now 0.03276); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-16T11:40:09.425Z",
    "focus": false,
@@ -2672,42 +2708,6 @@
    "type": "brk-down",
    "text": "ENA daily breakout down out of the 20-day range on 2026-12-04, volume 2.4× average",
    "strong": false
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": true,
-   "key": "ETHFI|spike|2026-12-04",
-   "coin": "ETHFI",
-   "type": "spike",
-   "text": "ETHFI daily volume 2.0× its 20-day average on 2026-12-04, 49% taker buys, red candle",
-   "strong": false
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": true,
-   "key": "ETHFI|struct-down|2026-12-04",
-   "coin": "ETHFI",
-   "type": "struct-down",
-   "text": "ETHFI daily BoS down: closed 2026-12-04 at 0.3626 below the swing at 0.4059",
-   "strong": false
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": true,
-   "key": "ETHFI|brk-down|2026-12-04",
-   "coin": "ETHFI",
-   "type": "brk-down",
-   "text": "ETHFI daily breakout down out of the 20-day range on 2026-12-04, volume 2.0× average",
-   "strong": false
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": true,
-   "key": "ZRO|spike|2026-12-04",
-   "coin": "ZRO",
-   "type": "spike",
-   "text": "ZRO daily volume 2.5× its 20-day average on 2026-12-04, 48% taker buys, red candle",
-   "strong": false
   }
  ],
  "fired": {
@@ -3255,7 +3255,11 @@
   "CFX|spike|2026-12-15": 1797393426511,
   "ONDO|close-down|2026-12-15": 1797393426511,
   "CGPT|touch-down|2026-12-16": 1797393426511,
-  "ONDO|touch-down|2026-12-16": 1797421209425
+  "ONDO|touch-down|2026-12-16": 1797421209425,
+  "FLOKI|touch-up|2026-12-16": 1797434522597,
+  "SOL|touch-down|2026-12-16": 1797434522597,
+  "ORCA|touch-down|2026-12-16": 1797434522597,
+  "CFX|touch-up|2026-12-16": 1797434522597
  },
- "lastSuccess": "2026-12-16T11:40:09.425Z"
+ "lastSuccess": "2026-12-16T15:22:02.597Z"
 }
