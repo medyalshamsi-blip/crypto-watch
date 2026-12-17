@@ -19,3 +19,7 @@
 {"id":"FRAX|vr|1797525000000|-1","t":1797525000000,"close":1797525900000,"seen":1797534402070,"coin":"FRAX","dir":-1,"gain":0.0633,"hour":0.0633,"burst":0.0633,"kind":"run","peak":2.55,"btc":"down"}
 {"id":"FIL|vr|1797525900000|1","t":1797525900000,"close":1797526800000,"seen":1797534402070,"coin":"FIL","dir":1,"gain":0.0784,"hour":0.0784,"burst":0.0683,"kind":"run","peak":3.88,"btc":"down"}
 {"id":"MON|vr|1797529500000|1","t":1797529500000,"close":1797530400000,"seen":1797534402070,"coin":"MON","dir":1,"gain":0.0558,"hour":0.0558,"burst":0.0545,"kind":"run","peak":3.89,"btc":"down"}
+{"id":"PROM|vr|1797534900000|-1","t":1797534900000,"close":1797535800000,"seen":1797547955876,"coin":"PROM","dir":-1,"gain":0.0761,"hour":0.0752,"burst":0.0761,"kind":"run","peak":2.52,"btc":"down","backfill":true}
+{"id":"PROM|vr|1797535800000|-1","t":1797535800000,"close":1797536700000,"seen":1797547955876,"coin":"PROM","dir":-1,"gain":0.0989,"hour":0.0989,"burst":0.0989,"kind":"run","peak":12.32,"btc":"down","backfill":true}
+{"id":"SKY|vr|1797538500000|1","t":1797538500000,"close":1797539400000,"seen":1797547955876,"coin":"SKY","dir":1,"gain":0.0918,"hour":0.0918,"burst":0.0906,"kind":"run","peak":3.66,"btc":"down"}
+{"id":"SKY|vr|1797539400000|1","t":1797539400000,"close":1797540300000,"seen":1797547955876,"coin":"SKY","dir":1,"gain":0.0921,"hour":0.0921,"burst":0.0921,"kind":"run","peak":21.73,"btc":"down"}
