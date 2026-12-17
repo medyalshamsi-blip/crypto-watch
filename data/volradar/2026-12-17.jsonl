@@ -5,3 +5,10 @@
 {"id":"COOKIE|vr|1797474600000|1","t":1797474600000,"close":1797475500000,"seen":1797487483820,"coin":"COOKIE","dir":1,"gain":0.178,"hour":0.1737,"burst":0.178,"kind":"one","peak":4.58,"btc":"down","backfill":true}
 {"id":"DOGS|vr|1797478200000|1","t":1797478200000,"close":1797479100000,"seen":1797487483820,"coin":"DOGS","dir":1,"gain":0.0609,"hour":0.0609,"burst":0.0609,"kind":"run","peak":3.32,"btc":"down"}
 {"id":"INIT|vr|1797484500000|1","t":1797484500000,"close":1797485400000,"seen":1797487483820,"coin":"INIT","wl":true,"dir":1,"gain":0.0812,"hour":0.0812,"burst":0.0725,"kind":"run","peak":5.1,"btc":"down"}
+{"id":"NOT|vr|1797487200000|-1","t":1797487200000,"close":1797488100000,"seen":1797513819452,"coin":"NOT","wl":true,"dir":-1,"gain":0.2374,"hour":0.2374,"burst":0.2374,"kind":"one","peak":3.8,"btc":"down","backfill":true}
+{"id":"MOVR|vr|1797489000000|1","t":1797489000000,"close":1797489900000,"seen":1797513819452,"coin":"MOVR","dir":1,"gain":0.1375,"hour":0.1375,"burst":0.1375,"kind":"run","peak":6.37,"btc":"down","backfill":true}
+{"id":"FF|vr|1797490800000|1","t":1797490800000,"close":1797491700000,"seen":1797513819452,"coin":"FF","dir":1,"gain":0.0525,"hour":0.0511,"burst":0.0525,"kind":"run","peak":3.79,"btc":"down","backfill":true}
+{"id":"MOVR|vr|1797495300000|1","t":1797495300000,"close":1797496200000,"seen":1797513819452,"coin":"MOVR","dir":1,"gain":0.2556,"hour":0.2556,"burst":0.171,"kind":"one","peak":4.68,"btc":"down","backfill":true}
+{"id":"EGLD|vr|1797499800000|1","t":1797499800000,"close":1797500700000,"seen":1797513819452,"coin":"EGLD","dir":1,"gain":0.1905,"hour":0.1905,"burst":0.1905,"kind":"run","peak":4.36,"btc":"down","backfill":true}
+{"id":"HEI|vr|1797499800000|-1","t":1797499800000,"close":1797500700000,"seen":1797513819452,"coin":"HEI","dir":-1,"gain":0.0693,"hour":0.0693,"burst":0.0693,"kind":"run","peak":3.04,"btc":"down","backfill":true}
+{"id":"FRAX|vr|1797502500000|1","t":1797502500000,"close":1797503400000,"seen":1797513819452,"coin":"FRAX","dir":1,"gain":0.0959,"hour":0.0923,"burst":0.0959,"kind":"run","peak":5.04,"btc":"down"}
