@@ -197,3 +197,4 @@
 {"id":"FTT|ping-result|1797366600000","coin":"FTT","wl":true,"type":"ping-result","t":1797366600000,"of":"FTT|ping|1797366600000","spikeAt":null,"maxUp":0.0142,"seen":1797404501078}
 {"id":"FTT|spike5|1797366600000","coin":"FTT","wl":true,"type":"spike5","t":1797366600000,"gain":0.0642,"seen":1797404501078}
 {"id":"ASTER|warn-simple|1797373800000","coin":"ASTER","type":"warn-simple","t":1797373800000,"lv":0.4063,"dist":0.935,"seen":1797404501078}
+{"id":"BEAMX|breakout-result|1797364800000","coin":"BEAMX","type":"breakout-result","t":1797364800000,"of":"BEAMX|breakout|1797364800000","spike":false,"spikeAt":null,"retest":"failed","seen":1797466684873}

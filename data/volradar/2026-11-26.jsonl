@@ -13,3 +13,4 @@
 {"id":"MANTRA|vr|1795727700000|1","t":1795727700000,"close":1795728600000,"seen":1797269960159,"coin":"MANTRA","dir":1,"gain":0.0579,"hour":0.0535,"burst":0.0579,"kind":"run","peak":2.84,"btc":"unknown","backfill":true}
 {"id":"OPG|vr|1795653000000|1","t":1795653000000,"close":1795653900000,"seen":1797343612636,"coin":"OPG","dir":1,"gain":0.0509,"hour":0.0509,"burst":0.0509,"kind":"run","peak":8.47,"btc":"unknown","backfill":true}
 {"id":"MMT|vr|1795667400000|-1","t":1795667400000,"close":1795668300000,"seen":1797444318348,"coin":"MMT","dir":-1,"gain":0.0757,"hour":0.0757,"burst":0.0757,"kind":"run","peak":9.02,"btc":"unknown","backfill":true}
+{"id":"INIT|vr|1795685400000|1","t":1795685400000,"close":1795686300000,"seen":1797466684873,"coin":"INIT","wl":true,"dir":1,"gain":0.0677,"hour":0.0677,"burst":0.0677,"kind":"run","peak":4.55,"btc":"unknown","backfill":true}

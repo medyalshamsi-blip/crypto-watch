@@ -31,3 +31,7 @@
 {"id":"EDEN|vr|1797438600000|-1","t":1797438600000,"close":1797439500000,"seen":1797444318348,"coin":"EDEN","dir":-1,"gain":0.055,"hour":0.055,"burst":0.055,"kind":"run","peak":3.35,"btc":"down"}
 {"id":"RVN|vr|1797440400000|-1","t":1797440400000,"close":1797441300000,"seen":1797444318348,"coin":"RVN","dir":-1,"gain":0.0569,"hour":0.0537,"burst":0.0569,"kind":"run","peak":11.25,"btc":"down"}
 {"id":"PORTO|vr|1797440400000|1","t":1797440400000,"close":1797441300000,"seen":1797444318348,"coin":"PORTO","dir":1,"gain":0.1723,"hour":0.1086,"burst":0.1723,"kind":"run","peak":6.58,"btc":"down"}
+{"id":"EDEN|vr|1797449400000|1","t":1797449400000,"close":1797450300000,"seen":1797466684873,"coin":"EDEN","dir":1,"gain":0.151,"hour":0.151,"burst":0.151,"kind":"run","peak":2.73,"btc":"down","backfill":true}
+{"id":"INIT|vr|1797456600000|1","t":1797456600000,"close":1797457500000,"seen":1797466684873,"coin":"INIT","wl":true,"dir":1,"gain":0.064,"hour":0.064,"burst":0.064,"kind":"run","peak":5.24,"btc":"down"}
+{"id":"HEI|vr|1797456600000|-1","t":1797456600000,"close":1797457500000,"seen":1797466684873,"coin":"HEI","dir":-1,"gain":0.1369,"hour":0.0658,"burst":0.1369,"kind":"one","peak":3.12,"btc":"down"}
+{"id":"MOVR|vr|1797459300000|-1","t":1797459300000,"close":1797460200000,"seen":1797466684873,"coin":"MOVR","dir":-1,"gain":0.1525,"hour":0.0535,"burst":0.1525,"kind":"run","peak":11.02,"btc":"down"}
