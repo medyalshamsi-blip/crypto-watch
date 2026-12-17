@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-17T16:04:44.187Z",
+ "heartbeat": "2026-12-17T20:33:00.909Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,60 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-17T20:33:00.909Z",
+   "focus": true,
+   "key": "ETH|touch-up|2026-12-17",
+   "coin": "ETH",
+   "type": "touch-up",
+   "text": "ETH pushed above the bull trigger 1,497.80 today (high 1,508.54) and is back below it (now 1,491.29); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-17T20:33:00.909Z",
+   "focus": true,
+   "key": "INIT|touch-up|2026-12-17",
+   "coin": "INIT",
+   "type": "touch-up",
+   "text": "INIT is trading above the bull trigger 0.2380 (now 0.2436); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-17T20:33:00.909Z",
+   "focus": true,
+   "key": "ETHFI|touch-up|2026-12-17",
+   "coin": "ETHFI",
+   "type": "touch-up",
+   "text": "ETHFI is trading above the bull trigger 0.3744 (now 0.3816); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-17T20:33:00.909Z",
+   "focus": true,
+   "key": "ZRO|touch-up|2026-12-17",
+   "coin": "ZRO",
+   "type": "touch-up",
+   "text": "ZRO is trading above the bull trigger 0.6740 (now 0.6820); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-17T20:33:00.909Z",
+   "focus": false,
+   "key": "KERNEL|touch-up|2026-12-17",
+   "coin": "KERNEL",
+   "type": "touch-up",
+   "text": "KERNEL is trading above the bull trigger 0.04160 (now 0.04180); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-17T20:33:00.909Z",
+   "focus": false,
+   "key": "VIRTUAL|touch-up|2026-12-17",
+   "coin": "VIRTUAL",
+   "type": "touch-up",
+   "text": "VIRTUAL is trading above the bull trigger 0.2753 (now 0.2774); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-17T16:04:44.187Z",
    "focus": false,
@@ -2654,60 +2708,6 @@
    "type": "close-down",
    "text": "NEWT closed 2026-12-04 at 0.02799, below the bear trigger 0.03079",
    "strong": true
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": false,
-   "key": "SAHARA|close-down|2026-12-04",
-   "coin": "SAHARA",
-   "type": "close-down",
-   "text": "SAHARA closed 2026-12-04 at 0.003480, below the bear trigger 0.004240",
-   "strong": true
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": false,
-   "key": "SUI|close-down|2026-12-04",
-   "coin": "SUI",
-   "type": "close-down",
-   "text": "SUI closed 2026-12-04 at 0.5556, below the bear trigger 0.6358",
-   "strong": true
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": false,
-   "key": "GRT|close-down|2026-12-04",
-   "coin": "GRT",
-   "type": "close-down",
-   "text": "GRT closed 2026-12-04 at 0.01332, below the bear trigger 0.01449",
-   "strong": true
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": false,
-   "key": "AIXBT|close-down|2026-12-04",
-   "coin": "AIXBT",
-   "type": "close-down",
-   "text": "AIXBT closed 2026-12-04 at 0.009950, below the bear trigger 0.01177",
-   "strong": true
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": false,
-   "key": "MAGIC|close-down|2026-12-04",
-   "coin": "MAGIC",
-   "type": "close-down",
-   "text": "MAGIC closed 2026-12-04 at 0.05700, below the bear trigger 0.06290",
-   "strong": true
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": false,
-   "key": "MAGIC|struct-down|2026-12-04",
-   "coin": "MAGIC",
-   "type": "struct-down",
-   "text": "MAGIC daily CHoCH down: closed 2026-12-04 at 0.05700 below the swing at 0.06290",
-   "strong": true
   }
  ],
  "fired": {
@@ -3231,7 +3231,13 @@
   "TAO|touch-up|2026-12-17": 1797523484187,
   "DOT|touch-up|2026-12-17": 1797523484187,
   "TIA|touch-up|2026-12-17": 1797523484187,
-  "BONK|touch-up|2026-12-17": 1797523484187
+  "BONK|touch-up|2026-12-17": 1797523484187,
+  "ETH|touch-up|2026-12-17": 1797539580909,
+  "INIT|touch-up|2026-12-17": 1797539580909,
+  "ETHFI|touch-up|2026-12-17": 1797539580909,
+  "ZRO|touch-up|2026-12-17": 1797539580909,
+  "KERNEL|touch-up|2026-12-17": 1797539580909,
+  "VIRTUAL|touch-up|2026-12-17": 1797539580909
  },
- "lastSuccess": "2026-12-17T16:04:44.187Z"
+ "lastSuccess": "2026-12-17T20:33:00.909Z"
 }
