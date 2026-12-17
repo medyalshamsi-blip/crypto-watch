@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-16T22:47:11.416Z",
+ "heartbeat": "2026-12-17T02:51:52.236Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,87 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-17T02:51:52.236Z",
+   "focus": true,
+   "key": "FLOKI|close-up|2026-12-16",
+   "coin": "FLOKI",
+   "type": "close-up",
+   "text": "FLOKI closed 2026-12-16 at 0.00001487, above the bull trigger 0.00001486",
+   "strong": true
+  },
+  {
+   "at": "2026-12-17T02:51:52.236Z",
+   "focus": true,
+   "key": "FLOKI|struct-up|2026-12-16",
+   "coin": "FLOKI",
+   "type": "struct-up",
+   "text": "FLOKI daily CHoCH up: closed 2026-12-16 at 0.00001487 above the swing at 0.00001486",
+   "strong": true
+  },
+  {
+   "at": "2026-12-17T02:51:52.236Z",
+   "focus": false,
+   "key": "SOL|close-down|2026-12-16",
+   "coin": "SOL",
+   "type": "close-down",
+   "text": "SOL closed 2026-12-16 at 54.210, below the bear trigger 54.620",
+   "strong": true
+  },
+  {
+   "at": "2026-12-17T02:51:52.236Z",
+   "focus": true,
+   "key": "FLOKI|spike|2026-12-16",
+   "coin": "FLOKI",
+   "type": "spike",
+   "text": "FLOKI daily volume 5.3× its 20-day average on 2026-12-16, 51% taker buys, green candle; not bullish yet",
+   "strong": false
+  },
+  {
+   "at": "2026-12-17T02:51:52.236Z",
+   "focus": true,
+   "key": "PEPE|brk-up|2026-12-16",
+   "coin": "PEPE",
+   "type": "brk-up",
+   "text": "PEPE daily breakout up through a support / resistance area on 2026-12-16, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-17T02:51:52.236Z",
+   "focus": true,
+   "key": "ETHFI|brk-up|2026-12-16",
+   "coin": "ETHFI",
+   "type": "brk-up",
+   "text": "ETHFI daily breakout up through a support / resistance area on 2026-12-16, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-17T02:51:52.236Z",
+   "focus": false,
+   "key": "NOT|touch-up|2026-12-17",
+   "coin": "NOT",
+   "type": "touch-up",
+   "text": "NOT is trading above the bull trigger 0.0002490 (now 0.0004380); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-17T02:51:52.236Z",
+   "focus": false,
+   "key": "MAGIC|brk-down|2026-12-16",
+   "coin": "MAGIC",
+   "type": "brk-down",
+   "text": "MAGIC daily breakout down through a support / resistance area on 2026-12-16, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-17T02:51:52.236Z",
+   "focus": false,
+   "key": "CFX|spike|2026-12-16",
+   "coin": "CFX",
+   "type": "spike",
+   "text": "CFX daily volume 8.0× its 20-day average on 2026-12-16, 52% taker buys, green candle; not bullish yet",
+   "strong": false
+  },
   {
    "at": "2026-12-16T22:47:11.416Z",
    "focus": false,
@@ -2627,87 +2708,6 @@
    "type": "close-down",
    "text": "VIRTUAL closed 2026-12-04 at 0.2666, below the bear trigger 0.3127",
    "strong": true
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": true,
-   "key": "BTC|spike|2026-12-04",
-   "coin": "BTC",
-   "type": "spike",
-   "text": "BTC daily volume 4.3× its 20-day average on 2026-12-04, 50% taker buys, red candle",
-   "strong": false
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": true,
-   "key": "ETH|spike|2026-12-04",
-   "coin": "ETH",
-   "type": "spike",
-   "text": "ETH daily volume 3.3× its 20-day average on 2026-12-04, 48% taker buys, red candle",
-   "strong": false
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": true,
-   "key": "ETH|struct-down|2026-12-04",
-   "coin": "ETH",
-   "type": "struct-down",
-   "text": "ETH daily BoS down: closed 2026-12-04 at 1,414.43 below the swing at 1,603.23",
-   "strong": false
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": true,
-   "key": "ETH|brk-down|2026-12-04",
-   "coin": "ETH",
-   "type": "brk-down",
-   "text": "ETH daily breakout down out of the 20-day range on 2026-12-04, volume 3.3× average",
-   "strong": false
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": true,
-   "key": "FLOKI|spike|2026-12-04",
-   "coin": "FLOKI",
-   "type": "spike",
-   "text": "FLOKI daily volume 3.1× its 20-day average on 2026-12-04, 47% taker buys, red candle",
-   "strong": false
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": true,
-   "key": "FLOKI|brk-down|2026-12-04",
-   "coin": "FLOKI",
-   "type": "brk-down",
-   "text": "FLOKI daily breakout down out of the 20-day range on 2026-12-04, volume 3.1× average",
-   "strong": false
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": true,
-   "key": "JASMY|spike|2026-12-04",
-   "coin": "JASMY",
-   "type": "spike",
-   "text": "JASMY daily volume 5.0× its 20-day average on 2026-12-04, 47% taker buys, red candle",
-   "strong": false
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": true,
-   "key": "JASMY|struct-down|2026-12-04",
-   "coin": "JASMY",
-   "type": "struct-down",
-   "text": "JASMY daily BoS down: closed 2026-12-04 at 0.002480 below the swing at 0.002930",
-   "strong": false
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": true,
-   "key": "JASMY|brk-down|2026-12-04",
-   "coin": "JASMY",
-   "type": "brk-down",
-   "text": "JASMY daily breakout down out of the 20-day range on 2026-12-04, volume 5.0× average",
-   "strong": false
   }
  ],
  "fired": {
@@ -3263,7 +3263,16 @@
   "MAGIC|touch-down|2026-12-16": 1797461231416,
   "ZEC|touch-down|2026-12-16": 1797461231416,
   "DASH|touch-down|2026-12-16": 1797461231416,
-  "PUMP|touch-down|2026-12-16": 1797461231416
+  "PUMP|touch-down|2026-12-16": 1797461231416,
+  "FLOKI|close-up|2026-12-16": 1797475912236,
+  "FLOKI|spike|2026-12-16": 1797475912236,
+  "FLOKI|struct-up|2026-12-16": 1797475912236,
+  "PEPE|brk-up|2026-12-16": 1797475912236,
+  "ETHFI|brk-up|2026-12-16": 1797475912236,
+  "SOL|close-down|2026-12-16": 1797475912236,
+  "NOT|touch-up|2026-12-17": 1797475912236,
+  "MAGIC|brk-down|2026-12-16": 1797475912236,
+  "CFX|spike|2026-12-16": 1797475912236
  },
- "lastSuccess": "2026-12-16T22:47:11.416Z"
+ "lastSuccess": "2026-12-17T02:51:52.236Z"
 }
