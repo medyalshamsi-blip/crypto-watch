@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-17T09:43:45.987Z",
+ "heartbeat": "2026-12-17T16:04:44.187Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,51 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-17T16:04:44.187Z",
+   "focus": false,
+   "key": "FET|touch-up|2026-12-17",
+   "coin": "FET",
+   "type": "touch-up",
+   "text": "FET is trading above the bull trigger 0.08890 (now 0.08950); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-17T16:04:44.187Z",
+   "focus": false,
+   "key": "TAO|touch-up|2026-12-17",
+   "coin": "TAO",
+   "type": "touch-up",
+   "text": "TAO pushed above the bull trigger 160.20 today (high 163.60) and is back below it (now 160.20); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-17T16:04:44.187Z",
+   "focus": false,
+   "key": "DOT|touch-up|2026-12-17",
+   "coin": "DOT",
+   "type": "touch-up",
+   "text": "DOT pushed above the bull trigger 0.5750 today (high 0.5890) and is back below it (now 0.5750); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-17T16:04:44.187Z",
+   "focus": false,
+   "key": "TIA|touch-up|2026-12-17",
+   "coin": "TIA",
+   "type": "touch-up",
+   "text": "TIA pushed above the bull trigger 0.2482 today (high 0.2491) and is back below it (now 0.2461); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-17T16:04:44.187Z",
+   "focus": false,
+   "key": "BONK|touch-up|2026-12-17",
+   "coin": "BONK",
+   "type": "touch-up",
+   "text": "BONK pushed above the bull trigger 0.000001940 today (high 0.000001960) and is back below it (now 0.000001940); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-17T09:43:45.987Z",
    "focus": true,
@@ -2663,105 +2708,9 @@
    "type": "struct-down",
    "text": "MAGIC daily CHoCH down: closed 2026-12-04 at 0.05700 below the swing at 0.06290",
    "strong": true
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": false,
-   "key": "ORCA|close-down|2026-12-04",
-   "coin": "ORCA",
-   "type": "close-down",
-   "text": "ORCA closed 2026-12-04 at 1.028, below the bear trigger 1.159",
-   "strong": true
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": false,
-   "key": "ORCA|struct-down|2026-12-04",
-   "coin": "ORCA",
-   "type": "struct-down",
-   "text": "ORCA daily CHoCH down: closed 2026-12-04 at 1.028 below the swing at 1.159",
-   "strong": true
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": false,
-   "key": "ZEN|close-down|2026-12-04",
-   "coin": "ZEN",
-   "type": "close-down",
-   "text": "ZEN closed 2026-12-04 at 3.166, below the bear trigger 3.549",
-   "strong": true
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": false,
-   "key": "DASH|close-down|2026-12-04",
-   "coin": "DASH",
-   "type": "close-down",
-   "text": "DASH closed 2026-12-04 at 28.090, below the bear trigger 30.010",
-   "strong": true
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": false,
-   "key": "CFX|close-down|2026-12-04",
-   "coin": "CFX",
-   "type": "close-down",
-   "text": "CFX closed 2026-12-04 at 0.02532, below the bear trigger 0.02836",
-   "strong": true
   }
  ],
  "fired": {
-  "BTC|touch-down|2026-12-03": 1796299406925,
-  "BTC|brk-down|2026-12-02": 1796299406925,
-  "ETH|touch-down|2026-12-03": 1796299406925,
-  "FLOKI|touch-down|2026-12-03": 1796299406925,
-  "JASMY|touch-down|2026-12-03": 1796299406925,
-  "PEPE|touch-down|2026-12-03": 1796299406925,
-  "PEPE|brk-down|2026-12-02": 1796299406925,
-  "ENA|touch-down|2026-12-03": 1796299406925,
-  "ETHFI|brk-up|2026-12-02": 1796299406925,
-  "ZRO|touch-down|2026-12-03": 1796299406925,
-  "ORDI|touch-down|2026-12-03": 1796299406925,
-  "ORDI|brk-up|2026-12-02": 1796299406925,
-  "ILV|touch-down|2026-12-03": 1796299406925,
-  "SOL|touch-down|2026-12-03": 1796299406925,
-  "SOL|brk-down|2026-12-02": 1796299406925,
-  "XRP|touch-down|2026-12-03": 1796299406925,
-  "NOT|touch-down|2026-12-03": 1796299406925,
-  "FET|touch-down|2026-12-03": 1796299406925,
-  "TAO|touch-down|2026-12-03": 1796299406925,
-  "IO|touch-down|2026-12-03": 1796299406925,
-  "IO|brk-down|2026-12-02": 1796299406925,
-  "DOT|touch-down|2026-12-03": 1796299406925,
-  "LDO|touch-down|2026-12-03": 1796299406925,
-  "TIA|touch-down|2026-12-03": 1796299406925,
-  "TRB|touch-down|2026-12-03": 1796299406925,
-  "TRB|spike|2026-12-02": 1796299406925,
-  "DOGE|touch-down|2026-12-03": 1796299406925,
-  "FTT|touch-down|2026-12-03": 1796299406925,
-  "NEIRO|close-up|2026-12-02": 1796299406925,
-  "NEIRO|spike|2026-12-02": 1796299406925,
-  "NEIRO|struct-up|2026-12-02": 1796299406925,
-  "BONK|touch-down|2026-12-03": 1796299406925,
-  "NEWT|touch-down|2026-12-03": 1796299406925,
-  "SAHARA|spike|2026-12-02": 1796299406925,
-  "SUI|touch-down|2026-12-03": 1796299406925,
-  "SUI|brk-down|2026-12-02": 1796299406925,
-  "GRT|touch-down|2026-12-03": 1796299406925,
-  "AIXBT|touch-up|2026-12-03": 1796299406925,
-  "AIXBT|touch-down|2026-12-03": 1796299406925,
-  "MAGIC|touch-down|2026-12-03": 1796299406925,
-  "ORCA|close-up|2026-12-02": 1796299406925,
-  "ORCA|struct-up|2026-12-02": 1796299406925,
-  "ORCA|brk-up|2026-12-02": 1796299406925,
-  "ZEN|touch-down|2026-12-03": 1796299406925,
-  "DASH|touch-down|2026-12-03": 1796299406925,
-  "CFX|touch-down|2026-12-03": 1796299406925,
-  "ONDO|touch-down|2026-12-03": 1796299406925,
-  "ONDO|brk-down|2026-12-02": 1796299406925,
-  "CGPT|touch-down|2026-12-03": 1796299406925,
-  "PUMP|brk-down|2026-12-02": 1796299406925,
-  "VIRTUAL|touch-down|2026-12-03": 1796299406925,
   "BTC|close-down|2026-12-03": 1796345790150,
   "BTC|spike|2026-12-03": 1796345790150,
   "BTC|struct-down|2026-12-03": 1796345790150,
@@ -3277,7 +3226,12 @@
   "ZEN|touch-up|2026-12-17": 1797485908609,
   "PUMP|touch-up|2026-12-17": 1797485908609,
   "PEPE|touch-up|2026-12-17": 1797500625987,
-  "LDO|touch-up|2026-12-17": 1797500625987
+  "LDO|touch-up|2026-12-17": 1797500625987,
+  "FET|touch-up|2026-12-17": 1797523484187,
+  "TAO|touch-up|2026-12-17": 1797523484187,
+  "DOT|touch-up|2026-12-17": 1797523484187,
+  "TIA|touch-up|2026-12-17": 1797523484187,
+  "BONK|touch-up|2026-12-17": 1797523484187
  },
- "lastSuccess": "2026-12-17T09:43:45.987Z"
+ "lastSuccess": "2026-12-17T16:04:44.187Z"
 }
