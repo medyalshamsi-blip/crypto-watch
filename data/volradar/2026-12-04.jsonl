@@ -125,3 +125,4 @@
 {"id":"DEXE|vr|1796424300000|-1","t":1796424300000,"close":1796425200000,"seen":1797404501078,"coin":"DEXE","dir":-1,"gain":0.1248,"hour":0.1248,"burst":0.1213,"kind":"run","peak":4.25,"btc":"down","backfill":true}
 {"id":"HOME|vr|1796427000000|-1","t":1796427000000,"close":1796427900000,"seen":1797404501078,"coin":"HOME","dir":-1,"gain":0.0575,"hour":0.0575,"burst":0.0575,"kind":"run","peak":3.42,"btc":"down","backfill":true}
 {"id":"W|vr|1796424300000|-1","t":1796424300000,"close":1796425200000,"seen":1797444318348,"coin":"W","dir":-1,"gain":0.0959,"hour":0.0959,"burst":0.0913,"kind":"run","peak":3.59,"btc":"down","backfill":true}
+{"id":"EIGEN|vr|1796424300000|-1","t":1796424300000,"close":1796425200000,"seen":1797534402070,"coin":"EIGEN","dir":-1,"gain":0.1052,"hour":0.1052,"burst":0.1029,"kind":"run","peak":2.81,"btc":"unknown","backfill":true}
