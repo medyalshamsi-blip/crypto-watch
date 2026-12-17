@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-17T02:51:52.236Z",
+ "heartbeat": "2026-12-17T05:38:28.609Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,33 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-17T05:38:28.609Z",
+   "focus": true,
+   "key": "ENA|touch-up|2026-12-17",
+   "coin": "ENA",
+   "type": "touch-up",
+   "text": "ENA is trading above the bull trigger 0.1079 (now 0.1088); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-17T05:38:28.609Z",
+   "focus": false,
+   "key": "ZEN|touch-up|2026-12-17",
+   "coin": "ZEN",
+   "type": "touch-up",
+   "text": "ZEN pushed above the bull trigger 3.276 today (high 3.600) and is back below it (now 3.182); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-17T05:38:28.609Z",
+   "focus": false,
+   "key": "PUMP|touch-up|2026-12-17",
+   "coin": "PUMP",
+   "type": "touch-up",
+   "text": "PUMP is trading above the bull trigger 0.002528 (now 0.002543); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-17T02:51:52.236Z",
    "focus": true,
@@ -2681,33 +2708,6 @@
    "type": "close-down",
    "text": "CGPT closed 2026-12-04 at 0.009680, below the bear trigger 0.01155",
    "strong": true
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": false,
-   "key": "PUMP|close-down|2026-12-04",
-   "coin": "PUMP",
-   "type": "close-down",
-   "text": "PUMP closed 2026-12-04 at 0.002205, below the bear trigger 0.002472",
-   "strong": true
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": false,
-   "key": "PUMP|struct-down|2026-12-04",
-   "coin": "PUMP",
-   "type": "struct-down",
-   "text": "PUMP daily CHoCH down: closed 2026-12-04 at 0.002205 below the swing at 0.002472",
-   "strong": true
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": false,
-   "key": "VIRTUAL|close-down|2026-12-04",
-   "coin": "VIRTUAL",
-   "type": "close-down",
-   "text": "VIRTUAL closed 2026-12-04 at 0.2666, below the bear trigger 0.3127",
-   "strong": true
   }
  ],
  "fired": {
@@ -3272,7 +3272,10 @@
   "SOL|close-down|2026-12-16": 1797475912236,
   "NOT|touch-up|2026-12-17": 1797475912236,
   "MAGIC|brk-down|2026-12-16": 1797475912236,
-  "CFX|spike|2026-12-16": 1797475912236
+  "CFX|spike|2026-12-16": 1797475912236,
+  "ENA|touch-up|2026-12-17": 1797485908609,
+  "ZEN|touch-up|2026-12-17": 1797485908609,
+  "PUMP|touch-up|2026-12-17": 1797485908609
  },
- "lastSuccess": "2026-12-17T02:51:52.236Z"
+ "lastSuccess": "2026-12-17T05:38:28.609Z"
 }
