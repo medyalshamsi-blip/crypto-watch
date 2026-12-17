@@ -123,3 +123,5 @@
 {"id":"SENT|warn-simple|1797459300000","coin":"SENT","type":"warn-simple","t":1797459300000,"lv":0.02745,"dist":0.452,"seen":1797466684873}
 {"id":"ZEC|ping|1797461100000","coin":"ZEC","wl":true,"type":"ping","t":1797461100000,"price":644.23,"r":0.0118,"vm":2.64,"buy":0.606,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1797466684873}
 {"id":"CFX|ping|1797464700000","coin":"CFX","wl":true,"type":"ping","t":1797464700000,"price":0.03251,"r":0.0153,"vm":9.17,"buy":0.672,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1797466684873}
+{"id":"ZEC|ping-result|1797461100000","coin":"ZEC","wl":true,"type":"ping-result","t":1797461100000,"of":"ZEC|ping|1797461100000","spikeAt":null,"maxUp":0.0258,"seen":1797487483820}
+{"id":"CFX|ping-result|1797464700000","coin":"CFX","wl":true,"type":"ping-result","t":1797464700000,"of":"CFX|ping|1797464700000","spikeAt":null,"maxUp":0.0428,"seen":1797487483820}
