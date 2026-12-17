@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-17T05:38:28.609Z",
+ "heartbeat": "2026-12-17T09:43:45.987Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,24 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-17T09:43:45.987Z",
+   "focus": true,
+   "key": "PEPE|touch-up|2026-12-17",
+   "coin": "PEPE",
+   "type": "touch-up",
+   "text": "PEPE pushed above the bull trigger 0.000003840 today (high 0.000003870) and is back below it (now 0.000003710); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-17T09:43:45.987Z",
+   "focus": false,
+   "key": "LDO|touch-up|2026-12-17",
+   "coin": "LDO",
+   "type": "touch-up",
+   "text": "LDO is trading above the bull trigger 0.1921 (now 0.1954); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-17T05:38:28.609Z",
    "focus": true,
@@ -2690,24 +2708,6 @@
    "type": "close-down",
    "text": "CFX closed 2026-12-04 at 0.02532, below the bear trigger 0.02836",
    "strong": true
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": false,
-   "key": "ONDO|close-down|2026-12-04",
-   "coin": "ONDO",
-   "type": "close-down",
-   "text": "ONDO closed 2026-12-04 at 0.2264, below the bear trigger 0.2668",
-   "strong": true
-  },
-  {
-   "at": "2026-12-05T07:27:35.811Z",
-   "focus": false,
-   "key": "CGPT|close-down|2026-12-04",
-   "coin": "CGPT",
-   "type": "close-down",
-   "text": "CGPT closed 2026-12-04 at 0.009680, below the bear trigger 0.01155",
-   "strong": true
   }
  ],
  "fired": {
@@ -3275,7 +3275,9 @@
   "CFX|spike|2026-12-16": 1797475912236,
   "ENA|touch-up|2026-12-17": 1797485908609,
   "ZEN|touch-up|2026-12-17": 1797485908609,
-  "PUMP|touch-up|2026-12-17": 1797485908609
+  "PUMP|touch-up|2026-12-17": 1797485908609,
+  "PEPE|touch-up|2026-12-17": 1797500625987,
+  "LDO|touch-up|2026-12-17": 1797500625987
  },
- "lastSuccess": "2026-12-17T05:38:28.609Z"
+ "lastSuccess": "2026-12-17T09:43:45.987Z"
 }
