@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-18T19:45:12.676Z",
+ "heartbeat": "2026-12-18T23:06:48.989Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,33 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-18T23:06:48.989Z",
+   "focus": true,
+   "key": "ENA|touch-up|2026-12-18",
+   "coin": "ENA",
+   "type": "touch-up",
+   "text": "ENA pushed above the bull trigger 0.1200 today (high 0.1239) and is back below it (now 0.1189); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-18T23:06:48.989Z",
+   "focus": true,
+   "key": "ZRO|touch-up|2026-12-18",
+   "coin": "ZRO",
+   "type": "touch-up",
+   "text": "ZRO is trading above the bull trigger 0.6740 (now 0.6810); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-18T23:06:48.989Z",
+   "focus": false,
+   "key": "SUI|touch-up|2026-12-18",
+   "coin": "SUI",
+   "type": "touch-up",
+   "text": "SUI pushed above the bull trigger 0.5918 today (high 0.5961) and is back below it (now 0.5872); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-18T19:45:12.676Z",
    "focus": true,
@@ -2681,33 +2708,6 @@
    "type": "touch-down",
    "text": "ORCA dipped below the bear trigger 0.9570 today (low 0.9540) and is back above it (now 1.023); it needs a daily close to count",
    "strong": false
-  },
-  {
-   "at": "2026-12-05T18:58:18.333Z",
-   "focus": false,
-   "key": "ZEN|touch-down|2026-12-05",
-   "coin": "ZEN",
-   "type": "touch-down",
-   "text": "ZEN dipped below the bear trigger 2.921 today (low 2.834) and is back above it (now 3.101); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-05T18:58:18.333Z",
-   "focus": false,
-   "key": "DASH|touch-down|2026-12-05",
-   "coin": "DASH",
-   "type": "touch-down",
-   "text": "DASH dipped below the bear trigger 26.110 today (low 25.510) and is back above it (now 27.720); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-05T18:58:18.333Z",
-   "focus": false,
-   "key": "CFX|touch-down|2026-12-05",
-   "coin": "CFX",
-   "type": "touch-down",
-   "text": "CFX dipped below the bear trigger 0.02327 today (low 0.02242) and is back above it (now 0.02354); it needs a daily close to count",
-   "strong": false
   }
  ],
  "fired": {
@@ -3165,7 +3165,10 @@
   "ETHFI|touch-up|2026-12-18": 1797581451201,
   "CGPT|touch-up|2026-12-18": 1797605940710,
   "VIRTUAL|touch-up|2026-12-18": 1797605940710,
-  "ETH|touch-up|2026-12-18": 1797623112676
+  "ETH|touch-up|2026-12-18": 1797623112676,
+  "ENA|touch-up|2026-12-18": 1797635208989,
+  "ZRO|touch-up|2026-12-18": 1797635208989,
+  "SUI|touch-up|2026-12-18": 1797635208989
  },
- "lastSuccess": "2026-12-18T19:45:12.676Z"
+ "lastSuccess": "2026-12-18T23:06:48.989Z"
 }
