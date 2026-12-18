@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-18T14:59:00.710Z",
+ "heartbeat": "2026-12-18T19:45:12.676Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,15 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-18T19:45:12.676Z",
+   "focus": true,
+   "key": "ETH|touch-up|2026-12-18",
+   "coin": "ETH",
+   "type": "touch-up",
+   "text": "ETH is trading above the bull trigger 1,497.80 (now 1,500.52); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-18T14:59:00.710Z",
    "focus": false,
@@ -2699,26 +2708,9 @@
    "type": "touch-down",
    "text": "CFX dipped below the bear trigger 0.02327 today (low 0.02242) and is back above it (now 0.02354); it needs a daily close to count",
    "strong": false
-  },
-  {
-   "at": "2026-12-05T18:58:18.333Z",
-   "focus": false,
-   "key": "CGPT|touch-down|2026-12-05",
-   "coin": "CGPT",
-   "type": "touch-down",
-   "text": "CGPT dipped below the bear trigger 0.009090 today (low 0.008940) and is back above it (now 0.009370); it needs a daily close to count",
-   "strong": false
   }
  ],
  "fired": {
-  "ORDI|touch-down|2026-12-04": 1796403470893,
-  "TIA|touch-down|2026-12-04": 1796403470893,
-  "GRT|touch-down|2026-12-04": 1796403470893,
-  "AIXBT|touch-down|2026-12-04": 1796403470893,
-  "MAGIC|touch-down|2026-12-04": 1796403470893,
-  "ORCA|touch-down|2026-12-04": 1796403470893,
-  "ZEN|touch-up|2026-12-04": 1796403470893,
-  "VIRTUAL|touch-down|2026-12-04": 1796403470893,
   "FLOKI|touch-down|2026-12-04": 1796428410561,
   "ETHFI|touch-down|2026-12-04": 1796428410561,
   "TRUMP|touch-down|2026-12-04": 1796428410561,
@@ -3172,7 +3164,8 @@
   "FLOKI|touch-up|2026-12-18": 1797581451201,
   "ETHFI|touch-up|2026-12-18": 1797581451201,
   "CGPT|touch-up|2026-12-18": 1797605940710,
-  "VIRTUAL|touch-up|2026-12-18": 1797605940710
+  "VIRTUAL|touch-up|2026-12-18": 1797605940710,
+  "ETH|touch-up|2026-12-18": 1797623112676
  },
- "lastSuccess": "2026-12-18T14:59:00.710Z"
+ "lastSuccess": "2026-12-18T19:45:12.676Z"
 }
