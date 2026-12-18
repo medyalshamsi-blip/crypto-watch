@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-18T08:10:51.201Z",
+ "heartbeat": "2026-12-18T14:59:00.710Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,24 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-18T14:59:00.710Z",
+   "focus": false,
+   "key": "CGPT|touch-up|2026-12-18",
+   "coin": "CGPT",
+   "type": "touch-up",
+   "text": "CGPT is trading above the bull trigger 0.01056 (now 0.01066); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-18T14:59:00.710Z",
+   "focus": false,
+   "key": "VIRTUAL|touch-up|2026-12-18",
+   "coin": "VIRTUAL",
+   "type": "touch-up",
+   "text": "VIRTUAL pushed above the bull trigger 0.2753 today (high 0.2785) and is back below it (now 0.2741); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-18T08:10:51.201Z",
    "focus": true,
@@ -2690,30 +2708,9 @@
    "type": "touch-down",
    "text": "CGPT dipped below the bear trigger 0.009090 today (low 0.008940) and is back above it (now 0.009370); it needs a daily close to count",
    "strong": false
-  },
-  {
-   "at": "2026-12-05T18:58:18.333Z",
-   "focus": false,
-   "key": "VIRTUAL|touch-down|2026-12-05",
-   "coin": "VIRTUAL",
-   "type": "touch-down",
-   "text": "VIRTUAL dipped below the bear trigger 0.2417 today (low 0.2385) and is back above it (now 0.2493); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-05T10:39:52.344Z",
-   "focus": true,
-   "key": "ILV|touch-down|2026-12-05",
-   "coin": "ILV",
-   "type": "touch-down",
-   "text": "ILV dipped below the bear trigger 1.760 today (low 1.750) and is back above it (now 1.830); it needs a daily close to count",
-   "strong": false
   }
  ],
  "fired": {
-  "ENA|touch-down|2026-12-04": 1796391128870,
-  "NOT|touch-down|2026-12-04": 1796391128870,
-  "KERNEL|touch-down|2026-12-04": 1796391128870,
   "ORDI|touch-down|2026-12-04": 1796403470893,
   "TIA|touch-down|2026-12-04": 1796403470893,
   "GRT|touch-down|2026-12-04": 1796403470893,
@@ -3173,7 +3170,9 @@
   "PUMP|close-up|2026-12-17": 1797570124479,
   "PUMP|struct-up|2026-12-17": 1797570124479,
   "FLOKI|touch-up|2026-12-18": 1797581451201,
-  "ETHFI|touch-up|2026-12-18": 1797581451201
+  "ETHFI|touch-up|2026-12-18": 1797581451201,
+  "CGPT|touch-up|2026-12-18": 1797605940710,
+  "VIRTUAL|touch-up|2026-12-18": 1797605940710
  },
- "lastSuccess": "2026-12-18T08:10:51.201Z"
+ "lastSuccess": "2026-12-18T14:59:00.710Z"
 }
