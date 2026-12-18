@@ -9,3 +9,12 @@
 {"id":"ZIL|vr|1797576300000|-1","t":1797576300000,"close":1797577200000,"seen":1797587315573,"coin":"ZIL","dir":-1,"gain":0.0684,"hour":0.0663,"burst":0.0684,"kind":"run","peak":4.17,"btc":"down"}
 {"id":"FLOKI|vr|1797579000000|1","t":1797579000000,"close":1797579900000,"seen":1797587315573,"coin":"FLOKI","wl":true,"dir":1,"gain":0.0544,"hour":0.0544,"burst":0.0544,"kind":"run","peak":12.46,"btc":"down"}
 {"id":"FRAX|vr|1797579000000|-1","t":1797579000000,"close":1797579900000,"seen":1797587315573,"coin":"FRAX","dir":-1,"gain":0.0529,"hour":0.0529,"burst":0.0529,"kind":"run","peak":3.02,"btc":"down"}
+{"id":"INIT|vr|1797587100000|1","t":1797587100000,"close":1797588000000,"seen":1797610896539,"coin":"INIT","wl":true,"dir":1,"gain":0.0584,"hour":0.0574,"burst":0.0584,"kind":"run","peak":2.68,"btc":"down","backfill":true}
+{"id":"EDEN|vr|1797590700000|1","t":1797590700000,"close":1797591600000,"seen":1797610896539,"coin":"EDEN","dir":1,"gain":0.1356,"hour":0.1356,"burst":0.1269,"kind":"one","peak":11.61,"btc":"down","backfill":true}
+{"id":"KAVA|vr|1797592500000|1","t":1797592500000,"close":1797593400000,"seen":1797610896539,"coin":"KAVA","dir":1,"gain":0.0677,"hour":0.0534,"burst":0.0677,"kind":"run","peak":7.37,"btc":"down","backfill":true}
+{"id":"LISTA|vr|1797593400000|1","t":1797593400000,"close":1797594300000,"seen":1797610896539,"coin":"LISTA","dir":1,"gain":0.0519,"hour":0.0519,"burst":0.0519,"kind":"run","peak":8,"btc":"down","backfill":true}
+{"id":"FRAX|vr|1797594300000|-1","t":1797594300000,"close":1797595200000,"seen":1797610896539,"coin":"FRAX","dir":-1,"gain":0.0608,"hour":0.0603,"burst":0.0608,"kind":"run","peak":3.56,"btc":"down","backfill":true}
+{"id":"RE|vr|1797595200000|-1","t":1797595200000,"close":1797596100000,"seen":1797610896539,"coin":"RE","dir":-1,"gain":0.1045,"hour":0.1045,"burst":0.1045,"kind":"one","peak":12.16,"btc":"down","backfill":true}
+{"id":"PARTI|vr|1797597000000|-1","t":1797597000000,"close":1797597900000,"seen":1797610896539,"coin":"PARTI","dir":-1,"gain":0.1019,"hour":0.1019,"burst":0.1019,"kind":"run","peak":4.13,"btc":"down","backfill":true}
+{"id":"ZIL|vr|1797597900000|1","t":1797597900000,"close":1797598800000,"seen":1797610896539,"coin":"ZIL","dir":1,"gain":0.0726,"hour":0.0726,"burst":0.056,"kind":"run","peak":6.74,"btc":"down","backfill":true}
+{"id":"FF|vr|1797607800000|1","t":1797607800000,"close":1797608700000,"seen":1797610896539,"coin":"FF","dir":1,"gain":0.0864,"hour":0.0864,"burst":0.0864,"kind":"run","peak":7.66,"btc":"down"}
