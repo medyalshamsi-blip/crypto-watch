@@ -358,3 +358,13 @@
 {"id":"FLOKI|ping-result|1797547500000","coin":"FLOKI","wl":true,"type":"ping-result","t":1797547500000,"of":"FLOKI|ping|1797547500000","spikeAt":null,"maxUp":0.0157,"seen":1797560926224}
 {"id":"KAVA|entry|1797547500000","coin":"KAVA","type":"entry","t":1797547500000,"of":"KAVA|breakout|1797521400000","entry":0.02389,"stop":0.023775791146911283,"target":0.02433375070567669,"rr":6.17,"costR":0.385,"full":false,"plain":true,"paper":true,"btc":"down","seen":1797560926224}
 {"id":"KAVA|exit|1797550200000","coin":"KAVA","type":"exit","t":1797550200000,"of":"KAVA|entry|1797547500000","why":"stop","px":0.023775791146911283,"r":-1,"r2":-1,"plain":true,"paper":true,"seen":1797560926224}
+{"id":"LISTA|warn-simple|1797482700000","coin":"LISTA","type":"warn-simple","t":1797482700000,"lv":0.0847,"dist":0.964,"seen":1797587315573}
+{"id":"LISTA|breakout|1797485400000","coin":"LISTA","type":"breakout","t":1797485400000,"lv":0.0847,"close":0.0848,"vm":2.83,"tb":0.67,"atr4":0.0017638527335501698,"simpleAt":1797482700000,"fullAt":null,"seen":1797587315573}
+{"id":"LISTA|breakout-result|1797485400000","coin":"LISTA","type":"breakout-result","t":1797485400000,"of":"LISTA|breakout|1797485400000","spike":true,"spikeAt":1797505200000,"retest":"failed","seen":1797587315573}
+{"id":"LISTA|retest-fail|1797486300000","coin":"LISTA","type":"retest-fail","t":1797486300000,"of":"LISTA|breakout|1797485400000","lv":0.0847,"seen":1797587315573}
+{"id":"PEPE|breakout-result|1797487200000","coin":"PEPE","wl":true,"type":"breakout-result","t":1797487200000,"of":"PEPE|breakout|1797487200000","spike":false,"spikeAt":null,"retest":"failed","seen":1797587315573}
+{"id":"ZIL|warn-simple|1797526800000","coin":"ZIL","type":"warn-simple","t":1797526800000,"lv":0.000785,"dist":0.889,"seen":1797587315573}
+{"id":"ZIL|breakout|1797528600000","coin":"ZIL","type":"breakout","t":1797528600000,"lv":0.000785,"close":0.000787,"vm":7.12,"tb":0.549,"atr4":0.00003149818796675235,"simpleAt":1797526800000,"fullAt":null,"seen":1797587315573}
+{"id":"ZIL|breakout-result|1797528600000","coin":"ZIL","type":"breakout-result","t":1797528600000,"of":"ZIL|breakout|1797528600000","spike":true,"spikeAt":1797533100000,"retest":"failed","seen":1797587315573}
+{"id":"ZIL|retest-fail|1797529500000","coin":"ZIL","type":"retest-fail","t":1797529500000,"of":"ZIL|breakout|1797528600000","lv":0.000785,"seen":1797587315573}
+{"id":"INIT|breakout-result|1797536700000","coin":"INIT","wl":true,"type":"breakout-result","t":1797536700000,"of":"INIT|breakout|1797536700000","spike":true,"spikeAt":1797561000000,"retest":"failed","seen":1797587315573}

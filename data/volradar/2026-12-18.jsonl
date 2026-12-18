@@ -1,1 +1,11 @@
 {"id":"NOT|vr|1797553800000|1","t":1797553800000,"close":1797554700000,"seen":1797560926224,"coin":"NOT","wl":true,"dir":1,"gain":0.0658,"hour":0.0658,"burst":0.0658,"kind":"run","peak":4.29,"btc":"down"}
+{"id":"NOT|vr|1797561000000|-1","t":1797561000000,"close":1797561900000,"seen":1797587315573,"coin":"NOT","wl":true,"dir":-1,"gain":0.0601,"hour":0.0601,"burst":0.0601,"kind":"run","peak":3.22,"btc":"down","backfill":true}
+{"id":"BEAMX|vr|1797561000000|-1","t":1797561000000,"close":1797561900000,"seen":1797587315573,"coin":"BEAMX","dir":-1,"gain":0.0779,"hour":0.0779,"burst":0.0779,"kind":"run","peak":10.78,"btc":"down","backfill":true}
+{"id":"EDEN|vr|1797570900000|1","t":1797570900000,"close":1797571800000,"seen":1797587315573,"coin":"EDEN","dir":1,"gain":0.0833,"hour":0.0748,"burst":0.0833,"kind":"run","peak":6.52,"btc":"down","backfill":true}
+{"id":"EDEN|vr|1797571800000|1","t":1797571800000,"close":1797572700000,"seen":1797587315573,"coin":"EDEN","dir":1,"gain":0.0791,"hour":0.0791,"burst":0.0791,"kind":"run","peak":4.42,"btc":"down","backfill":true}
+{"id":"BEAMX|vr|1797575400000|1","t":1797575400000,"close":1797576300000,"seen":1797587315573,"coin":"BEAMX","dir":1,"gain":0.0542,"hour":0.0542,"burst":0.0542,"kind":"run","peak":5.29,"btc":"down","backfill":true}
+{"id":"MOVR|vr|1797575400000|-1","t":1797575400000,"close":1797576300000,"seen":1797587315573,"coin":"MOVR","dir":-1,"gain":0.1004,"hour":0.1004,"burst":0.1004,"kind":"run","peak":3,"btc":"down","backfill":true}
+{"id":"EGLD|vr|1797576300000|1","t":1797576300000,"close":1797577200000,"seen":1797587315573,"coin":"EGLD","dir":1,"gain":0.1508,"hour":0.1456,"burst":0.1508,"kind":"run","peak":6.78,"btc":"down"}
+{"id":"ZIL|vr|1797576300000|-1","t":1797576300000,"close":1797577200000,"seen":1797587315573,"coin":"ZIL","dir":-1,"gain":0.0684,"hour":0.0663,"burst":0.0684,"kind":"run","peak":4.17,"btc":"down"}
+{"id":"FLOKI|vr|1797579000000|1","t":1797579000000,"close":1797579900000,"seen":1797587315573,"coin":"FLOKI","wl":true,"dir":1,"gain":0.0544,"hour":0.0544,"burst":0.0544,"kind":"run","peak":12.46,"btc":"down"}
+{"id":"FRAX|vr|1797579000000|-1","t":1797579000000,"close":1797579900000,"seen":1797587315573,"coin":"FRAX","dir":-1,"gain":0.0529,"hour":0.0529,"burst":0.0529,"kind":"run","peak":3.02,"btc":"down"}

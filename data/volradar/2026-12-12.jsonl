@@ -41,3 +41,4 @@
 {"id":"PORTO|vr|1797111000000|1","t":1797111000000,"close":1797111900000,"seen":1797114383787,"coin":"PORTO","dir":1,"gain":0.054,"hour":0.054,"burst":0.054,"kind":"run","peak":3.33,"btc":"down"}
 {"id":"PREDICT|vr|1797067800000|1","t":1797067800000,"close":1797068700000,"seen":1797269960159,"coin":"PREDICT","dir":1,"gain":0.0651,"hour":0.0651,"burst":0.0651,"kind":"run","peak":2.53,"btc":"down","backfill":true}
 {"id":"PREDICT|vr|1797089400000|-1","t":1797089400000,"close":1797090300000,"seen":1797269960159,"coin":"PREDICT","dir":-1,"gain":0.0503,"hour":0.0503,"burst":0.0503,"kind":"run","peak":2.86,"btc":"down","backfill":true}
+{"id":"IOTX|vr|1797033600000|1","t":1797033600000,"close":1797034500000,"seen":1797587315573,"coin":"IOTX","dir":1,"gain":0.0687,"hour":0.0581,"burst":0.0687,"kind":"run","peak":5.03,"btc":"down","backfill":true}

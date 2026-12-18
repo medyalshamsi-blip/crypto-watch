@@ -22,3 +22,5 @@
 {"id":"THE|vr|1795916700000|1","t":1795916700000,"close":1795917600000,"seen":1797404501078,"coin":"THE","dir":1,"gain":0.0621,"hour":0.0621,"burst":0.0518,"kind":"run","peak":3.94,"btc":"unknown","backfill":true}
 {"id":"THE|vr|1795943700000|1","t":1795943700000,"close":1795944600000,"seen":1797404501078,"coin":"THE","dir":1,"gain":0.1795,"hour":0.1795,"burst":0.1757,"kind":"run","peak":6.23,"btc":"unknown","backfill":true}
 {"id":"PARTI|vr|1795956300000|1","t":1795956300000,"close":1795957200000,"seen":1797404501078,"coin":"PARTI","dir":1,"gain":0.0606,"hour":0.0606,"burst":0.0553,"kind":"run","peak":12.14,"btc":"unknown","backfill":true}
+{"id":"LISTA|vr|1795941000000|-1","t":1795941000000,"close":1795941900000,"seen":1797587315573,"coin":"LISTA","dir":-1,"gain":0.056,"hour":0.056,"burst":0.056,"kind":"run","peak":6.33,"btc":"unknown","backfill":true}
+{"id":"LISTA|vr|1795962600000|1","t":1795962600000,"close":1795963500000,"seen":1797587315573,"coin":"LISTA","dir":1,"gain":0.0727,"hour":0.0727,"burst":0.0727,"kind":"run","peak":3.99,"btc":"unknown","backfill":true}
