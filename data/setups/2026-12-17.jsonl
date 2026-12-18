@@ -372,3 +372,11 @@
 {"id":"TAO|breakout-result|1797505200000","coin":"TAO","wl":true,"type":"breakout-result","t":1797505200000,"of":"TAO|breakout|1797505200000","spike":false,"spikeAt":null,"retest":"retest","seen":1797610896539}
 {"id":"AVAX|breakout-result|1797519600000","coin":"AVAX","type":"breakout-result","t":1797519600000,"of":"AVAX|breakout|1797519600000","spike":false,"spikeAt":null,"retest":"retest","seen":1797610896539}
 {"id":"PUMP|breakout-result|1797529500000","coin":"PUMP","wl":true,"type":"breakout-result","t":1797529500000,"of":"PUMP|breakout|1797529500000","spike":true,"spikeAt":1797605100000,"retest":"failed","seen":1797610896539}
+{"id":"GENIUS|breakout|1797519600000","coin":"GENIUS","type":"breakout","t":1797519600000,"lv":0.283,"close":0.2846,"vm":0.63,"tb":0.516,"atr4":0.008211081566023067,"simpleAt":null,"fullAt":null,"seen":1797626300084}
+{"id":"GENIUS|breakout-result|1797519600000","coin":"GENIUS","type":"breakout-result","t":1797519600000,"of":"GENIUS|breakout|1797519600000","spike":true,"spikeAt":1797534000000,"retest":"failed","seen":1797626300084}
+{"id":"GENIUS|retest-fail|1797521400000","coin":"GENIUS","type":"retest-fail","t":1797521400000,"of":"GENIUS|breakout|1797519600000","lv":0.283,"seen":1797626300084}
+{"id":"UNI|breakout-result|1797526800000","coin":"UNI","type":"breakout-result","t":1797526800000,"of":"UNI|breakout|1797526800000","spike":false,"spikeAt":null,"retest":"retest","seen":1797626300084}
+{"id":"VIRTUAL|breakout-result|1797527700000","coin":"VIRTUAL","wl":true,"type":"breakout-result","t":1797527700000,"of":"VIRTUAL|breakout|1797527700000","spike":true,"spikeAt":1797612300000,"retest":"failed","seen":1797626300084}
+{"id":"OP|breakout-result|1797527700000","coin":"OP","type":"breakout-result","t":1797527700000,"of":"OP|breakout|1797527700000","spike":false,"spikeAt":null,"retest":"failed","seen":1797626300084}
+{"id":"SENT|breakout-result|1797527700000","coin":"SENT","type":"breakout-result","t":1797527700000,"of":"SENT|breakout|1797527700000","spike":false,"spikeAt":null,"retest":"failed","seen":1797626300084}
+{"id":"ALGO|breakout-result|1797534900000","coin":"ALGO","type":"breakout-result","t":1797534900000,"of":"ALGO|breakout|1797534900000","spike":false,"spikeAt":null,"retest":"failed","seen":1797626300084}

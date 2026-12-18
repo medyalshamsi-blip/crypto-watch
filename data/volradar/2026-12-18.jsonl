@@ -18,3 +18,8 @@
 {"id":"PARTI|vr|1797597000000|-1","t":1797597000000,"close":1797597900000,"seen":1797610896539,"coin":"PARTI","dir":-1,"gain":0.1019,"hour":0.1019,"burst":0.1019,"kind":"run","peak":4.13,"btc":"down","backfill":true}
 {"id":"ZIL|vr|1797597900000|1","t":1797597900000,"close":1797598800000,"seen":1797610896539,"coin":"ZIL","dir":1,"gain":0.0726,"hour":0.0726,"burst":0.056,"kind":"run","peak":6.74,"btc":"down","backfill":true}
 {"id":"FF|vr|1797607800000|1","t":1797607800000,"close":1797608700000,"seen":1797610896539,"coin":"FF","dir":1,"gain":0.0864,"hour":0.0864,"burst":0.0864,"kind":"run","peak":7.66,"btc":"down"}
+{"id":"MMT|vr|1797610500000|1","t":1797610500000,"close":1797611400000,"seen":1797626300084,"coin":"MMT","dir":1,"gain":0.0613,"hour":0.0613,"burst":0.0531,"kind":"run","peak":2.94,"btc":"down","backfill":true}
+{"id":"LISTA|vr|1797614100000|-1","t":1797614100000,"close":1797615000000,"seen":1797626300084,"coin":"LISTA","dir":-1,"gain":0.0581,"hour":0.0581,"burst":0.053,"kind":"run","peak":4.42,"btc":"down","backfill":true}
+{"id":"INIT|vr|1797615000000|1","t":1797615000000,"close":1797615900000,"seen":1797626300084,"coin":"INIT","wl":true,"dir":1,"gain":0.0742,"hour":0.0742,"burst":0.0742,"kind":"run","peak":3.3,"btc":"down"}
+{"id":"MMT|vr|1797615900000|1","t":1797615900000,"close":1797616800000,"seen":1797626300084,"coin":"MMT","dir":1,"gain":0.0939,"hour":0.0939,"burst":0.0589,"kind":"run","peak":8.04,"btc":"down"}
+{"id":"GALA|vr|1797620400000|-1","t":1797620400000,"close":1797621300000,"seen":1797626300084,"coin":"GALA","dir":-1,"gain":0.1409,"hour":0.1409,"burst":0.1409,"kind":"one","peak":7.68,"btc":"down"}
