@@ -348,3 +348,13 @@
 {"id":"VIRTUAL|retest-fail|1797546600000","coin":"VIRTUAL","wl":true,"type":"retest-fail","t":1797546600000,"of":"VIRTUAL|breakout|1797527700000","lv":0.2753,"seen":1797547955876}
 {"id":"UNI|exit|1797546600000","coin":"UNI","type":"exit","t":1797546600000,"of":"UNI|entry|1797527700000","why":"stop","px":4.0803223740282935,"r":-1,"r2":-1,"plain":true,"paper":true,"seen":1797547955876}
 {"id":"FLOKI|ping|1797547500000","coin":"FLOKI","wl":true,"type":"ping","t":1797547500000,"price":0.00001525,"r":0.0126,"vm":3.66,"buy":0.511,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1797547955876}
+{"id":"SENT|breakout-result|1797467400000","coin":"SENT","type":"breakout-result","t":1797467400000,"of":"SENT|breakout|1797467400000","spike":false,"spikeAt":null,"retest":"retest","seen":1797560926224}
+{"id":"HYPE|breakout-result|1797471900000","coin":"HYPE","type":"breakout-result","t":1797471900000,"of":"HYPE|breakout|1797471900000","spike":false,"spikeAt":null,"retest":"retest","seen":1797560926224}
+{"id":"KAVA|breakout|1797521400000","coin":"KAVA","type":"breakout","t":1797521400000,"lv":0.02382,"close":0.02417,"vm":6.94,"tb":0.536,"atr4":0.0006021232979485314,"simpleAt":1797489000000,"fullAt":null,"seen":1797560926224}
+{"id":"KAVA|breakout-result|1797521400000","coin":"KAVA","type":"breakout-result","t":1797521400000,"of":"KAVA|breakout|1797521400000","spike":true,"spikeAt":1797522300000,"retest":"retest","seen":1797560926224}
+{"id":"PYTH|warn-simple|1797527700000","coin":"PYTH","type":"warn-simple","t":1797527700000,"lv":0.04422,"dist":0.965,"seen":1797560926224}
+{"id":"NMR|breakout-result|1797530400000","coin":"NMR","type":"breakout-result","t":1797530400000,"of":"NMR|breakout|1797530400000","spike":true,"spikeAt":1797560100000,"retest":"retest","seen":1797560926224}
+{"id":"NOT|ping-result|1797544800000","coin":"NOT","wl":true,"type":"ping-result","t":1797544800000,"of":"NOT|ping|1797544800000","spikeAt":null,"maxUp":0.006,"seen":1797560926224}
+{"id":"FLOKI|ping-result|1797547500000","coin":"FLOKI","wl":true,"type":"ping-result","t":1797547500000,"of":"FLOKI|ping|1797547500000","spikeAt":null,"maxUp":0.0157,"seen":1797560926224}
+{"id":"KAVA|entry|1797547500000","coin":"KAVA","type":"entry","t":1797547500000,"of":"KAVA|breakout|1797521400000","entry":0.02389,"stop":0.023775791146911283,"target":0.02433375070567669,"rr":6.17,"costR":0.385,"full":false,"plain":true,"paper":true,"btc":"down","seen":1797560926224}
+{"id":"KAVA|exit|1797550200000","coin":"KAVA","type":"exit","t":1797550200000,"of":"KAVA|entry|1797547500000","why":"stop","px":0.023775791146911283,"r":-1,"r2":-1,"plain":true,"paper":true,"seen":1797560926224}
