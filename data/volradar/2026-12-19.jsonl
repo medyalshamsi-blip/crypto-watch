@@ -1,0 +1,7 @@
+{"id":"PEPE|vr|1797640200000|1","t":1797640200000,"close":1797641100000,"seen":1797661554371,"coin":"PEPE","wl":true,"dir":1,"gain":0.0631,"hour":0.0631,"burst":0.0631,"kind":"run","peak":6.99,"btc":"down","backfill":true}
+{"id":"LISTA|vr|1797647400000|-1","t":1797647400000,"close":1797648300000,"seen":1797661554371,"coin":"LISTA","dir":-1,"gain":0.1172,"hour":0.1172,"burst":0.1172,"kind":"run","peak":9.01,"btc":"down","backfill":true}
+{"id":"LISTA|vr|1797654600000|1","t":1797654600000,"close":1797655500000,"seen":1797661554371,"coin":"LISTA","dir":1,"gain":0.0546,"hour":0.0546,"burst":0.0546,"kind":"run","peak":2.59,"btc":"up"}
+{"id":"MARSCOIN|vr|1797654600000|-1","t":1797654600000,"close":1797655500000,"seen":1797661554371,"coin":"MARSCOIN","dir":-1,"gain":0.0621,"hour":0.0621,"burst":0.0621,"kind":"run","peak":3.13,"btc":"up"}
+{"id":"INIT|vr|1797657300000|1","t":1797657300000,"close":1797658200000,"seen":1797661554371,"coin":"INIT","wl":true,"dir":1,"gain":0.0982,"hour":0.0628,"burst":0.0982,"kind":"run","peak":3.59,"btc":"up"}
+{"id":"INIT|vr|1797658200000|1","t":1797658200000,"close":1797659100000,"seen":1797661554371,"coin":"INIT","wl":true,"dir":1,"gain":0.0867,"hour":0.0867,"burst":0.0867,"kind":"run","peak":3.63,"btc":"up"}
+{"id":"EDEN|vr|1797660000000|1","t":1797660000000,"close":1797660900000,"seen":1797661554371,"coin":"EDEN","dir":1,"gain":0.0617,"hour":0.0617,"burst":0.0555,"kind":"run","peak":4.62,"btc":"up"}

@@ -298,3 +298,10 @@
 {"id":"ASTER|breakout|1797633900000","coin":"ASTER","type":"breakout","t":1797633900000,"lv":0.4063,"close":0.4067,"vm":1.25,"tb":0.7,"atr4":0.007565474048648735,"simpleAt":null,"fullAt":null,"seen":1797640755715}
 {"id":"ASTER|retest-fail|1797634800000","coin":"ASTER","type":"retest-fail","t":1797634800000,"of":"ASTER|breakout|1797633900000","lv":0.4063,"seen":1797640755715}
 {"id":"PEPE|ping|1797636600000","coin":"PEPE","wl":true,"type":"ping","t":1797636600000,"price":0.00000391,"r":0.0077,"vm":2.31,"buy":0.935,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1797640755715}
+{"id":"GENIUS|breakout-result|1797572700000","coin":"GENIUS","type":"breakout-result","t":1797572700000,"of":"GENIUS|breakout|1797572700000","spike":false,"spikeAt":null,"retest":"retest","seen":1797661554371}
+{"id":"MON|breakout-result|1797612300000","coin":"MON","type":"breakout-result","t":1797612300000,"of":"MON|breakout|1797612300000","spike":true,"spikeAt":1797644700000,"retest":"failed","seen":1797661554371}
+{"id":"ARB|breakout-result|1797621300000","coin":"ARB","type":"breakout-result","t":1797621300000,"of":"ARB|breakout|1797621300000","spike":true,"spikeAt":1797641100000,"retest":"retest","seen":1797661554371}
+{"id":"APT|breakout-result|1797622200000","coin":"APT","type":"breakout-result","t":1797622200000,"of":"APT|breakout|1797622200000","spike":true,"spikeAt":1797644700000,"retest":"failed","seen":1797661554371}
+{"id":"ENA|breakout-result|1797631200000","coin":"ENA","wl":true,"type":"breakout-result","t":1797631200000,"of":"ENA|breakout|1797631200000","spike":true,"spikeAt":1797645600000,"retest":"failed","seen":1797661554371}
+{"id":"ASTER|breakout-result|1797633900000","coin":"ASTER","type":"breakout-result","t":1797633900000,"of":"ASTER|breakout|1797633900000","spike":true,"spikeAt":1797651000000,"retest":"failed","seen":1797661554371}
+{"id":"PEPE|ping-result|1797636600000","coin":"PEPE","wl":true,"type":"ping-result","t":1797636600000,"of":"PEPE|ping|1797636600000","spikeAt":1797641100000,"maxUp":0.0818,"seen":1797661554371}
