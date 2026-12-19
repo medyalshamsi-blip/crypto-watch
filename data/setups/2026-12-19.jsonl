@@ -1,0 +1,5 @@
+{"id":"PEPE|breakout|1797638400000","coin":"PEPE","wl":true,"type":"breakout","t":1797638400000,"lv":0.00000394,"close":0.00000396,"vm":5.76,"tb":0.71,"atr4":1.2348221571379044e-7,"simpleAt":null,"fullAt":null,"seen":1797640755715}
+{"id":"PEPE|breakout-result|1797638400000","coin":"PEPE","wl":true,"type":"breakout-result","t":1797638400000,"of":"PEPE|breakout|1797638400000","spike":true,"spikeAt":1797640200000,"retest":"await","seen":1797640755715}
+{"id":"LDO|breakout|1797638400000","coin":"LDO","wl":true,"type":"breakout","t":1797638400000,"lv":0.2144,"close":0.2147,"vm":0.1,"tb":0.752,"atr4":0.005627975436702383,"simpleAt":1797605100000,"fullAt":null,"seen":1797640755715}
+{"id":"TAO|breakout|1797639300000","coin":"TAO","wl":true,"type":"breakout","t":1797639300000,"lv":165,"close":165.2,"vm":0.76,"tb":0.523,"atr4":4.793105343053477,"simpleAt":1797574500000,"fullAt":null,"seen":1797640755715}
+{"id":"PEPE|ping|1797640200000","coin":"PEPE","wl":true,"type":"ping","t":1797640200000,"price":0.00000409,"r":0.0276,"vm":4.94,"buy":0.673,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1797640755715}

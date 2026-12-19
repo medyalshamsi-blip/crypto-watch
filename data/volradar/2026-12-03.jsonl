@@ -40,3 +40,4 @@
 {"id":"OPG|vr|1796326200000|1","t":1796326200000,"close":1796327100000,"seen":1797343612636,"coin":"OPG","dir":1,"gain":0.0742,"hour":0.0742,"burst":0.0742,"kind":"run","peak":2.52,"btc":"down","backfill":true}
 {"id":"PARTI|vr|1796265000000|-1","t":1796265000000,"close":1796265900000,"seen":1797404501078,"coin":"PARTI","dir":-1,"gain":0.0529,"hour":0.0529,"burst":0.0529,"kind":"run","peak":20.32,"btc":"unknown","backfill":true}
 {"id":"DOGS|vr|1796279400000|1","t":1796279400000,"close":1796280300000,"seen":1797487483820,"coin":"DOGS","dir":1,"gain":0.0883,"hour":0.0883,"burst":0.0883,"kind":"run","peak":3.37,"btc":"unknown","backfill":true}
+{"id":"IOTA|vr|1796310900000|1","t":1796310900000,"close":1796311800000,"seen":1797640755715,"coin":"IOTA","dir":1,"gain":0.051,"hour":0.051,"burst":0.051,"kind":"run","peak":5.52,"btc":"unknown","backfill":true}

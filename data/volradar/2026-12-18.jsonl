@@ -23,3 +23,4 @@
 {"id":"INIT|vr|1797615000000|1","t":1797615000000,"close":1797615900000,"seen":1797626300084,"coin":"INIT","wl":true,"dir":1,"gain":0.0742,"hour":0.0742,"burst":0.0742,"kind":"run","peak":3.3,"btc":"down"}
 {"id":"MMT|vr|1797615900000|1","t":1797615900000,"close":1797616800000,"seen":1797626300084,"coin":"MMT","dir":1,"gain":0.0939,"hour":0.0939,"burst":0.0589,"kind":"run","peak":8.04,"btc":"down"}
 {"id":"GALA|vr|1797620400000|-1","t":1797620400000,"close":1797621300000,"seen":1797626300084,"coin":"GALA","dir":-1,"gain":0.1409,"hour":0.1409,"burst":0.1409,"kind":"one","peak":7.68,"btc":"down"}
+{"id":"GENIUS|vr|1797628500000|-1","t":1797628500000,"close":1797629400000,"seen":1797640755715,"coin":"GENIUS","dir":-1,"gain":0.0618,"hour":0.0501,"burst":0.0618,"kind":"run","peak":9.66,"btc":"down","backfill":true}

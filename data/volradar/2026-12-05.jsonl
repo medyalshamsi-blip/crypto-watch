@@ -44,3 +44,4 @@
 {"id":"MEGA|vr|1796506200000|1","t":1796506200000,"close":1796507100000,"seen":1797343612636,"coin":"MEGA","dir":1,"gain":0.0591,"hour":0.0591,"burst":0.0591,"kind":"run","peak":6.08,"btc":"down","backfill":true}
 {"id":"PARTI|vr|1796431500000|1","t":1796431500000,"close":1796432400000,"seen":1797404501078,"coin":"PARTI","dir":1,"gain":0.1673,"hour":0.126,"burst":0.1673,"kind":"one","peak":7.58,"btc":"down","backfill":true}
 {"id":"PARTI|vr|1796491800000|1","t":1796491800000,"close":1796492700000,"seen":1797404501078,"coin":"PARTI","dir":1,"gain":0.0563,"hour":0.0563,"burst":0.0563,"kind":"run","peak":141.91,"btc":"down","backfill":true}
+{"id":"IOTA|vr|1796488200000|1","t":1796488200000,"close":1796489100000,"seen":1797640755715,"coin":"IOTA","dir":1,"gain":0.0705,"hour":0.0705,"burst":0.0705,"kind":"run","peak":4.25,"btc":"unknown","backfill":true}
