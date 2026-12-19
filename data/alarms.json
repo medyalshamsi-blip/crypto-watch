@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-19T07:51:16.051Z",
+ "heartbeat": "2026-12-19T14:06:56.736Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,24 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-19T14:06:56.736Z",
+   "focus": false,
+   "key": "TRB|touch-up|2026-12-19",
+   "coin": "TRB",
+   "type": "touch-up",
+   "text": "TRB pushed above the bull trigger 12.400 today (high 12.420) and is back below it (now 12.330); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-19T14:06:56.736Z",
+   "focus": false,
+   "key": "KERNEL|touch-up|2026-12-19",
+   "coin": "KERNEL",
+   "type": "touch-up",
+   "text": "KERNEL is trading above the bull trigger 0.04540 (now 0.04620); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-19T07:51:16.051Z",
    "focus": false,
@@ -2690,28 +2708,9 @@
    "type": "struct-up",
    "text": "MAGIC daily CHoCH up: closed 2026-12-06 at 0.07250 above the swing at 0.07080",
    "strong": true
-  },
-  {
-   "at": "2026-12-07T01:11:35.623Z",
-   "focus": true,
-   "key": "JASMY|spike|2026-12-06",
-   "coin": "JASMY",
-   "type": "spike",
-   "text": "JASMY daily volume 6.2× its 20-day average on 2026-12-06, 51% taker buys, green candle; not bullish yet",
-   "strong": false
-  },
-  {
-   "at": "2026-12-07T01:11:35.623Z",
-   "focus": true,
-   "key": "PEPE|spike|2026-12-06",
-   "coin": "PEPE",
-   "type": "spike",
-   "text": "PEPE daily volume 2.5× its 20-day average on 2026-12-06, 54% taker buys, green candle; not bullish yet",
-   "strong": false
   }
  ],
  "fired": {
-  "ILV|touch-down|2026-12-05": 1796467192344,
   "BTC|touch-down|2026-12-05": 1796497098333,
   "ETH|touch-down|2026-12-05": 1796497098333,
   "NOT|touch-down|2026-12-05": 1796497098333,
@@ -3067,7 +3066,9 @@
   "ORDI|touch-up|2026-12-19": 1797656090945,
   "KAITO|touch-up|2026-12-19": 1797656090945,
   "GRT|touch-up|2026-12-19": 1797666676051,
-  "MAGIC|touch-up|2026-12-19": 1797666676051
+  "MAGIC|touch-up|2026-12-19": 1797666676051,
+  "TRB|touch-up|2026-12-19": 1797689216736,
+  "KERNEL|touch-up|2026-12-19": 1797689216736
  },
- "lastSuccess": "2026-12-19T07:51:16.051Z"
+ "lastSuccess": "2026-12-19T14:06:56.736Z"
 }
