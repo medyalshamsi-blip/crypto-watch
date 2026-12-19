@@ -232,3 +232,35 @@
 {"id":"INIT|ping|1797697800000","coin":"INIT","wl":true,"type":"ping","t":1797697800000,"price":0.35676,"r":0.0786,"vm":3.65,"buy":0.568,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1797702205151}
 {"id":"FET|ping|1797698700000","coin":"FET","wl":true,"type":"ping","t":1797698700000,"price":0.0924,"r":0.0143,"vm":2.59,"buy":0.667,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1797702205151}
 {"id":"AVAX|retest-fail|1797701400000","coin":"AVAX","type":"retest-fail","t":1797701400000,"of":"AVAX|breakout|1797641100000","lv":6.078,"seen":1797702205151}
+{"id":"LTC|breakout-result|1797658200000","coin":"LTC","type":"breakout-result","t":1797658200000,"of":"LTC|breakout|1797658200000","spike":true,"spikeAt":1797714000000,"retest":"failed","seen":1797715660086}
+{"id":"CELO|warn-simple|1797667200000","coin":"CELO","type":"warn-simple","t":1797667200000,"lv":0.05119,"dist":0.985,"seen":1797715660086}
+{"id":"ENA|breakout-result|1797687900000","coin":"ENA","wl":true,"type":"breakout-result","t":1797687900000,"of":"ENA|breakout|1797687900000","spike":true,"spikeAt":1797709500000,"retest":"failed","seen":1797715660086}
+{"id":"GNO|breakout|1797694200000","coin":"GNO","type":"breakout","t":1797694200000,"lv":80,"close":89.44,"vm":134.59,"tb":0.568,"atr4":2.3381591691213073,"simpleAt":null,"fullAt":null,"seen":1797715660086}
+{"id":"GNO|breakout-result|1797694200000","coin":"GNO","type":"breakout-result","t":1797694200000,"of":"GNO|breakout|1797694200000","spike":true,"spikeAt":1797695100000,"retest":"retest","seen":1797715660086}
+{"id":"ENA|ping-result|1797695100000","coin":"ENA","wl":true,"type":"ping-result","t":1797695100000,"of":"ENA|ping|1797695100000","spikeAt":null,"maxUp":0.0102,"seen":1797715660086}
+{"id":"TAO|ping-result|1797696000000","coin":"TAO","wl":true,"type":"ping-result","t":1797696000000,"of":"TAO|ping|1797696000000","spikeAt":null,"maxUp":0.0022,"seen":1797715660086}
+{"id":"GNO|retest-skip|1797696000000","coin":"GNO","type":"retest-skip","t":1797696000000,"of":"GNO|breakout|1797694200000","why":"R:R 0.3 to the 4H swing high","seen":1797715660086}
+{"id":"INIT|ping-result|1797697800000","coin":"INIT","wl":true,"type":"ping-result","t":1797697800000,"of":"INIT|ping|1797697800000","spikeAt":null,"maxUp":0.062,"seen":1797715660086}
+{"id":"FET|ping-result|1797698700000","coin":"FET","wl":true,"type":"ping-result","t":1797698700000,"of":"FET|ping|1797698700000","spikeAt":null,"maxUp":0,"seen":1797715660086}
+{"id":"ZEC|ping|1797704100000","coin":"ZEC","wl":true,"type":"ping","t":1797704100000,"price":674.3,"r":0.0093,"vm":3.57,"buy":0.511,"aboveVwap":false,"above16":true,"confirmed":false,"seen":1797715660086}
+{"id":"ZEC|ping-result|1797704100000","coin":"ZEC","wl":true,"type":"ping-result","t":1797704100000,"of":"ZEC|ping|1797704100000","spikeAt":null,"maxUp":0.007,"seen":1797715660086}
+{"id":"ENA|ping|1797709500000","coin":"ENA","wl":true,"type":"ping","t":1797709500000,"price":0.1292,"r":0.0078,"vm":2.78,"buy":0.625,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1797715660086}
+{"id":"KERNEL|ping|1797709500000","coin":"KERNEL","wl":true,"type":"ping","t":1797709500000,"price":0.0463,"r":0.0154,"vm":48.09,"buy":0.608,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1797715660086}
+{"id":"ORDI|warn-simple|1797710400000","coin":"ORDI","wl":true,"type":"warn-simple","t":1797710400000,"lv":2.338,"dist":0.936,"seen":1797715660086}
+{"id":"XRP|warn-simple|1797710400000","coin":"XRP","wl":true,"type":"warn-simple","t":1797710400000,"lv":0.8028,"dist":0.799,"seen":1797715660086}
+{"id":"DOT|warn-simple|1797710400000","coin":"DOT","wl":true,"type":"warn-simple","t":1797710400000,"lv":0.601,"dist":0.586,"seen":1797715660086}
+{"id":"LDO|warn-simple|1797710400000","coin":"LDO","wl":true,"type":"warn-simple","t":1797710400000,"lv":0.2278,"dist":0.828,"seen":1797715660086}
+{"id":"DOGE|warn-simple|1797710400000","coin":"DOGE","wl":true,"type":"warn-simple","t":1797710400000,"lv":0.05062,"dist":0.696,"seen":1797715660086}
+{"id":"BONK|warn-simple|1797710400000","coin":"BONK","wl":true,"type":"warn-simple","t":1797710400000,"lv":0.00000207,"dist":0.835,"seen":1797715660086}
+{"id":"ONDO|warn-simple|1797710400000","coin":"ONDO","wl":true,"type":"warn-simple","t":1797710400000,"lv":0.2261,"dist":0.923,"seen":1797715660086}
+{"id":"LTC|warn-simple|1797710400000","coin":"LTC","type":"warn-simple","t":1797710400000,"lv":43.87,"dist":0.167,"seen":1797715660086}
+{"id":"AVAX|warn-simple|1797710400000","coin":"AVAX","type":"warn-simple","t":1797710400000,"lv":6.218,"dist":0.977,"seen":1797715660086}
+{"id":"LTC|breakout|1797713100000","coin":"LTC","type":"breakout","t":1797713100000,"lv":43.87,"close":43.96,"vm":1.3,"tb":0.563,"atr4":1.0170553858189326,"simpleAt":1797710400000,"fullAt":null,"seen":1797715660086}
+{"id":"ETH|warn-simple|1797714900000","coin":"ETH","wl":true,"type":"warn-simple","t":1797714900000,"lv":1589.97,"dist":0.839,"seen":1797715660086}
+{"id":"ENA|ping|1797714900000","coin":"ENA","wl":true,"type":"ping","t":1797714900000,"price":0.1329,"r":0.0231,"vm":4.13,"buy":0.634,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1797715660086}
+{"id":"TIA|warn-simple|1797714900000","coin":"TIA","wl":true,"type":"warn-simple","t":1797714900000,"lv":0.2617,"dist":0.762,"seen":1797715660086}
+{"id":"FTT|ping|1797714900000","coin":"FTT","wl":true,"type":"ping","t":1797714900000,"price":0.1359,"r":0.0142,"vm":2.39,"buy":0.855,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1797715660086}
+{"id":"LTC|retest-skip|1797714900000","coin":"LTC","type":"retest-skip","t":1797714900000,"of":"LTC|breakout|1797713100000","why":"R:R 0.2 to the 4H swing high","seen":1797715660086}
+{"id":"ADA|warn-simple|1797714900000","coin":"ADA","type":"warn-simple","t":1797714900000,"lv":0.1365,"dist":0.938,"seen":1797715660086}
+{"id":"GRAM|warn-simple|1797714900000","coin":"GRAM","type":"warn-simple","t":1797714900000,"lv":0.789,"dist":0.956,"seen":1797715660086}
+{"id":"NIGHT|warn-simple|1797714900000","coin":"NIGHT","type":"warn-simple","t":1797714900000,"lv":0.04051,"dist":0.953,"seen":1797715660086}
