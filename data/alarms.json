@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-19T02:06:03.336Z",
+ "heartbeat": "2026-12-19T04:54:50.945Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,33 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-19T04:54:50.945Z",
+   "focus": true,
+   "key": "INIT|touch-up|2026-12-19",
+   "coin": "INIT",
+   "type": "touch-up",
+   "text": "INIT is trading above the bull trigger 0.2859 (now 0.2888); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-19T04:54:50.945Z",
+   "focus": true,
+   "key": "ORDI|touch-up|2026-12-19",
+   "coin": "ORDI",
+   "type": "touch-up",
+   "text": "ORDI pushed above the bull trigger 2.324 today (high 2.329) and is back below it (now 2.309); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-19T04:54:50.945Z",
+   "focus": false,
+   "key": "KAITO|touch-up|2026-12-19",
+   "coin": "KAITO",
+   "type": "touch-up",
+   "text": "KAITO pushed above the bull trigger 0.1137 today (high 0.1143) and is back below it (now 0.1133); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-19T02:06:03.336Z",
    "focus": true,
@@ -2681,33 +2708,6 @@
    "type": "brk-up",
    "text": "ENA daily breakout up through a support / resistance area on 2026-12-06, on low volume",
    "strong": false
-  },
-  {
-   "at": "2026-12-07T01:11:35.623Z",
-   "focus": false,
-   "key": "MAGIC|touch-up|2026-12-07",
-   "coin": "MAGIC",
-   "type": "touch-up",
-   "text": "MAGIC pushed above the bull trigger 0.07570 today (high 0.07660) and is back below it (now 0.07220); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-07T01:11:35.623Z",
-   "focus": false,
-   "key": "MAGIC|spike|2026-12-06",
-   "coin": "MAGIC",
-   "type": "spike",
-   "text": "MAGIC daily volume 2.3× its 20-day average on 2026-12-06, 48% taker buys, green candle; not bullish yet",
-   "strong": false
-  },
-  {
-   "at": "2026-12-07T01:11:35.623Z",
-   "focus": false,
-   "key": "MAGIC|brk-up|2026-12-06",
-   "coin": "MAGIC",
-   "type": "brk-up",
-   "text": "MAGIC daily breakout up through a support / resistance area on 2026-12-06, volume 2.3× average",
-   "strong": false
   }
  ],
  "fired": {
@@ -3198,7 +3198,10 @@
   "CGPT|struct-up|2026-12-18": 1797645963336,
   "PUMP|brk-up|2026-12-18": 1797645963336,
   "VIRTUAL|close-up|2026-12-18": 1797645963336,
-  "VIRTUAL|struct-up|2026-12-18": 1797645963336
+  "VIRTUAL|struct-up|2026-12-18": 1797645963336,
+  "INIT|touch-up|2026-12-19": 1797656090945,
+  "ORDI|touch-up|2026-12-19": 1797656090945,
+  "KAITO|touch-up|2026-12-19": 1797656090945
  },
- "lastSuccess": "2026-12-19T02:06:03.336Z"
+ "lastSuccess": "2026-12-19T04:54:50.945Z"
 }
