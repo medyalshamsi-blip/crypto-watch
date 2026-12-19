@@ -16,3 +16,4 @@
 {"id":"RARE|vr|1796189400000|1","t":1796189400000,"close":1796190300000,"seen":1797404501078,"coin":"RARE","dir":1,"gain":0.0534,"hour":0.0534,"burst":0.0534,"kind":"run","peak":9.03,"btc":"unknown","backfill":true}
 {"id":"RARE|vr|1796238900000|1","t":1796238900000,"close":1796239800000,"seen":1797404501078,"coin":"RARE","dir":1,"gain":0.0677,"hour":0.0552,"burst":0.0677,"kind":"run","peak":3.76,"btc":"unknown","backfill":true}
 {"id":"DOGS|vr|1796229000000|1","t":1796229000000,"close":1796229900000,"seen":1797487483820,"coin":"DOGS","dir":1,"gain":0.0781,"hour":0.0781,"burst":0.0781,"kind":"run","peak":24.4,"btc":"unknown","backfill":true}
+{"id":"RESOLV|vr|1796200200000|1","t":1796200200000,"close":1796201100000,"seen":1797686489803,"coin":"RESOLV","dir":1,"gain":0.0526,"hour":0.0526,"burst":0.0526,"kind":"run","peak":14.54,"btc":"unknown","backfill":true}

@@ -24,3 +24,4 @@
 {"id":"VANA|vr|1796110200000|1","t":1796110200000,"close":1796111100000,"seen":1797114383787,"coin":"VANA","dir":1,"gain":0.0583,"hour":0.0583,"burst":0.0583,"kind":"run","peak":4.67,"btc":"up","backfill":true}
 {"id":"VANA|vr|1796125500000|1","t":1796125500000,"close":1796126400000,"seen":1797114383787,"coin":"VANA","dir":1,"gain":0.2375,"hour":0.2319,"burst":0.2375,"kind":"run","peak":8.88,"btc":"up","backfill":true}
 {"id":"MANTRA|vr|1796095800000|1","t":1796095800000,"close":1796096700000,"seen":1797269960159,"coin":"MANTRA","dir":1,"gain":0.0773,"hour":0.0773,"burst":0.0773,"kind":"run","peak":4.3,"btc":"unknown","backfill":true}
+{"id":"RESOLV|vr|1796142600000|-1","t":1796142600000,"close":1796143500000,"seen":1797686489803,"coin":"RESOLV","dir":-1,"gain":0.1122,"hour":0.1122,"burst":0.1122,"kind":"run","peak":30.31,"btc":"unknown","backfill":true}

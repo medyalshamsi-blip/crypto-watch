@@ -128,3 +128,4 @@
 {"id":"EIGEN|vr|1796424300000|-1","t":1796424300000,"close":1796425200000,"seen":1797534402070,"coin":"EIGEN","dir":-1,"gain":0.1052,"hour":0.1052,"burst":0.1029,"kind":"run","peak":2.81,"btc":"unknown","backfill":true}
 {"id":"ONE|vr|1796391000000|1","t":1796391000000,"close":1796391900000,"seen":1797560926224,"coin":"ONE","dir":1,"gain":0.0778,"hour":0.0778,"burst":0.0778,"kind":"run","peak":43.2,"btc":"unknown","backfill":true}
 {"id":"ONE|vr|1796424300000|-1","t":1796424300000,"close":1796425200000,"seen":1797560926224,"coin":"ONE","dir":-1,"gain":0.101,"hour":0.0979,"burst":0.101,"kind":"run","peak":6.76,"btc":"unknown","backfill":true}
+{"id":"VET|vr|1796424300000|-1","t":1796424300000,"close":1796425200000,"seen":1797686489803,"coin":"VET","dir":-1,"gain":0.0777,"hour":0.0765,"burst":0.0777,"kind":"run","peak":8.42,"btc":"unknown","backfill":true}

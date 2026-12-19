@@ -5,3 +5,11 @@
 {"id":"INIT|vr|1797657300000|1","t":1797657300000,"close":1797658200000,"seen":1797661554371,"coin":"INIT","wl":true,"dir":1,"gain":0.0982,"hour":0.0628,"burst":0.0982,"kind":"run","peak":3.59,"btc":"up"}
 {"id":"INIT|vr|1797658200000|1","t":1797658200000,"close":1797659100000,"seen":1797661554371,"coin":"INIT","wl":true,"dir":1,"gain":0.0867,"hour":0.0867,"burst":0.0867,"kind":"run","peak":3.63,"btc":"up"}
 {"id":"EDEN|vr|1797660000000|1","t":1797660000000,"close":1797660900000,"seen":1797661554371,"coin":"EDEN","dir":1,"gain":0.0617,"hour":0.0617,"burst":0.0555,"kind":"run","peak":4.62,"btc":"up"}
+{"id":"FRAX|vr|1797661800000|-1","t":1797661800000,"close":1797662700000,"seen":1797686489803,"coin":"FRAX","dir":-1,"gain":0.055,"hour":0.055,"burst":0.055,"kind":"run","peak":3.4,"btc":"up","backfill":true}
+{"id":"FF|vr|1797665400000|1","t":1797665400000,"close":1797666300000,"seen":1797686489803,"coin":"FF","dir":1,"gain":0.0699,"hour":0.0699,"burst":0.0699,"kind":"run","peak":3.2,"btc":"up","backfill":true}
+{"id":"EDEN|vr|1797669000000|1","t":1797669000000,"close":1797669900000,"seen":1797686489803,"coin":"EDEN","dir":1,"gain":0.0714,"hour":0.0714,"burst":0.0714,"kind":"run","peak":3.49,"btc":"up","backfill":true}
+{"id":"MMT|vr|1797670800000|-1","t":1797670800000,"close":1797671700000,"seen":1797686489803,"coin":"MMT","dir":-1,"gain":0.0665,"hour":0.0665,"burst":0.0565,"kind":"run","peak":3.29,"btc":"up","backfill":true}
+{"id":"IQ|vr|1797672600000|1","t":1797672600000,"close":1797673500000,"seen":1797686489803,"coin":"IQ","dir":1,"gain":0.0532,"hour":0.0532,"burst":0.0532,"kind":"run","peak":3.59,"btc":"up","backfill":true}
+{"id":"MMT|vr|1797676200000|1","t":1797676200000,"close":1797677100000,"seen":1797686489803,"coin":"MMT","dir":1,"gain":0.0752,"hour":0.0752,"burst":0.0752,"kind":"run","peak":4.29,"btc":"up"}
+{"id":"LISTA|vr|1797679800000|1","t":1797679800000,"close":1797680700000,"seen":1797686489803,"coin":"LISTA","dir":1,"gain":0.0655,"hour":0.0655,"burst":0.0655,"kind":"run","peak":2.74,"btc":"up"}
+{"id":"WOO|vr|1797684300000|1","t":1797684300000,"close":1797685200000,"seen":1797686489803,"coin":"WOO","dir":1,"gain":0.0632,"hour":0.0524,"burst":0.0632,"kind":"run","peak":9.06,"btc":"up"}
