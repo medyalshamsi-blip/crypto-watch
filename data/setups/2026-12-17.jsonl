@@ -381,3 +381,4 @@
 {"id":"SENT|breakout-result|1797527700000","coin":"SENT","type":"breakout-result","t":1797527700000,"of":"SENT|breakout|1797527700000","spike":false,"spikeAt":null,"retest":"failed","seen":1797626300084}
 {"id":"ALGO|breakout-result|1797534900000","coin":"ALGO","type":"breakout-result","t":1797534900000,"of":"ALGO|breakout|1797534900000","spike":false,"spikeAt":null,"retest":"failed","seen":1797626300084}
 {"id":"DODO|warn-simple|1797532200000","coin":"DODO","type":"warn-simple","t":1797532200000,"lv":0.04344,"dist":0.927,"seen":1797702205151}
+{"id":"JST|exit|1797530400000","coin":"JST","type":"exit","t":1797530400000,"of":"JST|entry|1797489000000","why":"target","px":0.16249186575974903,"r":2,"r2":0.405,"plain":true,"paper":true,"seen":1797773442714}

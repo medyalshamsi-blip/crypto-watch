@@ -4,3 +4,12 @@
 {"id":"MMT|vr|1797739200000|-1","t":1797739200000,"close":1797740100000,"seen":1797748390092,"coin":"MMT","dir":-1,"gain":0.0744,"hour":0.0543,"burst":0.0744,"kind":"run","peak":3.54,"btc":"up"}
 {"id":"MMT|vr|1797741000000|-1","t":1797741000000,"close":1797741900000,"seen":1797748390092,"coin":"MMT","dir":-1,"gain":0.0712,"hour":0.0712,"burst":0.0712,"kind":"run","peak":4.41,"btc":"up"}
 {"id":"RESOLV|vr|1797741000000|1","t":1797741000000,"close":1797741900000,"seen":1797748390092,"coin":"RESOLV","dir":1,"gain":0.071,"hour":0.071,"burst":0.071,"kind":"run","peak":10.76,"btc":"up"}
+{"id":"VET|vr|1797749100000|-1","t":1797749100000,"close":1797750000000,"seen":1797773442714,"coin":"VET","dir":-1,"gain":0.054,"hour":0.052,"burst":0.054,"kind":"run","peak":5.37,"btc":"up","backfill":true}
+{"id":"EGLD|vr|1797750000000|1","t":1797750000000,"close":1797750900000,"seen":1797773442714,"coin":"EGLD","dir":1,"gain":0.1077,"hour":0.0846,"burst":0.1077,"kind":"run","peak":4.37,"btc":"up","backfill":true}
+{"id":"INIT|vr|1797751800000|1","t":1797751800000,"close":1797752700000,"seen":1797773442714,"coin":"INIT","wl":true,"dir":1,"gain":0.0592,"hour":0.0592,"burst":0.0592,"kind":"run","peak":2.99,"btc":"up","backfill":true}
+{"id":"STRK|vr|1797751800000|1","t":1797751800000,"close":1797752700000,"seen":1797773442714,"coin":"STRK","dir":1,"gain":0.0517,"hour":0.0517,"burst":0.0517,"kind":"run","peak":2.65,"btc":"up","backfill":true}
+{"id":"RESOLV|vr|1797754500000|-1","t":1797754500000,"close":1797755400000,"seen":1797773442714,"coin":"RESOLV","dir":-1,"gain":0.0774,"hour":0.068,"burst":0.0774,"kind":"run","peak":2.97,"btc":"up","backfill":true}
+{"id":"FORM|vr|1797756300000|1","t":1797756300000,"close":1797757200000,"seen":1797773442714,"coin":"FORM","dir":1,"gain":0.1034,"hour":0.1016,"burst":0.1034,"kind":"run","peak":7.63,"btc":"up","backfill":true}
+{"id":"ZIL|vr|1797766200000|1","t":1797766200000,"close":1797767100000,"seen":1797773442714,"coin":"ZIL","dir":1,"gain":0.0637,"hour":0.0637,"burst":0.0637,"kind":"run","peak":5.32,"btc":"up"}
+{"id":"CKB|vr|1797766200000|-1","t":1797766200000,"close":1797767100000,"seen":1797773442714,"coin":"CKB","dir":-1,"gain":0.0582,"hour":0.0582,"burst":0.0582,"kind":"run","peak":4.25,"btc":"up"}
+{"id":"ZIL|vr|1797772500000|-1","t":1797772500000,"close":1797773400000,"seen":1797773442714,"coin":"ZIL","dir":-1,"gain":0.0566,"hour":0.0546,"burst":0.0566,"kind":"run","peak":5.21,"btc":"up"}

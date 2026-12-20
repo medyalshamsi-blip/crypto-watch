@@ -307,3 +307,4 @@
 {"id":"PEPE|ping-result|1797636600000","coin":"PEPE","wl":true,"type":"ping-result","t":1797636600000,"of":"PEPE|ping|1797636600000","spikeAt":1797641100000,"maxUp":0.0818,"seen":1797661554371}
 {"id":"EIGEN|breakout-result|1797612300000","coin":"EIGEN","type":"breakout-result","t":1797612300000,"of":"EIGEN|breakout|1797612300000","spike":true,"spikeAt":1797687000000,"retest":"failed","seen":1797702205151}
 {"id":"ALGO|breakout-result|1797622200000","coin":"ALGO","type":"breakout-result","t":1797622200000,"of":"ALGO|breakout|1797622200000","spike":false,"spikeAt":null,"retest":"retest","seen":1797715660086}
+{"id":"JST|warn-simple|1797566400000","coin":"JST","type":"warn-simple","t":1797566400000,"lv":0.16276,"dist":0.417,"seen":1797773442714}

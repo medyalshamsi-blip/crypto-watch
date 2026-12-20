@@ -45,3 +45,6 @@
 {"id":"PARTI|vr|1796431500000|1","t":1796431500000,"close":1796432400000,"seen":1797404501078,"coin":"PARTI","dir":1,"gain":0.1673,"hour":0.126,"burst":0.1673,"kind":"one","peak":7.58,"btc":"down","backfill":true}
 {"id":"PARTI|vr|1796491800000|1","t":1796491800000,"close":1796492700000,"seen":1797404501078,"coin":"PARTI","dir":1,"gain":0.0563,"hour":0.0563,"burst":0.0563,"kind":"run","peak":141.91,"btc":"down","backfill":true}
 {"id":"IOTA|vr|1796488200000|1","t":1796488200000,"close":1796489100000,"seen":1797640755715,"coin":"IOTA","dir":1,"gain":0.0705,"hour":0.0705,"burst":0.0705,"kind":"run","peak":4.25,"btc":"unknown","backfill":true}
+{"id":"NEXO|vr|1796474700000|-1","t":1796474700000,"close":1796475600000,"seen":1797773442714,"coin":"NEXO","dir":-1,"gain":0.0761,"hour":0.0761,"burst":0.0588,"kind":"run","peak":6.93,"btc":"unknown","backfill":true}
+{"id":"NEXO|vr|1796487300000|1","t":1796487300000,"close":1796488200000,"seen":1797773442714,"coin":"NEXO","dir":1,"gain":0.0633,"hour":0.0633,"burst":0.0515,"kind":"run","peak":3.25,"btc":"unknown","backfill":true}
+{"id":"NEXO|vr|1796492700000|1","t":1796492700000,"close":1796493600000,"seen":1797773442714,"coin":"NEXO","dir":1,"gain":0.0665,"hour":0.0665,"burst":0.0642,"kind":"run","peak":2.71,"btc":"unknown","backfill":true}
