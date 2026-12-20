@@ -264,3 +264,26 @@
 {"id":"ADA|warn-simple|1797714900000","coin":"ADA","type":"warn-simple","t":1797714900000,"lv":0.1365,"dist":0.938,"seen":1797715660086}
 {"id":"GRAM|warn-simple|1797714900000","coin":"GRAM","type":"warn-simple","t":1797714900000,"lv":0.789,"dist":0.956,"seen":1797715660086}
 {"id":"NIGHT|warn-simple|1797714900000","coin":"NIGHT","type":"warn-simple","t":1797714900000,"lv":0.04051,"dist":0.953,"seen":1797715660086}
+{"id":"ETHFI|breakout-result|1797641100000","coin":"ETHFI","wl":true,"type":"breakout-result","t":1797641100000,"of":"ETHFI|breakout|1797641100000","spike":false,"spikeAt":null,"retest":"failed","seen":1797728702238}
+{"id":"PYTH|breakout-result|1797671700000","coin":"PYTH","type":"breakout-result","t":1797671700000,"of":"PYTH|breakout|1797671700000","spike":true,"spikeAt":1797717600000,"retest":"failed","seen":1797728702238}
+{"id":"ENA|ping-result|1797709500000","coin":"ENA","wl":true,"type":"ping-result","t":1797709500000,"of":"ENA|ping|1797709500000","spikeAt":1797716700000,"maxUp":0.0526,"seen":1797728702238}
+{"id":"KERNEL|ping-result|1797709500000","coin":"KERNEL","wl":true,"type":"ping-result","t":1797709500000,"of":"KERNEL|ping|1797709500000","spikeAt":null,"maxUp":0.0086,"seen":1797728702238}
+{"id":"ZIL|warn-simple|1797712200000","coin":"ZIL","type":"warn-simple","t":1797712200000,"lv":0.000974,"dist":0.937,"seen":1797728702238}
+{"id":"ENA|ping-result|1797714900000","coin":"ENA","wl":true,"type":"ping-result","t":1797714900000,"of":"ENA|ping|1797714900000","spikeAt":1797716700000,"maxUp":0.0459,"seen":1797728702238}
+{"id":"FTT|ping-result|1797714900000","coin":"FTT","wl":true,"type":"ping-result","t":1797714900000,"of":"FTT|ping|1797714900000","spikeAt":null,"maxUp":0.0088,"seen":1797728702238}
+{"id":"ENA|spike5|1797716700000","coin":"ENA","wl":true,"type":"spike5","t":1797716700000,"gain":0.0618,"seen":1797728702238}
+{"id":"ETHFI|ping|1797716700000","coin":"ETHFI","wl":true,"type":"ping","t":1797716700000,"price":0.3885,"r":0.0083,"vm":2.63,"buy":0.425,"aboveVwap":true,"above16":true,"confirmed":false,"seen":1797728702238}
+{"id":"ETHFI|ping-result|1797716700000","coin":"ETHFI","wl":true,"type":"ping-result","t":1797716700000,"of":"ETHFI|ping|1797716700000","spikeAt":null,"maxUp":0.0088,"seen":1797728702238}
+{"id":"PUMP|breakout|1797716700000","coin":"PUMP","wl":true,"type":"breakout","t":1797716700000,"lv":0.002909,"close":0.002916,"vm":0.6,"tb":0.591,"atr4":0.00008260089935299103,"simpleAt":1797696000000,"fullAt":null,"seen":1797728702238}
+{"id":"ALGO|warn-simple|1797716700000","coin":"ALGO","type":"warn-simple","t":1797716700000,"lv":0.1084,"dist":0.963,"seen":1797728702238}
+{"id":"PEPE|warn-simple|1797717600000","coin":"PEPE","wl":true,"type":"warn-simple","t":1797717600000,"lv":0.0000043,"dist":0.862,"seen":1797728702238}
+{"id":"TRB|warn-simple|1797717600000","coin":"TRB","wl":true,"type":"warn-simple","t":1797717600000,"lv":12.46,"dist":0.984,"seen":1797728702238}
+{"id":"ZIL|breakout|1797717600000","coin":"ZIL","type":"breakout","t":1797717600000,"lv":0.000974,"close":0.000986,"vm":1.55,"tb":0.58,"atr4":0.00004590890542450252,"simpleAt":1797712200000,"fullAt":null,"seen":1797728702238}
+{"id":"ZIL|breakout-result|1797717600000","coin":"ZIL","type":"breakout-result","t":1797717600000,"of":"ZIL|breakout|1797717600000","spike":true,"spikeAt":1797718500000,"retest":"retest","seen":1797728702238}
+{"id":"SUI|warn-simple|1797719400000","coin":"SUI","wl":true,"type":"warn-simple","t":1797719400000,"lv":0.6249,"dist":0.961,"seen":1797728702238}
+{"id":"PUMP|entry|1797719400000","coin":"PUMP","wl":true,"type":"entry","t":1797719400000,"of":"PUMP|breakout|1797716700000","entry":0.002913,"stop":0.0029037092136995507,"target":0.0029578379571777638,"rr":2.29,"costR":0.484,"full":false,"plain":true,"paper":false,"btc":"up","seen":1797728702238}
+{"id":"ZIL|entry|1797719400000","coin":"ZIL","type":"entry","t":1797719400000,"of":"ZIL|breakout|1797717600000","entry":0.000976,"stop":0.0009624151556709684,"target":0.0010119668844517534,"rr":null,"costR":0.176,"full":false,"plain":true,"paper":true,"btc":"up","seen":1797728702238}
+{"id":"NEIRO|breakout|1797720300000","coin":"NEIRO","wl":true,"type":"breakout","t":1797720300000,"lv":0.00004052,"close":0.00004067,"vm":1.85,"tb":0.318,"atr4":9.733387333943007e-7,"simpleAt":1797696000000,"fullAt":null,"seen":1797728702238}
+{"id":"ZIL|exit|1797721200000","coin":"ZIL","type":"exit","t":1797721200000,"of":"ZIL|entry|1797719400000","why":"stop","px":0.0009624151556709684,"r":-1,"r2":-1,"plain":true,"paper":true,"seen":1797728702238}
+{"id":"NEIRO|retest-skip|1797723000000","coin":"NEIRO","wl":true,"type":"retest-skip","t":1797723000000,"of":"NEIRO|breakout|1797720300000","why":"R:R -0.1 to the 4H swing high","seen":1797728702238}
+{"id":"ORCA|ping|1797723000000","coin":"ORCA","wl":true,"type":"ping","t":1797723000000,"price":1.017,"r":0.0079,"vm":5.89,"buy":0.518,"aboveVwap":true,"above16":true,"confirmed":false,"seen":1797728702238}

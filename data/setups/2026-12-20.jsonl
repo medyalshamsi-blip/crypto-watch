@@ -1,0 +1,6 @@
+{"id":"SOL|warn-simple|1797724800000","coin":"SOL","wl":true,"type":"warn-simple","t":1797724800000,"lv":60.69,"dist":0.297,"seen":1797728702238}
+{"id":"TAO|warn-simple|1797724800000","coin":"TAO","wl":true,"type":"warn-simple","t":1797724800000,"lv":182.8,"dist":0.819,"seen":1797728702238}
+{"id":"LDO|breakout|1797724800000","coin":"LDO","wl":true,"type":"breakout","t":1797724800000,"lv":0.2278,"close":0.2281,"vm":0.08,"tb":0.772,"atr4":0.00567696315641713,"simpleAt":1797710400000,"fullAt":null,"seen":1797728702238}
+{"id":"PUMP|exit|1797724800000","coin":"PUMP","wl":true,"type":"exit","t":1797724800000,"of":"PUMP|entry|1797719400000","why":"stop","px":0.0029037092136995507,"r":-1,"r2":null,"plain":true,"paper":false,"seen":1797728702238}
+{"id":"LDO|retest-fail|1797725700000","coin":"LDO","wl":true,"type":"retest-fail","t":1797725700000,"of":"LDO|breakout|1797724800000","lv":0.2278,"seen":1797728702238}
+{"id":"WLD|warn-simple|1797725700000","coin":"WLD","type":"warn-simple","t":1797725700000,"lv":0.2734,"dist":0.911,"seen":1797728702238}

@@ -21,3 +21,4 @@
 {"id":"INIT|vr|1797697800000|1","t":1797697800000,"close":1797698700000,"seen":1797702205151,"coin":"INIT","wl":true,"dir":1,"gain":0.1546,"hour":0.1546,"burst":0.1546,"kind":"run","peak":8.33,"btc":"up"}
 {"id":"GNO|vr|1797693300000|1","t":1797693300000,"close":1797694200000,"seen":1797715660086,"coin":"GNO","dir":1,"gain":0.313,"hour":0.313,"burst":0.3088,"kind":"one","peak":8,"btc":"up","backfill":true}
 {"id":"BARD|vr|1797710400000|1","t":1797710400000,"close":1797711300000,"seen":1797715660086,"coin":"BARD","dir":1,"gain":0.1164,"hour":0.1164,"burst":0.1164,"kind":"one","peak":11.76,"btc":"up"}
+{"id":"GNO|vr|1797723000000|1","t":1797723000000,"close":1797723900000,"seen":1797728702238,"coin":"GNO","dir":1,"gain":0.0508,"hour":0.0508,"burst":0.0508,"kind":"run","peak":3.45,"btc":"up"}
