@@ -308,3 +308,8 @@
 {"id":"EIGEN|breakout-result|1797612300000","coin":"EIGEN","type":"breakout-result","t":1797612300000,"of":"EIGEN|breakout|1797612300000","spike":true,"spikeAt":1797687000000,"retest":"failed","seen":1797702205151}
 {"id":"ALGO|breakout-result|1797622200000","coin":"ALGO","type":"breakout-result","t":1797622200000,"of":"ALGO|breakout|1797622200000","spike":false,"spikeAt":null,"retest":"retest","seen":1797715660086}
 {"id":"JST|warn-simple|1797566400000","coin":"JST","type":"warn-simple","t":1797566400000,"lv":0.16276,"dist":0.417,"seen":1797773442714}
+{"id":"SPK|breakout|1797576300000","coin":"SPK","type":"breakout","t":1797576300000,"lv":0.014535,"close":0.014563,"vm":0.96,"tb":0.269,"atr4":0.000472133163845591,"simpleAt":1797529500000,"fullAt":null,"seen":1797805933587}
+{"id":"SPK|breakout-result|1797576300000","coin":"SPK","type":"breakout-result","t":1797576300000,"of":"SPK|breakout|1797576300000","spike":false,"spikeAt":null,"retest":"retest","seen":1797805933587}
+{"id":"SPK|entry|1797577200000","coin":"SPK","type":"entry","t":1797577200000,"of":"SPK|breakout|1797576300000","entry":0.014626,"stop":0.014478504508353807,"target":0.01505282273091382,"rr":4.34,"costR":0.228,"full":false,"plain":true,"paper":false,"btc":"down","seen":1797805933587}
+{"id":"SPK|exit|1797580800000","coin":"SPK","type":"exit","t":1797580800000,"of":"SPK|entry|1797577200000","why":"stop","px":0.014478504508353807,"r":-1,"r2":-1,"plain":true,"paper":false,"seen":1797805933587}
+{"id":"SPK|warn-simple|1797613200000","coin":"SPK","type":"warn-simple","t":1797613200000,"lv":0.014728,"dist":0.951,"seen":1797805933587}

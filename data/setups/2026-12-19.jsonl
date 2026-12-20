@@ -301,3 +301,10 @@
 {"id":"JST|retest-skip|1797695100000","coin":"JST","type":"retest-skip","t":1797695100000,"of":"JST|breakout|1797693300000","why":"R:R 1.1 to the 4H swing high","seen":1797773442714}
 {"id":"PENGU|breakout-result|1797662700000","coin":"PENGU","type":"breakout-result","t":1797662700000,"of":"PENGU|breakout|1797662700000","spike":false,"spikeAt":null,"retest":"failed","seen":1797791664969}
 {"id":"JST|breakout-result|1797693300000","coin":"JST","type":"breakout-result","t":1797693300000,"of":"JST|breakout|1797693300000","spike":false,"spikeAt":null,"retest":"retest","seen":1797791664969}
+{"id":"SPK|breakout|1797672600000","coin":"SPK","type":"breakout","t":1797672600000,"lv":0.014728,"close":0.014742,"vm":0.18,"tb":0.462,"atr4":0.0004620493600025746,"simpleAt":1797613200000,"fullAt":null,"seen":1797805933587}
+{"id":"SPK|breakout-result|1797672600000","coin":"SPK","type":"breakout-result","t":1797672600000,"of":"SPK|breakout|1797672600000","spike":false,"spikeAt":null,"retest":"retest","seen":1797805933587}
+{"id":"SPK|entry|1797677100000","coin":"SPK","type":"entry","t":1797677100000,"of":"SPK|breakout|1797672600000","entry":0.014792,"stop":0.014662232208813075,"target":0.01518486357436183,"rr":3.81,"costR":0.254,"full":false,"plain":true,"paper":false,"btc":"up","seen":1797805933587}
+{"id":"SPK|exit|1797678000000","coin":"SPK","type":"exit","t":1797678000000,"of":"SPK|entry|1797677100000","why":"stop","px":0.014662232208813075,"r":-1,"r2":-1,"plain":true,"paper":false,"seen":1797805933587}
+{"id":"SPK|warn-simple|1797710400000","coin":"SPK","type":"warn-simple","t":1797710400000,"lv":0.014943,"dist":0.964,"seen":1797805933587}
+{"id":"LTC|breakout-result|1797713100000","coin":"LTC","type":"breakout-result","t":1797713100000,"of":"LTC|breakout|1797713100000","spike":false,"spikeAt":null,"retest":"retest","seen":1797805933587}
+{"id":"PUMP|breakout-result|1797716700000","coin":"PUMP","wl":true,"type":"breakout-result","t":1797716700000,"of":"PUMP|breakout|1797716700000","spike":false,"spikeAt":null,"retest":"retest","seen":1797805933587}
