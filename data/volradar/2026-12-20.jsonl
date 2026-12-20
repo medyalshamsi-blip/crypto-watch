@@ -1,0 +1,6 @@
+{"id":"MMT|vr|1797730200000|1","t":1797730200000,"close":1797731100000,"seen":1797748390092,"coin":"MMT","dir":1,"gain":0.0534,"hour":0.0534,"burst":0.0534,"kind":"run","peak":2.87,"btc":"up","backfill":true}
+{"id":"VET|vr|1797737400000|1","t":1797737400000,"close":1797738300000,"seen":1797748390092,"coin":"VET","dir":1,"gain":0.054,"hour":0.054,"burst":0.054,"kind":"run","peak":2.69,"btc":"up"}
+{"id":"RESOLV|vr|1797738300000|1","t":1797738300000,"close":1797739200000,"seen":1797748390092,"coin":"RESOLV","dir":1,"gain":0.3648,"hour":0.3648,"burst":0.3573,"kind":"run","peak":4.84,"btc":"up"}
+{"id":"MMT|vr|1797739200000|-1","t":1797739200000,"close":1797740100000,"seen":1797748390092,"coin":"MMT","dir":-1,"gain":0.0744,"hour":0.0543,"burst":0.0744,"kind":"run","peak":3.54,"btc":"up"}
+{"id":"MMT|vr|1797741000000|-1","t":1797741000000,"close":1797741900000,"seen":1797748390092,"coin":"MMT","dir":-1,"gain":0.0712,"hour":0.0712,"burst":0.0712,"kind":"run","peak":4.41,"btc":"up"}
+{"id":"RESOLV|vr|1797741000000|1","t":1797741000000,"close":1797741900000,"seen":1797748390092,"coin":"RESOLV","dir":1,"gain":0.071,"hour":0.071,"burst":0.071,"kind":"run","peak":10.76,"btc":"up"}

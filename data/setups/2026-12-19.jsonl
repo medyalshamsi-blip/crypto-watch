@@ -287,3 +287,9 @@
 {"id":"ZIL|exit|1797721200000","coin":"ZIL","type":"exit","t":1797721200000,"of":"ZIL|entry|1797719400000","why":"stop","px":0.0009624151556709684,"r":-1,"r2":-1,"plain":true,"paper":true,"seen":1797728702238}
 {"id":"NEIRO|retest-skip|1797723000000","coin":"NEIRO","wl":true,"type":"retest-skip","t":1797723000000,"of":"NEIRO|breakout|1797720300000","why":"R:R -0.1 to the 4H swing high","seen":1797728702238}
 {"id":"ORCA|ping|1797723000000","coin":"ORCA","wl":true,"type":"ping","t":1797723000000,"price":1.017,"r":0.0079,"vm":5.89,"buy":0.518,"aboveVwap":true,"above16":true,"confirmed":false,"seen":1797728702238}
+{"id":"TIA|breakout-result|1797645600000","coin":"TIA","wl":true,"type":"breakout-result","t":1797645600000,"of":"TIA|breakout|1797645600000","spike":false,"spikeAt":null,"retest":"retest","seen":1797748390092}
+{"id":"牛来|breakout-result|1797649200000","coin":"牛来","type":"breakout-result","t":1797649200000,"of":"牛来|breakout|1797649200000","spike":false,"spikeAt":null,"retest":"failed","seen":1797748390092}
+{"id":"ORDI|breakout-result|1797653700000","coin":"ORDI","wl":true,"type":"breakout-result","t":1797653700000,"of":"ORDI|breakout|1797653700000","spike":false,"spikeAt":null,"retest":"failed","seen":1797748390092}
+{"id":"FIL|breakout-result|1797655500000","coin":"FIL","type":"breakout-result","t":1797655500000,"of":"FIL|breakout|1797655500000","spike":false,"spikeAt":null,"retest":"retest","seen":1797748390092}
+{"id":"IO|breakout-result|1797656400000","coin":"IO","wl":true,"type":"breakout-result","t":1797656400000,"of":"IO|breakout|1797656400000","spike":false,"spikeAt":null,"retest":"retest","seen":1797748390092}
+{"id":"ORCA|ping-result|1797723000000","coin":"ORCA","wl":true,"type":"ping-result","t":1797723000000,"of":"ORCA|ping|1797723000000","spikeAt":null,"maxUp":0.0059,"seen":1797748390092}

@@ -24,3 +24,4 @@
 {"id":"PARTI|vr|1795956300000|1","t":1795956300000,"close":1795957200000,"seen":1797404501078,"coin":"PARTI","dir":1,"gain":0.0606,"hour":0.0606,"burst":0.0553,"kind":"run","peak":12.14,"btc":"unknown","backfill":true}
 {"id":"LISTA|vr|1795941000000|-1","t":1795941000000,"close":1795941900000,"seen":1797587315573,"coin":"LISTA","dir":-1,"gain":0.056,"hour":0.056,"burst":0.056,"kind":"run","peak":6.33,"btc":"unknown","backfill":true}
 {"id":"LISTA|vr|1795962600000|1","t":1795962600000,"close":1795963500000,"seen":1797587315573,"coin":"LISTA","dir":1,"gain":0.0727,"hour":0.0727,"burst":0.0727,"kind":"run","peak":3.99,"btc":"unknown","backfill":true}
+{"id":"MARSCOIN|vr|1795967100000|1","t":1795967100000,"close":1795968000000,"seen":1797748390092,"coin":"MARSCOIN","dir":1,"gain":0.0634,"hour":0.0634,"burst":0.0634,"kind":"run","peak":6.55,"btc":"unknown","backfill":true}
