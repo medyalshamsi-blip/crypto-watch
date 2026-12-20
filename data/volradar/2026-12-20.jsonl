@@ -13,3 +13,10 @@
 {"id":"ZIL|vr|1797766200000|1","t":1797766200000,"close":1797767100000,"seen":1797773442714,"coin":"ZIL","dir":1,"gain":0.0637,"hour":0.0637,"burst":0.0637,"kind":"run","peak":5.32,"btc":"up"}
 {"id":"CKB|vr|1797766200000|-1","t":1797766200000,"close":1797767100000,"seen":1797773442714,"coin":"CKB","dir":-1,"gain":0.0582,"hour":0.0582,"burst":0.0582,"kind":"run","peak":4.25,"btc":"up"}
 {"id":"ZIL|vr|1797772500000|-1","t":1797772500000,"close":1797773400000,"seen":1797773442714,"coin":"ZIL","dir":-1,"gain":0.0566,"hour":0.0546,"burst":0.0566,"kind":"run","peak":5.21,"btc":"up"}
+{"id":"FRAX|vr|1797773400000|1","t":1797773400000,"close":1797774300000,"seen":1797791664969,"coin":"FRAX","dir":1,"gain":0.136,"hour":0.136,"burst":0.136,"kind":"run","peak":4.92,"btc":"up","backfill":true}
+{"id":"GENIUS|vr|1797776100000|-1","t":1797776100000,"close":1797777000000,"seen":1797791664969,"coin":"GENIUS","dir":-1,"gain":0.0891,"hour":0.0891,"burst":0.0839,"kind":"run","peak":5.3,"btc":"up","backfill":true}
+{"id":"ONDO|vr|1797777000000|-1","t":1797777000000,"close":1797777900000,"seen":1797791664969,"coin":"ONDO","wl":true,"dir":-1,"gain":0.0705,"hour":0.0705,"burst":0.0705,"kind":"run","peak":2.93,"btc":"up","backfill":true}
+{"id":"MMT|vr|1797777000000|1","t":1797777000000,"close":1797777900000,"seen":1797791664969,"coin":"MMT","dir":1,"gain":0.0618,"hour":0.0618,"burst":0.0618,"kind":"run","peak":3.07,"btc":"up","backfill":true}
+{"id":"GENIUS|vr|1797777000000|-1","t":1797777000000,"close":1797777900000,"seen":1797791664969,"coin":"GENIUS","dir":-1,"gain":0.0882,"hour":0.0882,"burst":0.0882,"kind":"run","peak":6.99,"btc":"up","backfill":true}
+{"id":"LUNA|vr|1797782400000|1","t":1797782400000,"close":1797783300000,"seen":1797791664969,"coin":"LUNA","dir":1,"gain":0.1215,"hour":0.1215,"burst":0.1215,"kind":"one","peak":29.13,"btc":"down"}
+{"id":"RESOLV|vr|1797785100000|1","t":1797785100000,"close":1797786000000,"seen":1797791664969,"coin":"RESOLV","dir":1,"gain":0.0766,"hour":0.0766,"burst":0.0676,"kind":"run","peak":5.16,"btc":"down"}

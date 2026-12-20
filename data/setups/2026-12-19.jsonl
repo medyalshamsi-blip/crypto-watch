@@ -299,3 +299,5 @@
 {"id":"TRX|breakout-result|1797683400000","coin":"TRX","type":"breakout-result","t":1797683400000,"of":"TRX|breakout|1797683400000","spike":false,"spikeAt":null,"retest":"failed","seen":1797773442714}
 {"id":"JST|breakout|1797693300000","coin":"JST","type":"breakout","t":1797693300000,"lv":0.16322,"close":0.16324,"vm":6.96,"tb":0.535,"atr4":0.002135022767372334,"simpleAt":1797638400000,"fullAt":null,"seen":1797773442714}
 {"id":"JST|retest-skip|1797695100000","coin":"JST","type":"retest-skip","t":1797695100000,"of":"JST|breakout|1797693300000","why":"R:R 1.1 to the 4H swing high","seen":1797773442714}
+{"id":"PENGU|breakout-result|1797662700000","coin":"PENGU","type":"breakout-result","t":1797662700000,"of":"PENGU|breakout|1797662700000","spike":false,"spikeAt":null,"retest":"failed","seen":1797791664969}
+{"id":"JST|breakout-result|1797693300000","coin":"JST","type":"breakout-result","t":1797693300000,"of":"JST|breakout|1797693300000","spike":false,"spikeAt":null,"retest":"retest","seen":1797791664969}
