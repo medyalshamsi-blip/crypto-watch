@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-20T14:30:05.064Z",
+ "heartbeat": "2026-12-20T18:50:08.275Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,15 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-20T18:50:08.275Z",
+   "focus": false,
+   "key": "FTT|touch-up|2026-12-20",
+   "coin": "FTT",
+   "type": "touch-up",
+   "text": "FTT is trading above the bull trigger 0.1398 (now 0.1534); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-20T14:30:05.064Z",
    "focus": false,
@@ -2699,15 +2708,6 @@
    "type": "brk-down",
    "text": "ENA daily breakout down through a support / resistance area on 2026-12-09, volume 2.4× average",
    "strong": false
-  },
-  {
-   "at": "2026-12-10T05:18:48.504Z",
-   "focus": false,
-   "key": "FET|touch-down|2026-12-10",
-   "coin": "FET",
-   "type": "touch-down",
-   "text": "FET dipped below the bear trigger 0.08670 today (low 0.08510) and is back above it (now 0.08780); it needs a daily close to count",
-   "strong": false
   }
  ],
  "fired": {
@@ -3053,7 +3053,8 @@
   "VIRTUAL|spike|2026-12-19": 1797724831220,
   "XRP|touch-up|2026-12-20": 1797777005064,
   "KERNEL|touch-up|2026-12-20": 1797777005064,
-  "MAGIC|touch-up|2026-12-20": 1797777005064
+  "MAGIC|touch-up|2026-12-20": 1797777005064,
+  "FTT|touch-up|2026-12-20": 1797792608275
  },
- "lastSuccess": "2026-12-20T14:30:05.064Z"
+ "lastSuccess": "2026-12-20T18:50:08.275Z"
 }
