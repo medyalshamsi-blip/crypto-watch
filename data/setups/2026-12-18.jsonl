@@ -313,3 +313,6 @@
 {"id":"SPK|entry|1797577200000","coin":"SPK","type":"entry","t":1797577200000,"of":"SPK|breakout|1797576300000","entry":0.014626,"stop":0.014478504508353807,"target":0.01505282273091382,"rr":4.34,"costR":0.228,"full":false,"plain":true,"paper":false,"btc":"down","seen":1797805933587}
 {"id":"SPK|exit|1797580800000","coin":"SPK","type":"exit","t":1797580800000,"of":"SPK|entry|1797577200000","why":"stop","px":0.014478504508353807,"r":-1,"r2":-1,"plain":true,"paper":false,"seen":1797805933587}
 {"id":"SPK|warn-simple|1797613200000","coin":"SPK","type":"warn-simple","t":1797613200000,"lv":0.014728,"dist":0.951,"seen":1797805933587}
+{"id":"ZK|breakout|1797619500000","coin":"ZK","type":"breakout","t":1797619500000,"lv":0.00611,"close":0.00615,"vm":1.01,"tb":0.364,"atr4":0.0001623979108952694,"simpleAt":1797580800000,"fullAt":null,"seen":1797843988462}
+{"id":"ZK|breakout-result|1797619500000","coin":"ZK","type":"breakout-result","t":1797619500000,"of":"ZK|breakout|1797619500000","spike":true,"spikeAt":1797631200000,"retest":"retest","seen":1797843988462}
+{"id":"ZK|retest-skip|1797628500000","coin":"ZK","type":"retest-skip","t":1797628500000,"of":"ZK|breakout|1797619500000","why":"R:R 0.3 to the 4H swing high","seen":1797843988462}

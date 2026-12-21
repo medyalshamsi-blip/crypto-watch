@@ -3,3 +3,14 @@
 {"id":"NOT|vr|1797814800000|-1","t":1797814800000,"close":1797815700000,"seen":1797819478691,"coin":"NOT","wl":true,"dir":-1,"gain":0.079,"hour":0.079,"burst":0.053,"kind":"run","peak":4.07,"btc":"up"}
 {"id":"NOT|vr|1797816600000|-1","t":1797816600000,"close":1797817500000,"seen":1797819478691,"coin":"NOT","wl":true,"dir":-1,"gain":0.0859,"hour":0.0859,"burst":0.0859,"kind":"run","peak":14.6,"btc":"up"}
 {"id":"DODO|vr|1797817500000|-1","t":1797817500000,"close":1797818400000,"seen":1797819478691,"coin":"DODO","dir":-1,"gain":0.1078,"hour":0.1078,"burst":0.1041,"kind":"run","peak":47.86,"btc":"up"}
+{"id":"FRAX|vr|1797822900000|1","t":1797822900000,"close":1797823800000,"seen":1797843988462,"coin":"FRAX","dir":1,"gain":0.0642,"hour":0.0575,"burst":0.0642,"kind":"run","peak":9.13,"btc":"up","backfill":true}
+{"id":"PHA|vr|1797831000000|-1","t":1797831000000,"close":1797831900000,"seen":1797843988462,"coin":"PHA","dir":-1,"gain":0.0614,"hour":0.0614,"burst":0.0614,"kind":"run","peak":2.81,"btc":"down","backfill":true}
+{"id":"DODO|vr|1797832800000|1","t":1797832800000,"close":1797833700000,"seen":1797843988462,"coin":"DODO","dir":1,"gain":0.1071,"hour":0.0717,"burst":0.1071,"kind":"run","peak":16.12,"btc":"down"}
+{"id":"RESOLV|vr|1797833700000|-1","t":1797833700000,"close":1797834600000,"seen":1797843988462,"coin":"RESOLV","dir":-1,"gain":0.063,"hour":0.063,"burst":0.0621,"kind":"run","peak":5.07,"btc":"down"}
+{"id":"EDEN|vr|1797833700000|1","t":1797833700000,"close":1797834600000,"seen":1797843988462,"coin":"EDEN","dir":1,"gain":0.0944,"hour":0.0638,"burst":0.0944,"kind":"run","peak":3.7,"btc":"down"}
+{"id":"FRAX|vr|1797834600000|1","t":1797834600000,"close":1797835500000,"seen":1797843988462,"coin":"FRAX","dir":1,"gain":0.0806,"hour":0.0806,"burst":0.0806,"kind":"run","peak":3.55,"btc":"down"}
+{"id":"BLUR|vr|1797835500000|-1","t":1797835500000,"close":1797836400000,"seen":1797843988462,"coin":"BLUR","dir":-1,"gain":0.0698,"hour":0.0586,"burst":0.0698,"kind":"run","peak":6.01,"btc":"down"}
+{"id":"CKB|vr|1797839100000|-1","t":1797839100000,"close":1797840000000,"seen":1797843988462,"coin":"CKB","dir":-1,"gain":0.0663,"hour":0.0663,"burst":0.0558,"kind":"run","peak":5.7,"btc":"down"}
+{"id":"LISTA|vr|1797841800000|1","t":1797841800000,"close":1797842700000,"seen":1797843988462,"coin":"LISTA","dir":1,"gain":0.0513,"hour":0.0513,"burst":0.0513,"kind":"run","peak":3.04,"btc":"down"}
+{"id":"ZK|vr|1797842700000|1","t":1797842700000,"close":1797843600000,"seen":1797843988462,"coin":"ZK","dir":1,"gain":0.0508,"hour":0.0508,"burst":0.0508,"kind":"run","peak":24.36,"btc":"down"}
+{"id":"SAPIEN|vr|1797842700000|1","t":1797842700000,"close":1797843600000,"seen":1797843988462,"coin":"SAPIEN","dir":1,"gain":0.0799,"hour":0.0787,"burst":0.0799,"kind":"run","peak":2.9,"btc":"down"}

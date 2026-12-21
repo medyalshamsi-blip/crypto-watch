@@ -200,3 +200,8 @@
 {"id":"ZEN|ping-result|1797808500000","coin":"ZEN","wl":true,"type":"ping-result","t":1797808500000,"of":"ZEN|ping|1797808500000","spikeAt":null,"maxUp":0.0016,"seen":1797819478691}
 {"id":"INIT|ping|1797810300000","coin":"INIT","wl":true,"type":"ping","t":1797810300000,"price":0.33989,"r":0.011,"vm":2.33,"buy":0.483,"aboveVwap":true,"above16":true,"confirmed":false,"seen":1797819478691}
 {"id":"INIT|ping-result|1797810300000","coin":"INIT","wl":true,"type":"ping-result","t":1797810300000,"of":"INIT|ping|1797810300000","spikeAt":null,"maxUp":0.0107,"seen":1797819478691}
+{"id":"RAY|breakout|1797773400000","coin":"RAY","type":"breakout","t":1797773400000,"lv":1.3082,"close":1.3168,"vm":2.42,"tb":0.816,"atr4":0.027216055237144442,"simpleAt":null,"fullAt":null,"seen":1797843988462}
+{"id":"RAY|retest-fail|1797776100000","coin":"RAY","type":"retest-fail","t":1797776100000,"of":"RAY|breakout|1797773400000","lv":1.3082,"seen":1797843988462}
+{"id":"C|breakout|1797785100000","coin":"C","type":"breakout","t":1797785100000,"lv":0.0521,"close":0.0529,"vm":57.78,"tb":0.632,"atr4":0.0010782493473330062,"simpleAt":null,"fullAt":null,"seen":1797843988462}
+{"id":"C|breakout-result|1797785100000","coin":"C","type":"breakout-result","t":1797785100000,"of":"C|breakout|1797785100000","spike":true,"spikeAt":1797786000000,"retest":"failed","seen":1797843988462}
+{"id":"C|retest-fail|1797786000000","coin":"C","type":"retest-fail","t":1797786000000,"of":"C|breakout|1797785100000","lv":0.0521,"seen":1797843988462}
