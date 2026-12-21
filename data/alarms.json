@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-20T22:20:34.178Z",
+ "heartbeat": "2026-12-21T01:33:20.866Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,159 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-21T01:33:20.866Z",
+   "focus": false,
+   "key": "FTT|close-up|2026-12-20",
+   "coin": "FTT",
+   "type": "close-up",
+   "text": "FTT closed 2026-12-20 at 0.1480, above the bull trigger 0.1398",
+   "strong": true
+  },
+  {
+   "at": "2026-12-21T01:33:20.866Z",
+   "focus": false,
+   "key": "ONDO|close-down|2026-12-20",
+   "coin": "ONDO",
+   "type": "close-down",
+   "text": "ONDO closed 2026-12-20 at 0.1883, below the bear trigger 0.1947",
+   "strong": true
+  },
+  {
+   "at": "2026-12-21T01:33:20.866Z",
+   "focus": false,
+   "key": "NOT|brk-down|2026-12-20",
+   "coin": "NOT",
+   "type": "brk-down",
+   "text": "NOT daily breakout down through a support / resistance area on 2026-12-20, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-21T01:33:20.866Z",
+   "focus": false,
+   "key": "FET|spike|2026-12-20",
+   "coin": "FET",
+   "type": "spike",
+   "text": "FET daily volume 2.2× its 20-day average on 2026-12-20, 53% taker buys, red candle; not bullish yet",
+   "strong": false
+  },
+  {
+   "at": "2026-12-21T01:33:20.866Z",
+   "focus": false,
+   "key": "TAO|brk-down|2026-12-20",
+   "coin": "TAO",
+   "type": "brk-down",
+   "text": "TAO daily breakout down through a support / resistance area on 2026-12-20, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-21T01:33:20.866Z",
+   "focus": false,
+   "key": "LDO|brk-down|2026-12-20",
+   "coin": "LDO",
+   "type": "brk-down",
+   "text": "LDO daily breakout down through a support / resistance area on 2026-12-20, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-21T01:33:20.866Z",
+   "focus": false,
+   "key": "TRB|brk-down|2026-12-20",
+   "coin": "TRB",
+   "type": "brk-down",
+   "text": "TRB daily breakout down through a support / resistance area on 2026-12-20, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-21T01:33:20.866Z",
+   "focus": false,
+   "key": "DOGE|brk-down|2026-12-20",
+   "coin": "DOGE",
+   "type": "brk-down",
+   "text": "DOGE daily breakout down through a support / resistance area on 2026-12-20, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-21T01:33:20.866Z",
+   "focus": false,
+   "key": "FTT|spike|2026-12-20",
+   "coin": "FTT",
+   "type": "spike",
+   "text": "FTT daily volume 4.4× its 20-day average on 2026-12-20, 47% taker buys, green candle; not bullish yet",
+   "strong": false
+  },
+  {
+   "at": "2026-12-21T01:33:20.866Z",
+   "focus": false,
+   "key": "GRT|brk-down|2026-12-20",
+   "coin": "GRT",
+   "type": "brk-down",
+   "text": "GRT daily breakout down through a support / resistance area on 2026-12-20, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-21T01:33:20.866Z",
+   "focus": false,
+   "key": "AIXBT|brk-down|2026-12-20",
+   "coin": "AIXBT",
+   "type": "brk-down",
+   "text": "AIXBT daily breakout down through a support / resistance area on 2026-12-20, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-21T01:33:20.866Z",
+   "focus": false,
+   "key": "MAGIC|spike|2026-12-20",
+   "coin": "MAGIC",
+   "type": "spike",
+   "text": "MAGIC daily volume 2.2× its 20-day average on 2026-12-20, 48% taker buys, green candle",
+   "strong": false
+  },
+  {
+   "at": "2026-12-21T01:33:20.866Z",
+   "focus": false,
+   "key": "ORCA|brk-down|2026-12-20",
+   "coin": "ORCA",
+   "type": "brk-down",
+   "text": "ORCA daily breakout down through a support / resistance area on 2026-12-20, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-21T01:33:20.866Z",
+   "focus": false,
+   "key": "ONDO|touch-down|2026-12-21",
+   "coin": "ONDO",
+   "type": "touch-down",
+   "text": "ONDO is trading below the bear trigger 0.1875 (now 0.1829); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-21T01:33:20.866Z",
+   "focus": false,
+   "key": "ONDO|spike|2026-12-20",
+   "coin": "ONDO",
+   "type": "spike",
+   "text": "ONDO daily volume 4.2× its 20-day average on 2026-12-20, 49% taker buys, red candle",
+   "strong": false
+  },
+  {
+   "at": "2026-12-21T01:33:20.866Z",
+   "focus": false,
+   "key": "ONDO|struct-down|2026-12-20",
+   "coin": "ONDO",
+   "type": "struct-down",
+   "text": "ONDO daily BoS down: closed 2026-12-20 at 0.1883 below the swing at 0.1947",
+   "strong": false
+  },
+  {
+   "at": "2026-12-21T01:33:20.866Z",
+   "focus": false,
+   "key": "ONDO|brk-down|2026-12-20",
+   "coin": "ONDO",
+   "type": "brk-down",
+   "text": "ONDO daily breakout down out of the 20-day range on 2026-12-20, volume 4.2× average",
+   "strong": false
+  },
   {
    "at": "2026-12-20T22:20:34.178Z",
    "focus": true,
@@ -2555,172 +2708,9 @@
    "type": "brk-down",
    "text": "ETH daily breakout down through a support / resistance area on 2026-12-10, on low volume",
    "strong": false
-  },
-  {
-   "at": "2026-12-11T11:09:59.735Z",
-   "focus": true,
-   "key": "JASMY|brk-down|2026-12-10",
-   "coin": "JASMY",
-   "type": "brk-down",
-   "text": "JASMY daily breakout down through a support / resistance area on 2026-12-10, on low volume",
-   "strong": false
-  },
-  {
-   "at": "2026-12-11T11:09:59.735Z",
-   "focus": true,
-   "key": "PEPE|brk-down|2026-12-10",
-   "coin": "PEPE",
-   "type": "brk-down",
-   "text": "PEPE daily breakout down through a support / resistance area on 2026-12-10, on low volume",
-   "strong": false
-  },
-  {
-   "at": "2026-12-11T11:09:59.735Z",
-   "focus": true,
-   "key": "ETHFI|brk-down|2026-12-10",
-   "coin": "ETHFI",
-   "type": "brk-down",
-   "text": "ETHFI daily breakout down through a support / resistance area on 2026-12-10, on low volume",
-   "strong": false
-  },
-  {
-   "at": "2026-12-11T11:09:59.735Z",
-   "focus": true,
-   "key": "ORDI|brk-down|2026-12-10",
-   "coin": "ORDI",
-   "type": "brk-down",
-   "text": "ORDI daily breakout down through a support / resistance area on 2026-12-10, on low volume",
-   "strong": false
-  },
-  {
-   "at": "2026-12-11T11:09:59.735Z",
-   "focus": false,
-   "key": "FET|struct-down|2026-12-10",
-   "coin": "FET",
-   "type": "struct-down",
-   "text": "FET daily BoS down: closed 2026-12-10 at 0.08640 below the swing at 0.08670",
-   "strong": false
-  },
-  {
-   "at": "2026-12-11T11:09:59.735Z",
-   "focus": false,
-   "key": "LDO|touch-down|2026-12-11",
-   "coin": "LDO",
-   "type": "touch-down",
-   "text": "LDO dipped below the bear trigger 0.1870 today (low 0.1861) and is back above it (now 0.1887); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-11T11:09:59.735Z",
-   "focus": false,
-   "key": "TIA|touch-down|2026-12-11",
-   "coin": "TIA",
-   "type": "touch-down",
-   "text": "TIA dipped below the bear trigger 0.2369 today (low 0.2320) and is back above it (now 0.2397); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-11T11:09:59.735Z",
-   "focus": false,
-   "key": "TRB|brk-down|2026-12-10",
-   "coin": "TRB",
-   "type": "brk-down",
-   "text": "TRB daily breakout down through a support / resistance area on 2026-12-10, on low volume",
-   "strong": false
-  },
-  {
-   "at": "2026-12-11T11:09:59.735Z",
-   "focus": false,
-   "key": "KERNEL|touch-up|2026-12-11",
-   "coin": "KERNEL",
-   "type": "touch-up",
-   "text": "KERNEL pushed above the bull trigger 0.03770 today (high 0.03840) and is back below it (now 0.03740); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-11T11:09:59.735Z",
-   "focus": false,
-   "key": "GRT|touch-down|2026-12-11",
-   "coin": "GRT",
-   "type": "touch-down",
-   "text": "GRT dipped below the bear trigger 0.01432 today (low 0.01417) and is back above it (now 0.01435); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-11T11:09:59.735Z",
-   "focus": false,
-   "key": "GRT|brk-down|2026-12-10",
-   "coin": "GRT",
-   "type": "brk-down",
-   "text": "GRT daily breakout down through a support / resistance area on 2026-12-10, on low volume",
-   "strong": false
-  },
-  {
-   "at": "2026-12-11T11:09:59.735Z",
-   "focus": false,
-   "key": "ZEC|touch-down|2026-12-11",
-   "coin": "ZEC",
-   "type": "touch-down",
-   "text": "ZEC is trading below the bear trigger 722.42 (now 721.03); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-11T11:09:59.735Z",
-   "focus": false,
-   "key": "DASH|brk-down|2026-12-10",
-   "coin": "DASH",
-   "type": "brk-down",
-   "text": "DASH daily breakout down through a support / resistance area on 2026-12-10, on low volume",
-   "strong": false
-  },
-  {
-   "at": "2026-12-11T11:09:59.735Z",
-   "focus": false,
-   "key": "PUMP|brk-down|2026-12-10",
-   "coin": "PUMP",
-   "type": "brk-down",
-   "text": "PUMP daily breakout down through a support / resistance area on 2026-12-10, on low volume",
-   "strong": false
-  },
-  {
-   "at": "2026-12-11T11:09:59.735Z",
-   "focus": false,
-   "key": "VIRTUAL|touch-down|2026-12-11",
-   "coin": "VIRTUAL",
-   "type": "touch-down",
-   "text": "VIRTUAL dipped below the bear trigger 0.2555 today (low 0.2543) and is back above it (now 0.2628); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-10T05:18:48.504Z",
-   "focus": true,
-   "key": "BTC|close-up|2026-12-09",
-   "coin": "BTC",
-   "type": "close-up",
-   "text": "BTC closed 2026-12-09 at 50,433, above the bull trigger 48,767",
-   "strong": true
-  },
-  {
-   "at": "2026-12-10T05:18:48.504Z",
-   "focus": true,
-   "key": "INIT|brk-up|2026-12-09",
-   "coin": "INIT",
-   "type": "brk-up",
-   "text": "INIT daily breakout up through a support / resistance area on 2026-12-09, on low volume",
-   "strong": false
   }
  ],
  "fired": {
-  "JASMY|spike|2026-12-06": 1796605895623,
-  "PEPE|spike|2026-12-06": 1796605895623,
-  "PEPE|brk-up|2026-12-06": 1796605895623,
-  "ENA|brk-up|2026-12-06": 1796605895623,
-  "MAGIC|close-up|2026-12-06": 1796605895623,
-  "MAGIC|touch-up|2026-12-07": 1796605895623,
-  "MAGIC|spike|2026-12-06": 1796605895623,
-  "MAGIC|struct-up|2026-12-06": 1796605895623,
-  "MAGIC|brk-up|2026-12-06": 1796605895623,
-  "PUMP|brk-up|2026-12-06": 1796605895623,
   "JASMY|spike|2026-12-07": 1796690870812,
   "JASMY|brk-down|2026-12-07": 1796690870812,
   "PEPE|brk-up|2026-12-07": 1796690870812,
@@ -3055,7 +3045,24 @@
   "MAGIC|touch-up|2026-12-20": 1797777005064,
   "FTT|touch-up|2026-12-20": 1797792608275,
   "TRUMP|touch-down|2026-12-20": 1797805234178,
-  "ONDO|touch-down|2026-12-20": 1797805234178
+  "ONDO|touch-down|2026-12-20": 1797805234178,
+  "NOT|brk-down|2026-12-20": 1797816800866,
+  "FET|spike|2026-12-20": 1797816800866,
+  "TAO|brk-down|2026-12-20": 1797816800866,
+  "LDO|brk-down|2026-12-20": 1797816800866,
+  "TRB|brk-down|2026-12-20": 1797816800866,
+  "DOGE|brk-down|2026-12-20": 1797816800866,
+  "FTT|close-up|2026-12-20": 1797816800866,
+  "FTT|spike|2026-12-20": 1797816800866,
+  "GRT|brk-down|2026-12-20": 1797816800866,
+  "AIXBT|brk-down|2026-12-20": 1797816800866,
+  "MAGIC|spike|2026-12-20": 1797816800866,
+  "ORCA|brk-down|2026-12-20": 1797816800866,
+  "ONDO|close-down|2026-12-20": 1797816800866,
+  "ONDO|touch-down|2026-12-21": 1797816800866,
+  "ONDO|spike|2026-12-20": 1797816800866,
+  "ONDO|struct-down|2026-12-20": 1797816800866,
+  "ONDO|brk-down|2026-12-20": 1797816800866
  },
- "lastSuccess": "2026-12-20T22:20:34.178Z"
+ "lastSuccess": "2026-12-21T01:33:20.866Z"
 }
