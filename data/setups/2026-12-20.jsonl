@@ -188,3 +188,15 @@
 {"id":"HYPE|retest-fail|1797798600000","coin":"HYPE","type":"retest-fail","t":1797798600000,"of":"HYPE|breakout|1797797700000","lv":67.53,"seen":1797805933587}
 {"id":"FTT|ping|1797804900000","coin":"FTT","wl":true,"type":"ping","t":1797804900000,"price":0.1466,"r":0.0096,"vm":2.18,"buy":0.632,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1797805933587}
 {"id":"RESOLV|entry|1797804900000","coin":"RESOLV","type":"entry","t":1797804900000,"of":"RESOLV|breakout|1797739200000","entry":0.01109,"stop":0.01059025317968212,"target":0.012189453580545623,"rr":4.76,"costR":0.061,"full":false,"plain":true,"paper":false,"btc":"up","seen":1797805933587}
+{"id":"LDO|breakout-result|1797724800000","coin":"LDO","wl":true,"type":"breakout-result","t":1797724800000,"of":"LDO|breakout|1797724800000","spike":false,"spikeAt":null,"retest":"failed","seen":1797819478691}
+{"id":"FTT|ping-result|1797804900000","coin":"FTT","wl":true,"type":"ping-result","t":1797804900000,"of":"FTT|ping|1797804900000","spikeAt":null,"maxUp":0.0205,"seen":1797819478691}
+{"id":"ETHFI|ping|1797808500000","coin":"ETHFI","wl":true,"type":"ping","t":1797808500000,"price":0.3785,"r":0.0083,"vm":4.75,"buy":0.637,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1797819478691}
+{"id":"ETHFI|ping-result|1797808500000","coin":"ETHFI","wl":true,"type":"ping-result","t":1797808500000,"of":"ETHFI|ping|1797808500000","spikeAt":null,"maxUp":0.0082,"seen":1797819478691}
+{"id":"SOL|ping|1797808500000","coin":"SOL","wl":true,"type":"ping","t":1797808500000,"price":59.27,"r":0.0099,"vm":3.1,"buy":0.479,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1797819478691}
+{"id":"SOL|ping-result|1797808500000","coin":"SOL","wl":true,"type":"ping-result","t":1797808500000,"of":"SOL|ping|1797808500000","spikeAt":null,"maxUp":0.0046,"seen":1797819478691}
+{"id":"IO|ping|1797808500000","coin":"IO","wl":true,"type":"ping","t":1797808500000,"price":0.0707,"r":0.0114,"vm":3.35,"buy":0.76,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1797819478691}
+{"id":"IO|ping-result|1797808500000","coin":"IO","wl":true,"type":"ping-result","t":1797808500000,"of":"IO|ping|1797808500000","spikeAt":null,"maxUp":0.0085,"seen":1797819478691}
+{"id":"ZEN|ping|1797808500000","coin":"ZEN","wl":true,"type":"ping","t":1797808500000,"price":3.221,"r":0.0148,"vm":2.06,"buy":0.623,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1797819478691}
+{"id":"ZEN|ping-result|1797808500000","coin":"ZEN","wl":true,"type":"ping-result","t":1797808500000,"of":"ZEN|ping|1797808500000","spikeAt":null,"maxUp":0.0016,"seen":1797819478691}
+{"id":"INIT|ping|1797810300000","coin":"INIT","wl":true,"type":"ping","t":1797810300000,"price":0.33989,"r":0.011,"vm":2.33,"buy":0.483,"aboveVwap":true,"above16":true,"confirmed":false,"seen":1797819478691}
+{"id":"INIT|ping-result|1797810300000","coin":"INIT","wl":true,"type":"ping-result","t":1797810300000,"of":"INIT|ping|1797810300000","spikeAt":null,"maxUp":0.0107,"seen":1797819478691}

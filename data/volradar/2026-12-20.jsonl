@@ -21,3 +21,4 @@
 {"id":"LUNA|vr|1797782400000|1","t":1797782400000,"close":1797783300000,"seen":1797791664969,"coin":"LUNA","dir":1,"gain":0.1215,"hour":0.1215,"burst":0.1215,"kind":"one","peak":29.13,"btc":"down"}
 {"id":"RESOLV|vr|1797785100000|1","t":1797785100000,"close":1797786000000,"seen":1797791664969,"coin":"RESOLV","dir":1,"gain":0.0766,"hour":0.0766,"burst":0.0676,"kind":"run","peak":5.16,"btc":"down"}
 {"id":"PHA|vr|1797795900000|1","t":1797795900000,"close":1797796800000,"seen":1797805933587,"coin":"PHA","dir":1,"gain":0.1012,"hour":0.1012,"burst":0.0927,"kind":"run","peak":29.68,"btc":"up"}
+{"id":"RARE|vr|1797798600000|1","t":1797798600000,"close":1797799500000,"seen":1797819478691,"coin":"RARE","dir":1,"gain":0.0547,"hour":0.0547,"burst":0.0547,"kind":"run","peak":9.99,"btc":"up","backfill":true}

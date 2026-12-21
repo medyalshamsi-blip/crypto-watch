@@ -1,0 +1,7 @@
+{"id":"CGPT|ping|1797811200000","coin":"CGPT","wl":true,"type":"ping","t":1797811200000,"price":0.01049,"r":0.0077,"vm":7.23,"buy":0.368,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1797819478691}
+{"id":"CGPT|ping-result|1797811200000","coin":"CGPT","wl":true,"type":"ping-result","t":1797811200000,"of":"CGPT|ping|1797811200000","spikeAt":null,"maxUp":0.001,"seen":1797819478691}
+{"id":"NIGHT|warn-simple|1797811200000","coin":"NIGHT","type":"warn-simple","t":1797811200000,"lv":0.04204,"dist":0.573,"seen":1797819478691}
+{"id":"RESOLV|exit|1797812100000","coin":"RESOLV","type":"exit","t":1797812100000,"of":"RESOLV|entry|1797804900000","why":"stop","px":0.01059025317968212,"r":-1,"r2":-1,"plain":true,"paper":false,"seen":1797819478691}
+{"id":"NOT|ping|1797813000000","coin":"NOT","wl":true,"type":"ping","t":1797813000000,"price":0.000283,"r":0.0143,"vm":3.52,"buy":0.829,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1797819478691}
+{"id":"NOT|ping-result|1797813000000","coin":"NOT","wl":true,"type":"ping-result","t":1797813000000,"of":"NOT|ping|1797813000000","spikeAt":1797814800000,"maxUp":0.0353,"seen":1797819478691}
+{"id":"NOT|spike5|1797814800000","coin":"NOT","wl":true,"type":"spike5","t":1797814800000,"gain":0.0504,"seen":1797819478691}
