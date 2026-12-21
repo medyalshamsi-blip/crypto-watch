@@ -205,3 +205,10 @@
 {"id":"C|breakout|1797785100000","coin":"C","type":"breakout","t":1797785100000,"lv":0.0521,"close":0.0529,"vm":57.78,"tb":0.632,"atr4":0.0010782493473330062,"simpleAt":null,"fullAt":null,"seen":1797843988462}
 {"id":"C|breakout-result|1797785100000","coin":"C","type":"breakout-result","t":1797785100000,"of":"C|breakout|1797785100000","spike":true,"spikeAt":1797786000000,"retest":"failed","seen":1797843988462}
 {"id":"C|retest-fail|1797786000000","coin":"C","type":"retest-fail","t":1797786000000,"of":"C|breakout|1797785100000","lv":0.0521,"seen":1797843988462}
+{"id":"SOL|breakout-result|1797772500000","coin":"SOL","wl":true,"type":"breakout-result","t":1797772500000,"of":"SOL|breakout|1797772500000","spike":false,"spikeAt":null,"retest":"failed","seen":1797880221220}
+{"id":"DOGE|breakout-result|1797772500000","coin":"DOGE","wl":true,"type":"breakout-result","t":1797772500000,"of":"DOGE|breakout|1797772500000","spike":false,"spikeAt":null,"retest":"failed","seen":1797880221220}
+{"id":"DOT|breakout-result|1797773400000","coin":"DOT","wl":true,"type":"breakout-result","t":1797773400000,"of":"DOT|breakout|1797773400000","spike":false,"spikeAt":null,"retest":"failed","seen":1797880221220}
+{"id":"UNI|breakout-result|1797774300000","coin":"UNI","type":"breakout-result","t":1797774300000,"of":"UNI|breakout|1797774300000","spike":false,"spikeAt":null,"retest":"failed","seen":1797880221220}
+{"id":"牛来|breakout-result|1797784200000","coin":"牛来","type":"breakout-result","t":1797784200000,"of":"牛来|breakout|1797784200000","spike":false,"spikeAt":null,"retest":"retest","seen":1797880221220}
+{"id":"CATI|warn-simple|1797793200000","coin":"CATI","type":"warn-simple","t":1797793200000,"lv":0.03689,"dist":0.976,"seen":1797880221220}
+{"id":"ARPA|warn-simple|1797802200000","coin":"ARPA","type":"warn-simple","t":1797802200000,"lv":0.00705,"dist":0.241,"seen":1797880221220}

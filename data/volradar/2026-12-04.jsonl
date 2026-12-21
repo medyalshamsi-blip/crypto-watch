@@ -135,3 +135,6 @@
 {"id":"C|vr|1796387400000|-1","t":1796387400000,"close":1796388300000,"seen":1797843988462,"coin":"C","dir":-1,"gain":0.0667,"hour":0.0667,"burst":0.0667,"kind":"run","peak":5.25,"btc":"unknown","backfill":true}
 {"id":"BIGTIME|vr|1796398200000|-1","t":1796398200000,"close":1796399100000,"seen":1797843988462,"coin":"BIGTIME","dir":-1,"gain":0.0522,"hour":0.0522,"burst":0.0522,"kind":"run","peak":2.63,"btc":"unknown","backfill":true}
 {"id":"ZK|vr|1796424300000|-1","t":1796424300000,"close":1796425200000,"seen":1797843988462,"coin":"ZK","dir":-1,"gain":0.0938,"hour":0.0938,"burst":0.0921,"kind":"run","peak":3.36,"btc":"unknown","backfill":true}
+{"id":"HUMA|vr|1796424300000|-1","t":1796424300000,"close":1796425200000,"seen":1797880221220,"coin":"HUMA","dir":-1,"gain":0.095,"hour":0.0865,"burst":0.095,"kind":"run","peak":5,"btc":"unknown","backfill":true}
+{"id":"FOGO|vr|1796424300000|-1","t":1796424300000,"close":1796425200000,"seen":1797880221220,"coin":"FOGO","dir":-1,"gain":0.1364,"hour":0.1364,"burst":0.1231,"kind":"run","peak":12.45,"btc":"unknown","backfill":true}
+{"id":"TWT|vr|1796424300000|-1","t":1796424300000,"close":1796425200000,"seen":1797880221220,"coin":"TWT","dir":-1,"gain":0.1162,"hour":0.1162,"burst":0.1032,"kind":"run","peak":14.76,"btc":"unknown","backfill":true}
