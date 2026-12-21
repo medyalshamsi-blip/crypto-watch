@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-21T08:50:03.512Z",
+ "heartbeat": "2026-12-21T18:54:42.820Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,33 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-21T18:54:42.820Z",
+   "focus": false,
+   "key": "FET|touch-down|2026-12-21",
+   "coin": "FET",
+   "type": "touch-down",
+   "text": "FET dipped below the bear trigger 0.07830 today (low 0.07730) and is back above it (now 0.07880); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-21T18:54:42.820Z",
+   "focus": false,
+   "key": "IO|touch-down|2026-12-21",
+   "coin": "IO",
+   "type": "touch-down",
+   "text": "IO dipped below the bear trigger 0.06580 today (low 0.06570) and is back above it (now 0.06610); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-21T18:54:42.820Z",
+   "focus": false,
+   "key": "SAHARA|touch-up|2026-12-21",
+   "coin": "SAHARA",
+   "type": "touch-up",
+   "text": "SAHARA pushed above the bull trigger 0.003840 today (high 0.004390) and is back below it (now 0.003710); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-21T01:33:20.866Z",
    "focus": false,
@@ -2681,33 +2708,6 @@
    "type": "spike",
    "text": "NEWT daily volume 2.3× its 20-day average on 2026-12-11, 53% taker buys, green candle; not bullish yet",
    "strong": false
-  },
-  {
-   "at": "2026-12-12T04:10:42.566Z",
-   "focus": false,
-   "key": "MAGIC|brk-up|2026-12-11",
-   "coin": "MAGIC",
-   "type": "brk-up",
-   "text": "MAGIC daily breakout up through a support / resistance area on 2026-12-11, on low volume",
-   "strong": false
-  },
-  {
-   "at": "2026-12-11T11:09:59.735Z",
-   "focus": false,
-   "key": "FET|close-down|2026-12-10",
-   "coin": "FET",
-   "type": "close-down",
-   "text": "FET closed 2026-12-10 at 0.08640, below the bear trigger 0.08670",
-   "strong": true
-  },
-  {
-   "at": "2026-12-11T11:09:59.735Z",
-   "focus": true,
-   "key": "ETH|brk-down|2026-12-10",
-   "coin": "ETH",
-   "type": "brk-down",
-   "text": "ETH daily breakout down through a support / resistance area on 2026-12-10, on low volume",
-   "strong": false
   }
  ],
  "fired": {
@@ -3062,7 +3062,10 @@
   "ONDO|touch-down|2026-12-21": 1797816800866,
   "ONDO|spike|2026-12-20": 1797816800866,
   "ONDO|struct-down|2026-12-20": 1797816800866,
-  "ONDO|brk-down|2026-12-20": 1797816800866
+  "ONDO|brk-down|2026-12-20": 1797816800866,
+  "FET|touch-down|2026-12-21": 1797879282820,
+  "IO|touch-down|2026-12-21": 1797879282820,
+  "SAHARA|touch-up|2026-12-21": 1797879282820
  },
- "lastSuccess": "2026-12-21T08:50:03.512Z"
+ "lastSuccess": "2026-12-21T18:54:42.820Z"
 }
