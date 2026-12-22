@@ -22,3 +22,13 @@
 {"id":"EUL|vr|1797953400000|-1","t":1797953400000,"close":1797954300000,"seen":1797958572441,"coin":"EUL","dir":-1,"gain":0.0814,"hour":0.0814,"burst":0.0814,"kind":"run","peak":29.92,"btc":"down"}
 {"id":"STRK|vr|1797954300000|1","t":1797954300000,"close":1797955200000,"seen":1797958572441,"coin":"STRK","dir":1,"gain":0.0726,"hour":0.0677,"burst":0.0726,"kind":"run","peak":2.75,"btc":"down"}
 {"id":"FRAX|vr|1797954300000|1","t":1797954300000,"close":1797955200000,"seen":1797958572441,"coin":"FRAX","dir":1,"gain":0.0626,"hour":0.0626,"burst":0.0567,"kind":"run","peak":4.69,"btc":"down"}
+{"id":"GALA|vr|1797957900000|-1","t":1797957900000,"close":1797958800000,"seen":1797977276623,"coin":"GALA","dir":-1,"gain":0.0709,"hour":0.0709,"burst":0.0544,"kind":"run","peak":11.41,"btc":"down","backfill":true}
+{"id":"RESOLV|vr|1797960600000|1","t":1797960600000,"close":1797961500000,"seen":1797977276623,"coin":"RESOLV","dir":1,"gain":0.1145,"hour":0.1145,"burst":0.1145,"kind":"run","peak":9.83,"btc":"down","backfill":true}
+{"id":"BANK|vr|1797966900000|1","t":1797966900000,"close":1797967800000,"seen":1797977276623,"coin":"BANK","dir":1,"gain":0.1159,"hour":0.1,"burst":0.1159,"kind":"run","peak":4.53,"btc":"down"}
+{"id":"ZEC|vr|1797968700000|1","t":1797968700000,"close":1797969600000,"seen":1797977276623,"coin":"ZEC","wl":true,"dir":1,"gain":0.1024,"hour":0.1024,"burst":0.0998,"kind":"run","peak":3.94,"btc":"down"}
+{"id":"HOME|vr|1797969600000|1","t":1797969600000,"close":1797970500000,"seen":1797977276623,"coin":"HOME","dir":1,"gain":0.1093,"hour":0.1093,"burst":0.1093,"kind":"one","peak":3.23,"btc":"down"}
+{"id":"FORM|vr|1797970500000|1","t":1797970500000,"close":1797971400000,"seen":1797977276623,"coin":"FORM","dir":1,"gain":0.0604,"hour":0.0521,"burst":0.0604,"kind":"run","peak":3.22,"btc":"down"}
+{"id":"STRK|vr|1797971400000|1","t":1797971400000,"close":1797972300000,"seen":1797977276623,"coin":"STRK","dir":1,"gain":0.0682,"hour":0.0682,"burst":0.0682,"kind":"run","peak":5.45,"btc":"down"}
+{"id":"FRAX|vr|1797971400000|1","t":1797971400000,"close":1797972300000,"seen":1797977276623,"coin":"FRAX","dir":1,"gain":0.0889,"hour":0.0889,"burst":0.0889,"kind":"run","peak":5.76,"btc":"down"}
+{"id":"TOWNS|vr|1797975000000|1","t":1797975000000,"close":1797975900000,"seen":1797977276623,"coin":"TOWNS","dir":1,"gain":0.3477,"hour":0.3477,"burst":0.3477,"kind":"run","peak":39.14,"btc":"down"}
+{"id":"牛来|vr|1797975900000|1","t":1797975900000,"close":1797976800000,"seen":1797977276623,"coin":"牛来","dir":1,"gain":0.0655,"hour":0.0655,"burst":0.0546,"kind":"run","peak":4.28,"btc":"down"}
