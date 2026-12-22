@@ -130,7 +130,7 @@ const LN = (() => {
     return out;
   }
   // BTC dominance (percentage points) and total market cap (%) over the UTC day before each date, from today's coin supplies and Binance daily closes.
-  // coins: [{ btc, sup, t: [day opens], c: [closes] }], stable: dollars held in stablecoins (taken as unchanged). shortcut: about 100 coins and today's supplies stand in for CoinMarketCap's totals
+  // coins: [{ btc, sup, t: [day opens], c: [closes] }], stable: dollars held in stablecoins (taken as unchanged). shortcut: about 50 large coins and today's supplies stand in for CoinMarketCap's totals
   function macro(coins, stable, days) {
     const out = {}, close = (x, d) => { const i = x.t.indexOf(d); return i < 0 ? NaN : x.c[i]; };
     for (const D of days) {

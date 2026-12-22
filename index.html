@@ -573,7 +573,7 @@ tr.hit{background:var(--upbg)}
       <li><b>Confirmation:</b> within an hour, a strong 15m candle closes back past the edge.</li>
       <li><b>Checks:</b> at least 4 of 6 core checks, plus 2 of 4 context checks for shorts or 3 of 4 for longs.</li>
       <li><b>Trade:</b> enter at the next 15m open, stop at the sweep plus a quarter of the hourly ATR, target 0.75R, out at the New York open.</li></ol>
-      <p class="note">Dominance and total market cap come from about 100 coins (CoinGecko supplies and Binance closes). Tokyo, London and New York holidays are built in to the end of 2027. Not financial advice.</p></section></div>
+      <p class="note">Dominance and total market cap come from about 50 large coins (CoinGecko supplies and Binance closes). Tokyo, London and New York holidays are built in to the end of 2027. Not financial advice.</p></section></div>
 </div></section>
 </div>
 <div id="p-chart" class="tabp" role="tabpanel" aria-labelledby="tab-chart" hidden>
@@ -2733,7 +2733,7 @@ const LN = (() => {
     return out;
   }
   // BTC dominance (percentage points) and total market cap (%) over the UTC day before each date, from today's coin supplies and Binance daily closes.
-  // coins: [{ btc, sup, t: [day opens], c: [closes] }], stable: dollars held in stablecoins (taken as unchanged). shortcut: about 100 coins and today's supplies stand in for CoinMarketCap's totals
+  // coins: [{ btc, sup, t: [day opens], c: [closes] }], stable: dollars held in stablecoins (taken as unchanged). shortcut: about 50 large coins and today's supplies stand in for CoinMarketCap's totals
   function macro(coins, stable, days) {
     const out = {}, close = (x, d) => { const i = x.t.indexOf(d); return i < 0 ? NaN : x.c[i]; };
     for (const D of days) {
