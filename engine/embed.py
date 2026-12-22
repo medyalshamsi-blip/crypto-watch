@@ -5,7 +5,7 @@ import re, sys, json, pathlib
 root = pathlib.Path(__file__).resolve().parent.parent
 page = root / 'index.html'
 html = page.read_text(encoding='utf-8')
-MODULES = ['volradar', 'bookradar', 'spike-radar2']
+MODULES = ['volradar', 'bookradar', 'spike-radar2', 'london', 'futures']
 for name in MODULES:
     src = (root / 'engine' / f'{name}.js').read_text(encoding='utf-8')
     if name == 'spike-radar2':        # not an IIFE: wrap it so its short names (hm, DAY...) stay private, and add its rules file as SR2_CFG

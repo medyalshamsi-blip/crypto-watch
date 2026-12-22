@@ -321,6 +321,21 @@ tr.hit{background:var(--upbg)}
 .cfbox li{padding:5px 0;border-top:1px solid var(--grid);line-height:2}.cfbox li:first-child{border-top:0}.cfg .lnk{font-weight:700}
 .banner.cfalert{border-color:var(--up);background:var(--upbg);justify-content:space-between}
 .card.full{grid-column:1/-1}
+/* round 17: London tab, liquidation heat map, futures calculator */
+.ldwrap{display:flex;flex-direction:column;gap:16px}.ldwrap h3{margin:0;font-size:17px}.ldwrap p{margin:6px 0}.ldwrap>*{min-width:0}
+.ldmain{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;align-items:start}@media (max-width:1280px){.ldmain{grid-template-columns:minmax(0,1fr)}}
+.ldbig .tiles{margin:10px 0;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.ldbig summary{cursor:pointer;min-height:32px}
+.ldsvg{width:100%;height:auto;display:block;margin:8px 0}.ldsvg text{font:12px inherit;font-size:12px;fill:var(--ink2)}.ldsvg text.ldsw{fill:var(--orange);font-weight:600}
+.ldg{font-size:24px;font-weight:600;line-height:1.2}.ldday{display:flex;align-items:center;gap:8px}.ldday select{width:auto;min-height:36px}
+.ldnear{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:6px 16px;font-size:14px}.ldnear small{color:var(--ink3)}
+.ldpr{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--ink2)}.ldbar{height:8px;border-radius:999px;background:var(--soft);overflow:hidden}.ldbar i{display:block;height:100%;background:var(--blue)}
+.ldrules ol{margin:8px 0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:14px}
+.lqbox{position:relative;margin-top:10px}.lqbox canvas{display:block;width:100%;height:380px}@media (max-width:600px){.lqbox canvas{height:300px}}
+.lqleg{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink2);margin:6px 0}.lqleg i{width:90px;height:10px;border-radius:3px;border:1px solid var(--grid);background:linear-gradient(90deg,transparent,var(--orange))}
+.lqtwo{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 24px}.lqtwo ul{list-style:none;margin:4px 0;padding:0;font-size:14px}.lqtwo li{padding:4px 0;border-bottom:1px solid var(--grid)}.lqtwo h4{margin:6px 0 0}#mxLiq a.btn{display:inline-flex;align-items:center;text-decoration:none;align-self:end}
+.sidecol{display:flex;flex-direction:column;gap:16px;min-width:0}#futCalc h3{margin:0;font-size:17px}#futCalc .fcm{margin:10px 0}
+.fcsegs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}.fcl{display:grid;grid-template-columns:1fr 84px;gap:10px;align-items:center}.fcl input[type=range]{padding:0;border:0;background:transparent;accent-color:var(--blue)}.fcq{display:grid;grid-template-columns:1fr 96px;gap:6px}
+#futCalc .form{grid-template-columns:1fr 1fr;margin:10px 0}#futCalc .form label:has(.fcq){grid-column:1/-1}.fcrows{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;font-size:13px;color:var(--ink2);margin-bottom:8px}#fcOut{margin-top:12px}.fcw{font-size:14px;margin:8px 0;padding:8px 10px;border-radius:8px;background:var(--hl)}
 </style>
 </head>
 <body>
@@ -342,6 +357,7 @@ tr.hit{background:var(--upbg)}
     <button role="tab" id="tab-market" data-tab="market" aria-controls="p-market">Market</button>
     <button role="tab" id="tab-watchlist" data-tab="watchlist" aria-controls="p-watchlist">Watchlist</button>
     <button role="tab" id="tab-radar" data-tab="radar" aria-controls="p-radar">Radar</button>
+    <button role="tab" id="tab-london" data-tab="london" aria-controls="p-london">London</button>
     <button role="tab" id="tab-test" data-tab="test" aria-controls="p-test">Test</button>
     <button role="tab" id="tab-chart" data-tab="chart" aria-controls="p-chart">Chart</button>
     <button role="tab" id="tab-portfolio" data-tab="portfolio" aria-controls="p-portfolio">Portfolio</button>
@@ -382,6 +398,7 @@ tr.hit{background:var(--upbg)}
   <div class="head"><h2>Market charts</h2><p class="note" id="mxStatus"></p></div>
   <div class="mx2"><div class="card" id="mxCap"></div><div class="card" id="mxAlt"></div></div>
   <div class="card mxgap" id="mxFlow"></div>
+  <div class="card mxgap" id="mxLiq"></div>
   <div class="card mxgap" id="mxCo"></div>
   <div class="card mxgap" id="mxPi"></div>
   <div class="card mxgap" id="mxRb"></div>
@@ -539,6 +556,26 @@ tr.hit{background:var(--upbg)}
     <div id="smOut"></div>
   </section>
 </div>
+<div id="p-london" class="tabp" role="tabpanel" aria-labelledby="tab-london" hidden>
+<section class="band"><div class="wrap ldwrap">
+  <div class="head"><h2>London reversal radar</h2><div class="tools rdtools" style="margin:0"><label>Coins <select id="ldUni"><option value="all">All Binance perpetuals</option><option value="watch">My watchlist</option></select></label><button class="btn" id="ldGo" type="button">Scan now</button></div></div>
+  <p class="note" id="ldStatus" role="status"></p>
+  <section class="card" id="ldBig"></section>
+  <div class="two"><section class="card" id="ldClock"></section><section class="card" id="ldGate"></section></div>
+  <div class="tiles" id="ldTiles"></div>
+  <section class="card" id="ldNear" hidden></section>
+  <div class="ldmain"><section class="card" id="ldSig"></section><section class="card" id="ldTrade"></section></div>
+  <div class="two"><section class="card" id="ldScore"></section>
+    <section class="card ldrules"><h3>Rules (V5, frozen)</h3><ol>
+      <li><b>Gate:</b> BTC's previous daily candle sets the side. Red means shorts only, green longs only.</li>
+      <li><b>Range:</b> the Tokyo high and low, 04:00 to 10:30 UAE time.</li>
+      <li><b>Sweep:</b> in London's first two hours a 1H candle pokes out of one side of the range and closes back inside, on at least 1.25× volume, with takers at least 55% on the trade's side and the right side of London VWAP. Only the first sweep of each side counts.</li>
+      <li><b>Confirmation:</b> within an hour, a strong 15m candle closes back past the edge.</li>
+      <li><b>Checks:</b> at least 4 of 6 core checks, plus 2 of 4 context checks for shorts or 3 of 4 for longs.</li>
+      <li><b>Trade:</b> enter at the next 15m open, stop at the sweep plus a quarter of the hourly ATR, target 0.75R, out at the New York open.</li></ol>
+      <p class="note">Dominance and total market cap come from about 100 coins (CoinGecko supplies and Binance closes). Tokyo, London and New York holidays are built in to the end of 2027. Not financial advice.</p></section></div>
+</div></section>
+</div>
 <div id="p-chart" class="tabp" role="tabpanel" aria-labelledby="tab-chart" hidden>
 <section class="band"><div class="wrap detail">
   <div id="chartCard" class="card">
@@ -560,7 +597,8 @@ tr.hit{background:var(--upbg)}
     <div id="tvChart" class="chart tv" hidden></div>
     <p class="note" id="chartNote"></p>
   </div>
-  <aside class="card side" id="side"><p class="note">Pick a coin.</p></aside>
+  <div class="sidecol"><section class="card" id="futCalc" aria-label="Futures calculator"></section>
+  <aside class="card side" id="side"><p class="note">Pick a coin.</p></aside></div>
 </div></section>
 
 <section class="band"><div class="wrap"><div id="intraCard" class="card">
@@ -2562,6 +2600,198 @@ return { M15, H1, DAY, LABELS, OUT, TAGS, buildGrid, analyseCoin, outcomesAt, gr
 const SR2_CFG = {"about":"15-minute volume-spike radar (Watch, Priority, Notification, Retest, Fade). Every number below can be changed; push the file and the GitHub job reruns the replay on the cached candles. Paper only, not financial advice.","period":{"analysisFrom":"2026-05-01T00:00:00Z","split":"2026-09-01T00:00:00Z"},"rules":{"baselineSlots":20,"baselineMaxAgeDays":90,"minBaselineUSDT":0,"watchMult":3,"lateSpikeReturn":0.05,"priorityLookback":8,"priorityWindowAfterWatch":4,"closeInTopShare":0.35,"rsiPeriod":14,"rsiMin":50,"macd":[12,26,9],"macdHistMin":0,"h1Filter":true,"h1Rule":"latestClosed","h1MinBars":100,"stageWindow":4,"newPriorityWhilePending":"ignore"},"outcomes":{"gain":0.05,"horizon":4},"sessions":{"tokyoLunch":"inside","vwapInOverlap":"ny","excludeEarlyCloseFromBaseline":true,"hours":{"TSE":{"tz":"Asia/Tokyo","open":"09:00","close":"15:30","lunch":["11:30","12:30"]},"LSE":{"tz":"Europe/London","open":"08:00","close":"16:30"},"NYSE":{"tz":"America/New_York","open":"09:30","close":"16:00"}},"holidays":{"TSE":["2026-01-01","2026-01-02","2026-01-03","2026-01-12","2026-02-11","2026-02-23","2026-03-20","2026-04-29","2026-05-03","2026-05-04","2026-05-05","2026-05-06","2026-07-20","2026-08-11","2026-09-21","2026-09-22","2026-09-23","2026-10-12","2026-11-03","2026-11-23","2026-12-31"],"LSE":["2026-01-01","2026-04-03","2026-04-06","2026-05-04","2026-05-25","2026-08-31","2026-12-25","2026-12-28"],"NYSE":["2026-01-01","2026-01-19","2026-02-16","2026-04-03","2026-05-25","2026-06-19","2026-07-03","2026-09-07","2026-11-26","2026-12-25"]},"earlyClose":{"LSE":{"2026-12-24":"12:30","2026-12-31":"12:30"},"NYSE":{"2026-11-27":"13:00","2026-12-24":"13:00"}},"calendarSources":"TSE: jpx.co.jp market holidays page (checked). NYSE: nyse.com hours-calendars (checked). LSE: londonstockexchange.com half days 24 and 31 Dec and 25/28 Dec closures, 31 Aug bank holiday (checked); 1 Jan, 3 Apr, 6 Apr, 4 May, 25 May from public calendars (not checked against the exchange page)."},"report":{"withoutMostActive":[2,3],"baselineBucketsUSDT":[10000,50000,250000],"withoutCoins":["MUBARAK","INIT"]},"variants":[{"name":"as written"},{"name":"cleaned","dedupeCandles":4,"excludeLateFromNotification":true,"rules":{"minBaselineUSDT":10000,"h1Rule":"beforeOpen"}},{"name":"no 1H filter","rules":{"h1Filter":false}},{"name":"1H bar before the candle opens","rules":{"h1Rule":"beforeOpen"}},{"name":"Watch 2x","rules":{"watchMult":2}},{"name":"Watch 5x","rules":{"watchMult":5}},{"name":"RSI 40","rules":{"rsiMin":40}},{"name":"Priority lookback 4","rules":{"priorityLookback":4}},{"name":"close in top 20%","rules":{"closeInTopShare":0.2}},{"name":"baseline 10 slots","rules":{"baselineSlots":10}}]};
 // <</engine:spike-radar2>>
 
+// <<engine:london>> generated by engine/embed.py from engine/london.js: edit that file, then run the script
+'use strict';
+// London reversal radar (V5, frozen 22 Dec 2026) and the 4H big-candle rule. Pure functions on Binance USDT-M perpetual candles:
+// no network, no clock (the caller passes `now`), so the page and the tests run the same rules. Copied into index.html by embed.py.
+// Rules and evidence: project docs london-v5-combined-2026-12-21.md and btc-mtf-all-coins-2026-12-22.md. Paper only.
+const LN = (() => {
+  const H = 36e5, DAY = 864e5, Q = 9e5;
+  const RULE = { vol: 1.25, taker: .55, bars: 4, body: .5, loc: .25, pad: .25, R: .75, fee: .0005, slip: .0005, core: 4 };
+  const TIE = 1 - 1e-9;                     // an exact tie passes, whatever the rounding of the decimals
+  // cash-market closures that fall on weekdays (JPX, London Stock Exchange, NYSE). shortcut: lists end with 2027, extend them before Jan 2028
+  const HOL = {
+    tokyo: '2026-11-03 2026-11-23 2026-12-31 2027-01-01 2027-01-11 2027-02-11 2027-02-23 2027-03-22 2027-04-29 2027-05-03 2027-05-04 2027-05-05 2027-07-19 2027-08-11 2027-09-20 2027-09-23 2027-10-11 2027-11-03 2027-11-23 2027-12-31',
+    london: '2026-12-25 2026-12-28 2027-01-01 2027-03-26 2027-03-29 2027-05-03 2027-05-31 2027-08-30 2027-12-27 2027-12-28',
+    ny: '2026-11-26 2026-11-27 2026-12-24 2026-12-25 2027-01-01 2027-01-18 2027-02-15 2027-03-26 2027-05-31 2027-06-18 2027-07-05 2027-09-06 2027-11-25 2027-11-26 2027-12-24',   // closed or closing early
+  };
+  const med = a => { const s = a.slice().sort((x, y) => x - y), m = s.length >> 1; return !s.length ? NaN : s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+  const ema = (c, n) => { const o = [], a = 2 / (n + 1); c.forEach((x, i) => o.push(i ? a * x + (1 - a) * o[i - 1] : x)); return o; };
+  function utc(tz, iso, hour) {             // a wall-clock hour in a time zone, as UTC ms (daylight saving handled)
+    const g = Date.parse(iso + 'T00:00:00Z') + hour * H, off = t => { const p = {}; for (const x of new Intl.DateTimeFormat('en-US', { timeZone: tz, hourCycle: 'h23', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric' }).formatToParts(new Date(t))) p[x.type] = +x.value; return Date.UTC(p.year, p.month - 1, p.day, p.hour % 24, p.minute) - Math.floor(t / 6e4) * 6e4; };
+    return g - off(g - off(g));
+  }
+  function sessions(day) {                  // day = 00:00 UTC, which is 09:00 in Tokyo
+    const iso = new Date(day).toISOString().slice(0, 10), wd = new Date(day).getUTCDay(), lon = utc('Europe/London', iso, 8), us = !HOL.ny.includes(iso);
+    return { iso, day, open: wd > 0 && wd < 6 && !HOL.tokyo.includes(iso) && !HOL.london.includes(iso), tk1: day + 6.5 * H, lon, h1: lon + H, h2: lon + 2 * H, last: lon + 3 * H, exit: us ? utc('America/New_York', iso, 9.5) : utc('Europe/London', iso, 16.5), us };
+  }
+  const parse = a => { const d = { t: [], o: [], h: [], l: [], c: [], b: [], q: [], k: [] }; for (const x of a) { d.t.push(+x[0]); d.o.push(+x[1]); d.h.push(+x[2]); d.l.push(+x[3]); d.c.push(+x[4]); d.b.push(+x[5]); d.q.push(+x[7]); d.k.push(+x[10]); } return d; };
+  const at = (d, t) => { let lo = 0, hi = d.t.length; while (lo < hi) { const m = (lo + hi) >> 1; if (d.t[m] < t) lo = m + 1; else hi = m; } return lo; };   // first bar opening at or after t
+  function merge(d, t0, t1, step) {         // one candle out of the bars in [t0, t1); null when a bar is missing
+    const a = at(d, t0), b = at(d, t1); if (b - a !== Math.round((t1 - t0) / step)) return null;
+    let h = -Infinity, l = Infinity, base = 0, q = 0, k = 0; for (let i = a; i < b; i++) { h = Math.max(h, d.h[i]); l = Math.min(l, d.l[i]); base += d.b[i]; q += d.q[i]; k += d.k[i]; }
+    return { t: t0, o: d.o[a], h, l, c: d.c[b - 1], b: base, q, k };
+  }
+  function range(d30, s) { const r = merge(d30, s.day, s.tk1, H / 2); return r && { hi: r.h, lo: r.l, mid: (r.h + r.l) / 2, open: r.o }; }
+  // the two London hours: every candle that pokes out of one Tokyo edge and closes back inside, and whether volume, takers and VWAP agree
+  function sweeps(d30, s, tk, now) {
+    const out = []; if (!tk) return out;
+    for (let j = 0; j < 2; j++) {
+      const t0 = s.lon + j * H; if (now < t0 + H) break;
+      const x = merge(d30, t0, t0 + H, H / 2), day = merge(d30, s.lon, t0 + H, H / 2); if (!x) continue;
+      const up = x.h > tk.hi, dn = x.l < tk.lo; if (up === dn || !(x.c < tk.hi && x.c > tk.lo)) continue;
+      const side = up ? -1 : 1, prev = []; for (let i = 1; i <= 20; i++) { const p = merge(d30, t0 - i * H, t0 - (i - 1) * H, H / 2); if (p) prev.push(p.q); }
+      if (prev.length < 20) continue;
+      const rvol = x.q / med(prev), taker = side > 0 ? x.k / x.q : 1 - x.k / x.q, vwap = day.q / day.b;
+      const why = rvol < RULE.vol ? 'volume ' + rvol.toFixed(2) + '×' : taker < RULE.taker ? 'takers ' + Math.round(taker * 100) + '%' : (x.c - vwap) * side <= 0 ? 'wrong side of VWAP' : '';
+      out.push({ side, j, t: t0, ext: side > 0 ? x.l : x.h, bar: x, rvol, taker, vwap, ok: !why, why });
+    }
+    return out;
+  }
+  const first = (ws, side) => { const w = ws.find(q => q.side === side); return w && w.ok ? w : null; };   // only the first sweep of a side counts: a weak one uses up the attempt
+  function confirm(d15, s, tk, w, now) {    // the first directional close back inside, within four 15m candles
+    const edge = w.side > 0 ? tk.lo : tk.hi, S = w.side;
+    for (let i = 0; i < RULE.bars; i++) {
+      const t = w.t + H + i * Q, n = at(d15, t); if (t + Q > now || d15.t[n] !== t) return { st: 'swept', left: RULE.bars - i };
+      if (S > 0 ? d15.l[n] < w.ext : d15.h[n] > w.ext) return { st: 'cancelled', why: 'sweep level broken', t: t + Q };
+      const v = merge(d15, s.lon, t + Q, Q), vw = v && v.q / v.b, o = d15.o[n], c = d15.c[n];
+      if (!v || (c - o) * S <= 0 || (c - edge) * S <= 0 || (c - vw) * S <= 0) continue;
+      const r = d15.h[n] - d15.l[n], pr = []; for (let k = n - 20; k < n; k++) if (k >= 0) pr.push(d15.h[k] - d15.l[k]);
+      const strong = Math.abs(c - o) >= RULE.body * med(pr) * TIE && (S > 0 ? c - d15.l[n] : d15.h[n] - c) >= (1 - RULE.loc) * r * TIE;
+      return { st: strong ? 'confirmed' : 'weak', why: strong ? '' : 'weak confirmation candle', t: t + Q, c, vwap: vw };
+    }
+    return { st: 'none', why: 'no confirmation in an hour', t: w.t + H + RULE.bars * Q };
+  }
+  function atrAt(h1, i, n = 14) { let a = NaN; const o = []; for (let x = 1; x <= i; x++) { const tr = Math.max(h1.h[x] - h1.l[x], Math.abs(h1.h[x] - h1.c[x - 1]), Math.abs(h1.l[x] - h1.c[x - 1])); a = x < n ? NaN : x === n ? 0 : a; o[x] = tr; if (x === n) { let s = 0; for (let y = 1; y <= n; y++) s += o[y]; a = s / n; } else if (x > n) a = (a * (n - 1) + tr) / n; o['a' + x] = a; } return o; }
+  // six core checks and four context checks; null = no data. x = { h1, h4, d15, d30, oi: [now, 1h ago], fund, dom, cap, btc }
+  function score(x, s, tk, w, cf) {
+    const S = w.side, i = at(x.h1, w.t), A = atrAt(x.h1, i), atr = A['a' + i], out = { atr };
+    const n4 = at(x.h4, w.t + H - 4 * H + 1), c4 = x.h4.c.slice(0, n4);   // 4H candles already closed at the hour close
+    const e50 = ema(c4, 50), e200 = ema(c4, 200), L = c4.length - 1;
+    const p0 = at(x.h1, s.day - DAY), p1 = at(x.h1, s.day), pd = S > 0 ? Math.min(...x.h1.l.slice(p0, p1)) : Math.max(...x.h1.h.slice(p0, p1));
+    const pct = []; for (let k = i - 720; k < i; k++) if (A['a' + k] > 0) pct.push(A['a' + k] / x.h1.c[k]); pct.sort((a, b) => a - b);
+    const cur = atr / x.h1.c[i], rank = pct.filter(v => v <= cur).length / pct.length, flow = merge(x.d15, w.t + H, cf.t, Q), delta = flow ? (2 * flow.k - flow.q) * S : NaN;
+    out.core = [
+      ['4H trend: EMA 50 ' + (S > 0 ? 'above' : 'below') + ' EMA 200', c4.length < 200 ? null : (e50[L] - e200[L]) * S > 0],
+      ['reached the previous day’s ' + (S > 0 ? 'low' : 'high'), p1 - p0 < 24 ? null : (w.ext - pd) * S <= RULE.pad * atr && (w.bar.c - pd) * S > 0],
+      ['normal volatility', pct.length < 700 ? null : rank >= .2 && rank <= .9],
+      [(S > 0 ? 'buyers' : 'sellers') + ' led the confirmation', Number.isFinite(delta) ? delta > 0 : null],
+      ['open interest rose', x.oi ? x.oi[0] > x.oi[1] : null],
+      ['funding not crowded', x.fund == null ? null : S > 0 ? x.fund <= .0001 + 1e-12 : x.fund >= -.0001 - 1e-12]];
+    const hist = []; for (let i = 1; i <= 20; i++) { const d = s.day - i * DAY, r = range(x.d30, { day: d, tk1: d + 6.5 * H }); if (r) hist.push((r.hi - r.lo) / r.open); }   // the last 20 calendar days, weekends included, as in the study
+    const wick = (S > 0 ? Math.min(w.bar.o, w.bar.c) - w.bar.l : w.bar.h - Math.max(w.bar.o, w.bar.c)) / (w.bar.h - w.bar.l);
+    out.ctx = [
+      ['quiet Tokyo range', hist.length < 10 ? null : (tk.hi - tk.lo) / tk.open <= med(hist)],
+      ['long rejection wick', wick >= .25 * TIE && delta > 0],
+      ['BTC dominance agrees', x.dom == null ? null : x.dom * (x.btc ? S : -S) > 0],
+      ['total market cap agrees', x.cap == null ? null : x.cap * S > 0]];
+    out.nCore = out.core.filter(q => q[1]).length; out.nCtx = out.ctx.filter(q => q[1]).length; out.missing = out.core.some(q => q[1] == null);
+    out.need = S > 0 ? 3 : 2; out.pass = !out.missing && out.nCore >= RULE.core && out.nCtx >= out.need;
+    return out;
+  }
+  function plan(S, open, ext, atr) {        // 0.75R after fees and slippage; null when the open is already past the sweep
+    const stop = ext - S * RULE.pad * atr, entry = open * (1 + S * RULE.slip) * (1 + S * RULE.fee), out = (1 - S * RULE.slip) * (1 - S * RULE.fee), risk = S * (entry - stop * out);
+    if (!(risk > 0) || (open - ext) * S <= 0) return null;
+    return { side: S, open, stop, entry, out, risk, target: (entry + S * RULE.R * risk) / out };
+  }
+  const valueR = (p, px) => p.side * (px * p.out - p.entry) / p.risk;
+  function track(d15, p, t0, exit, now) {   // stop first when one candle touches both; the rest is closed at the New York open
+    let px = p.open;
+    for (let n = at(d15, t0); n < d15.t.length && d15.t[n] < exit; n++) {
+      const S = p.side, o = d15.o[n], bad = S > 0 ? d15.l[n] : d15.h[n], good = S > 0 ? d15.h[n] : d15.l[n], done = (st, x) => ({ st, px: x, R: valueR(p, x), t: Math.min(d15.t[n] + Q, now) });
+      if ((o - p.stop) * S <= 0) return done('stop', o);
+      if ((o - p.target) * S >= 0) return done('target', p.target);
+      if ((bad - p.stop) * S <= 0) return done('stop', p.stop);
+      if ((good - p.target) * S >= 0) return done('target', p.target);
+      px = d15.c[n]; if (d15.t[n] + Q >= exit && now >= exit) return done('time', px);
+    }
+    return { st: 'open', px, R: valueR(p, px), t: now };
+  }
+  // ---- the 4H big candle: range 1.5x and volume 2x the 20 before it, body at least half the range. Levels are extensions in its own direction.
+  const EXT = [1.618, 2.618, 4.236];
+  function big4(d, now, path) {             // newest first; path = finer candles for the order of events (else the 4H candles themselves)
+    const n = d.c.length, e = [7, 20, 50].map(k => ema(d.c, k)), out = [];
+    for (let i = n - 1; i >= 60 && out.length < 6; i--) {
+      if (d.t[i] + 4 * H > now) continue;
+      let rg = 0, vq = 0; for (let k = i - 20; k < i; k++) { rg += d.h[k] - d.l[k]; vq += d.q[k]; }
+      const r = d.h[i] - d.l[i], rr = r / (rg / 20), rv = d.q[i] / (vq / 20), S = Math.sign(d.c[i] - d.o[i]);
+      if (!(rr >= 1.5 && rv >= 2 && Math.abs(d.c[i] - d.o[i]) >= .5 * r)) continue;
+      const [a, b, c] = e.map(x => x[i]), stack = a > b && b > c ? 1 : a < b && b < c ? -1 : 0, lv = x => S > 0 ? d.l[i] + x * r : d.h[i] - x * r;
+      const g = { t: d.t[i], end: d.t[i] + 4 * H, side: S, h: d.h[i], l: d.l[i], c: d.c[i], rr, rv, stack, signal: stack === S, start: lv(0), mid: lv(.5), ext: EXT.map(lv), hit: [], st: 'waiting', at: null };
+      const p = path && path.t[0] <= g.end ? path : d; let filled = null; g.cl = 'open';   // cl: the same trade entered at the candle's close instead
+      for (let k = at(p, g.end); k < p.t.length; k++) { if (((S > 0 ? p.l[k] : p.h[k]) - g.start) * S <= 0) { g.cl = 'stopped'; break; } if (((S > 0 ? p.h[k] : p.l[k]) - g.ext[1]) * S >= 0) { g.cl = 'target'; break; } }
+      for (let k = at(p, g.end); k < p.t.length; k++) {
+        const bad = S > 0 ? p.l[k] : p.h[k], good = S > 0 ? p.h[k] : p.l[k], brk = (bad - g.start) * S <= 0;
+        if (filled == null && (bad - g.mid) * S <= 0 && p.t[k] < g.end + DAY && !g.hit.length) { filled = k; g.fillAt = p.t[k]; g.st = 'filled'; }
+        if (brk) { g.st = filled != null ? 'stopped' : 'cancelled'; g.at = p.t[k]; break; }
+        EXT.forEach((_, z) => { if (!g.hit.includes(EXT[z]) && (good - g.ext[z]) * S >= 0) g.hit.push(EXT[z]); });
+        if (filled != null && k > filled && g.hit.includes(2.618)) { g.st = 'target'; g.at = p.t[k]; break; }
+        if (filled == null && (g.hit.length || p.t[k] >= g.end + DAY)) { g.st = g.hit.length ? 'ran without a pullback' : 'expired'; g.at = g.at || p.t[k]; if (g.hit.length === 3) break; }
+      }
+      out.push(g);
+    }
+    return out;
+  }
+  // BTC dominance (percentage points) and total market cap (%) over the UTC day before each date, from today's coin supplies and Binance daily closes.
+  // coins: [{ btc, sup, t: [day opens], c: [closes] }], stable: dollars held in stablecoins (taken as unchanged). shortcut: about 100 coins and today's supplies stand in for CoinMarketCap's totals
+  function macro(coins, stable, days) {
+    const out = {}, close = (x, d) => { const i = x.t.indexOf(d); return i < 0 ? NaN : x.c[i]; };
+    for (const D of days) {
+      let a = stable, b = stable, ba = 0, bb = 0;
+      for (const x of coins) { const p = close(x, D - 2 * DAY) * x.sup, q = close(x, D - DAY) * x.sup; if (!(p > 0 && q > 0)) continue; a += p; b += q; if (x.btc) { ba = p; bb = q; } }
+      if (ba && bb) out[new Date(D).toISOString().slice(0, 10)] = [(bb / b - ba / a) * 100, (b / a - 1) * 100];
+    }
+    return out;
+  }
+  return { RULE, EXT, macro, sessions, parse, at, merge, range, sweeps, first, confirm, score, plan, valueR, track, big4, med, ema };
+})();
+// <</engine:london>>
+
+// <<engine:futures>> generated by engine/embed.py from engine/futures.js: edit that file, then run the script
+'use strict';
+// Futures maths for USDT-M perpetuals: the five modes of Binance's calculator and an estimated liquidation heat map. Pure functions.
+// Formulas: Binance support pages "How to Use the Binance Futures Calculator" and "How to Calculate Liquidation Price of USDS-M Futures Contracts".
+const FU = (() => {
+  // tiers: [[notional cap, maintenance rate %, highest leverage], ...] from data/brackets.json; the maintenance amount follows from them
+  function withCum(tiers) { let cum = 0, pm = 0, floor = 0; return tiers.map(([cap, mmr, lev]) => { cum += floor * (mmr - pm) / 100; pm = mmr; const r = { floor, cap, mmr: mmr / 100, lev, cum }; floor = cap; return r; }); }
+  const maxLev = T => T.length ? T[0].lev : 0;
+  const margin = (q, entry, lev) => q * entry / lev;
+  const pnl = (S, q, entry, exit) => S * (exit - entry) * q;
+  const target = (S, entry, lev, roi) => entry * (1 + S * roi / lev);          // roi 1 = 100%
+  // one-way position. wallet = isolated margin, or the whole futures balance in cross mode with no other position. null = no liquidation price above zero
+  function liq(S, q, entry, wallet, T) {
+    for (const b of T) {                    // the tier has to match the position's size at the liquidation price itself
+      const p = (wallet + b.cum - S * q * entry) / (q * (b.mmr - S)), n = p * q;
+      if (p > 0 && n > b.floor && n <= b.cap) return p;
+    }
+    return null;
+  }
+  function maxOpen(entry, lev, balance, T) { const cap = Math.max(0, ...T.filter(b => b.lev >= lev).map(b => b.cap)), want = balance * lev, n = T.length ? Math.min(want, cap) : want; return { q: n / entry, notional: n, capped: n < want }; }
+  function average(rows) { let q = 0, v = 0; for (const [p, x] of rows) if (p > 0 && x > 0) { q += x; v += p * x; } return q ? { price: v / q, q } : null; }
+
+  // Estimated liquidation map. Every rise in open interest opens as many longs as shorts at that candle's price; each is spread over
+  // assumed leverages and sits at its liquidation price until price trades there. A fall in open interest thins out everything still standing.
+  const MIX = [[10, .3], [25, .3], [50, .25], [100, .15]];
+  function heat(c, oi, mmr, bins = 120, mix = MIX) {   // c: { t, h, l, c }, oi: open interest in coins at the end of each candle
+    const n = c.t.length, last = c.c[n - 1]; let lo = Infinity, hi = -Infinity; for (let i = 0; i < n; i++) { lo = Math.min(lo, c.l[i]); hi = Math.max(hi, c.h[i]); }
+    lo = Math.min(lo, last * .92); hi = Math.max(hi, last * 1.08); lo = Math.max(lo, last * .75); hi = Math.min(hi, last * 1.3);
+    const st = (hi - lo) / bins, cell = new Float32Array(n * bins), L = new Float64Array(bins), S = new Float64Array(bins), bin = p => Math.floor((p - lo) / st);
+    for (let i = 0; i < n; i++) {
+      for (let b = Math.max(0, bin(c.l[i])); b < bins; b++) L[b] = 0;          // longs above the low, and shorts below the high, are gone
+      for (let b = Math.min(bins - 1, bin(c.h[i])); b >= 0; b--) S[b] = 0;
+      const d = i ? oi[i] - oi[i - 1] : 0;
+      if (d < 0 && oi[i - 1] > 0) { const f = oi[i] / oi[i - 1]; for (let b = 0; b < bins; b++) { L[b] *= f; S[b] *= f; } }
+      else if (d > 0) { const p = (c.h[i] + c.l[i] + c.c[i]) / 3; for (const [lev, w] of mix) { const a = bin(p * (1 - 1 / lev + mmr)), z = bin(p * (1 + 1 / lev - mmr)), v = d * p * w; if (a >= 0 && a < bins) L[a] += v; if (z >= 0 && z < bins) S[z] += v; } }
+      for (let b = 0; b < bins; b++) cell[i * bins + b] = L[b] + S[b];
+    }
+    const level = b => lo + (b + .5) * st, top = (A, ok) => { const o = []; for (let b = 0; b < bins; b++) if (ok(b) && A[b] > 0 && A[b] >= Math.max(A[b - 1] || 0, A[b - 2] || 0) && A[b] > Math.max(A[b + 1] || 0, A[b + 2] || 0)) o.push({ p: level(b), usd: A[b] }); return o.sort((x, y) => y.usd - x.usd).slice(0, 3); };   // the three largest separate clusters
+    let up = 0, dn = 0, max = 0; for (let b = 0; b < bins; b++) { if (level(b) > last) up += S[b]; else dn += L[b]; } for (const v of cell) if (v > max) max = v;
+    return { n, bins, lo, hi, st, cell, max, now: Array.from(L, (v, b) => v + S[b]), above: top(S, b => level(b) > last), below: top(L, b => level(b) < last), up, dn, last };
+  }
+  return { withCum, maxLev, margin, pnl, target, liq, maxOpen, average, heat, MIX };
+})();
+// <</engine:futures>>
+
 
 </script>
 <script>
@@ -3273,7 +3503,7 @@ $('#noteCopy').onclick = async () => {
 };
 
 // ---------------------------------------------------------------- tabs and the top strip
-const TABS = ['summary', 'market', 'watchlist', 'radar', 'test', 'chart', 'portfolio', 'notes'];
+const TABS = ['summary', 'market', 'watchlist', 'radar', 'london', 'test', 'chart', 'portfolio', 'notes'];
 let tab = TABS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'summary';     // the Summary opens first
 function setTab(t, push) {
   if (!TABS.includes(t)) t = 'summary';
@@ -4157,7 +4387,7 @@ $('#brief').addEventListener('toggle', e => store.set('briefOpen', e.target.open
 $('#brief').addEventListener('click', e => { const b = e.target.closest('[data-c]'); if (b) { e.preventDefault(); selectCoin(b.dataset.c, true); } });
 function renderAll() {
   const bad = [];
-  for (const [f, name] of [[renderFinding, 'headline'], [renderTiles, 'regime'], [drawCycle, 'cycle clock'], [renderZones, 'buy zones'], [renderStrip, 'top strip'], [renderBrief, 'brief'], [() => { if (mode === 'live' && !MX.asked) mxKick(); renderMx(); updTick(); }, 'market charts'], [() => { if (mode === 'live' && !RD.logAsked) { RD.logAsked = true; loadSetupLog(); setInterval(loadSetupLog, 10 * 60e3); } if ((tab === 'radar' || RD_AUTO()) && mode !== 'init') { if (mode === 'live' && !RD.on && !RD.busy && !RD.err) rdStart(); if (tab === 'radar') renderRadar(); } }, 'radar'], [renderSumTab, 'summary'], [() => { if (tab === 'test') renderTest(); }, 'test radars'], [() => { if (mode === 'live' && !NW.asked) { NW.asked = true; loadNews(); setInterval(loadNews, 5 * 60e3); } renderNews(); }, 'breaking news'], [renderChanges, 'what changed'], [renderGroups, 'coin groups'], [drawBreadth, 'breadth'], [renderHeat, 'heatmap'], [renderAlerts, 'alerts'], [renderAlarms, 'phone alarms'], [renderBoard, 'watchlist'], [renderIntra, 'intraday setups'], [renderJournal, 'signal journal'], [renderSide, 'coin detail'], [renderHold, 'holdings'], [ensureChart, 'chart'], [renderSessClock, 'session clock']])
+  for (const [f, name] of [[renderFinding, 'headline'], [renderTiles, 'regime'], [drawCycle, 'cycle clock'], [renderZones, 'buy zones'], [renderStrip, 'top strip'], [renderBrief, 'brief'], [() => { if (mode === 'live' && !MX.asked) mxKick(); renderMx(); updTick(); }, 'market charts'], [() => { if (mode === 'live' && !RD.logAsked) { RD.logAsked = true; loadSetupLog(); setInterval(loadSetupLog, 10 * 60e3); } if ((tab === 'radar' || RD_AUTO()) && mode !== 'init') { if (mode === 'live' && !RD.on && !RD.busy && !RD.err) rdStart(); if (tab === 'radar') renderRadar(); } }, 'radar'], [renderSumTab, 'summary'], [() => { if (tab === 'test') renderTest(); }, 'test radars'], [() => { if (mode === 'live' && !LD.on) { LD.on = true; setTimeout(ldTick, 12e3); setInterval(ldTick, 10e3); } if (tab === 'london') { if (!LD.asked) { LD.asked = true; ldTick(); } renderLondon(); } }, 'London radar'], [() => { if (tab === 'market') renderLq(); }, 'liquidation heat map'], [() => { if (tab === 'chart') renderCalc(); }, 'futures calculator'], [() => { if (mode === 'live' && !NW.asked) { NW.asked = true; loadNews(); setInterval(loadNews, 5 * 60e3); } renderNews(); }, 'breaking news'], [renderChanges, 'what changed'], [renderGroups, 'coin groups'], [drawBreadth, 'breadth'], [renderHeat, 'heatmap'], [renderAlerts, 'alerts'], [renderAlarms, 'phone alarms'], [renderBoard, 'watchlist'], [renderIntra, 'intraday setups'], [renderJournal, 'signal journal'], [renderSide, 'coin detail'], [renderHold, 'holdings'], [ensureChart, 'chart'], [renderSessClock, 'session clock']])
     try { f(); } catch (e) { console.error(name, e); bad.push(name + ': ' + e.message); }
   $('#problems').innerHTML = bad.length ? `<div class="banner">Display problem in ${esc(bad.join('; '))}. Reload the page; if it stays, tell Claude this line.</div>` : '';
   setTitle();
@@ -4718,13 +4948,13 @@ $('#side').addEventListener('input', e => { if (e.target.id === 'pzE' || e.targe
 // ---------------------------------------------------------------- charts
 let CH = null, chartKey = '', keepRange = null, drawMode = '', drawPend = null, drawRef = null;
 const LAYERS = [['plan', 'Buy and exit ideas', 'b', '--up', 'Plan'], ['fc', 'Forecast, next 6 bars (1H, 15m, 5m)', 'b', '--blue', 'Plan'], ['trig', 'Triggers', 'd', '--up', 'Plan'], ['setups', 'Setups (2R or better)', 'l', '--up', 'Plan'],
-  ['struct', 'BoS / CHoCH', 'l', '--down', 'Structure'], ['swing', 'Swings HH HL LH LL', 'l', '--ink2', 'Structure'], ['range', 'Range, EQ 50%, premium / discount', 'b', '--ink3', 'Structure'], ['tl', 'Trendlines and breaks', 'l', '--down', 'Structure'], ['pat', 'Chart patterns (playbook §8)', 'l', '--orange', 'Structure'],
+  ['struct', 'BoS / CHoCH', 'l', '--down', 'Structure'], ['swing', 'Swings HH HL LH LL', 'l', '--ink2', 'Structure'], ['range', 'Range, EQ 50%, premium / discount', 'b', '--ink3', 'Structure'], ['tl', 'Trendlines and breaks', 'l', '--down', 'Structure'], ['pat', 'Chart patterns (playbook §8)', 'l', '--orange', 'Structure'], ['lon', 'London radar: Tokyo range, sweep, trade (1H, 15m, 5m)', 'b', '--blue', 'Structure'], ['big4', '4H big candle: 50%, 1.618, 2.618, 4.236 (4H and lower)', 'd', '--orange', 'Structure'],
   ['sr', 'Support / resistance areas', 'b', '--violet', 'Levels'], ['eqhl', 'Equal highs / lows (EQH EQL)', 'o', '--ink3', 'Levels'], ['zones', 'Order blocks', 'b', '--up', 'Levels'], ['fib', 'Fib 50–61.8%', 'b', '--blue', 'Levels'], ['buy', 'Buy zones', 'b', '--violet', 'Levels'], ['liq', 'Liquidity (daily scan)', 'o', '--ink3', 'Levels'], ['prior', 'PDH PDL PWH PWL', 'o', '--ink3', 'Levels'], ['avwap', 'Anchored VWAP', 'd', '--ink2', 'Levels'],
   ['brk', 'Price breakouts', 'l', '--up', 'Signals'], ['rsisig', 'RSI signals and divergences', 'l', '--violet', 'Signals'], ['macdsig', 'MACD signals and divergences', 'l', '--blue', 'Signals'], ['spikes', 'Volume spikes', 'b', '--orange', 'Signals'], ['rej', 'Candle rejections at levels (✓ followed through)', 'o', '--violet', 'Signals'],
   ['ema', 'EMAs 20/50/200', 'l', '--blue', 'Base'], ['vol', 'Volume (green up, red down; glowing = spike)', 'b', '--up', 'Base'], ['sess', 'Sessions (1H, 15m, 5m)', 'b', '--violet', 'Base']];
 const LGROUPS = ['Plan', 'Structure', 'Levels', 'Signals', 'Base'];
-const PRESETS = { clean: ['plan', 'fc', 'trig', 'ema', 'vol', 'sess'], structure: ['struct', 'swing', 'range', 'tl', 'pat', 'sr', 'eqhl', 'trig', 'ema', 'vol', 'fc'], signals: ['brk', 'rsisig', 'macdsig', 'tl', 'rej', 'ema', 'vol', 'fc'] };
-const LEAN = ['fib', 'avwap', 'prior', 'liq', 'struct', 'zones', 'swing', 'range', 'tl', 'sr', 'eqhl', 'brk', 'rsisig', 'macdsig'];   // off by default on a phone; one tap turns them on
+const PRESETS = { clean: ['plan', 'fc', 'trig', 'ema', 'vol', 'sess'], structure: ['struct', 'swing', 'range', 'tl', 'pat', 'lon', 'big4', 'sr', 'eqhl', 'trig', 'ema', 'vol', 'fc'], signals: ['brk', 'rsisig', 'macdsig', 'tl', 'rej', 'ema', 'vol', 'fc'] };
+const LEAN = ['lon', 'big4', 'fib', 'avwap', 'prior', 'liq', 'struct', 'zones', 'swing', 'range', 'tl', 'sr', 'eqhl', 'brk', 'rsisig', 'macdsig'];   // off by default on a phone; one tap turns them on
 let layers = Object.assign(Object.fromEntries(LAYERS.map(x => [x[0], !(matchMedia('(max-width: 600px)').matches && LEAN.includes(x[0]))])), store.get('layers', {}));
 if (!('swing' in store.get('layers', {}))) {      // new layers arrived: open on the Structure view rather than everything at once
   const phone = matchMedia('(max-width: 600px)').matches, on = phone ? PRESETS.clean : [...PRESETS.structure, 'plan', 'sess'];
@@ -5329,6 +5559,7 @@ function buildChart() {
       }
     }
   }
+  if (mode === 'live' && !isMacro(sel) && intraday && (layers.lon && fine || layers.big4)) ldDraw(items, d, k);
   if (items.length) cs.attachPrimitive(new Draw(items, T, font));
   let fcS = null, Fc = null;
   if (layers.fc && fine && Z) {
@@ -5404,7 +5635,7 @@ function buildChart() {
   main.timeScale().subscribeVisibleLogicalRangeChange(x => { if (x) { rsiC.timeScale().setVisibleLogicalRange(x); macdC.timeScale().setVisibleLogicalRange(x); } });
   rsiC.timeScale().setVisibleLogicalRange(range); macdC.timeScale().setVisibleLogicalRange(range);
   CH = { main, rsi: rsiC, macd: macdC, cs, vol, T, Z, fc: fcS };
-  $('#chartNote').textContent = `${nameOf(sel)} ${tf} · ${n} candles · the last candle is still forming. Triggers, order blocks and the Fibonacci zone come from the daily playbook scan; structure, range, support / resistance, breakouts, RSI and MACD signals, trendlines, anchored VWAP, setups and spikes come from these ${tf} candles.` + (mode === 'live' ? ' Live from Binance.' : '') + ' Use the buttons below the chart to switch layers on or off.' + (fine ? ' Shaded columns are the Asia, London and New York sessions.' : '');
+  $('#chartNote').textContent = `${nameOf(sel)} ${tf} · ${n} candles · the last candle is still forming. Triggers, order blocks and the Fibonacci zone come from the daily playbook scan; structure, range, support / resistance, breakouts, RSI and MACD signals, trendlines, anchored VWAP, setups and spikes come from these ${tf} candles.` + (mode === 'live' ? ' Live from Binance.' : '') + ' Use the buttons below the chart to switch layers on or off.' + (fine ? ' Shaded columns are the Asia, London and New York sessions.' : '') + (mode === 'live' && !isMacro(sel) && intraday && (layers.lon && fine || layers.big4) ? LD.ch[sel] && LD.ch[sel].err ? ` London radar and 4H candle levels: ${LD.ch[sel].err}.` : ' London radar and 4H candle levels come from the Binance perpetual, so they can sit slightly off these spot candles. Paper only.' : '');
   if (mode === 'live' && tf !== '1D') chartStream(); else if (wsC) { wsC.onclose = null; wsC.close(); wsC = null; }
 }
 function liveChartBar(d) {
@@ -5605,7 +5836,7 @@ function updSetup() {
     chartCard: [live, 120e3], intraCard: [live, 120e3], holdCard: [live, 120e3], side: [live, 120e3],
     rcCard: [rd, 300e3], rhCard: [rd, 300e3], rdCard: [rd, 300e3], pgCard: [rd, 300e3], suCard: [() => RD.suAt || rd(), 3600e3], smCard: [() => SM.res && SM.res.at, 3600e3],
     swCard: [() => TS.at, 3600e3], flCard: [() => TS.at, 3600e3], vrCard: [() => VRS.at, 3600e3], bkCard: [() => BKS.at, 1800e3], cfCard: [() => Math.max(VRS.at || 0, TS.at || 0, BKS.at || 0) || null, 3600e3], spCard: [() => SPK.at, 3600e3],
-    mxCap: [() => G.dom && G.dom.at, 900e3], mxAlt: [() => MX.alt && MX.alt.at, 4 * 3600e3], mxCo: [() => MX.treas && MX.treas.at, 12 * 3600e3], mxFlow: [rd, 300e3], mxPi: [() => MX.px && MX.px.at, 24 * 3600e3], mxRb: [() => MX.px && MX.px.at, 24 * 3600e3] };
+    mxCap: [() => G.dom && G.dom.at, 900e3], mxAlt: [() => MX.alt && MX.alt.at, 4 * 3600e3], mxCo: [() => MX.treas && MX.treas.at, 12 * 3600e3], mxFlow: [rd, 300e3], mxLiq: [() => LQ.at, 900e3], ldBig: [() => LD.big && LD.big.at, 3600e3], ldSig: [() => LD.at, 12 * 3600e3], mxPi: [() => MX.px && MX.px.at, 24 * 3600e3], mxRb: [() => MX.px && MX.px.at, 24 * 3600e3] };
   for (const id in m) updTag(id, m[id][0], m[id][1]);
 }
 setInterval(updTick, 15e3);
@@ -6090,6 +6321,356 @@ for (const id of ['#vrCard', '#bkCard', '#cfCard']) $(id).addEventListener('clic
   const b = e.target.closest('[data-bk]'); if (b) { BKS.sel = b.dataset.bk; $('#bkBrief')._h = ''; renderTest(); }
 });
 document.addEventListener('click', e => { const g = e.target.closest('[data-goto]'); if (g && g.closest('#cfBanner')) setTab(g.dataset.goto, true); });
+
+// ---------------------------------------------------------------- London tab: the London reversal radar (V5 rules, engine/london.js) on Binance USDT-M perpetuals. Paper only.
+// Every rule works on closed candles, so a day the page missed is worked out later from history and gives the same log.
+const LD = { log: store.get('ld.log', {}), days: store.get('ld.days', {}), macro: store.get('ld.macro', null), uni: store.get('ld.uni', matchMedia('(max-width: 600px)').matches ? 'watch' : 'all'), syms: null, gate: {}, tk: {}, px: null, stage: '', busy: '', done: 0, total: 0, fail: 0, err: '', at: 0, sel: null, k15: {}, ch: {}, big: null, asked: false };
+const LD_FREEZE = '2026-12-22', LD_BACK = 19, HR = 36e5, ldIso = t => new Date(t).toISOString().slice(0, 10), ldToday = () => Math.floor(Date.now() / DAY) * DAY;
+const LD_FINAL = ['stop', 'target', 'time', 'blocked', 'skipped', 'cancelled', 'weak', 'none'], LD_TRADE = ['stop', 'target', 'time', 'open'];
+// Binance futures data. The weight budget is shared with whatever else runs on this internet connection, so stay at half of Binance's 2,400 a minute.
+const FX = { used: [] };
+async function fx(path, w = 1) {
+  for (;;) { const now = Date.now(); FX.used = FX.used.filter(x => now - x[0] < 60e3); if (FX.used.reduce((a, x) => a + x[1], 0) + w <= 1200) break; await new Promise(r => setTimeout(r, 400)); }
+  FX.used.push([Date.now(), w]);
+  const r = await fetch('https://fapi.binance.com' + path, { cache: 'no-store' });
+  if (r.status === 429 || r.status === 418) FX.used.push([Date.now(), 1200]);
+  if (!r.ok) throw new Error('HTTP ' + r.status); return r.json();
+}
+const fxK = (sym, iv, q, limit) => fx(`/fapi/v1/klines?symbol=${sym}&interval=${iv}${Object.entries(q).map(([k, v]) => `&${k}=${v}`).join('')}&limit=${limit}`, limit < 100 ? 1 : limit < 500 ? 2 : limit <= 1000 ? 5 : 10).then(LN.parse);
+async function fxPool(list, n, fn) { let i = 0; await Promise.all(Array.from({ length: n }, async () => { while (i < list.length) { const x = list[i++]; try { await fn(x); } catch (e) { LD.fail++; LD.err = e.message; } } })); }
+const K1000 = new Set(['FLOKI', 'PEPE', 'BONK', 'SHIB', 'LUNC', 'XEC', 'SATS', 'RATS', 'CAT', 'CHEEMS', 'WHY']), perpOf = c => (K1000.has(c) ? '1000' : '') + c + 'USDT', ldName = sym => sym.replace(/USDT$/, '');
+async function ldSyms() {
+  if (!LD.syms) { const j = await fx('/fapi/v1/exchangeInfo'); LD.syms = j.symbols.filter(x => x.contractType === 'PERPETUAL' && x.quoteAsset === 'USDT' && x.underlyingType === 'COIN' && x.status === 'TRADING').map(x => x.symbol); }
+  return LD.uni === 'all' ? LD.syms : ALL().map(perpOf).filter(x => LD.syms.includes(x));
+}
+async function ldGate() {                    // BTC's completed daily candle sets the side for the next day
+  if (LD.gate[ldIso(ldToday())]) return;
+  const d = await fxK('BTCUSDT', '1d', {}, 40);
+  d.t.forEach((t, i) => { if (t < ldToday()) LD.gate[ldIso(t + DAY)] = { dir: Math.sign(d.c[i] - d.o[i]), o: d.o[i], c: d.c[i] }; });
+}
+async function ldMacro() {                   // once a day: BTC dominance and total market cap over the previous UTC day
+  const today = ldIso(ldToday()); if (LD.macro && LD.macro.at === today) return;
+  const j = await mxJson('https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=100&page=1'), coins = []; let stable = 0;
+  const flat = x => Math.abs(x.current_price - 1) < .03 && Math.abs(x.price_change_percentage_24h || 0) < 1;
+  for (const x of j) if (flat(x)) stable += x.market_cap || 0;
+  await fxPool(j.filter(x => !flat(x) && !/wrapped|staked|bridged|restaked|peg/i.test(x.name)), 6, async x => {
+    try { const d = await klines(x.symbol.toUpperCase() + 'USDT', '1d', 30); if (Math.abs(last(d.c) / x.current_price - 1) < .1) coins.push({ btc: x.symbol === 'btc', sup: x.circulating_supply, t: d.t, c: d.c }); } catch (e) { /* not on Binance spot: left out of both days */ }
+  });
+  LD.macro = { at: today, n: coins.length, m: LN.macro(coins, stable, Array.from({ length: LD_BACK + 6 }, (_, i) => ldToday() - i * DAY)) }; store.set('ld.macro', LD.macro);
+}
+// one sweep, from the hourly close to the end of the trade; returns the log entry as it stands at the moment of the candles
+async function ldFollow(sym, s, tk, w, old, d30) {
+  const e = Object.assign({ d: s.iso, s: sym, side: w.side, j: w.j, t: w.t, ext: w.ext, hi: tk.hi, lo: tk.lo, rv: +w.rvol.toFixed(2), tb: +w.taker.toFixed(3), bar: w.bar, to: tk.open }, old || {}), g = LD.gate[s.iso];
+  e.on = !!g && g.dir === w.side;
+  const at = Date.now(), d15 = await fxK(sym, '15m', { startTime: s.day, endTime: s.exit - 1 }, 99), cf = LN.confirm(d15, s, tk, w, at);
+  LD.k15[e.d + sym] = d15;
+  if (cf.st !== 'confirmed') { e.st = cf.st; e.why = cf.why || ''; e.left = cf.left; return e; }
+  e.ct = cf.t;
+  if (!e.core) {
+    const c = w.t + HR, [h1, h4, d30x, oi, fu] = await Promise.all([fxK(sym, '1h', { endTime: c - 1 }, 1000), fxK(sym, '4h', { endTime: c - 1 }, 499), d30 && s.day - d30.t[0] > 30 * DAY ? d30 : fxK(sym, '30m', { endTime: c - 1 }, 1500),
+      fx(`/futures/data/openInterestHist?symbol=${sym}&period=5m&startTime=${c - 70 * 6e4}&endTime=${c}&limit=30`).catch(() => []), fx(`/fapi/v1/fundingRate?symbol=${sym}&startTime=${c - 9 * HR}&endTime=${c - 1}&limit=20`).catch(() => [])]);
+    const oiAt = m => { const x = oi.find(q => +q.timestamp === c - m * 6e4); return x ? +x.sumOpenInterest : NaN; }, o = [oiAt(5), oiAt(65)], M = LD.macro && LD.macro.m[s.iso] || [];
+    const sc = LN.score({ h1, h4, d15, d30: d30x, oi: o.every(ok) ? o : null, fund: fu.length ? +last(fu).fundingRate : null, dom: M[0], cap: M[1], btc: sym === 'BTCUSDT' }, s, tk, w, cf);
+    Object.assign(e, { atr: sc.atr, core: sc.core.map(q => q[1] == null ? '-' : +q[1]).join(''), ctx: sc.ctx.map(q => q[1] == null ? '-' : +q[1]).join(''), need: sc.need, pass: sc.pass, miss: sc.missing });
+  }
+  if (!e.pass) { e.st = 'blocked'; e.why = e.miss ? 'data missing' : e.core.split('1').length - 1 < LN.RULE.core ? 'core checks ' + (e.core.split('1').length - 1) + ' of 6' : 'context checks ' + (e.ctx.split('1').length - 1) + ' of 4, needs ' + e.need; return e; }
+  const n = LN.at(d15, cf.t); if (d15.t[n] !== cf.t) { e.st = 'confirmed'; e.why = ''; return e; }
+  const p = LN.plan(w.side, d15.o[n], w.ext, e.atr); if (!p) { e.st = 'skipped'; e.why = 'opened beyond the sweep'; return e; }
+  const other = LD.log[s.iso + '|' + sym + '|' + -w.side]; if (other && LD_TRADE.includes(other.st) && other.ct < cf.t && (other.st === 'open' || other.xt > cf.t)) { e.st = 'skipped'; e.why = 'already in a trade on this coin'; return e; }
+  const r = LN.track(d15, p, cf.t, s.exit, at); Object.assign(e, { open: p.open, stop: p.stop, target: p.target, px: r.px, R: r.R, st: r.st, xt: r.t, why: '' });
+  if (r.st !== 'open') { const f = await fx(`/fapi/v1/fundingRate?symbol=${sym}&startTime=${cf.t + 1}&endTime=${r.t - 1}&limit=20`).catch(() => []); e.fund = f.reduce((a, x) => a + +x.fundingRate, 0); e.R -= w.side * e.fund * p.open / p.risk; }
+  return e;
+}
+
+// keep the entry; on the live day also note the quoted bid and ask at the entry, and tell the user about entries and exits on the open side of the gate
+async function ldStore(k, e) {
+  const was = LD.log[k], now = Date.now(), c = ldName(e.s), S = e.side > 0 ? 'long' : 'short'; LD.log[k] = e;
+  if (!ok(e.open) || e.d !== ldIso(ldToday())) return;
+  if (!(was && ok(was.open)) && now - e.ct < 20 * 6e4) {
+    try { const b = await fx('/fapi/v1/ticker/bookTicker?symbol=' + e.s, 2); e.bid = +b.bidPrice; e.ask = +b.askPrice; e.qt = Date.now(); } catch (er) { /* no quote: the row says so */ }
+    if (e.on) fire(c, 'ld-in-' + S, `London radar (paper): ${c} ${S} at ${fp(e.open)}, stop ${fp(e.stop)}, target ${fp(e.target)}, out by ${ftime(LN.sessions(ldToday()).exit)}`, true);
+  }
+  if (e.on && was && was.st === 'open' && e.st !== 'open') fire(c, 'ld-out-' + S, `London radar (paper): ${c} ${S} closed, ${LD_TXT[e.st].toLowerCase()}, ${ldR(e.R)}`, true);
+}
+async function ldScan(days, tag) {           // all coins, one or more days (oldest first)
+  const syms = await ldSyms(), lastS = last(days), start = days[0].lon - 20 * HR, limit = Math.min(1000, Math.ceil((Math.min(lastS.h2, Date.now()) - start) / (HR / 2)) + 1), n0 = LD.fail;
+  LD.busy = tag; LD.done = 0; LD.total = syms.length;
+  await Promise.all([ldGate(), ldMacro().catch(e => { LD.macroErr = e.message; })]);
+  for (const s of days) LD.days[s.iso] = Object.assign({}, LD.days[s.iso], { uni: LD.uni, n: 0, raw: 0 });
+  await fxPool(syms, 8, async sym => {
+    LD.done++; const at = Date.now(), d30 = await fxK(sym, '30m', { startTime: start }, limit);
+    for (const s of days) {
+      const tk = LN.range(d30, s); if (!tk) continue; const D = LD.days[s.iso], ws = LN.sweeps(d30, s, tk, at); D.n++; D.raw += ws.length;
+      if (s.day === ldToday()) LD.tk[sym] = { hi: tk.hi, lo: tk.lo, ws };
+      for (const side of [-1, 1]) { const w = LN.first(ws, side), k = s.iso + '|' + sym + '|' + side; if (w && !(LD.log[k] && LD_FINAL.includes(LD.log[k].st))) await ldStore(k, await ldFollow(sym, s, tk, w, LD.log[k])); }
+    }
+    if (LD.done % 40 === 0 && tab === 'london') later();
+  });
+  LD.busy = ''; LD.at = Date.now(); LD.fail -= n0; return LD.fail < syms.length * .03;
+}
+const LD_TXT = { swept: 'Swept', confirmed: 'Confirmed', open: 'Open', target: 'Target hit', stop: 'Stopped', time: 'Closed at the New York open', blocked: 'Filtered out', skipped: 'Skipped', cancelled: 'Cancelled', weak: 'Weak confirmation', none: 'Not confirmed' };
+const ldR = x => ok(x) ? (x >= 0 ? '+' : '−') + Math.abs(x).toFixed(2) + 'R' : '–', ldPut = (id, h) => { const el = $('#' + id); if (el._h !== h) { el._h = h; el.innerHTML = h; } };
+function ldSave() {                          // trades stay for good; rejected sweeps leave after 3 days, filtered ones after 3 weeks
+  const age = e => ldToday() - Date.parse(e.d);
+  for (const e of Object.values(LD.log)) if (LD_FINAL.includes(e.st)) { delete e.bar; delete e.to; }
+  for (const [k, e] of Object.entries(LD.log)) if (!LD_TRADE.includes(e.st) && age(e) > (['blocked', 'skipped'].includes(e.st) ? 21 : 3) * DAY) delete LD.log[k];
+  store.set('ld.log', LD.log); store.set('ld.days', LD.days);
+}
+async function ldBigLoad() {
+  if (LD.big && Date.now() - LD.big.at < 10 * 6e4 || LD.bigBusy) return; LD.bigBusy = true;
+  try { const [d4, h1] = await Promise.all([fxK('BTCUSDT', '4h', {}, 500), fxK('BTCUSDT', '1h', {}, 1000)]); LD.big = { at: Date.now(), rows: LN.big4(d4, Date.now(), h1), px: last(h1.c) }; } catch (e) { LD.err = e.message; }
+  LD.bigBusy = false; later();
+}
+async function ldTick() {                    // every 10 seconds; does work only when a session boundary or a 15m candle has passed
+  if (mode !== 'live' || LD.busy || LD.tick) return; LD.tick = true;
+  try {
+    const now = Date.now(), s = LN.sessions(ldToday()), stage = !s.open ? -1 : now < s.tk1 + 8e3 ? 0 : now < s.h1 + 8e3 ? 1 : now < s.h2 + 8e3 ? 2 : 3, key = s.iso + LD.uni + stage;
+    if (LD.tkDay !== s.iso) { LD.tk = {}; LD.tkDay = s.iso; }
+    await ldGate();
+    if (stage > 0 && LD.stage !== key && now > (LD.retry || 0)) {
+      const good = await ldScan([s], stage === 1 ? 'Reading the Tokyo ranges' : 'Checking the London sweeps');
+      if (good) LD.stage = key; else LD.retry = Date.now() + 2 * 6e4;
+      const n = Object.values(LD.log).filter(e => e.d === s.iso && e.on && e.st === 'swept').length;
+      if (n && good && now < s.last) fire('London', 'ld-sweep-' + stage, `London radar (paper): ${n} coin${n > 1 ? 's' : ''} swept and closed back inside the Tokyo range, waiting for a 15m confirmation`, false);
+      ldSave();
+    }
+    const live = Object.entries(LD.log).filter(([, e]) => e.d === s.iso && !LD_FINAL.includes(e.st)), q = Math.floor((now - 6e3) / 9e5);
+    if (live.length && (q !== LD.q || now - (LD.liveAt || 0) > 45e3)) {
+      LD.q = q; LD.liveAt = now;
+      await fxPool(live, 6, async ([k, e]) => { const w = { side: e.side, j: e.j, t: e.t, ext: e.ext, rvol: e.rv, taker: e.tb, bar: e.bar }; await ldStore(k, await ldFollow(e.s, s, { hi: e.hi, lo: e.lo, mid: (e.hi + e.lo) / 2, open: e.to }, w, e)); });
+      LD.at = Date.now(); ldSave(); later();
+    }
+    if (stage === 3 && LD.stage === key && now >= s.exit && !live.length && !LD.days[s.iso].done) { LD.days[s.iso].done = true; ldSave(); }
+    if (tab === 'london') {
+      LD.asked = true; ldBigLoad();
+      if ((stage === 1 || stage === 2) && now - (LD.pxAt || 0) > 20e3) { LD.pxAt = now; const a = await fx('/fapi/v2/ticker/price', 2); LD.px = Object.fromEntries(a.map(x => [x.symbol, +x.price])); later(); }
+    }
+    if (LD.asked && now > (LD.backAt || 0)) {  // days this browser has not worked through yet
+      const miss = []; for (let i = LD_BACK; i >= 1; i--) { const z = LN.sessions(ldToday() - i * DAY), D = LD.days[z.iso]; if (z.open && !(D && D.done && (D.uni === 'all' || LD.uni === 'watch'))) miss.push(z); }
+      if (miss.length) { const good = await ldScan(miss, `Working through ${miss.length} earlier day${miss.length > 1 ? 's' : ''}`); if (good) for (const z of miss) LD.days[z.iso].done = true; else LD.backAt = Date.now() + 10 * 6e4; ldSave(); later(); }
+    }
+    LD.err = '';
+  } catch (e) { LD.err = e.message; LD.busy = ''; }
+  LD.tick = false; if (tab === 'london') later();
+}
+const ldCoin = sym => { const b = ldName(sym); return b.startsWith('1000') && K1000.has(b.slice(4)) ? b.slice(4) : b; };   // the spot name of a 1000x contract
+const ldNext = (e, s) => e.st === 'swept' ? `needs a 15m close back inside, ${e.left} candle${e.left === 1 ? '' : 's'} left` : e.st === 'confirmed' ? 'enters at the next 15m open' : e.st === 'open' ? 'out by ' + ftime(s.exit) : e.st === 'time' ? '' : LD_TRADE.includes(e.st) ? 'at ' + ftime(e.xt) : e.why || '';
+const ldBits = b => b ? b.split('1').length - 1 : '–';
+const ldRisk = e => { const f = LN.RULE.fee, p = LN.RULE.slip, S = e.side; return S * (e.open * (1 + S * p) * (1 + S * f) - e.stop * (1 - S * p) * (1 - S * f)); };
+function renderLondon() {
+  const now = Date.now(), s = LN.sessions(ldToday()), g = LD.gate[s.iso], live = mode === 'live';
+  if (!live) { ldPut('ldStatus', mode === 'tv' ? 'This tab reads Binance futures data, which the Claude link cannot reach. ' + siteLink() : 'Waiting for Binance.'); return; }
+  const D = LD.days[LD.day] ? LD.day : s.iso, sd = LN.sessions(Date.parse(D + 'T00:00:00Z')), all = Object.entries(LD.log).filter(([, e]) => e.d === D), days = Object.keys(LD.days).sort().reverse();
+  ldPut('ldStatus', `${LD.busy ? `<b>${LD.busy}: ${LD.done} of ${LD.total} coins.</b> ` : ''}${LD.err ? `<span class="dn">Binance futures: ${esc(LD.err)}; trying again.</span> ` : ''}${LD.macroErr && !LD.macro ? '<span class="dn">CoinGecko did not answer, so the dominance and market-cap checks count as missing.</span> ' : ''}Paper only: this page places no orders. Alerts work while the page is open; days you miss are worked out from history when you come back.`);
+  // ---- BTC 4H big candle
+  const B = LD.big, b = B && (B.rows.find(x => x.signal) || B.rows[0]), when = t => `${fdateT(t)} ${ftime(t)}`, dirT = x => x.side > 0 ? '<b class="up">up</b>' : '<b class="dn">down</b>';
+  ldPut('ldBig', `<div class="head"><h3>BTC 4H big candle</h3><p class="note">Range at least 1.5× and volume at least 2× the 20 candles before it, in the direction of EMA 7/20/50</p></div>` + (!B ? '<p class="note">Loading the 4H candles.</p>' : !b ? '<p class="note">No 4H candle has met the rule in the last 80 days.</p>' :
+    `<div class="ldbig"><p>Latest: ${when(b.t)}, ${dirT(b)}, ${b.rr.toFixed(1)}× range, ${b.rv.toFixed(1)}× volume${b.signal ? '' : ', against the EMA order, so no signal'}. <span class="pill">${esc(b.st)}</span></p>
+      <div class="tiles">${[['50% pullback entry', b.mid], ['Cancel level', b.start], ['1.618', b.ext[0]], ['2.618 target', b.ext[1]], ['4.236', b.ext[2]]].map(([l, v], i) => `<div class="tile"><div class="tl">${l}</div><div class="tv">${fp(v)}</div><div class="ts">${i > 1 && b.hit.includes(LN.EXT[i - 2]) ? 'reached' : fpc(v / B.px - 1) + ' from now'}</div></div>`).join('')}</div>
+      <details><summary class="note">Last ${B.rows.length} big candles and how both paper entries did</summary><div class="scroll"><table class="board stack"><thead><tr><th>Candle</th><th>Direction</th><th>Entry at 50%</th><th>Entry at the close</th></tr></thead><tbody>${B.rows.map(x => `<tr><td data-l="Candle">${when(x.t)}</td><td data-l="Direction">${dirT(x)}${x.signal ? '' : '<small>against the EMAs</small>'}</td><td data-l="Entry at 50%">${esc(x.st)}</td><td data-l="Entry at the close">${esc(x.cl)}</td></tr>`).join('')}</tbody></table></div></details>
+      <p class="note">Paper only. In the test, 28.5% of 137 BTC signals reached 2.618 before the cancel level, against 19.1% by chance, and on 42 other coins the rule made nothing (+0.02R a trade).</p></div>`));
+  // ---- session clock
+  const X = t => 20 + (t - s.day) / HR * (600 / 18), end = s.day + 18 * HR, bar = (y, a, z, col, txt) => `<rect x="${X(a).toFixed(1)}" y="${y}" width="${(X(Math.min(z, end)) - X(a)).toFixed(1)}" height="20" rx="4" style="fill:var(${col});opacity:.16"/><text x="${(X(a) + 7).toFixed(1)}" y="${y + 14}">${txt}</text>`;
+  const say = !s.open ? `<b>No London radar today.</b> ${[0, 6].includes(new Date(s.day).getUTCDay()) ? 'It is the weekend.' : 'Tokyo or London is closed.'}` : now < s.tk1 ? `<b>Tokyo is trading.</b> The range is fixed at ${ftime(s.tk1)}.` : now < s.lon ? `<b>The Tokyo range is set.</b> London opens at ${ftime(s.lon)}.` : now < s.h2 ? `<b>${now < s.h1 ? 'First' : 'Second'} London hour.</b> A sweep counts when the hour closes at ${ftime(now < s.h1 ? s.h1 : s.h2)}.` : now < s.last ? `<b>No new sweeps.</b> Entries can still come until ${ftime(s.last)}.` : now < s.exit ? `<b>Holding.</b> Every open trade closes at ${ftime(s.exit)}.` : '<b>Finished for today.</b> The next range starts at 04:00.';
+  ldPut('ldClock', `<div class="head"><h3>Session clock</h3><p class="note">UAE time${s.us ? '' : '; New York is closed or closes early, so trades exit at the London close'}</p></div>
+    <svg class="ldsvg" viewBox="0 0 640 112" role="img" aria-label="Tokyo range ${ftime(s.day)} to ${ftime(s.tk1)}, London from ${ftime(s.lon)}, exit ${ftime(s.exit)}">${bar(4, s.day, s.tk1, '--violet', 'Tokyo range')}${bar(28, s.lon, s.h2, '--orange', 'Sweep hours')}${bar(52, s.h1, s.last, '--blue', 'Entries')}${bar(52, s.last, s.exit, '--ink3', 'Hold to 0.75R')}
+      <line x1="${X(s.exit)}" x2="${X(s.exit)}" y1="2" y2="84" style="stroke:var(--ink2);stroke-dasharray:4 3"/><text x="${X(s.exit) + 5}" y="18">Exit ${ftime(s.exit)}</text>${[0, 4, 8, 12, 16].map(h => `<text x="${X(s.day + h * HR)}" y="104" text-anchor="middle">${ftime(s.day + h * HR)}</text>`).join('')}
+      ${now < end ? `<line x1="${X(now).toFixed(0)}" x2="${X(now).toFixed(0)}" y1="0" y2="88" style="stroke:var(--ink);stroke-width:2"/>` : ''}</svg><p>${say}</p>`);
+  // ---- direction gate
+  ldPut('ldGate', `<h3>Direction gate</h3>${!g ? '<p class="note">Waiting for BTC’s daily candle.</p>' : `<p class="ldg ${g.dir > 0 ? 'up' : g.dir < 0 ? 'dn' : ''}">${g.dir > 0 ? '▲ Longs only' : g.dir < 0 ? '▼ Shorts only' : 'No trades'}</p><p>BTC’s completed daily candle closed <b>${g.dir > 0 ? 'green' : g.dir < 0 ? 'red' : 'flat'}</b>: ${fp(g.o)} → ${fp(g.c)} (${fpc(g.c / g.o - 1)}).</p>`}<p class="note">Set at 04:00 for the whole day. The other side is still logged as “gated out”, without alerts, so the gate keeps being tested.</p>`);
+  // ---- counters
+  const E = all.map(x => x[1]), n = f => E.filter(f).length, TD = LD.days[D] || {}, on = E.filter(e => e.on), openE = on.filter(e => e.st === 'open'), doneE = on.filter(e => ['stop', 'target', 'time'].includes(e.st)), sum = a => a.reduce((x, e) => x + e.R, 0);
+  const tile = (l, v, t) => `<div class="tile"><div class="tl">${l}</div><div class="tv">${v}</div><div class="ts">${t}</div></div>`;
+  ldPut('ldTiles', tile('Coins read', TD.n || 0, LD.uni === 'all' ? 'Binance perpetuals' : 'your watchlist') + tile('Swept', E.length || TD.raw || 0, `${n(e => e.st === 'swept')} waiting for a 15m close`) + tile('Confirmed', n(e => !!e.core), `${n(e => e.st === 'blocked')} filtered out by the checks`) + tile('Open', openE.length, openE.length ? ldR(sum(openE)) + ' now' : 'none') + tile('Closed', doneE.length, doneE.length ? ldR(sum(doneE)) + ' in total' : 'none') + tile('Gated out', n(e => !e.on && ok(e.open)), 'logged, not alerted'));
+  // ---- closest to the edge
+  const nr = LD.px && g && g.dir && now > s.tk1 && now < s.h2 ? Object.entries(LD.tk).map(([y, t]) => ({ y, lv: g.dir < 0 ? t.hi : t.lo, d: LD.px[y] ? (g.dir < 0 ? t.hi / LD.px[y] - 1 : 1 - t.lo / LD.px[y]) : NaN })).filter(x => ok(x.d) && !LD.log[`${s.iso}|${x.y}|${g.dir}`]).sort((x, y) => Math.abs(x.d) - Math.abs(y.d)).slice(0, 12) : [];
+  $('#ldNear').hidden = !nr.length;
+  if (nr.length) ldPut('ldNear', `<div class="head"><h3>Closest to a sweep</h3><p class="note">Distance to the Tokyo ${g.dir < 0 ? 'high' : 'low'}, the side the gate allows</p></div><ul class="ldnear">${nr.map(x => `<li><b>${esc(ldName(x.y))}</b> ${x.d >= 0 ? fpa(x.d, 2) + ' away' : 'beyond by ' + fpa(-x.d, 2)} <small>${fp(x.lv)}</small></li>`).join('')}</ul>`);
+  // ---- signals
+  const rank = { open: 0, confirmed: 1, swept: 2, target: 3, stop: 3, time: 3, blocked: 4, skipped: 4 }, main = all.filter(([, e]) => LD.showAll || e.st in rank), hid = all.length - main.length;
+  main.sort(([, a], [, z]) => (z.on - a.on) || ((rank[a.st] ?? 5) - (rank[z.st] ?? 5)) || (a.ct || a.t) - (z.ct || z.t));
+  if (!LD.log[LD.sel] || LD.log[LD.sel].d !== D) LD.sel = main.length ? main[0][0] : null;
+  ldPut('ldSig', `<div class="head"><h3>Signals</h3><label class="ldday">Day <select id="ldDay">${[...new Set([s.iso, ...days])].map(d => `<option value="${d}"${d === D ? ' selected' : ''}>${d === s.iso ? 'Today' : fdate(Date.parse(d))}</option>`).join('')}</select></label></div>
+    ${main.length ? `<div class="scroll"><table class="board stack"><thead><tr><th>Coin</th><th>Stage</th><th>Checks</th><th class="n">Volume</th><th class="n">Takers</th><th class="n">Entry</th><th class="n">Stop</th><th class="n">Target</th><th class="n">Result</th><th>Next</th></tr></thead><tbody>${main.map(([k, e]) => `<tr data-ld="${esc(k)}" class="${k === LD.sel ? 'sel' : ''}">
+      <td data-l="Coin"><button class="lnk" data-ld="${esc(k)}">${esc(ldName(e.s))}</button> <span class="${e.side > 0 ? 'up' : 'dn'}">${e.side > 0 ? 'long' : 'short'}</span></td><td data-l="Stage"><span class="pill ${e.st === 'target' ? 'up' : e.st === 'stop' ? 'dn' : ['swept', 'confirmed', 'open'].includes(e.st) ? 'hot' : 'w1'}">${LD_TXT[e.st]}</span>${e.on ? '' : '<small>gated out</small>'}</td>
+      <td data-l="Checks">${e.core ? `${ldBits(e.core)}/6 · ${ldBits(e.ctx)}/4` : '–'}</td><td data-l="Volume" class="n">${e.rv.toFixed(1)}×</td><td data-l="Takers" class="n">${Math.round(e.tb * 100)}% ${e.side > 0 ? 'buy' : 'sell'}</td><td data-l="Entry" class="n">${fp(e.open)}</td><td data-l="Stop" class="n">${fp(e.stop)}</td><td data-l="Target" class="n">${fp(e.target)}</td>
+      <td data-l="Result" class="n ${cls(e.R)}">${ldR(e.R)}</td><td data-l="Next" class="wrap">${esc(ldNext(e, sd))}</td></tr>`).join('')}</tbody></table></div>` : `<p class="note">${D === s.iso ? !s.open ? 'The radar rests today.' : now < s.h1 ? 'Nothing yet: the first sweeps can count at ' + ftime(s.h1) + '.' : LD.busy ? 'Still reading the coins.' : 'No sweep has passed the volume, taker and VWAP test so far.' : 'No signal passed the sweep test on this day.'}</p>`}
+    ${hid || LD.showAll ? `<button class="btn sm" id="ldAll">${LD.showAll ? 'Hide' : 'Show'} the sweeps that were never confirmed${hid ? ` (${hid})` : ''}</button>` : ''}
+    <p class="note">Checks: core checks passed out of 6 (needs 4) and context checks out of 4 (shorts need 2, longs 3). Volume is the sweep hour against the median of the 20 hours before it. Results are after 0.05% fees and 0.05% slippage on each side.</p>`);
+  ldPut('ldTrade', ldTradeHtml(LD.sel, sd));
+  // ---- scorecard
+  const T = Object.values(LD.log).filter(e => ['stop', 'target', 'time'].includes(e.st)), fw = T.filter(e => e.d >= LD_FREEZE), rp = T.filter(e => e.d < LD_FREEZE), W = fw.filter(e => e.on), dts = a => new Set(a.map(e => e.d)).size;
+  const row = (l, a) => { const m = a.length ? sum(a) / a.length : NaN, sl = a.filter(e => e.bid > 0).map(e => (e.side > 0 ? e.ask / e.open - 1 : 1 - e.bid / e.open)); return `<tr><td data-l="Group">${l}</td><td data-l="Trades" class="n">${a.length}</td><td data-l="Dates" class="n">${dts(a)}</td><td data-l="Won" class="n">${a.length ? fpa(a.filter(e => e.R > 0).length / a.length) : '–'}</td><td data-l="Average" class="n ${cls(m)}">${ldR(m)}</td><td data-l="Total" class="n ${cls(m)}">${a.length ? ldR(sum(a)) : '–'}</td><td data-l="With 0.05% more slippage" class="n">${a.length ? ldR(m - a.reduce((x, e) => x + .001 * e.open / ldRisk(e), 0) / a.length) : '–'}</td><td data-l="Quoted slippage" class="n">${sl.length ? fpa(sl.reduce((x, y) => x + y, 0) / sl.length, 3) : '–'}</td></tr>`; };
+  const pr = Math.min(1, W.length / 100, dts(W) / 50), best = Object.values(W.reduce((o, e) => { o[e.d] = (o[e.d] || 0) + e.R; return o; }, {})).sort((x, y) => y - x)[0];
+  ldPut('ldScore', `<div class="head"><h3>Forward scorecard</h3><p class="note">Rules frozen on 22 Dec 2026</p></div><div class="scroll"><table class="board stack"><thead><tr><th>Group</th><th class="n">Trades</th><th class="n">Dates</th><th class="n">Won</th><th class="n">Average</th><th class="n">Total</th><th class="n">+0.05% slippage</th><th class="n">Quoted slippage</th></tr></thead><tbody>${row('<b>Gate open</b>', W)}${row('Gated out', fw.filter(e => !e.on))}${row('Shorts, gate open', W.filter(e => e.side < 0))}${row('Longs, gate open', W.filter(e => e.side > 0))}${row('Replay before 22 Dec, gate open', rp.filter(e => e.on))}</tbody></table></div>
+    <p class="ldpr"><span>Review at 100 trades on 50 dates</span><span>${W.length} trades · ${dts(W)} dates</span></p><div class="ldbar" role="img" aria-label="${Math.round(pr * 100)} percent of the way to the review"><i style="width:${(pr * 100).toFixed(1)}%"></i></div>
+    <p class="note">${W.length ? `Without the best date the total is ${ldR(sum(W) - (best || 0))}. ` : ''}Backtest for comparison (2024 to 21 Dec 2026): 367 trades, 51% won, −0.01R a trade. Keep it only if the average is positive, stays positive without the best date, and survives 0.05% more slippage. The log is kept in this browser.</p>`);
+}
+function ldTradeHtml(k, s) {                 // the picked signal: its 15m candles and what happened, step by step
+  const e = LD.log[k]; if (!e) return '<h3>Signal</h3><p class="note">Pick a signal in the table to see its 15m chart.</p>';
+  const c = ldName(e.s), d = LD.k15[e.d + e.s], S = e.side; let svg = '<p class="note">Loading the 15m candles.</p>';
+  if (!d) { if (LD.kBusy !== k) { LD.kBusy = k; fxK(e.s, '15m', { startTime: s.day, endTime: s.exit - 1 }, 99).then(x => { LD.k15[e.d + e.s] = x; later(); }, () => {}); } }
+  else {
+    const W = 620, HH = 270, L0 = 8, R0 = 78, n = Math.round((s.exit - s.day) / 9e5), lv = [e.hi, e.lo, e.ext, e.stop, e.target].filter(ok), hi = Math.max(...d.h, ...lv), lo = Math.min(...d.l, ...lv), pad = (hi - lo) * .06, st = (W - L0 - R0) / n;
+    const x = t => L0 + (t - s.day) / 9e5 * st, y = v => 14 + (hi + pad - v) / (hi - lo + 2 * pad) * (HH - 36), ln = (v, a, b, col, dash, txt) => ok(v) ? `<line x1="${x(a).toFixed(1)}" x2="${x(b).toFixed(1)}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}" style="stroke:var(${col});${dash ? 'stroke-dasharray:' + dash : ''}"/><text x="${W - R0 + 4}" y="${(y(v) + 4).toFixed(1)}">${txt}</text>` : '';
+    svg = `<svg class="ldsvg" viewBox="0 0 ${W} ${HH}" role="img" aria-label="${esc(c)} 15 minute candles: Tokyo range ${fp(e.lo)} to ${fp(e.hi)}, sweep ${fp(e.ext)}${ok(e.open) ? `, entry ${fp(e.open)}, stop ${fp(e.stop)}, target ${fp(e.target)}` : ''}">
+      <rect x="${x(s.day)}" y="${y(e.hi).toFixed(1)}" width="${(x(s.tk1) - x(s.day)).toFixed(1)}" height="${(y(e.lo) - y(e.hi)).toFixed(1)}" style="fill:var(--violet);opacity:.12"/><text x="${x(s.day) + 5}" y="${(y(e.hi) - 4).toFixed(1)}">Tokyo range</text>
+      ${[e.hi, e.lo].map(v => `<line x1="${x(s.tk1).toFixed(1)}" x2="${x(s.exit).toFixed(1)}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}" style="stroke:var(--violet);stroke-dasharray:2 4"/>`).join('')}
+      ${d.t.map((t, i) => { const u = d.c[i] >= d.o[i], col = u ? '--up' : '--down', cx = x(t) + st / 2; return `<line x1="${cx.toFixed(1)}" x2="${cx.toFixed(1)}" y1="${y(d.h[i]).toFixed(1)}" y2="${y(d.l[i]).toFixed(1)}" style="stroke:var(${col})"/><rect x="${(cx - st * .33).toFixed(1)}" y="${y(Math.max(d.o[i], d.c[i])).toFixed(1)}" width="${(st * .66).toFixed(1)}" height="${Math.max(1, Math.abs(y(d.o[i]) - y(d.c[i]))).toFixed(1)}" style="fill:var(${col})"/>`; }).join('')}
+      <text x="${(x(e.t) + 2 * st).toFixed(1)}" y="${(y(e.ext) + (S > 0 ? 14 : -5)).toFixed(1)}" text-anchor="middle" class="ldsw">sweep</text>
+      ${ok(e.open) ? ln(e.stop, e.ct, s.exit, '--down', '5 3', 'stop') + ln(e.open, e.ct, s.exit, '--ink', '', 'entry') + ln(e.target, e.ct, s.exit, '--up', '5 3', '0.75R') : ''}
+      ${[0, 4, 8, 12].map(h => `<text x="${x(s.day + h * HR).toFixed(1)}" y="${HH - 4}">${ftime(s.day + h * HR)}</text>`).join('')}</svg>`;
+  }
+  const names = [['4H trend', 'previous day’s ' + (S > 0 ? 'low' : 'high'), 'volatility', 'order flow', 'open interest', 'funding'], ['quiet Tokyo range', 'long wick', 'BTC dominance', 'total market cap']], bits = (b, nm) => b ? b.split('').map((v, i) => `<span class="${v === '1' ? 'up' : v === '0' ? 'dn' : 'mut'}">${v === '1' ? '✓' : v === '0' ? '✗' : '?'} ${nm[i]}</span>`).join(' · ') : '–';
+  const slip = e.bid > 0 ? (S > 0 ? e.ask / e.open - 1 : 1 - e.bid / e.open) : NaN;
+  return `<div class="head"><h3>${esc(c)} ${S > 0 ? 'long' : 'short'} <span class="pill ${e.on ? '' : 'w1'}">${LD_TXT[e.st]}${e.on ? '' : ', gated out'}</span></h3><p class="note">15m, perpetual</p></div>${svg}
+    <table class="kv sig"><tbody><tr><td>Sweep</td><td>${ftime(e.t)} hour reached ${fp(e.ext)}, beyond the Tokyo ${S > 0 ? 'low ' + fp(e.lo) : 'high ' + fp(e.hi)}</td></tr>
+      <tr><td>Core checks</td><td>${bits(e.core, names[0])}</td></tr><tr><td>Context</td><td>${bits(e.ctx, names[1])}</td></tr>
+      ${ok(e.open) ? `<tr><td>Entry</td><td>${ftime(e.ct)} open ${fp(e.open)}, stop ${fp(e.stop)}, target ${fp(e.target)}</td></tr><tr><td>Quote</td><td>${e.bid > 0 ? `bid ${fp(e.bid)} / ask ${fp(e.ask)} at ${ftime(e.qt)}, ${fpa(Math.max(0, slip), 3)} slippage` : 'none: the page was not open at the entry'}</td></tr><tr><td>Result</td><td class="${cls(e.R)}">${ldR(e.R)}${e.st === 'open' ? ' now' : `, ${LD_TXT[e.st].toLowerCase()}`}${e.fund ? `, funding ${fpc(e.fund, 3)} included` : ''}</td></tr>` : e.why ? `<tr><td>Why not</td><td>${esc(e.why)}</td></tr>` : ''}</tbody></table>
+    <button class="btn sm" data-ldchart="${esc(ldCoin(e.s))}">Open ${esc(ldCoin(e.s))} on the chart</button>`;
+}
+$('#p-london').addEventListener('click', e => {
+  const r = e.target.closest('[data-ld]'), c = e.target.closest('[data-ldchart]');
+  if (r) { LD.sel = r.dataset.ld; renderLondon(); } else if (c) { layers.lon = true; store.set('layers', layers); renderLayerChips(); $('#tfSeg button[data-t="15m"]').click(); lookCoin(c.dataset.ldchart, true); }
+  else if (e.target.id === 'ldAll') { LD.showAll = !LD.showAll; renderLondon(); } else if (e.target.id === 'ldGo') { LD.stage = ''; LD.retry = LD.backAt = 0; ldTick(); }
+});
+$('#p-london').addEventListener('change', e => { if (e.target.id === 'ldDay') { LD.day = e.target.value; LD.sel = null; renderLondon(); } else if (e.target.id === 'ldUni') { LD.uni = e.target.value; store.set('ld.uni', LD.uni); ldTick(); } });
+$('#ldUni').value = LD.uni;
+
+// ---- the same strategy on the chart (Structure layers): the picked coin's last five London days and its latest 4H big candle
+async function ldChartLoad(c) {
+  const x = LD.ch[c] = LD.ch[c] || { at: 0 }, sym = perpOf(c); if (x.busy || Date.now() - x.at < 5 * 6e4) return; x.busy = true;
+  try {
+    const at = Date.now(), days = []; for (let d = ldToday(); days.length < 5 && d > ldToday() - 14 * DAY; d -= DAY) { const s = LN.sessions(d); if (s.open && at >= s.tk1) days.unshift(s); }
+    const [d30, d4, h1] = await Promise.all([fxK(sym, '30m', { startTime: days[0].lon - 20 * HR }, 800), fxK(sym, '4h', {}, 500), fxK(sym, '1h', {}, 1000), ldGate(), ldMacro().catch(() => {})]), out = [];
+    for (const s of days) {
+      const tk = LN.range(d30, s); if (!tk) continue; const ws = LN.sweeps(d30, s, tk, at), es = [];
+      for (const side of [-1, 1]) { const w = LN.first(ws, side); if (!w) continue; const old = LD.log[s.iso + '|' + sym + '|' + side]; es.push(old && LD_FINAL.includes(old.st) ? old : await ldFollow(sym, s, tk, w, old)); }
+      out.push({ s, tk, es, miss: ws.filter(w => !w.ok) });
+    }
+    Object.assign(x, { days: out, big: LN.big4(d4, at, h1), k: sym.startsWith('1000') ? 1000 : 1, err: '' });
+  } catch (e) { x.err = /HTTP 400/.test(e.message) ? 'no Binance perpetual' : e.message; }
+  x.at = Date.now(); x.busy = false;
+  if (sel === c && tab === 'chart') { if (CH) keepRange = { key: sel + '|' + tf, r: CH.main.timeScale().getVisibleLogicalRange() }; chartKey = ''; later(); }
+}
+function ldDraw(items, d, k) {
+  const x = LD.ch[sel], n = d.t.length, fine = FINE_TF.includes(tf); ldChartLoad(sel); if (!x || !x.days) return;
+  const step = d.t[n - 1] - d.t[n - 2], ix = t => t > d.t[n - 1] ? n - 1 + (t - d.t[n - 1]) / step : LN.at(d, t), v = p => p / x.k;
+  if (layers.lon && fine) x.days.forEach((q, j) => {
+    const { s, tk } = q; if (s.exit < d.t[0]) return; const a = ix(s.day), b = Math.max(a, ix(s.tk1) - 1), z = ix(s.exit), newest = j === x.days.length - 1;
+    items.push({ box: 1, bottom: 1, i0: a, i1: b, hi: v(tk.hi), lo: v(tk.lo), fill: alpha(k.blue, .12), ink: k.blue, label: newest ? 'Tokyo range' : '' });
+    for (const [p, dash, lab] of [[tk.hi, 0, 'Tokyo high '], [tk.mid, 1, ''], [tk.lo, 0, 'Tokyo low ']]) items.push({ seg: 1, i0: b, i1: z, v0: v(p), v1: v(p), color: k.blue, dot: !dash, dash, w: 1, label: newest && lab ? lab + fp(v(p)) : '', lpos: 'end', below: p === tk.lo });
+    items.push({ txt: '| NY exit', i: z, v: v(tk.mid), color: k.ink3 });
+    for (const w of q.miss) items.push({ txt: 'sweep, no signal', i: ix(w.t), v: v(w.ext), below: w.side > 0, color: k.ink3, off: 10 });
+    for (const e of q.es) {
+      const S = e.side, tr = ok(e.open), c0 = S > 0 ? k.up : k.dn; items.push({ txt: `sweep: ${tr || ['swept', 'confirmed'].includes(e.st) ? (S > 0 ? 'long' : 'short') + (e.on ? '' : ', gated out') : LD_TXT[e.st].toLowerCase()}`, i: ix(e.t), v: v(e.ext), below: S > 0, color: tr ? c0 : k.or, off: 10 });
+      if (tr) { const i0 = ix(e.ct), i1 = e.st === 'open' ? z : Math.max(i0 + 1, ix(e.xt)); for (const [p, col, dash, lab] of [[e.open, k.text, 0, 'entry '], [e.stop, k.dn, 1, 'stop '], [e.target, k.up, 1, '0.75R ']]) items.push({ seg: 1, i0, i1, v0: v(p), v1: v(p), color: col, dash, w: 1.6, label: lab + fp(v(p)) + (lab === 'entry ' ? ' ' + ldR(e.R) : ''), lpos: 'start', below: (p - e.open) * S < 0 ? S > 0 : S < 0 }); }
+    }
+  });
+  const g = layers.big4 && x.big.find(q => q.signal);
+  if (g && g.t >= d.t[0] - step && Date.now() - g.t < 21 * DAY) {
+    const i0 = ix(g.t), i1 = ['waiting', 'filled'].includes(g.st) ? 'end' : Math.max(i0 + 1, ix(g.at || g.end)), up = g.side > 0;
+    for (const [p, lab, dash] of [[g.start, 'cancel ', 0], [g.mid, '50% entry ', 1], ...g.ext.map((e, i) => [e, LN.EXT[i] + ' ', 1])]) items.push({ seg: 1, i0, i1, v0: v(p), v1: v(p), color: k.or, dash, dot: !dash, w: 1.2, label: '4H candle ' + lab + fp(v(p)) + (lab === '50% entry ' ? ` (${g.st})` : ''), lpos: 'end', below: !up });
+  }
+}
+
+// ---------------------------------------------------------------- Market tab: estimated liquidation heat map (engine/futures.js). Coinglass blocks embedding and sells its data, so this is worked out here from Binance open interest.
+const LQ = { c: store.get('lq.c', 'BTC'), w: store.get('lq.w', '24h'), key: '', at: 0, busy: '', h: null, k: null, err: '' }, LQ_W = { '24h': ['5m', 288], '3d': ['15m', 288], '7d': ['1h', 168] };
+const FT = { sets: null, at: '', err: '' };  // Binance's margin tiers. shortcut: a snapshot in data/brackets.json (Binance gives them only to its own site); refresh it when Binance changes a tier
+const ftLoad = () => FT.p = FT.p || fetch('https://raw.githubusercontent.com/medyalshamsi-blip/crypto-watch/main/data/brackets.json').then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(j => { FT.sets = scrub(j.sets); FT.at = scrub(j.at); later(); }).catch(e => { FT.err = e.message; FT.p = null; });
+const ftTiers = sym => { const x = (FT.sets || []).find(s => s[0].split(' ').includes(ldName(sym))); return x ? FU.withCum(x[1]) : []; };
+async function lqLoad() {
+  const key = LQ.c + LQ.w, sym = perpOf(LQ.c), [iv, n] = LQ_W[LQ.w]; if (LQ.busy === key) return; LQ.busy = key;
+  try {
+    await ftLoad();
+    const [k, oi, cur] = await Promise.all([fxK(sym, iv, {}, n + 1), fx(`/futures/data/openInterestHist?symbol=${sym}&period=${iv}&limit=${n + 1}`), fx(`/fapi/v1/openInterest?symbol=${sym}`)]);
+    if (LQ.c + LQ.w !== key) return;
+    const m = new Map(oi.map(x => [+x.timestamp, +x.sumOpenInterest])), step = k.t[1] - k.t[0]; let p = NaN;
+    const o = k.t.map((t, i) => { const v = i === k.t.length - 1 ? +cur.openInterest : m.get(t + step); if (ok(v)) p = v; return p; }), T = ftTiers(sym);
+    LQ.h = FU.heat(k, o, T.length ? T[0].mmr : .005); LQ.k = k; LQ.err = ''; LQ.oi = p * last(k.c);
+  } catch (e) { LQ.h = null; LQ.err = /HTTP 400/.test(e.message) ? `${LQ.c} has no Binance perpetual contract.` : 'Binance futures did not answer (' + e.message + ').'; }
+  finally { if (LQ.busy === key) LQ.busy = ''; }
+  LQ.key = key; LQ.at = Date.now(); later();
+}
+function renderLq() {
+  const el = $('#mxLiq');
+  if (mode !== 'live') { ldPut('mxLiq', `<h2>Liquidation heat map</h2><p class="note">${mode === 'tv' ? 'This map reads Binance futures data, which the Claude link cannot reach. ' + siteLink() : 'Waiting for Binance.'}</p>`); return; }
+  ldPut('mxLiq', `<div class="head"><h2>Liquidation heat map</h2><p class="note">Our estimate from Binance open interest, not exchange data</p></div>
+    <div class="tools rdtools"><label>Coin <select id="lqC">${ALL().map(c => `<option${c === LQ.c ? ' selected' : ''}>${esc(c)}</option>`).join('')}</select></label><label>Window <select id="lqW">${Object.keys(LQ_W).map(w => `<option value="${w}"${w === LQ.w ? ' selected' : ''}>${{ '24h': 'Last 24 hours', '3d': 'Last 3 days', '7d': 'Last 7 days' }[w]}</option>`).join('')}</select></label><a class="btn" id="lqCg" target="_blank" rel="noopener">Open Coinglass ↗</a></div>
+    <div class="lqbox"><canvas id="lqCan" role="img" aria-label="Estimated liquidation levels by price and time"></canvas><div class="rctip" id="lqTip" hidden></div></div>
+    <p class="lqleg"><span>fewer</span><i></i><span>more leveraged positions that would be closed by force there</span></p><div id="lqTxt" aria-live="polite"></div>
+    <p class="note">How it is worked out: each rise in open interest is taken as new longs and new shorts in equal numbers at that candle's price, spread over 10×, 25×, 50× and 100× leverage (30, 30, 25 and 15%). Each group sits at its liquidation price until price trades there, and all groups shrink when open interest falls. Real leverage is not published, so read the bright bands as areas, not exact prices. Coinglass uses its own model and more exchanges, so its map will differ.</p>`);
+  $('#lqCg').href = 'https://www.coinglass.com/pro/futures/LiquidationHeatMap?coin=' + encodeURIComponent(LQ.c);
+  if (LQ.key !== LQ.c + LQ.w || Date.now() - LQ.at > 5 * 6e4) lqLoad();
+  const h = LQ.key === LQ.c + LQ.w ? LQ.h : null;
+  const li = a => a.length ? a.map(x => `<li>${fp(x.p)} <span class="${x.p > h.last ? 'up' : 'dn'}">${fpc(x.p / h.last - 1)}</span> <b>${fUSD(x.usd)}</b></li>`).join('') : '<li>none inside the map</li>';
+  ldPut('lqTxt', !h ? `<p class="note">${LQ.err && LQ.key === LQ.c + LQ.w ? esc(LQ.err) : 'Loading open interest.'}</p>` : `<p>${esc(LQ.c)} at <b>${fp(h.last)}</b>, open interest ${fUSD(LQ.oi)}. Estimated forced buying above: <b>${fUSD(h.up)}</b>; forced selling below: <b>${fUSD(h.dn)}</b>.</p><div class="lqtwo"><div><h4>Largest clusters above (shorts)</h4><ul>${li(h.above)}</ul></div><div><h4>Largest clusters below (longs)</h4><ul>${li(h.below)}</ul></div></div>`);
+  const cv = $('#lqCan'), key = [LQ.at, theme, el.clientWidth].join(); if (h && cv._k !== key) { cv._k = key; lqDraw(cv, h, LQ.k); } else if (!h) { cv._k = ''; cv.getContext('2d').clearRect(0, 0, cv.width, cv.height); }
+}
+function lqDraw(cv, h, c) {
+  const W = cv.clientWidth, HH = cv.clientHeight, r = devicePixelRatio || 1, g = cv.getContext('2d'), k = colors(), R0 = 66, B0 = 22, w = W - R0, H0 = HH - B0; if (W < 50) return;
+  cv.width = W * r; cv.height = HH * r; g.setTransform(r, 0, 0, r, 0, 0); g.clearRect(0, 0, W, HH);
+  const s = Array.from(h.cell).filter(v => v > 0).sort((a, b) => a - b), top = s[Math.floor(s.length * .985)] || 1, [cr, cg, cb] = /^#(..)(..)(..)$/.exec(k.or).slice(1).map(x => parseInt(x, 16));   // one hue, stronger = more
+  const im = new ImageData(h.n, h.bins); for (let i = 0; i < h.n; i++) for (let b = 0; b < h.bins; b++) { const v = h.cell[i * h.bins + b], q = ((h.bins - 1 - b) * h.n + i) * 4; im.data[q] = cr; im.data[q + 1] = cg; im.data[q + 2] = cb; im.data[q + 3] = v > 0 ? Math.min(1, v / top) * 245 : 0; }
+  const off = document.createElement('canvas'); off.width = h.n; off.height = h.bins; off.getContext('2d').putImageData(im, 0, 0); g.imageSmoothingEnabled = false; g.drawImage(off, 0, 0, w, H0);
+  const X = i => (i + .5) / h.n * w, Y = p => H0 - (p - h.lo) / (h.hi - h.lo) * H0;
+  g.strokeStyle = k.text; g.lineWidth = 1.6; g.lineJoin = 'round'; g.beginPath(); for (let i = 0; i < h.n; i++) g[i ? 'lineTo' : 'moveTo'](X(i), Y(c.c[i])); g.stroke();
+  g.font = '12px ' + getComputedStyle(document.body).fontFamily; g.fillStyle = k.ink; g.strokeStyle = k.grid; g.lineWidth = 1; g.textAlign = 'left';
+  for (let i = 0; i < 6; i++) { const p = h.lo + (h.hi - h.lo) * (i + .5) / 6, y = Y(p); if (Math.abs(y - Y(h.last)) > 14) g.fillText(fp(p), w + 6, y + 4); }
+  g.fillStyle = k.text; g.fillRect(w + 2, Y(h.last) - 9, R0 - 2, 18); g.fillStyle = k.bg; g.fillText(fp(h.last), w + 6, Y(h.last) + 4);
+  g.fillStyle = k.ink; g.textAlign = 'center'; const nT = W < 500 ? 3 : 6; for (let i = 0; i < nT; i++) { const j = Math.round((i + .5) / nT * (h.n - 1)), t = c.t[j]; g.fillText(LQ.w === '24h' ? ftime(t) : fdateT(t) + ' ' + ftime(t), X(j), HH - 6); }
+  cv.onmousemove = e => { const tip = $('#lqTip'), i = Math.floor(e.offsetX / w * h.n), b = Math.floor((H0 - e.offsetY) / H0 * h.bins); if (i < 0 || i >= h.n || b < 0 || b >= h.bins) { tip.hidden = true; return; } const v = h.cell[i * h.bins + b]; tip.hidden = false; tip.innerHTML = `<b>${fp(h.lo + (b + .5) * h.st)}</b><br>${fdateT(c.t[i])} ${ftime(c.t[i])}<br>${v > 0 ? 'about ' + fUSD(v) : 'nothing estimated'}`; tip.style.left = Math.min(e.offsetX + 12, W - 150) + 'px'; tip.style.top = Math.max(0, e.offsetY - 60) + 'px'; };
+  cv.onmouseleave = () => { $('#lqTip').hidden = true; };
+}
+$('#mxLiq').addEventListener('change', e => { if (e.target.id === 'lqC') { LQ.c = e.target.value; store.set('lq.c', LQ.c); } else if (e.target.id === 'lqW') { LQ.w = e.target.value; store.set('lq.w', LQ.w); } else return; renderLq(); });
+setInterval(() => { if (tab === 'market' && mode === 'live' && !document.hidden) renderLq(); }, 60e3);
+window.addEventListener('resize', () => { if (tab === 'market') later(); });
+
+// ---------------------------------------------------------------- Chart tab: futures calculator, the five modes of Binance's own calculator. It only does sums: no keys, no orders.
+const FC_MODES = [['pnl', 'PnL'], ['target', 'Target price'], ['liq', 'Liquidation'], ['max', 'Max open'], ['avg', 'Open price']];
+const FC = Object.assign({ m: 'pnl', S: 1, iso: true, lev: 10, qty: '', unit: 'USDT', roi: 100, bal: '' }, store.get('fut', {}), { c: '', entry: '', exit: '', rows: [['', ''], ['', '']] }), FC_TAKER = .0005;
+function fcLive() { const p = S[sel] && S[sel].price, x = perpOf(sel).startsWith('1000') ? 1000 : 1; return ok(p) ? +(p * x).toPrecision(7) : ''; }
+function renderCalc() {
+  const el = $('#futCalc'), sym = perpOf(sel), T = isMacro(sel) ? [] : ftTiers(sym); if (!FT.sets && !FT.err) ftLoad();
+  if (isMacro(sel)) { ldPut('futCalc', '<h3>Futures calculator</h3><p class="note">Pick a coin: this chart has no USDT perpetual contract.</p>'); FC.c = ''; return; }
+  if (FC.c !== sel && fcLive()) { FC.c = sel; FC.entry = fcLive(); FC.exit = ''; FC.rows = [['', ''], ['', '']]; el._h = ''; }
+  const max = FU.maxLev(T) || 125, unit = ldName(sym); FC.lev = Math.min(max, Math.max(1, Math.round(+FC.lev) || 1));
+  const num = (k, l, extra = '') => `<label>${l}<input data-fc="${k}" type="number" min="0" step="any" inputmode="decimal" value="${esc(FC[k])}"${extra}></label>`, seg = (k, o) => `<div class="seg" role="group">${o.map(([v, l]) => `<button type="button" data-fcs="${k}" data-v="${v}" aria-pressed="${String(FC[k]) === String(v)}">${l}</button>`).join('')}</div>`;
+  const qty = `<label>Quantity<span class="fcq"><input data-fc="qty" type="number" min="0" step="any" inputmode="decimal" value="${esc(FC.qty)}"><select data-fc="unit" aria-label="Quantity unit"><option${FC.unit === 'USDT' ? ' selected' : ''}>USDT</option><option value="coin"${FC.unit === 'coin' ? ' selected' : ''}>${esc(unit)}</option></select></span></label>`;
+  const entry = num('entry', 'Entry price (USDT)'), F = { pnl: entry + num('exit', 'Exit price (USDT)') + qty, target: entry + num('roi', 'ROI (%)'), liq: entry + qty + (FC.iso ? '' : num('bal', 'Futures wallet balance (USDT)')), max: entry + num('bal', 'Balance (USDT)'), avg: '' }[FC.m];
+  ldPut('futCalc', `<div class="head"><h3>Futures calculator</h3><p class="note">${esc(unit)}USDT perpetual</p></div><div class="chips fcm" role="group" aria-label="What to work out">${FC_MODES.map(([k, l]) => `<button type="button" class="chip" data-fcs="m" data-v="${k}" aria-pressed="${FC.m === k}">${l}</button>`).join('')}</div>
+    ${FC.m === 'avg' ? `<div class="fcrows"><span>Entry price (USDT)</span><span>Quantity (${esc(unit)})</span>${FC.rows.map((r, i) => r.map((v, j) => `<input data-fcr="${i},${j}" type="number" min="0" step="any" inputmode="decimal" value="${esc(v)}" aria-label="${j ? 'Quantity' : 'Price'} ${i + 1}">`).join('')).join('')}</div><button type="button" class="btn sm" data-fcs="add">Add an entry</button>`
+      : `<div class="fcsegs">${FC.m === 'max' ? '' : seg('S', [[1, 'Long'], [-1, 'Short']])}${FC.m === 'liq' ? seg('iso', [[true, 'Isolated'], [false, 'Cross']]) : ''}</div><label>Leverage<span class="fcl"><input type="range" data-fc="lev" min="1" max="${max}" value="${FC.lev}" aria-label="Leverage slider"><input type="number" data-fc="lev" min="1" max="${max}" value="${FC.lev}" aria-label="Leverage"></span></label><div class="form">${F}</div><button type="button" class="btn sm" data-fcs="live">Use the live price</button>`}
+    <div id="fcOut" aria-live="polite"></div><p class="note">Same formulas as Binance's calculator, one-way mode.${T.length ? ` Margin tiers from ${fdate(Date.parse(FT.at), 1)}, up to ${max}×.` : ' Margin tiers are not loaded, so the liquidation price is not available.'} It only does sums: nothing is sent to Binance.</p>`);
+  fcOut(T, unit);
+}
+function fcOut(T, unit) {
+  const e = +FC.entry, S = FC.S, lev = FC.lev, q = FC.unit === 'coin' ? +FC.qty : +FC.qty / e, u = x => (x < 0 ? '−' : '') + nf(Math.abs(x), Math.abs(x) < 1 ? 4 : 2) + ' USDT', amt = x => (x < 1 ? x.toPrecision(4) : nf(x, x < 1000 ? 3 : 0)) + ' ' + esc(unit);
+  const rows = [], add = (l, v, c = '') => rows.push(`<tr><td>${l}</td><td class="${c}">${v}</td></tr>`), msg = []; let ask = '';
+  const tier = q > 0 && T.find(b => q * e <= b.cap); if (q > 0 && T.length && (FC.m === 'pnl' || FC.m === 'liq') && (!tier || tier.lev < lev)) msg.push(tier ? `Binance allows at most ${tier.lev}× for a position of ${u(q * e)}.` : `This is above Binance's largest position for ${esc(unit)}.`);
+  const iso = q > 0 && T.length ? FU.liq(S, q, e, FU.margin(q, e, lev), T) : null;
+  if (FC.m === 'avg') { const a = FU.average(FC.rows.map(r => r.map(Number))); if (a) { add('Average open price', `<b>${fp(a.price)}</b>`); add('Total quantity', amt(a.q)); add('Position size', u(a.price * a.q)); } else ask = 'Enter a price and a quantity for each buy or sell.'; }
+  else if (!(e > 0)) ask = 'Enter an entry price.';
+  else if (FC.m === 'pnl') {
+    const x = +FC.exit; if (!(x > 0) || !(q > 0)) ask = 'Enter an exit price and a quantity.';
+    else { const m = FU.margin(q, e, lev), p = FU.pnl(S, q, e, x), f = (e + x) * q * FC_TAKER; add('Initial margin', u(m)); add('PnL', `<b>${u(p)}</b>`, cls(p)); add('ROI', `<b>${fpc(p / m, 2)}</b>`, cls(p)); add('Taker fees, 0.05% each way', u(-f)); add('PnL after fees', u(p - f), cls(p - f)); if (iso && (x - iso) * S <= 0) msg.push(`On isolated margin this position is liquidated at ${fp(iso)}, before it reaches your exit.`); }
+  } else if (FC.m === 'target') { const r = +FC.roi / 100, t = ok(r) && FC.roi !== '' ? FU.target(S, e, lev, r) : NaN; if (!ok(t)) ask = 'Enter the ROI you want.'; else if (t <= 0) msg.push('A short cannot make that much: price would have to fall below zero.'); else { add('Target price', `<b>${fp(t)}</b>`); add('Move needed', fpc(t / e - 1, 2)); } }
+  else if (FC.m === 'liq') {
+    const wb = FC.iso ? FU.margin(q, e, lev) : +FC.bal; if (!(q > 0) || !(wb > 0)) ask = FC.iso ? 'Enter a quantity.' : 'Enter a quantity and your futures balance.';
+    else if (T.length) { if (!FC.iso && wb < FU.margin(q, e, lev)) msg.push(`This position needs ${u(FU.margin(q, e, lev))} of margin, more than the balance.`); const p = FU.liq(S, q, e, wb, T); add('Initial margin', u(FU.margin(q, e, lev))); if (p == null) add('Liquidation price', 'none: the margin covers the whole position'); else if ((p - e) * S >= 0) msg.push('The margin is below the maintenance margin: this position would be liquidated at once.'); else { add('Liquidation price', `<b>${fp(p)}</b>`, 'dn'); add('Distance from entry', fpc(p / e - 1, 2)); } if (!FC.iso) msg.push('Cross margin: counts this position only, with no other open positions.'); }
+  } else { const b = +FC.bal; if (!(b > 0)) ask = 'Enter your balance.'; else { const r = FU.maxOpen(e, lev, b, T); add('Max open', `<b>${amt(r.q)}</b>`); add('Position size', `<b>${u(r.notional)}</b>`); if (r.capped) msg.push(`Limited by Binance's position cap at ${lev}×, not by your balance.`); } }
+  ldPut('fcOut', (ask ? `<p class="note">${ask}</p>` : '') + (rows.length ? `<table class="kv"><tbody>${rows.join('')}</tbody></table>` : '') + msg.map(x => `<p class="fcw">${x}</p>`).join(''));
+}
+$('#futCalc').addEventListener('input', e => {
+  const k = e.target.dataset.fc, r = e.target.dataset.fcr; if (r) { const [i, j] = r.split(','); FC.rows[i][j] = e.target.value; } else if (k) FC[k] = e.target.value; else return;
+  if (k === 'lev') { const m = +e.target.max; FC.lev = Math.min(m, Math.max(1, Math.round(+FC.lev) || 1)); for (const x of $$('#futCalc [data-fc=lev]')) if (x !== e.target) x.value = FC.lev; }
+  const { c, entry, exit, rows, ...keep } = FC; store.set('fut', keep); fcOut(ftTiers(perpOf(sel)), ldName(perpOf(sel)));
+});
+$('#futCalc').addEventListener('click', e => {
+  const b = e.target.closest('[data-fcs]'); if (!b) return; const k = b.dataset.fcs, v = b.dataset.v;
+  if (k === 'add') FC.rows.push(['', '']); else if (k === 'live') FC.entry = fcLive(); else FC[k] = k === 'S' ? +v : k === 'iso' ? v === 'true' : v;
+  const { c, entry, exit, rows, ...keep } = FC; store.set('fut', keep); $('#futCalc')._h = ''; renderCalc(); const same = [...$$('#futCalc [data-fcs]')].find(x => x.dataset.fcs === k && x.dataset.v === v); if (same) same.focus();
+});
 
 updSetup(); updTick();
 
