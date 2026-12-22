@@ -324,7 +324,7 @@ tr.hit{background:var(--upbg)}
 /* round 17: London tab, liquidation heat map, futures calculator */
 .ldwrap{display:flex;flex-direction:column;gap:16px}.ldwrap h3{margin:0;font-size:17px}.ldwrap p{margin:6px 0}.ldwrap>*{min-width:0}
 .ldmain{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;align-items:start}@media (max-width:1280px){.ldmain{grid-template-columns:minmax(0,1fr)}}
-.ldbig .tiles{margin:10px 0;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.ldbig summary{cursor:pointer;min-height:32px}
+.ldbig .tiles,#ldTiles{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.ldbig .tiles{margin:10px 0}.ldbig summary{cursor:pointer;min-height:32px}
 .ldsvg{width:100%;height:auto;display:block;margin:8px 0}.ldsvg text{font:12px inherit;font-size:12px;fill:var(--ink2)}.ldsvg text.ldsw{fill:var(--orange);font-weight:600}
 .ldg{font-size:24px;font-weight:600;line-height:1.2}.ldday{display:flex;align-items:center;gap:8px}.ldday select{width:auto;min-height:36px}
 .ldnear{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:6px 16px;font-size:14px}.ldnear small{color:var(--ink3)}
@@ -6324,7 +6324,7 @@ document.addEventListener('click', e => { const g = e.target.closest('[data-goto
 
 // ---------------------------------------------------------------- London tab: the London reversal radar (V5 rules, engine/london.js) on Binance USDT-M perpetuals. Paper only.
 // Every rule works on closed candles, so a day the page missed is worked out later from history and gives the same log.
-const LD = { log: store.get('ld.log', {}), days: store.get('ld.days', {}), macro: store.get('ld.macro', null), uni: store.get('ld.uni', matchMedia('(max-width: 600px)').matches ? 'watch' : 'all'), syms: null, gate: {}, tk: {}, px: null, stage: '', busy: '', done: 0, total: 0, fail: 0, err: '', at: 0, sel: null, k15: {}, ch: {}, big: null, asked: false };
+const LD = { log: store.get('ld.log', {}), days: store.get('ld.days', {}), macro: store.get('ld.macro', null), uni: store.get('ld.uni', matchMedia('(max-width: 600px)').matches ? 'watch' : 'all'), syms: null, gate: {}, tk: {}, px: null, stage: '', job: null, back: null, err: '', at: 0, sel: null, k15: {}, ch: {}, big: null, asked: false };
 const LD_FREEZE = '2026-12-22', LD_BACK = 19, HR = 36e5, ldIso = t => new Date(t).toISOString().slice(0, 10), ldToday = () => Math.floor(Date.now() / DAY) * DAY;
 const LD_FINAL = ['stop', 'target', 'time', 'blocked', 'skipped', 'cancelled', 'weak', 'none'], LD_TRADE = ['stop', 'target', 'time', 'open'];
 // Binance futures data. The weight budget is shared with whatever else runs on this internet connection, so stay at half of Binance's 2,400 a minute.
@@ -6337,7 +6337,7 @@ async function fx(path, w = 1) {
   if (!r.ok) throw new Error('HTTP ' + r.status); return r.json();
 }
 const fxK = (sym, iv, q, limit) => fx(`/fapi/v1/klines?symbol=${sym}&interval=${iv}${Object.entries(q).map(([k, v]) => `&${k}=${v}`).join('')}&limit=${limit}`, limit < 100 ? 1 : limit < 500 ? 2 : limit <= 1000 ? 5 : 10).then(LN.parse);
-async function fxPool(list, n, fn) { let i = 0; await Promise.all(Array.from({ length: n }, async () => { while (i < list.length) { const x = list[i++]; try { await fn(x); } catch (e) { LD.fail++; LD.err = e.message; } } })); }
+async function fxPool(list, n, fn) { let i = 0, bad = 0; await Promise.all(Array.from({ length: n }, async () => { while (i < list.length) { const x = list[i++]; try { await fn(x); } catch (e) { bad++; LD.err = e.message; } } })); return bad; }   // returns how many failed
 const K1000 = new Set(['FLOKI', 'PEPE', 'BONK', 'SHIB', 'LUNC', 'XEC', 'SATS', 'RATS', 'CAT', 'CHEEMS', 'WHY']), perpOf = c => (K1000.has(c) ? '1000' : '') + c + 'USDT', ldName = sym => sym.replace(/USDT$/, '');
 async function ldSyms() {
   if (!LD.syms) { const j = await fx('/fapi/v1/exchangeInfo'); LD.syms = j.symbols.filter(x => x.contractType === 'PERPETUAL' && x.quoteAsset === 'USDT' && x.underlyingType === 'COIN' && x.status === 'TRADING').map(x => x.symbol); }
@@ -6392,21 +6392,21 @@ async function ldStore(k, e) {
   }
   if (e.on && was && was.st === 'open' && e.st !== 'open') fire(c, 'ld-out-' + S, `London radar (paper): ${c} ${S} closed, ${LD_TXT[e.st].toLowerCase()}, ${ldR(e.R)}`, true);
 }
-async function ldScan(days, tag) {           // all coins, one or more days (oldest first)
-  const syms = await ldSyms(), lastS = last(days), start = days[0].lon - 20 * HR, limit = Math.min(1000, Math.ceil((Math.min(lastS.h2, Date.now()) - start) / (HR / 2)) + 1), n0 = LD.fail;
-  LD.busy = tag; LD.done = 0; LD.total = syms.length;
+async function ldScan(days, J) {             // all coins, one or more days (oldest first); J = { tag, done, total } shows the progress
+  const syms = await ldSyms(), lastS = last(days), start = days[0].lon - 20 * HR, limit = Math.min(1000, Math.ceil((Math.min(lastS.h2, Date.now()) - start) / (HR / 2)) + 1);
+  J.done = 0; J.total = syms.length;
   await Promise.all([ldGate(), ldMacro().catch(e => { LD.macroErr = e.message; })]);
   for (const s of days) LD.days[s.iso] = Object.assign({}, LD.days[s.iso], { uni: LD.uni, n: 0, raw: 0 });
-  await fxPool(syms, 8, async sym => {
-    LD.done++; const at = Date.now(), d30 = await fxK(sym, '30m', { startTime: start }, limit);
+  const bad = await fxPool(syms, 8, async sym => {
+    J.done++; const at = Date.now(), d30 = await fxK(sym, '30m', { startTime: start }, limit);
     for (const s of days) {
       const tk = LN.range(d30, s); if (!tk) continue; const D = LD.days[s.iso], ws = LN.sweeps(d30, s, tk, at); D.n++; D.raw += ws.length;
       if (s.day === ldToday()) LD.tk[sym] = { hi: tk.hi, lo: tk.lo, ws };
       for (const side of [-1, 1]) { const w = LN.first(ws, side), k = s.iso + '|' + sym + '|' + side; if (w && !(LD.log[k] && LD_FINAL.includes(LD.log[k].st))) await ldStore(k, await ldFollow(sym, s, tk, w, LD.log[k])); }
     }
-    if (LD.done % 40 === 0 && tab === 'london') later();
+    if (J.done % 40 === 0 && tab === 'london') later();
   });
-  LD.busy = ''; LD.at = Date.now(); LD.fail -= n0; return LD.fail < syms.length * .03;
+  LD.at = Date.now(); return bad < syms.length * .03;
 }
 const LD_TXT = { swept: 'Swept', confirmed: 'Confirmed', open: 'Open', target: 'Target hit', stop: 'Stopped', time: 'Closed at the New York open', blocked: 'Filtered out', skipped: 'Skipped', cancelled: 'Cancelled', weak: 'Weak confirmation', none: 'Not confirmed' };
 const ldR = x => ok(x) ? (x >= 0 ? '+' : '−') + Math.abs(x).toFixed(2) + 'R' : '–', ldPut = (id, h) => { const el = $('#' + id); if (el._h !== h) { el._h = h; el.innerHTML = h; } };
@@ -6422,13 +6422,13 @@ async function ldBigLoad() {
   LD.bigBusy = false; later();
 }
 async function ldTick() {                    // every 10 seconds; does work only when a session boundary or a 15m candle has passed
-  if (mode !== 'live' || LD.busy || LD.tick) return; LD.tick = true;
+  if (mode !== 'live' || LD.tick) return; LD.tick = true;
   try {
     const now = Date.now(), s = LN.sessions(ldToday()), stage = !s.open ? -1 : now < s.tk1 + 8e3 ? 0 : now < s.h1 + 8e3 ? 1 : now < s.h2 + 8e3 ? 2 : 3, key = s.iso + LD.uni + stage;
     if (LD.tkDay !== s.iso) { LD.tk = {}; LD.tkDay = s.iso; }
     await ldGate();
     if (stage > 0 && LD.stage !== key && now > (LD.retry || 0)) {
-      const good = await ldScan([s], stage === 1 ? 'Reading the Tokyo ranges' : 'Checking the London sweeps');
+      LD.job = { tag: stage === 1 ? 'Reading the Tokyo ranges' : 'Checking the London sweeps' }; const good = await ldScan([s], LD.job); LD.job = null;
       if (good) LD.stage = key; else LD.retry = Date.now() + 2 * 6e4;
       const n = Object.values(LD.log).filter(e => e.d === s.iso && e.on && e.st === 'swept').length;
       if (n && good && now < s.last) fire('London', 'ld-sweep-' + stage, `London radar (paper): ${n} coin${n > 1 ? 's' : ''} swept and closed back inside the Tokyo range, waiting for a 15m confirmation`, false);
@@ -6445,12 +6445,16 @@ async function ldTick() {                    // every 10 seconds; does work only
       LD.asked = true; ldBigLoad();
       if ((stage === 1 || stage === 2) && now - (LD.pxAt || 0) > 20e3) { LD.pxAt = now; const a = await fx('/fapi/v2/ticker/price', 2); LD.px = Object.fromEntries(a.map(x => [x.symbol, +x.price])); later(); }
     }
-    if (LD.asked && now > (LD.backAt || 0)) {  // days this browser has not worked through yet
+    // days this browser has not worked through yet, outside the hours when sweeps and entries have to be caught on time
+    if (LD.asked && !LD.back && now > (LD.backAt || 0) && (!s.open || now < s.lon - 6e5 || now > s.last + 6e4)) {
       const miss = []; for (let i = LD_BACK; i >= 1; i--) { const z = LN.sessions(ldToday() - i * DAY), D = LD.days[z.iso]; if (z.open && !(D && D.done && (D.uni === 'all' || LD.uni === 'watch'))) miss.push(z); }
-      if (miss.length) { const good = await ldScan(miss, `Working through ${miss.length} earlier day${miss.length > 1 ? 's' : ''}`); if (good) for (const z of miss) LD.days[z.iso].done = true; else LD.backAt = Date.now() + 10 * 6e4; ldSave(); later(); }
+      if (miss.length) {
+        LD.back = { tag: `Working through ${miss.length} earlier day${miss.length > 1 ? 's' : ''}` };
+        ldScan(miss, LD.back).then(good => { if (good) for (const z of miss) LD.days[z.iso].done = true; else LD.backAt = Date.now() + 10 * 6e4; }, e => { LD.err = e.message; LD.backAt = Date.now() + 10 * 6e4; }).then(() => { LD.back = null; ldSave(); later(); });
+      }
     }
     LD.err = '';
-  } catch (e) { LD.err = e.message; LD.busy = ''; }
+  } catch (e) { LD.err = e.message; LD.job = null; }
   LD.tick = false; if (tab === 'london') later();
 }
 const ldCoin = sym => { const b = ldName(sym); return b.startsWith('1000') && K1000.has(b.slice(4)) ? b.slice(4) : b; };   // the spot name of a 1000x contract
@@ -6461,19 +6465,19 @@ function renderLondon() {
   const now = Date.now(), s = LN.sessions(ldToday()), g = LD.gate[s.iso], live = mode === 'live';
   if (!live) { ldPut('ldStatus', mode === 'tv' ? 'This tab reads Binance futures data, which the Claude link cannot reach. ' + siteLink() : 'Waiting for Binance.'); return; }
   const D = LD.days[LD.day] ? LD.day : s.iso, sd = LN.sessions(Date.parse(D + 'T00:00:00Z')), all = Object.entries(LD.log).filter(([, e]) => e.d === D), days = Object.keys(LD.days).sort().reverse();
-  ldPut('ldStatus', `${LD.busy ? `<b>${LD.busy}: ${LD.done} of ${LD.total} coins.</b> ` : ''}${LD.err ? `<span class="dn">Binance futures: ${esc(LD.err)}; trying again.</span> ` : ''}${LD.macroErr && !LD.macro ? '<span class="dn">CoinGecko did not answer, so the dominance and market-cap checks count as missing.</span> ' : ''}Paper only: this page places no orders. Alerts work while the page is open; days you miss are worked out from history when you come back.`);
+  ldPut('ldStatus', `${[LD.job, LD.back].filter(Boolean).map(j => `<b>${j.tag}: ${j.done || 0} of ${j.total || '…'} coins.</b> `).join('')}${LD.err ? `<span class="dn">Binance futures: ${esc(LD.err)}; trying again.</span> ` : ''}${LD.macroErr && !LD.macro ? '<span class="dn">CoinGecko did not answer, so the dominance and market-cap checks count as missing.</span> ' : ''}Paper only: this page places no orders. Alerts work while the page is open; days you miss are worked out from history when you come back.`);
   // ---- BTC 4H big candle
   const B = LD.big, b = B && (B.rows.find(x => x.signal) || B.rows[0]), when = t => `${fdateT(t)} ${ftime(t)}`, dirT = x => x.side > 0 ? '<b class="up">up</b>' : '<b class="dn">down</b>';
   ldPut('ldBig', `<div class="head"><h3>BTC 4H big candle</h3><p class="note">Range at least 1.5× and volume at least 2× the 20 candles before it, in the direction of EMA 7/20/50</p></div>` + (!B ? '<p class="note">Loading the 4H candles.</p>' : !b ? '<p class="note">No 4H candle has met the rule in the last 80 days.</p>' :
     `<div class="ldbig"><p>Latest: ${when(b.t)}, ${dirT(b)}, ${b.rr.toFixed(1)}× range, ${b.rv.toFixed(1)}× volume${b.signal ? '' : ', against the EMA order, so no signal'}. <span class="pill">${esc(b.st)}</span></p>
-      <div class="tiles">${[['50% pullback entry', b.mid], ['Cancel level', b.start], ['1.618', b.ext[0]], ['2.618 target', b.ext[1]], ['4.236', b.ext[2]]].map(([l, v], i) => `<div class="tile"><div class="tl">${l}</div><div class="tv">${fp(v)}</div><div class="ts">${i > 1 && b.hit.includes(LN.EXT[i - 2]) ? 'reached' : fpc(v / B.px - 1) + ' from now'}</div></div>`).join('')}</div>
+      ${['waiting', 'filled'].includes(b.st) ? `<div class="tiles">${[['50% pullback entry', b.mid], ['Cancel level', b.start], ['1.618', b.ext[0]], ['2.618 target', b.ext[1]], ['4.236', b.ext[2]]].map(([l, v], i) => `<div class="tile"><div class="tl">${l}</div><div class="tv">${fp(v)}</div><div class="ts">${i > 1 && b.hit.includes(LN.EXT[i - 2]) ? 'reached' : fpc(v / B.px - 1) + ' from now'}</div></div>`).join('')}</div>` : '<p class="note">That trade is over, so there is no level to watch until the next big candle.</p>'}
       <details><summary class="note">Last ${B.rows.length} big candles and how both paper entries did</summary><div class="scroll"><table class="board stack"><thead><tr><th>Candle</th><th>Direction</th><th>Entry at 50%</th><th>Entry at the close</th></tr></thead><tbody>${B.rows.map(x => `<tr><td data-l="Candle">${when(x.t)}</td><td data-l="Direction">${dirT(x)}${x.signal ? '' : '<small>against the EMAs</small>'}</td><td data-l="Entry at 50%">${esc(x.st)}</td><td data-l="Entry at the close">${esc(x.cl)}</td></tr>`).join('')}</tbody></table></div></details>
       <p class="note">Paper only. In the test, 28.5% of 137 BTC signals reached 2.618 before the cancel level, against 19.1% by chance, and on 42 other coins the rule made nothing (+0.02R a trade).</p></div>`));
   // ---- session clock
   const X = t => 20 + (t - s.day) / HR * (600 / 18), end = s.day + 18 * HR, bar = (y, a, z, col, txt) => `<rect x="${X(a).toFixed(1)}" y="${y}" width="${(X(Math.min(z, end)) - X(a)).toFixed(1)}" height="20" rx="4" style="fill:var(${col});opacity:.16"/><text x="${(X(a) + 7).toFixed(1)}" y="${y + 14}">${txt}</text>`;
   const say = !s.open ? `<b>No London radar today.</b> ${[0, 6].includes(new Date(s.day).getUTCDay()) ? 'It is the weekend.' : 'Tokyo or London is closed.'}` : now < s.tk1 ? `<b>Tokyo is trading.</b> The range is fixed at ${ftime(s.tk1)}.` : now < s.lon ? `<b>The Tokyo range is set.</b> London opens at ${ftime(s.lon)}.` : now < s.h2 ? `<b>${now < s.h1 ? 'First' : 'Second'} London hour.</b> A sweep counts when the hour closes at ${ftime(now < s.h1 ? s.h1 : s.h2)}.` : now < s.last ? `<b>No new sweeps.</b> Entries can still come until ${ftime(s.last)}.` : now < s.exit ? `<b>Holding.</b> Every open trade closes at ${ftime(s.exit)}.` : '<b>Finished for today.</b> The next range starts at 04:00.';
   ldPut('ldClock', `<div class="head"><h3>Session clock</h3><p class="note">UAE time${s.us ? '' : '; New York is closed or closes early, so trades exit at the London close'}</p></div>
-    <svg class="ldsvg" viewBox="0 0 640 112" role="img" aria-label="Tokyo range ${ftime(s.day)} to ${ftime(s.tk1)}, London from ${ftime(s.lon)}, exit ${ftime(s.exit)}">${bar(4, s.day, s.tk1, '--violet', 'Tokyo range')}${bar(28, s.lon, s.h2, '--orange', 'Sweep hours')}${bar(52, s.h1, s.last, '--blue', 'Entries')}${bar(52, s.last, s.exit, '--ink3', 'Hold to 0.75R')}
+    <svg class="ldsvg" viewBox="0 0 640 112" role="img" aria-label="Tokyo range ${ftime(s.day)} to ${ftime(s.tk1)}, London from ${ftime(s.lon)}, exit ${ftime(s.exit)}">${bar(4, s.day, s.tk1, '--violet', 'Tokyo range')}${bar(28, s.lon, s.h2, '--orange', 'Sweep')}${bar(52, s.h1, s.last, '--blue', 'Entries')}${bar(52, s.last, s.exit, '--ink3', 'Hold to 0.75R')}
       <line x1="${X(s.exit)}" x2="${X(s.exit)}" y1="2" y2="84" style="stroke:var(--ink2);stroke-dasharray:4 3"/><text x="${X(s.exit) + 5}" y="18">Exit ${ftime(s.exit)}</text>${[0, 4, 8, 12, 16].map(h => `<text x="${X(s.day + h * HR)}" y="104" text-anchor="middle">${ftime(s.day + h * HR)}</text>`).join('')}
       ${now < end ? `<line x1="${X(now).toFixed(0)}" x2="${X(now).toFixed(0)}" y1="0" y2="88" style="stroke:var(--ink);stroke-width:2"/>` : ''}</svg><p>${say}</p>`);
   // ---- direction gate
@@ -6489,12 +6493,12 @@ function renderLondon() {
   // ---- signals
   const rank = { open: 0, confirmed: 1, swept: 2, target: 3, stop: 3, time: 3, blocked: 4, skipped: 4 }, main = all.filter(([, e]) => LD.showAll || e.st in rank), hid = all.length - main.length;
   main.sort(([, a], [, z]) => (z.on - a.on) || ((rank[a.st] ?? 5) - (rank[z.st] ?? 5)) || (a.ct || a.t) - (z.ct || z.t));
-  if (!LD.log[LD.sel] || LD.log[LD.sel].d !== D) LD.sel = main.length ? main[0][0] : null;
+  if (!LD.picked || !LD.log[LD.sel] || LD.log[LD.sel].d !== D) LD.sel = main.length ? main[0][0] : null;
   ldPut('ldSig', `<div class="head"><h3>Signals</h3><label class="ldday">Day <select id="ldDay">${[...new Set([s.iso, ...days])].map(d => `<option value="${d}"${d === D ? ' selected' : ''}>${d === s.iso ? 'Today' : fdate(Date.parse(d))}</option>`).join('')}</select></label></div>
     ${main.length ? `<div class="scroll"><table class="board stack"><thead><tr><th>Coin</th><th>Stage</th><th>Checks</th><th class="n">Volume</th><th class="n">Takers</th><th class="n">Entry</th><th class="n">Stop</th><th class="n">Target</th><th class="n">Result</th><th>Next</th></tr></thead><tbody>${main.map(([k, e]) => `<tr data-ld="${esc(k)}" class="${k === LD.sel ? 'sel' : ''}">
       <td data-l="Coin"><button class="lnk" data-ld="${esc(k)}">${esc(ldName(e.s))}</button> <span class="${e.side > 0 ? 'up' : 'dn'}">${e.side > 0 ? 'long' : 'short'}</span></td><td data-l="Stage"><span class="pill ${e.st === 'target' ? 'up' : e.st === 'stop' ? 'dn' : ['swept', 'confirmed', 'open'].includes(e.st) ? 'hot' : 'w1'}">${LD_TXT[e.st]}</span>${e.on ? '' : '<small>gated out</small>'}</td>
       <td data-l="Checks">${e.core ? `${ldBits(e.core)}/6 · ${ldBits(e.ctx)}/4` : '–'}</td><td data-l="Volume" class="n">${e.rv.toFixed(1)}×</td><td data-l="Takers" class="n">${Math.round(e.tb * 100)}% ${e.side > 0 ? 'buy' : 'sell'}</td><td data-l="Entry" class="n">${fp(e.open)}</td><td data-l="Stop" class="n">${fp(e.stop)}</td><td data-l="Target" class="n">${fp(e.target)}</td>
-      <td data-l="Result" class="n ${cls(e.R)}">${ldR(e.R)}</td><td data-l="Next" class="wrap">${esc(ldNext(e, sd))}</td></tr>`).join('')}</tbody></table></div>` : `<p class="note">${D === s.iso ? !s.open ? 'The radar rests today.' : now < s.h1 ? 'Nothing yet: the first sweeps can count at ' + ftime(s.h1) + '.' : LD.busy ? 'Still reading the coins.' : 'No sweep has passed the volume, taker and VWAP test so far.' : 'No signal passed the sweep test on this day.'}</p>`}
+      <td data-l="Result" class="n ${cls(e.R)}">${ldR(e.R)}</td><td data-l="Next" class="wrap">${esc(ldNext(e, sd))}</td></tr>`).join('')}</tbody></table></div>` : `<p class="note">${D === s.iso ? !s.open ? 'The radar rests today.' : now < s.h1 ? 'Nothing yet: the first sweeps can count at ' + ftime(s.h1) + '.' : LD.job ? 'Still reading the coins.' : 'No sweep has passed the volume, taker and VWAP test so far.' : 'No signal passed the sweep test on this day.'}</p>`}
     ${hid || LD.showAll ? `<button class="btn sm" id="ldAll">${LD.showAll ? 'Hide' : 'Show'} the sweeps that were never confirmed${hid ? ` (${hid})` : ''}</button>` : ''}
     <p class="note">Checks: core checks passed out of 6 (needs 4) and context checks out of 4 (shorts need 2, longs 3). Volume is the sweep hour against the median of the 20 hours before it. Results are after 0.05% fees and 0.05% slippage on each side.</p>`);
   ldPut('ldTrade', ldTradeHtml(LD.sel, sd));
@@ -6531,10 +6535,10 @@ function ldTradeHtml(k, s) {                 // the picked signal: its 15m candl
 }
 $('#p-london').addEventListener('click', e => {
   const r = e.target.closest('[data-ld]'), c = e.target.closest('[data-ldchart]');
-  if (r) { LD.sel = r.dataset.ld; renderLondon(); } else if (c) { layers.lon = true; store.set('layers', layers); renderLayerChips(); $('#tfSeg button[data-t="15m"]').click(); lookCoin(c.dataset.ldchart, true); }
+  if (r) { LD.sel = r.dataset.ld; LD.picked = true; renderLondon(); } else if (c) { layers.lon = true; store.set('layers', layers); renderLayerChips(); $('#tfSeg button[data-t="15m"]').click(); lookCoin(c.dataset.ldchart, true); }
   else if (e.target.id === 'ldAll') { LD.showAll = !LD.showAll; renderLondon(); } else if (e.target.id === 'ldGo') { LD.stage = ''; LD.retry = LD.backAt = 0; ldTick(); }
 });
-$('#p-london').addEventListener('change', e => { if (e.target.id === 'ldDay') { LD.day = e.target.value; LD.sel = null; renderLondon(); } else if (e.target.id === 'ldUni') { LD.uni = e.target.value; store.set('ld.uni', LD.uni); ldTick(); } });
+$('#p-london').addEventListener('change', e => { if (e.target.id === 'ldDay') { LD.day = e.target.value; LD.picked = false; renderLondon(); } else if (e.target.id === 'ldUni') { LD.uni = e.target.value; store.set('ld.uni', LD.uni); ldTick(); } });
 $('#ldUni').value = LD.uni;
 
 // ---- the same strategy on the chart (Structure layers): the picked coin's last five London days and its latest 4H big candle
