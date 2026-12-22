@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-22T16:43:00.202Z",
+ "heartbeat": "2026-12-22T21:41:26.783Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,51 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-22T21:41:26.783Z",
+   "focus": true,
+   "key": "BTC|touch-up|2026-12-22",
+   "coin": "BTC",
+   "type": "touch-up",
+   "text": "BTC is trading above the bull trigger 47,478 (now 47,754); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-22T21:41:26.783Z",
+   "focus": false,
+   "key": "DOGE|touch-up|2026-12-22",
+   "coin": "DOGE",
+   "type": "touch-up",
+   "text": "DOGE pushed above the bull trigger 0.05118 today (high 0.05128) and is back below it (now 0.05089); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-22T21:41:26.783Z",
+   "focus": false,
+   "key": "ZEC|touch-up|2026-12-22",
+   "coin": "ZEC",
+   "type": "touch-up",
+   "text": "ZEC is trading above the bull trigger 709.20 (now 770.00); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-22T21:41:26.783Z",
+   "focus": false,
+   "key": "ZEC|touch-down|2026-12-22",
+   "coin": "ZEC",
+   "type": "touch-down",
+   "text": "ZEC dipped below the bear trigger 593.60 today (low 588.30) and is back above it (now 770.00); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-22T21:41:26.783Z",
+   "focus": false,
+   "key": "DASH|touch-up|2026-12-22",
+   "coin": "DASH",
+   "type": "touch-up",
+   "text": "DASH is trading above the bull trigger 29.710 (now 29.740); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-22T16:43:00.202Z",
    "focus": false,
@@ -2663,51 +2708,6 @@
    "type": "touch-up",
    "text": "TRUMP is trading above the bull trigger 0.7840 (now 0.8460); it needs a daily close to count",
    "strong": false
-  },
-  {
-   "at": "2026-12-14T11:00:35.325Z",
-   "focus": true,
-   "key": "ILV|touch-up|2026-12-14",
-   "coin": "ILV",
-   "type": "touch-up",
-   "text": "ILV pushed above the bull trigger 2.020 today (high 2.050) and is back below it (now 1.980); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-14T11:00:35.325Z",
-   "focus": true,
-   "key": "ILV|spike|2026-12-13",
-   "coin": "ILV",
-   "type": "spike",
-   "text": "ILV daily volume 2.4× its 20-day average on 2026-12-13, 59% taker buys, green candle; not bullish yet",
-   "strong": false
-  },
-  {
-   "at": "2026-12-14T11:00:35.325Z",
-   "focus": false,
-   "key": "KERNEL|touch-up|2026-12-14",
-   "coin": "KERNEL",
-   "type": "touch-up",
-   "text": "KERNEL pushed above the bull trigger 0.03970 today (high 0.04040) and is back below it (now 0.03940); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-14T11:00:35.325Z",
-   "focus": false,
-   "key": "NEIRO|touch-down|2026-12-14",
-   "coin": "NEIRO",
-   "type": "touch-down",
-   "text": "NEIRO dipped below the bear trigger 0.00003732 today (low 0.00003731) and is back above it (now 0.00003763); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-14T11:00:35.325Z",
-   "focus": false,
-   "key": "NEWT|touch-up|2026-12-14",
-   "coin": "NEWT",
-   "type": "touch-up",
-   "text": "NEWT pushed above the bull trigger 0.03024 today (high 0.03072) and is back below it (now 0.02868); it needs a daily close to count",
-   "strong": false
   }
  ],
  "fired": {
@@ -3074,7 +3074,12 @@
   "TRUMP|touch-down|2026-12-22": 1797921147175,
   "TRB|touch-down|2026-12-22": 1797921147175,
   "FET|touch-down|2026-12-22": 1797957780202,
-  "NEWT|touch-up|2026-12-22": 1797957780202
+  "NEWT|touch-up|2026-12-22": 1797957780202,
+  "BTC|touch-up|2026-12-22": 1797975686783,
+  "DOGE|touch-up|2026-12-22": 1797975686783,
+  "ZEC|touch-up|2026-12-22": 1797975686783,
+  "ZEC|touch-down|2026-12-22": 1797975686783,
+  "DASH|touch-up|2026-12-22": 1797975686783
  },
- "lastSuccess": "2026-12-22T16:43:00.202Z"
+ "lastSuccess": "2026-12-22T21:41:26.783Z"
 }
