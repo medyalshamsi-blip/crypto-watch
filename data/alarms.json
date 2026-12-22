@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-22T06:32:27.175Z",
+ "heartbeat": "2026-12-22T16:43:00.202Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,24 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-22T16:43:00.202Z",
+   "focus": false,
+   "key": "FET|touch-down|2026-12-22",
+   "coin": "FET",
+   "type": "touch-down",
+   "text": "FET dipped below the bear trigger 0.07830 today (low 0.07800) and is back above it (now 0.07960); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-22T16:43:00.202Z",
+   "focus": false,
+   "key": "NEWT|touch-up|2026-12-22",
+   "coin": "NEWT",
+   "type": "touch-up",
+   "text": "NEWT pushed above the bull trigger 0.02876 today (high 0.02933) and is back below it (now 0.02741); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-22T06:32:27.175Z",
    "focus": true,
@@ -2690,29 +2708,9 @@
    "type": "touch-up",
    "text": "NEWT pushed above the bull trigger 0.03024 today (high 0.03072) and is back below it (now 0.02868); it needs a daily close to count",
    "strong": false
-  },
-  {
-   "at": "2026-12-14T11:00:35.325Z",
-   "focus": false,
-   "key": "MAGIC|touch-up|2026-12-14",
-   "coin": "MAGIC",
-   "type": "touch-up",
-   "text": "MAGIC pushed above the bull trigger 0.07760 today (high 0.07880) and is back below it (now 0.07690); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-14T11:00:35.325Z",
-   "focus": false,
-   "key": "MAGIC|brk-up|2026-12-13",
-   "coin": "MAGIC",
-   "type": "brk-up",
-   "text": "MAGIC daily breakout up through a support / resistance area on 2026-12-13, on low volume",
-   "strong": false
   }
  ],
  "fired": {
-  "INIT|touch-up|2026-12-08": 1796726795898,
-  "MAGIC|touch-up|2026-12-08": 1796726795898,
   "INIT|close-up|2026-12-08": 1796774657415,
   "INIT|spike|2026-12-08": 1796774657415,
   "INIT|struct-up|2026-12-08": 1796774657415,
@@ -3074,7 +3072,9 @@
   "ONDO|spike|2026-12-21": 1797902564925,
   "PUMP|brk-down|2026-12-21": 1797902564925,
   "TRUMP|touch-down|2026-12-22": 1797921147175,
-  "TRB|touch-down|2026-12-22": 1797921147175
+  "TRB|touch-down|2026-12-22": 1797921147175,
+  "FET|touch-down|2026-12-22": 1797957780202,
+  "NEWT|touch-up|2026-12-22": 1797957780202
  },
- "lastSuccess": "2026-12-22T06:32:27.175Z"
+ "lastSuccess": "2026-12-22T16:43:00.202Z"
 }
