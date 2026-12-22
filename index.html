@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Crypto watch</title>
+<meta name="claude:search" content="Crypto watch is a read-only crypto market dashboard. It shows a coin watchlist with trend and playbook reads, candle charts with structure and trade levels, market regime tiles, news, radars, holdings and a futures calculator for profit, target and liquidation prices. It looks like a trading desk's daily sheet, in light and dark. Also known as a crypto dashboard or trading dashboard.">
 <meta name="theme-color" content="#0b0b0b">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -322,7 +323,7 @@ tr.hit{background:var(--upbg)}
 .banner.cfalert{border-color:var(--up);background:var(--upbg);justify-content:space-between}
 .card.full{grid-column:1/-1}
 /* round 17: London tab, liquidation heat map, futures calculator */
-.ldwrap{display:flex;flex-direction:column;gap:16px}.ldwrap h3{margin:0;font-size:17px}.ldwrap p{margin:6px 0}.ldwrap>*{min-width:0}
+.ldwrap{display:flex;flex-direction:column;gap:16px}.ldwrap h3{margin:0;font-size:17px}.ldwrap p{margin:6px 0}.ldwrap>*{min-width:0}.ldwrap.off>:not(.head,#ldStatus),.ldwrap.off .rdtools{display:none}
 .ldmain{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;align-items:start}@media (max-width:1280px){.ldmain{grid-template-columns:minmax(0,1fr)}}
 .ldbig .tiles,#ldTiles{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.ldbig .tiles{margin:10px 0}.ldbig summary{cursor:pointer;min-height:32px}
 .ldsvg{width:100%;height:auto;display:block;margin:8px 0}.ldsvg text{font:12px inherit;font-size:12px;fill:var(--ink2)}.ldsvg text.ldsw{fill:var(--orange);font-weight:600}
@@ -5635,7 +5636,7 @@ function buildChart() {
   main.timeScale().subscribeVisibleLogicalRangeChange(x => { if (x) { rsiC.timeScale().setVisibleLogicalRange(x); macdC.timeScale().setVisibleLogicalRange(x); } });
   rsiC.timeScale().setVisibleLogicalRange(range); macdC.timeScale().setVisibleLogicalRange(range);
   CH = { main, rsi: rsiC, macd: macdC, cs, vol, T, Z, fc: fcS };
-  $('#chartNote').textContent = `${nameOf(sel)} ${tf} · ${n} candles · the last candle is still forming. Triggers, order blocks and the Fibonacci zone come from the daily playbook scan; structure, range, support / resistance, breakouts, RSI and MACD signals, trendlines, anchored VWAP, setups and spikes come from these ${tf} candles.` + (mode === 'live' ? ' Live from Binance.' : '') + ' Use the buttons below the chart to switch layers on or off.' + (fine ? ' Shaded columns are the Asia, London and New York sessions.' : '') + (mode === 'live' && !isMacro(sel) && intraday && (layers.lon && fine || layers.big4) ? LD.ch[sel] && LD.ch[sel].err ? ` London radar and 4H candle levels: ${LD.ch[sel].err}.` : ' London radar and 4H candle levels come from the Binance perpetual, so they can sit slightly off these spot candles. Paper only.' : '');
+  $('#chartNote').textContent = `${nameOf(sel)} ${tf} · ${n} candles · the last candle is still forming. Triggers, order blocks and the Fibonacci zone come from the daily playbook scan; structure, range, support / resistance, breakouts, RSI and MACD signals, trendlines, anchored VWAP, setups and spikes come from these ${tf} candles.` + (mode === 'live' ? ' Live from Binance.' : '') + ' Use the buttons below the chart to switch layers on or off.' + (fine ? ' Shaded columns are the Asia, London and New York sessions.' : '') + (mode === 'live' && !isMacro(sel) && intraday && (layers.lon && fine || layers.big4) ? LD.ch[sel] && LD.ch[sel].err ? ` London radar and 4H candle levels: ${LD.ch[sel].err}.` : ' London radar and 4H candle levels come from the Binance perpetual, so they can sit slightly off these spot candles. Paper only.' : '') + (mode === 'tv' && (layers.lon || layers.big4) ? ' The London radar and 4H big-candle layers need Binance futures data, so they draw on the website and the PC file only.' : '');
   if (mode === 'live' && tf !== '1D') chartStream(); else if (wsC) { wsC.onclose = null; wsC.close(); wsC = null; }
 }
 function liveChartBar(d) {
@@ -6464,6 +6465,7 @@ const ldBits = b => b ? b.split('1').length - 1 : '–';
 const ldRisk = e => { const f = LN.RULE.fee, p = LN.RULE.slip, S = e.side; return S * (e.open * (1 + S * p) * (1 + S * f) - e.stop * (1 - S * p) * (1 - S * f)); };
 function renderLondon() {
   const now = Date.now(), s = LN.sessions(ldToday()), g = LD.gate[s.iso], live = mode === 'live';
+  $('.ldwrap').classList.toggle('off', !live);
   if (!live) { ldPut('ldStatus', mode === 'tv' ? 'This tab reads Binance futures data, which the Claude link cannot reach. ' + siteLink() : 'Waiting for Binance.'); return; }
   const D = LD.days[LD.day] ? LD.day : s.iso, sd = LN.sessions(Date.parse(D + 'T00:00:00Z')), all = Object.entries(LD.log).filter(([, e]) => e.d === D), days = Object.keys(LD.days).sort().reverse();
   ldPut('ldStatus', `${[LD.job, LD.back].filter(Boolean).map(j => `<b>${j.tag}: ${j.done || 0} of ${j.total || '…'} coins.</b> `).join('')}${LD.err ? `<span class="dn">Binance futures: ${esc(LD.err)}; trying again.</span> ` : ''}${LD.macroErr && !LD.macro ? '<span class="dn">CoinGecko did not answer, so the dominance and market-cap checks count as missing.</span> ' : ''}Paper only: this page places no orders. Alerts work while the page is open; days you miss are worked out from history when you come back.`);
@@ -6582,7 +6584,7 @@ function ldDraw(items, d, k) {
 // ---------------------------------------------------------------- Market tab: estimated liquidation heat map (engine/futures.js). Coinglass blocks embedding and sells its data, so this is worked out here from Binance open interest.
 const LQ = { c: store.get('lq.c', 'BTC'), w: store.get('lq.w', '24h'), key: '', at: 0, busy: '', h: null, k: null, err: '' }, LQ_W = { '24h': ['5m', 288], '3d': ['15m', 288], '7d': ['1h', 168] };
 const FT = { sets: null, at: '', err: '' };  // Binance's margin tiers. shortcut: a snapshot in data/brackets.json (Binance gives them only to its own site); refresh it when Binance changes a tier
-const ftLoad = () => FT.p = FT.p || fetch('https://raw.githubusercontent.com/medyalshamsi-blip/crypto-watch/main/data/brackets.json').then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(j => { FT.sets = scrub(j.sets); FT.at = scrub(j.at); later(); }).catch(e => { FT.err = e.message; FT.p = null; });
+const ftLoad = () => FT.p = FT.p || mxJson('data/brackets.json').catch(() => mxJson('https://raw.githubusercontent.com/medyalshamsi-blip/crypto-watch/main/data/brackets.json')).then(j => { FT.sets = j.sets; FT.at = j.at; later(); }).catch(e => { FT.err = e.message; FT.p = null; });
 const ftTiers = sym => { const x = (FT.sets || []).find(s => s[0].split(' ').includes(ldName(sym))); return x ? FU.withCum(x[1]) : []; };
 async function lqLoad() {
   const key = LQ.c + LQ.w, sym = perpOf(LQ.c), [iv, n] = LQ_W[LQ.w]; if (LQ.busy === key) return; LQ.busy = key;

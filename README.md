@@ -64,5 +64,6 @@ Not financial advice.
 - **Chart layers** (Structure group, and a *London* view): the last five London days of the picked coin (range, sweep, entry, stop, target, exit) and the latest 4H big candle with 50%, 1.618, 2.618 and 4.236. The levels come from the perpetual.
 - **Market tab, liquidation heat map** (`engine/futures.js`): an estimate from open interest, with assumed leverage (10x 30%, 25x 30%, 50x 25%, 100x 15%). Coinglass cannot be embedded and sells its data, so the card links to it instead.
 - **Chart tab, futures calculator** (`engine/futures.js`): PnL, target price, liquidation, max open and open price, with Binance's published formulas. Margin tiers are a snapshot in `data/brackets.json` (22 Dec 2026); Binance serves them only to its own site, so refresh the file by hand when a tier changes.
+- **Claude link**: publish `index.html` together with `data/brackets.json`. The calculator works there in full; the London tab, its chart layers and the heat map need Binance futures data and point to the website.
 - **Yearly job**: the exchange holidays in `engine/london.js` end with 2027.
 - **Phone fix**: row labels in stacked tables were cut off since round 14.
