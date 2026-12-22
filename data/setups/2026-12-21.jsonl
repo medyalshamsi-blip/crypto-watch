@@ -86,3 +86,4 @@
 {"id":"TAO|ping|1797893100000","coin":"TAO","wl":true,"type":"ping","t":1797893100000,"price":167.4,"r":0.0078,"vm":2.91,"buy":0.953,"aboveVwap":false,"above16":true,"confirmed":false,"seen":1797903276640}
 {"id":"TAO|ping-result|1797893100000","coin":"TAO","wl":true,"type":"ping-result","t":1797893100000,"of":"TAO|ping|1797893100000","spikeAt":null,"maxUp":0.0024,"seen":1797903276640}
 {"id":"F|warn-simple|1797893100000","coin":"F","type":"warn-simple","t":1797893100000,"lv":0.001933,"dist":0.923,"seen":1797930401806}
+{"id":"TREE|warn-simple|1797860700000","coin":"TREE","type":"warn-simple","t":1797860700000,"lv":0.023,"dist":0.924,"seen":1797958572441}

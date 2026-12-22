@@ -322,3 +322,5 @@
 {"id":"KAVA|warn-simple|1797710400000","coin":"KAVA","type":"warn-simple","t":1797710400000,"lv":0.02797,"dist":0.707,"seen":1797880221220}
 {"id":"PLUME|warn-simple|1797716700000","coin":"PLUME","type":"warn-simple","t":1797716700000,"lv":0.00894,"dist":0.865,"seen":1797880221220}
 {"id":"LTC|entry|1797714900000","coin":"LTC","type":"entry","t":1797714900000,"of":"LTC|breakout|1797713100000","entry":44.14,"stop":43.70241149530768,"target":45.41303379456242,"rr":null,"costR":0.231,"full":false,"plain":true,"paper":false,"btc":"up","seen":1797903276640}
+{"id":"SOMI|warn-simple|1797711300000","coin":"SOMI","type":"warn-simple","t":1797711300000,"lv":0.166,"dist":0.726,"seen":1797958572441}
+{"id":"ZRO|warn-simple|1797722100000","coin":"ZRO","wl":true,"type":"warn-simple","t":1797722100000,"lv":0.755,"dist":1,"seen":1797958572441}
