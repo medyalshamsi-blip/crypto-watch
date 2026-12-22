@@ -3,7 +3,7 @@
 const fs = require('fs'), path = require('path');
 const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
 let bad = 0, n = 0;
-for (const name of ['volradar', 'bookradar']) {
+for (const name of ['volradar', 'bookradar', 'london', 'futures']) {
   const src = fs.readFileSync(path.join(__dirname, name + '.js'), 'utf8').replace(/^\s*if \(typeof module !== 'undefined' && module\.exports\) module\.exports = \w+;\s*$/m, '').trim();
   const m = html.match(new RegExp(`// <<engine:${name}>>[^\\n]*\\n([\\s\\S]*?)// <</engine:${name}>>`));
   n++; if (!m || m[1].trim() !== src) { bad++; console.log('DRIFT:', name); }
