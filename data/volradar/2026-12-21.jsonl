@@ -32,3 +32,5 @@
 {"id":"MANTRA|vr|1797869700000|1","t":1797869700000,"close":1797870600000,"seen":1797880221220,"coin":"MANTRA","dir":1,"gain":0.224,"hour":0.224,"burst":0.1769,"kind":"one","peak":8.21,"btc":"down"}
 {"id":"AT|vr|1797876900000|1","t":1797876900000,"close":1797877800000,"seen":1797880221220,"coin":"AT","dir":1,"gain":0.0516,"hour":0.0516,"burst":0.0516,"kind":"run","peak":5.69,"btc":"down"}
 {"id":"DYM|vr|1797877800000|-1","t":1797877800000,"close":1797878700000,"seen":1797880221220,"coin":"DYM","dir":-1,"gain":0.0502,"hour":0.0502,"burst":0.0502,"kind":"run","peak":28.69,"btc":"down"}
+{"id":"ROBO|vr|1797867000000|-1","t":1797867000000,"close":1797867900000,"seen":1797903276640,"coin":"ROBO","dir":-1,"gain":0.0656,"hour":0.0656,"burst":0.0656,"kind":"run","peak":2.87,"btc":"down","backfill":true}
+{"id":"INIT|vr|1797885900000|1","t":1797885900000,"close":1797886800000,"seen":1797903276640,"coin":"INIT","wl":true,"dir":1,"gain":0.0659,"hour":0.0659,"burst":0.0561,"kind":"run","peak":3.05,"btc":"down","backfill":true}

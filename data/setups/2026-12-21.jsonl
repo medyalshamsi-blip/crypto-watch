@@ -75,3 +75,13 @@
 {"id":"FRAX|exit|1797866100000","coin":"FRAX","type":"exit","t":1797866100000,"of":"FRAX|entry|1797860700000","why":"stop","px":0.3732364293949348,"r":-1,"r2":-1,"plain":true,"paper":false,"seen":1797880221220}
 {"id":"GTC|warn-simple|1797867900000","coin":"GTC","type":"warn-simple","t":1797867900000,"lv":0.09754,"dist":0.78,"seen":1797880221220}
 {"id":"JASMY|ping|1797876900000","coin":"JASMY","wl":true,"type":"ping","t":1797876900000,"price":0.00265,"r":0.0115,"vm":3.56,"buy":0.913,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1797880221220}
+{"id":"JASMY|ping-result|1797876900000","coin":"JASMY","wl":true,"type":"ping-result","t":1797876900000,"of":"JASMY|ping|1797876900000","spikeAt":null,"maxUp":0,"seen":1797903276640}
+{"id":"BTTC|warn-simple|1797883200000","coin":"BTTC","type":"warn-simple","t":1797883200000,"lv":4.1e-7,"dist":0.72,"seen":1797903276640}
+{"id":"BONK|ping|1797886800000","coin":"BONK","wl":true,"type":"ping","t":1797886800000,"price":0.00000191,"r":0.0106,"vm":4.11,"buy":0.688,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1797903276640}
+{"id":"BONK|ping-result|1797886800000","coin":"BONK","wl":true,"type":"ping-result","t":1797886800000,"of":"BONK|ping|1797886800000","spikeAt":null,"maxUp":0.0052,"seen":1797903276640}
+{"id":"INIT|ping|1797887700000","coin":"INIT","wl":true,"type":"ping","t":1797887700000,"price":0.265,"r":0.0549,"vm":2.23,"buy":0.684,"aboveVwap":false,"above16":true,"confirmed":false,"seen":1797903276640}
+{"id":"INIT|ping-result|1797887700000","coin":"INIT","wl":true,"type":"ping-result","t":1797887700000,"of":"INIT|ping|1797887700000","spikeAt":null,"maxUp":0.1016,"seen":1797903276640}
+{"id":"ZRO|ping|1797893100000","coin":"ZRO","wl":true,"type":"ping","t":1797893100000,"price":0.647,"r":0.0094,"vm":2.67,"buy":0.866,"aboveVwap":false,"above16":true,"confirmed":false,"seen":1797903276640}
+{"id":"ZRO|ping-result|1797893100000","coin":"ZRO","wl":true,"type":"ping-result","t":1797893100000,"of":"ZRO|ping|1797893100000","spikeAt":null,"maxUp":0.0015,"seen":1797903276640}
+{"id":"TAO|ping|1797893100000","coin":"TAO","wl":true,"type":"ping","t":1797893100000,"price":167.4,"r":0.0078,"vm":2.91,"buy":0.953,"aboveVwap":false,"above16":true,"confirmed":false,"seen":1797903276640}
+{"id":"TAO|ping-result|1797893100000","coin":"TAO","wl":true,"type":"ping-result","t":1797893100000,"of":"TAO|ping|1797893100000","spikeAt":null,"maxUp":0.0024,"seen":1797903276640}

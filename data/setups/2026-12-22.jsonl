@@ -1,0 +1,4 @@
+{"id":"FOGO|warn-simple|1797898500000","coin":"FOGO","type":"warn-simple","t":1797898500000,"lv":0.00136,"dist":0.932,"seen":1797903276640}
+{"id":"ONDO|ping|1797899400000","coin":"ONDO","wl":true,"type":"ping","t":1797899400000,"price":0.1502,"r":0.0675,"vm":6.48,"buy":0.524,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1797903276640}
+{"id":"ONDO|ping-result|1797899400000","coin":"ONDO","wl":true,"type":"ping-result","t":1797899400000,"of":"ONDO|ping|1797899400000","spikeAt":1797902100000,"maxUp":0.0486,"seen":1797903276640}
+{"id":"ONDO|spike5|1797902100000","coin":"ONDO","wl":true,"type":"spike5","t":1797902100000,"gain":0.1059,"seen":1797903276640}

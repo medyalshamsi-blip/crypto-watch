@@ -212,3 +212,5 @@
 {"id":"牛来|breakout-result|1797784200000","coin":"牛来","type":"breakout-result","t":1797784200000,"of":"牛来|breakout|1797784200000","spike":false,"spikeAt":null,"retest":"retest","seen":1797880221220}
 {"id":"CATI|warn-simple|1797793200000","coin":"CATI","type":"warn-simple","t":1797793200000,"lv":0.03689,"dist":0.976,"seen":1797880221220}
 {"id":"ARPA|warn-simple|1797802200000","coin":"ARPA","type":"warn-simple","t":1797802200000,"lv":0.00705,"dist":0.241,"seen":1797880221220}
+{"id":"LTC|exit|1797725700000","coin":"LTC","type":"exit","t":1797725700000,"of":"LTC|entry|1797714900000","why":"stop","px":43.70241149530768,"r":-1,"r2":-1,"plain":true,"paper":false,"seen":1797903276640}
+{"id":"HYPE|breakout-result|1797797700000","coin":"HYPE","type":"breakout-result","t":1797797700000,"of":"HYPE|breakout|1797797700000","spike":false,"spikeAt":null,"retest":"failed","seen":1797903276640}
