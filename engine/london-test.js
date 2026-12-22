@@ -33,6 +33,7 @@ ok(LN.confirm(c15(t => t === s.h1 ? [100.2, 100.5, 99.5, 100.15, 60, .3] : null)
 // plan and exits: numbers from the paper study's worked example (BANANA, 11 Dec 2026)
 let p = LN.plan(-1, 2.282, 2.308, 0.025592780109924496); near(p.stop, 2.314398195027481, 1e-12, 'stop'); near(p.risk, 0.036994601322056564, 1e-12, 'risk'); near(p.target, 2.2497223347431308, 1e-12, 'target'); near(LN.valueR(p, p.stop), -1, 1e-12, 'stop is -1R'); near(LN.valueR(p, p.target), .75, 1e-12, 'target is 0.75R');
 ok(LN.plan(-1, 2.31, 2.308, .02) === null, 'an open past the sweep is skipped');
+ok(LN.valueR(LN.plan(1, .00652, .00637, .0000771), .00649) < 0 && LN.valueR(LN.plan(1, .01509, .01479, .0001755), .01511) < 0 && LN.valueR(LN.plan(1, .0771, .0755, .000866), .0774) > 0, 'no room to the far edge: CHZ and ENJ out, B in, as in the study (15 Dec 2026)');
 const path = f => mk(s.h1, day + 20 * H, Q, f); p = LN.plan(-1, 100, 102, 1);
 ok(LN.track(path(() => [100, 102.5, 90, 100, 1, .5]), p, s.h1, s.exit, s.exit).st === 'stop', 'one candle touching both counts as the stop');
 ok(LN.track(path(() => [100, 100.5, 97, 98, 1, .5]), p, s.h1, s.exit, s.exit).st === 'target', 'target');

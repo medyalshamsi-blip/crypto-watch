@@ -572,7 +572,7 @@ tr.hit{background:var(--upbg)}
       <li><b>Sweep:</b> in London's first two hours a 1H candle pokes out of one side of the range and closes back inside, on at least 1.25× volume, with takers at least 55% on the trade's side and the right side of London VWAP. Only the first sweep of each side counts.</li>
       <li><b>Confirmation:</b> within an hour, a strong 15m candle closes back past the edge.</li>
       <li><b>Checks:</b> at least 4 of 6 core checks, plus 2 of 4 context checks for shorts or 3 of 4 for longs.</li>
-      <li><b>Trade:</b> enter at the next 15m open, stop at the sweep plus a quarter of the hourly ATR, target 0.75R, out at the New York open.</li></ol>
+      <li><b>Trade:</b> enter at the next 15m open unless price is already at the other side of the range, stop at the sweep plus a quarter of the hourly ATR, target 0.75R, out at the New York open.</li></ol>
       <p class="note">Dominance and total market cap come from about 50 large coins (CoinGecko supplies and Binance closes). Tokyo, London and New York holidays are built in to the end of 2027. Not financial advice.</p></section></div>
 </div></section>
 </div>
@@ -6376,6 +6376,7 @@ async function ldFollow(sym, s, tk, w, old, d30) {
   if (!e.pass) { e.st = 'blocked'; e.why = e.miss ? 'data missing' : e.core.split('1').length - 1 < LN.RULE.core ? 'core checks ' + (e.core.split('1').length - 1) + ' of 6' : 'context checks ' + (e.ctx.split('1').length - 1) + ' of 4, needs ' + e.need; return e; }
   const n = LN.at(d15, cf.t); if (d15.t[n] !== cf.t) { e.st = 'confirmed'; e.why = ''; return e; }
   const p = LN.plan(w.side, d15.o[n], w.ext, e.atr); if (!p) { e.st = 'skipped'; e.why = 'opened beyond the sweep'; return e; }
+  if (LN.valueR(p, w.side > 0 ? tk.hi : tk.lo) <= 0) { e.st = 'skipped'; e.why = 'already at the other side of the range'; return e; }   // the study and its backtest leave these out
   const other = LD.log[s.iso + '|' + sym + '|' + -w.side]; if (other && LD_TRADE.includes(other.st) && other.ct < cf.t && (other.st === 'open' || other.xt > cf.t)) { e.st = 'skipped'; e.why = 'already in a trade on this coin'; return e; }
   const r = LN.track(d15, p, cf.t, s.exit, at); Object.assign(e, { open: p.open, stop: p.stop, target: p.target, px: r.px, R: r.R, st: r.st, xt: r.t, why: '' });
   if (r.st !== 'open') { const f = await fx(`/fapi/v1/fundingRate?symbol=${sym}&startTime=${cf.t + 1}&endTime=${r.t - 1}&limit=20`).catch(() => []); e.fund = f.reduce((a, x) => a + +x.fundingRate, 0); e.R -= w.side * e.fund * p.open / p.risk; }
