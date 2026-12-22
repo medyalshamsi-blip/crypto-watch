@@ -1,1 +1,10 @@
 {"id":"KAT|vr|1797899400000|-1","t":1797899400000,"close":1797900300000,"seen":1797903276640,"coin":"KAT","dir":-1,"gain":0.0717,"hour":0.0717,"burst":0.0717,"kind":"run","peak":3.37,"btc":"down"}
+{"id":"HOME|vr|1797908400000|1","t":1797908400000,"close":1797909300000,"seen":1797930401806,"coin":"HOME","dir":1,"gain":0.1118,"hour":0.1118,"burst":0.1118,"kind":"one","peak":5.96,"btc":"down","backfill":true}
+{"id":"FRAX|vr|1797909300000|1","t":1797909300000,"close":1797910200000,"seen":1797930401806,"coin":"FRAX","dir":1,"gain":0.0689,"hour":0.0689,"burst":0.0661,"kind":"run","peak":3.75,"btc":"down","backfill":true}
+{"id":"BMT|vr|1797912900000|1","t":1797912900000,"close":1797913800000,"seen":1797930401806,"coin":"BMT","dir":1,"gain":0.0973,"hour":0.0973,"burst":0.0942,"kind":"run","peak":16.43,"btc":"down","backfill":true}
+{"id":"INIT|vr|1797913800000|-1","t":1797913800000,"close":1797914700000,"seen":1797930401806,"coin":"INIT","wl":true,"dir":-1,"gain":0.0522,"hour":0.0522,"burst":0.0522,"kind":"run","peak":4.74,"btc":"down","backfill":true}
+{"id":"GTC|vr|1797917400000|1","t":1797917400000,"close":1797918300000,"seen":1797930401806,"coin":"GTC","dir":1,"gain":0.1646,"hour":0.1646,"burst":0.1646,"kind":"run","peak":3.63,"btc":"down","backfill":true}
+{"id":"HOME|vr|1797923700000|1","t":1797923700000,"close":1797924600000,"seen":1797930401806,"coin":"HOME","dir":1,"gain":0.1381,"hour":0.1381,"burst":0.131,"kind":"run","peak":2.88,"btc":"down"}
+{"id":"BMT|vr|1797926400000|1","t":1797926400000,"close":1797927300000,"seen":1797930401806,"coin":"BMT","dir":1,"gain":0.1374,"hour":0.1374,"burst":0.1374,"kind":"one","peak":3.68,"btc":"down"}
+{"id":"INIT|vr|1797927300000|-1","t":1797927300000,"close":1797928200000,"seen":1797930401806,"coin":"INIT","wl":true,"dir":-1,"gain":0.1019,"hour":0.1019,"burst":0.064,"kind":"run","peak":6.13,"btc":"down"}
+{"id":"STO|vr|1797927300000|1","t":1797927300000,"close":1797928200000,"seen":1797930401806,"coin":"STO","dir":1,"gain":0.1592,"hour":0.1519,"burst":0.1592,"kind":"one","peak":14.4,"btc":"down"}
