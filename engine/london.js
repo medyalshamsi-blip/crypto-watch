@@ -5,6 +5,7 @@
 const LN = (() => {
   const H = 36e5, DAY = 864e5, Q = 9e5;
   const RULE = { vol: 1.25, taker: .55, bars: 4, body: .5, loc: .25, pad: .25, R: .75, fee: .0005, slip: .0005, core: 4 };
+  const TIE = 1 - 1e-9;                     // an exact tie passes, whatever the rounding of the decimals
   // cash-market closures that fall on weekdays (JPX, London Stock Exchange, NYSE). shortcut: lists end with 2027, extend them before Jan 2028
   const HOL = {
     tokyo: '2026-11-03 2026-11-23 2026-12-31 2027-01-01 2027-01-11 2027-02-11 2027-02-23 2027-03-22 2027-04-29 2027-05-03 2027-05-04 2027-05-05 2027-07-19 2027-08-11 2027-09-20 2027-09-23 2027-10-11 2027-11-03 2027-11-23 2027-12-31',
@@ -44,6 +45,7 @@ const LN = (() => {
     }
     return out;
   }
+  const first = (ws, side) => { const w = ws.find(q => q.side === side); return w && w.ok ? w : null; };   // only the first sweep of a side counts: a weak one uses up the attempt
   function confirm(d15, s, tk, w, now) {    // the first directional close back inside, within four 15m candles
     const edge = w.side > 0 ? tk.lo : tk.hi, S = w.side;
     for (let i = 0; i < RULE.bars; i++) {
@@ -52,7 +54,7 @@ const LN = (() => {
       const v = merge(d15, s.lon, t + Q, Q), vw = v && v.q / v.b, o = d15.o[n], c = d15.c[n];
       if (!v || (c - o) * S <= 0 || (c - edge) * S <= 0 || (c - vw) * S <= 0) continue;
       const r = d15.h[n] - d15.l[n], pr = []; for (let k = n - 20; k < n; k++) if (k >= 0) pr.push(d15.h[k] - d15.l[k]);
-      const strong = Math.abs(c - o) >= RULE.body * med(pr) && (S > 0 ? c - d15.l[n] : d15.h[n] - c) >= (1 - RULE.loc) * r;
+      const strong = Math.abs(c - o) >= RULE.body * med(pr) * TIE && (S > 0 ? c - d15.l[n] : d15.h[n] - c) >= (1 - RULE.loc) * r * TIE;
       return { st: strong ? 'confirmed' : 'weak', why: strong ? '' : 'weak confirmation candle', t: t + Q, c, vwap: vw };
     }
     return { st: 'none', why: 'no confirmation in an hour', t: w.t + H + RULE.bars * Q };
@@ -73,11 +75,11 @@ const LN = (() => {
       [(S > 0 ? 'buyers' : 'sellers') + ' led the confirmation', Number.isFinite(delta) ? delta > 0 : null],
       ['open interest rose', x.oi ? x.oi[0] > x.oi[1] : null],
       ['funding not crowded', x.fund == null ? null : S > 0 ? x.fund <= .0001 + 1e-12 : x.fund >= -.0001 - 1e-12]];
-    const hist = []; for (let d = s.day - DAY; hist.length < 20 && d > s.day - 45 * DAY && x.d30.t[0] <= d; d -= DAY) { const z = sessions(d); if (!z.open) continue; const r = range(x.d30, z); if (r) hist.push((r.hi - r.lo) / r.open); }
+    const hist = []; for (let i = 1; i <= 20; i++) { const d = s.day - i * DAY, r = range(x.d30, { day: d, tk1: d + 6.5 * H }); if (r) hist.push((r.hi - r.lo) / r.open); }   // the last 20 calendar days, weekends included, as in the study
     const wick = (S > 0 ? Math.min(w.bar.o, w.bar.c) - w.bar.l : w.bar.h - Math.max(w.bar.o, w.bar.c)) / (w.bar.h - w.bar.l);
     out.ctx = [
       ['quiet Tokyo range', hist.length < 10 ? null : (tk.hi - tk.lo) / tk.open <= med(hist)],
-      ['long rejection wick', wick >= .25 && delta > 0],
+      ['long rejection wick', wick >= .25 * TIE && delta > 0],
       ['BTC dominance agrees', x.dom == null ? null : x.dom * (x.btc ? S : -S) > 0],
       ['total market cap agrees', x.cap == null ? null : x.cap * S > 0]];
     out.nCore = out.core.filter(q => q[1]).length; out.nCtx = out.ctx.filter(q => q[1]).length; out.missing = out.core.some(q => q[1] == null);
@@ -138,6 +140,6 @@ const LN = (() => {
     }
     return out;
   }
-  return { RULE, EXT, macro, sessions, parse, at, merge, range, sweeps, confirm, score, plan, valueR, track, big4, med, ema };
+  return { RULE, EXT, macro, sessions, parse, at, merge, range, sweeps, first, confirm, score, plan, valueR, track, big4, med, ema };
 })();
 if (typeof module !== 'undefined' && module.exports) module.exports = LN;

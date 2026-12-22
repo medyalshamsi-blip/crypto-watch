@@ -23,6 +23,7 @@ let w = LN.sweeps(D, s, tk, s.h1); ok(w.length === 1 && w[0].side === -1 && w[0]
 ok(!LN.sweeps(D, s, tk, s.h1 - 1).length, 'nothing before the hour closes');
 ok(LN.sweeps(d30({ ...hour, [s.lon]: [100, 102, 98, 101.2, 300, .4] }), s, tk, s.h1).length === 0, 'both edges broken is no sweep');
 ok(LN.sweeps(d30({ [s.lon]: [100, 102, 99.9, 101.2, 50, .4], [s.lon + H / 2]: [101.2, 101.3, 100, 100.2, 50, .4] }), s, tk, s.h1)[0].why.startsWith('volume'), 'quiet sweep is refused with the reason');
+ok(LN.first([{ side: -1, ok: false }, { side: -1, ok: true }], -1) === null && LN.first([{ side: 1, ok: true }], 1).ok, 'a weak first sweep uses up the attempt');
 const c15 = f => mk(day - DAY, day + 15 * H, Q, t => t === s.lon ? [100, 102, 100, 101.5, 150, .4] : t > s.lon && t < s.h1 ? [101, 101.2, 100.1, 100.6, 150, .4] : f(t) || [100, 100.3, 99.9, 100.1, 25, .5]);
 const strong = t => t === s.h1 ? [100.4, 100.5, 99.5, 99.55, 60, .3] : null;
 let cf = LN.confirm(c15(strong), s, tk, w[0], s.h1 + Q); ok(cf.st === 'confirmed' && cf.t === s.h1 + Q, 'strong candle confirms');
