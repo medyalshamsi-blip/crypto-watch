@@ -1,0 +1,12 @@
+{"id":"QNT|warn-simple|1797984000000","coin":"QNT","type":"warn-simple","t":1797984000000,"lv":126.48,"dist":0.701,"seen":1797993194117}
+{"id":"牛来|exit|1797984000000","coin":"牛来","type":"exit","t":1797984000000,"of":"牛来|entry|1797982200000","why":"stop","px":0.03780936938317962,"r":-1,"r2":-1,"plain":true,"paper":true,"seen":1797993194117}
+{"id":"BNB|retest-skip|1797984900000","coin":"BNB","type":"retest-skip","t":1797984900000,"of":"BNB|breakout|1797976800000","why":"R:R 1.8 to the 4H swing high","seen":1797993194117}
+{"id":"STRK|exit|1797984900000","coin":"STRK","type":"exit","t":1797984900000,"of":"STRK|entry|1797981300000","why":"stop","px":0.055724305517747666,"r":-1,"r2":-1,"plain":true,"paper":true,"seen":1797993194117}
+{"id":"XEC|breakout|1797984900000","coin":"XEC","type":"breakout","t":1797984900000,"lv":0.00000468,"close":0.00000477,"vm":194.72,"tb":0.396,"atr4":1.1110217432251173e-7,"simpleAt":null,"fullAt":null,"seen":1797993194117}
+{"id":"XEC|breakout-result|1797984900000","coin":"XEC","type":"breakout-result","t":1797984900000,"of":"XEC|breakout|1797984900000","spike":true,"spikeAt":1797985800000,"retest":"failed","seen":1797993194117}
+{"id":"DOGE|exit|1797985800000","coin":"DOGE","wl":true,"type":"exit","t":1797985800000,"of":"DOGE|entry|1797979500000","why":"stop","px":0.05084343730824318,"r":-1,"r2":-1,"plain":true,"paper":true,"seen":1797993194117}
+{"id":"XEC|retest-fail|1797985800000","coin":"XEC","type":"retest-fail","t":1797985800000,"of":"XEC|breakout|1797984900000","lv":0.00000468,"seen":1797993194117}
+{"id":"TRX|breakout|1797986700000","coin":"TRX","type":"breakout","t":1797986700000,"lv":0.2837,"close":0.284,"vm":0.78,"tb":0.772,"atr4":0.001972889833477491,"simpleAt":null,"fullAt":null,"seen":1797993194117}
+{"id":"TRX|retest-fail|1797987600000","coin":"TRX","type":"retest-fail","t":1797987600000,"of":"TRX|breakout|1797986700000","lv":0.2837,"seen":1797993194117}
+{"id":"KAITO|ping|1797988500000","coin":"KAITO","wl":true,"type":"ping","t":1797988500000,"price":0.1068,"r":0.0181,"vm":6.13,"buy":0.698,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1797993194117}
+{"id":"ZEC|retest-skip|1797991200000","coin":"ZEC","wl":true,"type":"retest-skip","t":1797991200000,"of":"ZEC|breakout|1797974100000","why":"R:R 1.5 to the 4H swing high","seen":1797993194117}
