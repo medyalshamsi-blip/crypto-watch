@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-23T16:00:20.724Z",
+ "heartbeat": "2026-12-23T21:18:47.208Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -3084,5 +3084,5 @@
   "KAITO|touch-up|2026-12-23": 1798004915996,
   "FET|touch-down|2026-12-23": 1798041620724
  },
- "lastSuccess": "2026-12-23T16:00:20.724Z"
+ "lastSuccess": "2026-12-23T21:18:47.208Z"
 }
