@@ -43,3 +43,5 @@
 {"id":"IOTA|vr|1796310900000|1","t":1796310900000,"close":1796311800000,"seen":1797640755715,"coin":"IOTA","dir":1,"gain":0.051,"hour":0.051,"burst":0.051,"kind":"run","peak":5.52,"btc":"unknown","backfill":true}
 {"id":"FORM|vr|1796290200000|-1","t":1796290200000,"close":1796291100000,"seen":1797773442714,"coin":"FORM","dir":-1,"gain":0.0582,"hour":0.0582,"burst":0.0582,"kind":"run","peak":7.53,"btc":"unknown","backfill":true}
 {"id":"FOGO|vr|1796276700000|-1","t":1796276700000,"close":1796277600000,"seen":1797880221220,"coin":"FOGO","dir":-1,"gain":0.0659,"hour":0.0659,"burst":0.0659,"kind":"run","peak":8.85,"btc":"unknown","backfill":true}
+{"id":"STRK|vr|1796284800000|1","t":1796284800000,"close":1796285700000,"seen":1798067508282,"coin":"STRK","dir":1,"gain":0.1029,"hour":0.1029,"burst":0.1029,"kind":"one","peak":9.29,"btc":"unknown","backfill":true}
+{"id":"ALGO|vr|1796286600000|1","t":1796286600000,"close":1796287500000,"seen":1798067508282,"coin":"ALGO","dir":1,"gain":0.1364,"hour":0.1364,"burst":0.1364,"kind":"run","peak":6.03,"btc":"unknown","backfill":true}

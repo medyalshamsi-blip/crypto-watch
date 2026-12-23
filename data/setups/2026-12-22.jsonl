@@ -245,3 +245,6 @@
 {"id":"STRK|entry|1797981300000","coin":"STRK","type":"entry","t":1797981300000,"of":"STRK|breakout|1797980400000","entry":0.05666,"stop":0.055724305517747666,"target":0.059042095023593304,"rr":6.18,"costR":0.153,"full":false,"plain":true,"paper":true,"btc":"down","seen":1797993194117}
 {"id":"牛来|entry|1797982200000","coin":"牛来","type":"entry","t":1797982200000,"of":"牛来|breakout|1797979500000","entry":0.03807,"stop":0.03780936938317962,"target":0.038934405950716365,"rr":31.51,"costR":0.304,"full":false,"plain":true,"paper":true,"btc":"down","seen":1797993194117}
 {"id":"MEGA|warn-simple|1797977700000","coin":"MEGA","type":"warn-simple","t":1797977700000,"lv":0.04013,"dist":0.977,"seen":1798046874077}
+{"id":"HYPE|breakout-result|1797974100000","coin":"HYPE","type":"breakout-result","t":1797974100000,"of":"HYPE|breakout|1797974100000","spike":false,"spikeAt":null,"retest":"retest","seen":1798067508282}
+{"id":"SOL|breakout-result|1797977700000","coin":"SOL","wl":true,"type":"breakout-result","t":1797977700000,"of":"SOL|breakout|1797977700000","spike":false,"spikeAt":null,"retest":"failed","seen":1798067508282}
+{"id":"STRK|breakout-result|1797980400000","coin":"STRK","type":"breakout-result","t":1797980400000,"of":"STRK|breakout|1797980400000","spike":false,"spikeAt":null,"retest":"retest","seen":1798067508282}

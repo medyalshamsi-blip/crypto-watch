@@ -8,3 +8,7 @@
 {"id":"RVN|vr|1798036200000|-1","t":1798036200000,"close":1798037100000,"seen":1798046874077,"coin":"RVN","dir":-1,"gain":0.1062,"hour":0.1062,"burst":0.1062,"kind":"run","peak":13.53,"btc":"up"}
 {"id":"OPG|vr|1798036200000|1","t":1798036200000,"close":1798037100000,"seen":1798046874077,"coin":"OPG","dir":1,"gain":0.0807,"hour":0.0807,"burst":0.0807,"kind":"run","peak":3.07,"btc":"up"}
 {"id":"HOME|vr|1798040700000|1","t":1798040700000,"close":1798041600000,"seen":1798046874077,"coin":"HOME","dir":1,"gain":0.0684,"hour":0.0524,"burst":0.0684,"kind":"run","peak":7.28,"btc":"up"}
+{"id":"TLM|vr|1798047000000|1","t":1798047000000,"close":1798047900000,"seen":1798067508282,"coin":"TLM","dir":1,"gain":0.0526,"hour":0.0526,"burst":0.0526,"kind":"run","peak":4.68,"btc":"up","backfill":true}
+{"id":"ENA|vr|1798049700000|1","t":1798049700000,"close":1798050600000,"seen":1798067508282,"coin":"ENA","wl":true,"dir":1,"gain":0.0635,"hour":0.0535,"burst":0.0635,"kind":"run","peak":9.53,"btc":"up","backfill":true}
+{"id":"PUMP|vr|1798055100000|1","t":1798055100000,"close":1798056000000,"seen":1798067508282,"coin":"PUMP","wl":true,"dir":1,"gain":0.0641,"hour":0.0629,"burst":0.0641,"kind":"run","peak":6.64,"btc":"up","backfill":true}
+{"id":"SOMI|vr|1798064100000|1","t":1798064100000,"close":1798065000000,"seen":1798067508282,"coin":"SOMI","dir":1,"gain":0.0594,"hour":0.051,"burst":0.0594,"kind":"run","peak":2.65,"btc":"up"}
