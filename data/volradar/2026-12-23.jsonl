@@ -3,3 +3,8 @@
 {"id":"DIA|vr|1798009200000|1","t":1798009200000,"close":1798010100000,"seen":1798021348643,"coin":"DIA","dir":1,"gain":0.2398,"hour":0.2398,"burst":0.2398,"kind":"one","peak":11.27,"btc":"up","backfill":true}
 {"id":"ALLO|vr|1798011900000|1","t":1798011900000,"close":1798012800000,"seen":1798021348643,"coin":"ALLO","dir":1,"gain":0.0591,"hour":0.0591,"burst":0.054,"kind":"run","peak":7.74,"btc":"up"}
 {"id":"HOME|vr|1798014600000|1","t":1798014600000,"close":1798015500000,"seen":1798021348643,"coin":"HOME","dir":1,"gain":0.0519,"hour":0.0519,"burst":0.0519,"kind":"run","peak":5.66,"btc":"up"}
+{"id":"MEME|vr|1798022700000|1","t":1798022700000,"close":1798023600000,"seen":1798046874077,"coin":"MEME","dir":1,"gain":0.056,"hour":0.0531,"burst":0.056,"kind":"run","peak":49.86,"btc":"up","backfill":true}
+{"id":"WLFI|vr|1798024500000|1","t":1798024500000,"close":1798025400000,"seen":1798046874077,"coin":"WLFI","dir":1,"gain":0.0588,"hour":0.058,"burst":0.0588,"kind":"run","peak":7.54,"btc":"up","backfill":true}
+{"id":"RVN|vr|1798036200000|-1","t":1798036200000,"close":1798037100000,"seen":1798046874077,"coin":"RVN","dir":-1,"gain":0.1062,"hour":0.1062,"burst":0.1062,"kind":"run","peak":13.53,"btc":"up"}
+{"id":"OPG|vr|1798036200000|1","t":1798036200000,"close":1798037100000,"seen":1798046874077,"coin":"OPG","dir":1,"gain":0.0807,"hour":0.0807,"burst":0.0807,"kind":"run","peak":3.07,"btc":"up"}
+{"id":"HOME|vr|1798040700000|1","t":1798040700000,"close":1798041600000,"seen":1798046874077,"coin":"HOME","dir":1,"gain":0.0684,"hour":0.0524,"burst":0.0684,"kind":"run","peak":7.28,"btc":"up"}
