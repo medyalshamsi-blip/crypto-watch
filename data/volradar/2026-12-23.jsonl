@@ -1,1 +1,5 @@
 {"id":"MIRA|vr|1797988500000|-1","t":1797988500000,"close":1797989400000,"seen":1797993194117,"coin":"MIRA","dir":-1,"gain":0.055,"hour":0.0536,"burst":0.055,"kind":"run","peak":7.12,"btc":"up"}
+{"id":"TOWNS|vr|1797999300000|1","t":1797999300000,"close":1798000200000,"seen":1798021348643,"coin":"TOWNS","dir":1,"gain":0.0621,"hour":0.0621,"burst":0.0592,"kind":"run","peak":6.92,"btc":"up","backfill":true}
+{"id":"DIA|vr|1798009200000|1","t":1798009200000,"close":1798010100000,"seen":1798021348643,"coin":"DIA","dir":1,"gain":0.2398,"hour":0.2398,"burst":0.2398,"kind":"one","peak":11.27,"btc":"up","backfill":true}
+{"id":"ALLO|vr|1798011900000|1","t":1798011900000,"close":1798012800000,"seen":1798021348643,"coin":"ALLO","dir":1,"gain":0.0591,"hour":0.0591,"burst":0.054,"kind":"run","peak":7.74,"btc":"up"}
+{"id":"HOME|vr|1798014600000|1","t":1798014600000,"close":1798015500000,"seen":1798021348643,"coin":"HOME","dir":1,"gain":0.0519,"hour":0.0519,"burst":0.0519,"kind":"run","peak":5.66,"btc":"up"}

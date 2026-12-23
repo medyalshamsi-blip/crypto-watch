@@ -10,3 +10,38 @@
 {"id":"TRX|retest-fail|1797987600000","coin":"TRX","type":"retest-fail","t":1797987600000,"of":"TRX|breakout|1797986700000","lv":0.2837,"seen":1797993194117}
 {"id":"KAITO|ping|1797988500000","coin":"KAITO","wl":true,"type":"ping","t":1797988500000,"price":0.1068,"r":0.0181,"vm":6.13,"buy":0.698,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1797993194117}
 {"id":"ZEC|retest-skip|1797991200000","coin":"ZEC","wl":true,"type":"retest-skip","t":1797991200000,"of":"ZEC|breakout|1797974100000","why":"R:R 1.5 to the 4H swing high","seen":1797993194117}
+{"id":"AIGENSYN|warn-simple|1797984000000","coin":"AIGENSYN","type":"warn-simple","t":1797984000000,"lv":0.01149,"dist":0.914,"seen":1798021348643}
+{"id":"KAITO|ping-result|1797988500000","coin":"KAITO","wl":true,"type":"ping-result","t":1797988500000,"of":"KAITO|ping|1797988500000","spikeAt":null,"maxUp":0.0206,"seen":1798021348643}
+{"id":"NEWT|ping|1797994800000","coin":"NEWT","wl":true,"type":"ping","t":1797994800000,"price":0.02865,"r":0.0077,"vm":2.08,"buy":0.781,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798021348643}
+{"id":"NEWT|ping-result|1797994800000","coin":"NEWT","wl":true,"type":"ping-result","t":1797994800000,"of":"NEWT|ping|1797994800000","spikeAt":null,"maxUp":0.008,"seen":1798021348643}
+{"id":"PUMP|ping|1797994800000","coin":"PUMP","wl":true,"type":"ping","t":1797994800000,"price":0.002517,"r":0.0203,"vm":5.72,"buy":0.166,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1798021348643}
+{"id":"PUMP|ping-result|1797994800000","coin":"PUMP","wl":true,"type":"ping-result","t":1797994800000,"of":"PUMP|ping|1797994800000","spikeAt":null,"maxUp":0.0175,"seen":1798021348643}
+{"id":"OPG|breakout|1797994800000","coin":"OPG","type":"breakout","t":1797994800000,"lv":0.1592,"close":0.16,"vm":2.11,"tb":0.57,"atr4":0.004490993245317289,"simpleAt":null,"fullAt":null,"seen":1798021348643}
+{"id":"OPG|retest-skip|1797995700000","coin":"OPG","type":"retest-skip","t":1797995700000,"of":"OPG|breakout|1797994800000","why":"R:R 1.0 to the 20-day high","seen":1798021348643}
+{"id":"KAITO|ping|1798000200000","coin":"KAITO","wl":true,"type":"ping","t":1798000200000,"price":0.1104,"r":0.0119,"vm":7.38,"buy":0.699,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1798021348643}
+{"id":"KAITO|ping-result|1798000200000","coin":"KAITO","wl":true,"type":"ping-result","t":1798000200000,"of":"KAITO|ping|1798000200000","spikeAt":null,"maxUp":0.0408,"seen":1798021348643}
+{"id":"AIXBT|ping|1798000200000","coin":"AIXBT","wl":true,"type":"ping","t":1798000200000,"price":0.01039,"r":0.0087,"vm":9.17,"buy":0.894,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798021348643}
+{"id":"AIXBT|ping-result|1798000200000","coin":"AIXBT","wl":true,"type":"ping-result","t":1798000200000,"of":"AIXBT|ping|1798000200000","spikeAt":null,"maxUp":0.0019,"seen":1798021348643}
+{"id":"AIGENSYN|breakout|1798002900000","coin":"AIGENSYN","type":"breakout","t":1798002900000,"lv":0.01149,"close":0.01151,"vm":14.3,"tb":0.808,"atr4":0.0003510901281819209,"simpleAt":1797984000000,"fullAt":null,"seen":1798021348643}
+{"id":"KAITO|ping|1798003800000","coin":"KAITO","wl":true,"type":"ping","t":1798003800000,"price":0.113,"r":0.0116,"vm":8.12,"buy":0.702,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1798021348643}
+{"id":"KAITO|ping-result|1798003800000","coin":"KAITO","wl":true,"type":"ping-result","t":1798003800000,"of":"KAITO|ping|1798003800000","spikeAt":null,"maxUp":0.0248,"seen":1798021348643}
+{"id":"AIGENSYN|retest-skip|1798003800000","coin":"AIGENSYN","type":"retest-skip","t":1798003800000,"of":"AIGENSYN|breakout|1798002900000","why":"R:R 0.3 to the 4H swing high","seen":1798021348643}
+{"id":"TOWNS|warn-simple|1798007400000","coin":"TOWNS","type":"warn-simple","t":1798007400000,"lv":0.000874,"dist":0.942,"seen":1798021348643}
+{"id":"ALLO|warn-simple|1798008300000","coin":"ALLO","type":"warn-simple","t":1798008300000,"lv":0.1919,"dist":0.879,"seen":1798021348643}
+{"id":"NOT|ping|1798009200000","coin":"NOT","wl":true,"type":"ping","t":1798009200000,"price":0.000268,"r":0.0075,"vm":2.73,"buy":0.53,"aboveVwap":true,"above16":true,"confirmed":false,"seen":1798021348643}
+{"id":"NOT|ping-result|1798009200000","coin":"NOT","wl":true,"type":"ping-result","t":1798009200000,"of":"NOT|ping|1798009200000","spikeAt":null,"maxUp":0.0149,"seen":1798021348643}
+{"id":"DIA|breakout|1798009200000","coin":"DIA","type":"breakout","t":1798009200000,"lv":0.1087,"close":0.2839,"vm":1631.85,"tb":0.523,"atr4":0.0022606486444872137,"simpleAt":null,"fullAt":null,"seen":1798021348643}
+{"id":"DIA|breakout-result|1798009200000","coin":"DIA","type":"breakout-result","t":1798009200000,"of":"DIA|breakout|1798009200000","spike":true,"spikeAt":1798010100000,"retest":"await","seen":1798021348643}
+{"id":"KAITO|warn-simple|1798010100000","coin":"KAITO","wl":true,"type":"warn-simple","t":1798010100000,"lv":0.1165,"dist":0.765,"seen":1798021348643}
+{"id":"ONDO|ping|1798011000000","coin":"ONDO","wl":true,"type":"ping","t":1798011000000,"price":0.157,"r":0.0195,"vm":2.36,"buy":0.573,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1798021348643}
+{"id":"ONDO|ping-result|1798011000000","coin":"ONDO","wl":true,"type":"ping-result","t":1798011000000,"of":"ONDO|ping|1798011000000","spikeAt":null,"maxUp":0.014,"seen":1798021348643}
+{"id":"VIRTUAL|ping|1798011000000","coin":"VIRTUAL","wl":true,"type":"ping","t":1798011000000,"price":0.292,"r":0.0093,"vm":2.14,"buy":0.735,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1798021348643}
+{"id":"VIRTUAL|ping-result|1798011000000","coin":"VIRTUAL","wl":true,"type":"ping-result","t":1798011000000,"of":"VIRTUAL|ping|1798011000000","spikeAt":null,"maxUp":0.024,"seen":1798021348643}
+{"id":"ALLO|breakout|1798011900000","coin":"ALLO","type":"breakout","t":1798011900000,"lv":0.1919,"close":0.1931,"vm":1.93,"tb":0.553,"atr4":0.007169190954522142,"simpleAt":1798008300000,"fullAt":null,"seen":1798021348643}
+{"id":"ALLO|breakout-result|1798011900000","coin":"ALLO","type":"breakout-result","t":1798011900000,"of":"ALLO|breakout|1798011900000","spike":true,"spikeAt":1798013700000,"retest":"failed","seen":1798021348643}
+{"id":"STRK|warn-simple|1798012800000","coin":"STRK","type":"warn-simple","t":1798012800000,"lv":0.0579,"dist":0.433,"seen":1798021348643}
+{"id":"JST|warn-simple|1798012800000","coin":"JST","type":"warn-simple","t":1798012800000,"lv":0.1695,"dist":0.737,"seen":1798021348643}
+{"id":"ALLO|retest-fail|1798014600000","coin":"ALLO","type":"retest-fail","t":1798014600000,"of":"ALLO|breakout|1798011900000","lv":0.1919,"seen":1798021348643}
+{"id":"ONDO|ping|1798018200000","coin":"ONDO","wl":true,"type":"ping","t":1798018200000,"price":0.1588,"r":0.0089,"vm":4.07,"buy":0.693,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1798021348643}
+{"id":"ZRO|ping|1798020900000","coin":"ZRO","wl":true,"type":"ping","t":1798020900000,"price":0.623,"r":0.0097,"vm":3.78,"buy":0.58,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1798021348643}
+{"id":"AIXBT|ping|1798020900000","coin":"AIXBT","wl":true,"type":"ping","t":1798020900000,"price":0.01055,"r":0.0076,"vm":6.77,"buy":0.605,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1798021348643}

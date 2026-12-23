@@ -47,3 +47,4 @@
 {"id":"ZEC|vr|1797280200000|-1","t":1797280200000,"close":1797281100000,"seen":1797343612636,"coin":"ZEC","wl":true,"dir":-1,"gain":0.0509,"hour":0.0509,"burst":0.0509,"kind":"run","peak":4,"btc":"down","backfill":true}
 {"id":"SENT|vr|1797283800000|1","t":1797283800000,"close":1797284700000,"seen":1797343612636,"coin":"SENT","dir":1,"gain":0.0836,"hour":0.0836,"burst":0.0836,"kind":"run","peak":6.44,"btc":"down","backfill":true}
 {"id":"EDEN|vr|1797285600000|1","t":1797285600000,"close":1797286500000,"seen":1797343612636,"coin":"EDEN","dir":1,"gain":0.1527,"hour":0.1527,"burst":0.1527,"kind":"one","peak":6.34,"btc":"down","backfill":true}
+{"id":"BAR|vr|1797283800000|-1","t":1797283800000,"close":1797284700000,"seen":1798021348643,"coin":"BAR","dir":-1,"gain":0.1105,"hour":0.1105,"burst":0.1105,"kind":"run","peak":5.78,"btc":"down","backfill":true}
