@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-23T01:45:41.904Z",
+ "heartbeat": "2026-12-23T05:48:35.996Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,24 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-23T05:48:35.996Z",
+   "focus": true,
+   "key": "PEPE|touch-down|2026-12-23",
+   "coin": "PEPE",
+   "type": "touch-down",
+   "text": "PEPE dipped below the bear trigger 0.000003820 today (low 0.000003810) and is back above it (now 0.000003850); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-23T05:48:35.996Z",
+   "focus": false,
+   "key": "KAITO|touch-up|2026-12-23",
+   "coin": "KAITO",
+   "type": "touch-up",
+   "text": "KAITO pushed above the bull trigger 0.1145 today (high 0.1149) and is back below it (now 0.1145); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-23T01:45:41.904Z",
    "focus": true,
@@ -2690,24 +2708,6 @@
    "type": "brk-up",
    "text": "MAGIC daily breakout up through a support / resistance area on 2026-12-14, volume 1.9× average",
    "strong": false
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "ORCA|touch-down|2026-12-15",
-   "coin": "ORCA",
-   "type": "touch-down",
-   "text": "ORCA is trading below the bear trigger 0.9340 (now 0.9220); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "ORCA|struct-down|2026-12-14",
-   "coin": "ORCA",
-   "type": "struct-down",
-   "text": "ORCA daily BoS down: closed 2026-12-14 at 0.9400 below the swing at 0.9880",
-   "strong": false
   }
  ],
  "fired": {
@@ -3085,7 +3085,9 @@
   "ZEC|spike|2026-12-22": 1797990341904,
   "ZEC|brk-up|2026-12-22": 1797990341904,
   "DASH|close-up|2026-12-22": 1797990341904,
-  "ONDO|spike|2026-12-22": 1797990341904
+  "ONDO|spike|2026-12-22": 1797990341904,
+  "PEPE|touch-down|2026-12-23": 1798004915996,
+  "KAITO|touch-up|2026-12-23": 1798004915996
  },
- "lastSuccess": "2026-12-23T01:45:41.904Z"
+ "lastSuccess": "2026-12-23T05:48:35.996Z"
 }
