@@ -248,3 +248,5 @@
 {"id":"HYPE|breakout-result|1797974100000","coin":"HYPE","type":"breakout-result","t":1797974100000,"of":"HYPE|breakout|1797974100000","spike":false,"spikeAt":null,"retest":"retest","seen":1798067508282}
 {"id":"SOL|breakout-result|1797977700000","coin":"SOL","wl":true,"type":"breakout-result","t":1797977700000,"of":"SOL|breakout|1797977700000","spike":false,"spikeAt":null,"retest":"failed","seen":1798067508282}
 {"id":"STRK|breakout-result|1797980400000","coin":"STRK","type":"breakout-result","t":1797980400000,"of":"STRK|breakout|1797980400000","spike":false,"spikeAt":null,"retest":"retest","seen":1798067508282}
+{"id":"SEI|breakout-result|1797977700000","coin":"SEI","type":"breakout-result","t":1797977700000,"of":"SEI|breakout|1797977700000","spike":false,"spikeAt":null,"retest":"failed","seen":1798138486151}
+{"id":"CRV|breakout-result|1797978600000","coin":"CRV","type":"breakout-result","t":1797978600000,"of":"CRV|breakout|1797978600000","spike":false,"spikeAt":null,"retest":"failed","seen":1798138486151}

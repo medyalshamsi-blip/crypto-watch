@@ -127,3 +127,5 @@
 {"id":"NEWT|ping|1798067700000","coin":"NEWT","wl":true,"type":"ping","t":1798067700000,"price":0.02824,"r":0.0089,"vm":4.53,"buy":0.903,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1798082792239}
 {"id":"NEWT|ping-result|1798067700000","coin":"NEWT","wl":true,"type":"ping-result","t":1798067700000,"of":"NEWT|ping|1798067700000","spikeAt":null,"maxUp":0.028,"seen":1798082792239}
 {"id":"SPK|warn-simple|1798058700000","coin":"SPK","type":"warn-simple","t":1798058700000,"lv":0.015871,"dist":0.812,"seen":1798112384389}
+{"id":"JST|breakout-result|1798031700000","coin":"JST","type":"breakout-result","t":1798031700000,"of":"JST|breakout|1798031700000","spike":true,"spikeAt":1798112700000,"retest":"retest","seen":1798138486151}
+{"id":"HOME|breakout-result|1798041600000","coin":"HOME","type":"breakout-result","t":1798041600000,"of":"HOME|breakout|1798041600000","spike":false,"spikeAt":null,"retest":"failed","seen":1798138486151}
