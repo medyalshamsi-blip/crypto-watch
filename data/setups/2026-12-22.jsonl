@@ -250,3 +250,5 @@
 {"id":"STRK|breakout-result|1797980400000","coin":"STRK","type":"breakout-result","t":1797980400000,"of":"STRK|breakout|1797980400000","spike":false,"spikeAt":null,"retest":"retest","seen":1798067508282}
 {"id":"SEI|breakout-result|1797977700000","coin":"SEI","type":"breakout-result","t":1797977700000,"of":"SEI|breakout|1797977700000","spike":false,"spikeAt":null,"retest":"failed","seen":1798138486151}
 {"id":"CRV|breakout-result|1797978600000","coin":"CRV","type":"breakout-result","t":1797978600000,"of":"CRV|breakout|1797978600000","spike":false,"spikeAt":null,"retest":"failed","seen":1798138486151}
+{"id":"CATI|warn-simple|1797977700000","coin":"CATI","type":"warn-simple","t":1797977700000,"lv":0.04,"dist":0.579,"seen":1798155260134}
+{"id":"CATI|warn-full|1797977700000","coin":"CATI","type":"warn-full","t":1797977700000,"lv":0.04,"dist":0.579,"seen":1798155260134}

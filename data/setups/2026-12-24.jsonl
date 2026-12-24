@@ -186,3 +186,21 @@
 {"id":"XRP|retest-skip|1798137900000","coin":"XRP","wl":true,"type":"retest-skip","t":1798137900000,"of":"XRP|breakout|1798124400000","why":"R:R 0.1 to the 4H swing high","seen":1798138486151}
 {"id":"BABY|retest-skip|1798137900000","coin":"BABY","type":"retest-skip","t":1798137900000,"of":"BABY|breakout|1798120800000","why":"R:R 1.8 to the 4H swing high","seen":1798138486151}
 {"id":"SOMI|warn-simple|1798137900000","coin":"SOMI","type":"warn-simple","t":1798137900000,"lv":0.1789,"dist":0.929,"seen":1798138486151}
+{"id":"CATI|breakout|1798110900000","coin":"CATI","type":"breakout","t":1798110900000,"lv":0.04,"close":0.04118,"vm":15.17,"tb":0.493,"atr4":0.0012246416988118212,"simpleAt":null,"fullAt":null,"seen":1798155260134}
+{"id":"CATI|breakout-result|1798110900000","coin":"CATI","type":"breakout-result","t":1798110900000,"of":"CATI|breakout|1798110900000","spike":true,"spikeAt":1798111800000,"retest":"await","seen":1798155260134}
+{"id":"ZEC|ping-result|1798134300000","coin":"ZEC","wl":true,"type":"ping-result","t":1798134300000,"of":"ZEC|ping|1798134300000","spikeAt":null,"maxUp":0.0013,"seen":1798155260134}
+{"id":"JST|warn-simple|1798143300000","coin":"JST","type":"warn-simple","t":1798143300000,"lv":0.17196,"dist":0.937,"seen":1798155260134}
+{"id":"KERNEL|ping|1798146900000","coin":"KERNEL","wl":true,"type":"ping","t":1798146900000,"price":0.0475,"r":0.0106,"vm":26.09,"buy":0.147,"aboveVwap":true,"above16":true,"confirmed":false,"seen":1798155260134}
+{"id":"KERNEL|ping-result|1798146900000","coin":"KERNEL","wl":true,"type":"ping-result","t":1798146900000,"of":"KERNEL|ping|1798146900000","spikeAt":null,"maxUp":0,"seen":1798155260134}
+{"id":"INIT|ping|1798149600000","coin":"INIT","wl":true,"type":"ping","t":1798149600000,"price":0.26711,"r":0.0363,"vm":6.02,"buy":0.526,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1798155260134}
+{"id":"ZRO|ping|1798151400000","coin":"ZRO","wl":true,"type":"ping","t":1798151400000,"price":0.636,"r":0.016,"vm":3.54,"buy":0.436,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798155260134}
+{"id":"ILV|ping|1798151400000","coin":"ILV","wl":true,"type":"ping","t":1798151400000,"price":2.019,"r":0.0085,"vm":4.03,"buy":0.838,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1798155260134}
+{"id":"XRP|ping|1798151400000","coin":"XRP","wl":true,"type":"ping","t":1798151400000,"price":0.8107,"r":0.0122,"vm":2.05,"buy":0.597,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798155260134}
+{"id":"TIA|ping|1798151400000","coin":"TIA","wl":true,"type":"ping","t":1798151400000,"price":0.2437,"r":0.0133,"vm":2.17,"buy":0.524,"aboveVwap":true,"above16":true,"confirmed":false,"seen":1798155260134}
+{"id":"DOGE|ping|1798151400000","coin":"DOGE","wl":true,"type":"ping","t":1798151400000,"price":0.05038,"r":0.008,"vm":2.08,"buy":0.756,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798155260134}
+{"id":"ZEC|warn-simple|1798151400000","coin":"ZEC","wl":true,"type":"warn-simple","t":1798151400000,"lv":845,"dist":0.982,"seen":1798155260134}
+{"id":"ZEC|ping|1798151400000","coin":"ZEC","wl":true,"type":"ping","t":1798151400000,"price":809.2,"r":0.0409,"vm":3.89,"buy":0.604,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1798155260134}
+{"id":"ZEC|spike5|1798151400000","coin":"ZEC","wl":true,"type":"spike5","t":1798151400000,"gain":0.0673,"seen":1798155260134}
+{"id":"PUMP|ping|1798151400000","coin":"PUMP","wl":true,"type":"ping","t":1798151400000,"price":0.003114,"r":0.0233,"vm":5.21,"buy":0.577,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1798155260134}
+{"id":"HYPE|breakout|1798151400000","coin":"HYPE","type":"breakout","t":1798151400000,"lv":69.85,"close":70.71,"vm":4.21,"tb":0.504,"atr4":1.6986119006886065,"simpleAt":null,"fullAt":null,"seen":1798155260134}
+{"id":"HYPE|entry|1798153200000","coin":"HYPE","type":"entry","t":1798153200000,"of":"HYPE|breakout|1798151400000","entry":70.06,"stop":69.6851856532927,"target":71.44111592426086,"rr":null,"costR":0.359,"full":false,"plain":true,"paper":true,"btc":"up","seen":1798155260134}

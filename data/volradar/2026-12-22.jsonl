@@ -34,3 +34,4 @@
 {"id":"牛来|vr|1797975900000|1","t":1797975900000,"close":1797976800000,"seen":1797977276623,"coin":"牛来","dir":1,"gain":0.0655,"hour":0.0655,"burst":0.0546,"kind":"run","peak":4.28,"btc":"down"}
 {"id":"SOMI|vr|1797977700000|1","t":1797977700000,"close":1797978600000,"seen":1797993194117,"coin":"SOMI","dir":1,"gain":0.0538,"hour":0.0538,"burst":0.0531,"kind":"run","peak":5.3,"btc":"down","backfill":true}
 {"id":"INIT|vr|1797978600000|1","t":1797978600000,"close":1797979500000,"seen":1797993194117,"coin":"INIT","wl":true,"dir":1,"gain":0.0701,"hour":0.0701,"burst":0.0701,"kind":"run","peak":7.82,"btc":"down","backfill":true}
+{"id":"CATI|vr|1797971400000|1","t":1797971400000,"close":1797972300000,"seen":1798155260134,"coin":"CATI","dir":1,"gain":0.0661,"hour":0.0661,"burst":0.0661,"kind":"run","peak":5.04,"btc":"down","backfill":true}
