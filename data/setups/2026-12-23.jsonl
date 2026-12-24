@@ -126,3 +126,4 @@
 {"id":"TIA|ping-result|1798064100000","coin":"TIA","wl":true,"type":"ping-result","t":1798064100000,"of":"TIA|ping|1798064100000","spikeAt":null,"maxUp":0.0071,"seen":1798082792239}
 {"id":"NEWT|ping|1798067700000","coin":"NEWT","wl":true,"type":"ping","t":1798067700000,"price":0.02824,"r":0.0089,"vm":4.53,"buy":0.903,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1798082792239}
 {"id":"NEWT|ping-result|1798067700000","coin":"NEWT","wl":true,"type":"ping-result","t":1798067700000,"of":"NEWT|ping|1798067700000","spikeAt":null,"maxUp":0.028,"seen":1798082792239}
+{"id":"SPK|warn-simple|1798058700000","coin":"SPK","type":"warn-simple","t":1798058700000,"lv":0.015871,"dist":0.812,"seen":1798112384389}
