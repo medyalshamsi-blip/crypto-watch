@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-24T08:48:21.811Z",
+ "heartbeat": "2026-12-24T16:27:34.827Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,69 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-24T16:27:34.827Z",
+   "focus": true,
+   "key": "BTC|touch-up|2026-12-24",
+   "coin": "BTC",
+   "type": "touch-up",
+   "text": "BTC is trading above the bull trigger 49,588 (now 49,716); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-24T16:27:34.827Z",
+   "focus": true,
+   "key": "ETH|touch-up|2026-12-24",
+   "coin": "ETH",
+   "type": "touch-up",
+   "text": "ETH pushed above the bull trigger 1,589.97 today (high 1,603.64) and is back below it (now 1,582.44); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-24T16:27:34.827Z",
+   "focus": true,
+   "key": "ORDI|touch-up|2026-12-24",
+   "coin": "ORDI",
+   "type": "touch-up",
+   "text": "ORDI pushed above the bull trigger 2.338 today (high 2.351) and is back below it (now 2.287); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-24T16:27:34.827Z",
+   "focus": false,
+   "key": "XRP|touch-up|2026-12-24",
+   "coin": "XRP",
+   "type": "touch-up",
+   "text": "XRP is trading above the bull trigger 0.8028 (now 0.8160); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-24T16:27:34.827Z",
+   "focus": false,
+   "key": "TRB|touch-up|2026-12-24",
+   "coin": "TRB",
+   "type": "touch-up",
+   "text": "TRB is trading above the bull trigger 12.440 (now 12.600); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-24T16:27:34.827Z",
+   "focus": false,
+   "key": "NEIRO|touch-up|2026-12-24",
+   "coin": "NEIRO",
+   "type": "touch-up",
+   "text": "NEIRO pushed above the bull trigger 0.00004085 today (high 0.00004125) and is back below it (now 0.00004084); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-24T16:27:34.827Z",
+   "focus": false,
+   "key": "VIRTUAL|touch-up|2026-12-24",
+   "coin": "VIRTUAL",
+   "type": "touch-up",
+   "text": "VIRTUAL is trading above the bull trigger 0.3353 (now 0.3363); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-24T08:48:21.811Z",
    "focus": false,
@@ -2645,69 +2708,6 @@
    "type": "touch-down",
    "text": "IO dipped below the bear trigger 0.06690 today (low 0.06660) and is back above it (now 0.06710); it needs a daily close to count",
    "strong": false
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "KAITO|touch-down|2026-12-15",
-   "coin": "KAITO",
-   "type": "touch-down",
-   "text": "KAITO is trading below the bear trigger 0.1050 (now 0.1031); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "KAITO|struct-down|2026-12-14",
-   "coin": "KAITO",
-   "type": "struct-down",
-   "text": "KAITO daily BoS down: closed 2026-12-14 at 0.1073 below the swing at 0.1099",
-   "strong": false
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "DOGE|struct-down|2026-12-14",
-   "coin": "DOGE",
-   "type": "struct-down",
-   "text": "DOGE daily BoS down: closed 2026-12-14 at 0.04580 below the swing at 0.04594",
-   "strong": false
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "FTT|touch-down|2026-12-15",
-   "coin": "FTT",
-   "type": "touch-down",
-   "text": "FTT is trading below the bear trigger 0.1368 (now 0.1246); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "KERNEL|brk-up|2026-12-14",
-   "coin": "KERNEL",
-   "type": "brk-up",
-   "text": "KERNEL daily breakout up through a support / resistance area on 2026-12-14, on low volume",
-   "strong": false
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "BONK|struct-down|2026-12-14",
-   "coin": "BONK",
-   "type": "struct-down",
-   "text": "BONK daily BoS down: closed 2026-12-14 at 0.000001800 below the swing at 0.000001820",
-   "strong": false
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "NEWT|touch-down|2026-12-15",
-   "coin": "NEWT",
-   "type": "touch-down",
-   "text": "NEWT is trading below the bear trigger 0.02743 (now 0.02662); it needs a daily close to count",
-   "strong": false
   }
  ],
  "fired": {
@@ -3077,7 +3077,14 @@
   "NOT|brk-up|2026-12-23": 1798077303830,
   "KAITO|spike|2026-12-23": 1798077303830,
   "PUMP|brk-up|2026-12-23": 1798077303830,
-  "PUMP|touch-up|2026-12-24": 1798102101811
+  "PUMP|touch-up|2026-12-24": 1798102101811,
+  "BTC|touch-up|2026-12-24": 1798129654827,
+  "ETH|touch-up|2026-12-24": 1798129654827,
+  "ORDI|touch-up|2026-12-24": 1798129654827,
+  "XRP|touch-up|2026-12-24": 1798129654827,
+  "TRB|touch-up|2026-12-24": 1798129654827,
+  "NEIRO|touch-up|2026-12-24": 1798129654827,
+  "VIRTUAL|touch-up|2026-12-24": 1798129654827
  },
- "lastSuccess": "2026-12-24T08:48:21.811Z"
+ "lastSuccess": "2026-12-24T16:27:34.827Z"
 }
