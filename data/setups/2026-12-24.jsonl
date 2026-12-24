@@ -1,0 +1,8 @@
+{"id":"ZIL|breakout|1798075800000","coin":"ZIL","type":"breakout","t":1798075800000,"lv":0.00103,"close":0.001041,"vm":1.78,"tb":0.523,"atr4":0.000042278996248809276,"simpleAt":1798061400000,"fullAt":null,"seen":1798082792239}
+{"id":"ZIL|breakout-result|1798075800000","coin":"ZIL","type":"breakout-result","t":1798075800000,"of":"ZIL|breakout|1798075800000","spike":true,"spikeAt":1798079400000,"retest":"retest","seen":1798082792239}
+{"id":"NOT|ping|1798076700000","coin":"NOT","wl":true,"type":"ping","t":1798076700000,"price":0.000294,"r":0.0691,"vm":208.66,"buy":0.489,"aboveVwap":false,"above16":true,"confirmed":false,"seen":1798082792239}
+{"id":"NOT|spike5|1798076700000","coin":"NOT","wl":true,"type":"spike5","t":1798076700000,"gain":0.0849,"seen":1798082792239}
+{"id":"ZIL|retest-skip|1798077600000","coin":"ZIL","type":"retest-skip","t":1798077600000,"of":"ZIL|breakout|1798075800000","why":"R:R -0.1 to the 21-day high","seen":1798082792239}
+{"id":"BONK|ping|1798078500000","coin":"BONK","wl":true,"type":"ping","t":1798078500000,"price":0.00000194,"r":0.0104,"vm":3.25,"buy":0.995,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798082792239}
+{"id":"TRX|breakout|1798080300000","coin":"TRX","type":"breakout","t":1798080300000,"lv":0.285,"close":0.2852,"vm":1.25,"tb":0.919,"atr4":0.001866344378032564,"simpleAt":1798047900000,"fullAt":null,"seen":1798082792239}
+{"id":"TAO|ping|1798082100000","coin":"TAO","wl":true,"type":"ping","t":1798082100000,"price":171.3,"r":0.0082,"vm":5.97,"buy":0.473,"aboveVwap":true,"above16":true,"confirmed":false,"seen":1798082792239}

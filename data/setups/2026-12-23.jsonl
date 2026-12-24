@@ -118,3 +118,11 @@
 {"id":"TIA|ping|1798064100000","coin":"TIA","wl":true,"type":"ping","t":1798064100000,"price":0.2384,"r":0.008,"vm":2.82,"buy":0.472,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798067508282}
 {"id":"SOMI|breakout|1798065000000","coin":"SOMI","type":"breakout","t":1798065000000,"lv":0.166,"close":0.1711,"vm":191.83,"tb":0.661,"atr4":0.006191265616872913,"simpleAt":null,"fullAt":null,"seen":1798067508282}
 {"id":"SOMI|breakout-result|1798065000000","coin":"SOMI","type":"breakout-result","t":1798065000000,"of":"SOMI|breakout|1798065000000","spike":true,"spikeAt":1798065900000,"retest":"await","seen":1798067508282}
+{"id":"TRX|breakout-result|1797986700000","coin":"TRX","type":"breakout-result","t":1797986700000,"of":"TRX|breakout|1797986700000","spike":false,"spikeAt":null,"retest":"failed","seen":1798082792239}
+{"id":"OPG|breakout-result|1797994800000","coin":"OPG","type":"breakout-result","t":1797994800000,"of":"OPG|breakout|1797994800000","spike":false,"spikeAt":null,"retest":"retest","seen":1798082792239}
+{"id":"INIT|ping-result|1798061400000","coin":"INIT","wl":true,"type":"ping-result","t":1798061400000,"of":"INIT|ping|1798061400000","spikeAt":null,"maxUp":0.0076,"seen":1798082792239}
+{"id":"ETH|ping-result|1798064100000","coin":"ETH","wl":true,"type":"ping-result","t":1798064100000,"of":"ETH|ping|1798064100000","spikeAt":null,"maxUp":0.0015,"seen":1798082792239}
+{"id":"FLOKI|ping-result|1798064100000","coin":"FLOKI","wl":true,"type":"ping-result","t":1798064100000,"of":"FLOKI|ping|1798064100000","spikeAt":null,"maxUp":0.0019,"seen":1798082792239}
+{"id":"TIA|ping-result|1798064100000","coin":"TIA","wl":true,"type":"ping-result","t":1798064100000,"of":"TIA|ping|1798064100000","spikeAt":null,"maxUp":0.0071,"seen":1798082792239}
+{"id":"NEWT|ping|1798067700000","coin":"NEWT","wl":true,"type":"ping","t":1798067700000,"price":0.02824,"r":0.0089,"vm":4.53,"buy":0.903,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1798082792239}
+{"id":"NEWT|ping-result|1798067700000","coin":"NEWT","wl":true,"type":"ping-result","t":1798067700000,"of":"NEWT|ping|1798067700000","spikeAt":null,"maxUp":0.028,"seen":1798082792239}

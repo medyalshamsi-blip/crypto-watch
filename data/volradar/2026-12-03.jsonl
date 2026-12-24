@@ -45,3 +45,4 @@
 {"id":"FOGO|vr|1796276700000|-1","t":1796276700000,"close":1796277600000,"seen":1797880221220,"coin":"FOGO","dir":-1,"gain":0.0659,"hour":0.0659,"burst":0.0659,"kind":"run","peak":8.85,"btc":"unknown","backfill":true}
 {"id":"STRK|vr|1796284800000|1","t":1796284800000,"close":1796285700000,"seen":1798067508282,"coin":"STRK","dir":1,"gain":0.1029,"hour":0.1029,"burst":0.1029,"kind":"one","peak":9.29,"btc":"unknown","backfill":true}
 {"id":"ALGO|vr|1796286600000|1","t":1796286600000,"close":1796287500000,"seen":1798067508282,"coin":"ALGO","dir":1,"gain":0.1364,"hour":0.1364,"burst":0.1364,"kind":"run","peak":6.03,"btc":"unknown","backfill":true}
+{"id":"NEAR|vr|1796304600000|1","t":1796304600000,"close":1796305500000,"seen":1798082792239,"coin":"NEAR","dir":1,"gain":0.0587,"hour":0.0587,"burst":0.0587,"kind":"run","peak":3.53,"btc":"unknown","backfill":true}
