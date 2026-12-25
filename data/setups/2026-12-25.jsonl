@@ -121,3 +121,25 @@
 {"id":"BAT|warn-simple|1798200000000","coin":"BAT","type":"warn-simple","t":1798200000000,"lv":0.0725,"dist":0.393,"seen":1798207561004}
 {"id":"CHIP|warn-simple|1798200900000","coin":"CHIP","type":"warn-simple","t":1798200900000,"lv":0.02068,"dist":0.864,"seen":1798207561004}
 {"id":"ETH|exit|1798204500000","coin":"ETH","wl":true,"type":"exit","t":1798204500000,"of":"ETH|entry|1798199100000","why":"stop","px":1602.0992870312946,"r":-1,"r2":-1,"plain":true,"paper":false,"seen":1798207561004}
+{"id":"HMSTR|breakout|1798188300000","coin":"HMSTR","type":"breakout","t":1798188300000,"lv":0.0001039,"close":0.0001041,"vm":4.73,"tb":0.868,"atr4":0.000002174854854007742,"simpleAt":null,"fullAt":null,"seen":1798228577971}
+{"id":"HMSTR|breakout-result|1798188300000","coin":"HMSTR","type":"breakout-result","t":1798188300000,"of":"HMSTR|breakout|1798188300000","spike":true,"spikeAt":1798193700000,"retest":"failed","seen":1798228577971}
+{"id":"HMSTR|retest-fail|1798189200000","coin":"HMSTR","type":"retest-fail","t":1798189200000,"of":"HMSTR|breakout|1798188300000","lv":0.0001039,"seen":1798228577971}
+{"id":"DASH|entry|1798192800000","coin":"DASH","wl":true,"type":"entry","t":1798192800000,"of":"DASH|breakout|1798191900000","entry":31.16,"stop":31.039544809854036,"target":31.68177167222984,"rr":null,"costR":0.436,"full":false,"plain":true,"paper":true,"btc":"up","seen":1798228577971}
+{"id":"DASH|exit|1798194600000","coin":"DASH","wl":true,"type":"exit","t":1798194600000,"of":"DASH|entry|1798192800000","why":"stop","px":31.039544809854036,"r":-1,"r2":-1,"plain":true,"paper":true,"seen":1798228577971}
+{"id":"TIA|ping|1798208100000","coin":"TIA","wl":true,"type":"ping","t":1798208100000,"price":0.2465,"r":0.0078,"vm":2.71,"buy":0.502,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798228577971}
+{"id":"TIA|ping-result|1798208100000","coin":"TIA","wl":true,"type":"ping-result","t":1798208100000,"of":"TIA|ping|1798208100000","spikeAt":null,"maxUp":0.0138,"seen":1798228577971}
+{"id":"FTT|ping|1798209900000","coin":"FTT","wl":true,"type":"ping","t":1798209900000,"price":0.1434,"r":0.0141,"vm":3.18,"buy":0.981,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798228577971}
+{"id":"FTT|ping-result|1798209900000","coin":"FTT","wl":true,"type":"ping-result","t":1798209900000,"of":"FTT|ping|1798209900000","spikeAt":null,"maxUp":0,"seen":1798228577971}
+{"id":"MAGIC|ping|1798211700000","coin":"MAGIC","wl":true,"type":"ping","t":1798211700000,"price":0.0784,"r":0.0116,"vm":2.32,"buy":0.648,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798228577971}
+{"id":"MAGIC|ping-result|1798211700000","coin":"MAGIC","wl":true,"type":"ping-result","t":1798211700000,"of":"MAGIC|ping|1798211700000","spikeAt":null,"maxUp":0.0268,"seen":1798228577971}
+{"id":"RAY|warn-simple|1798214400000","coin":"RAY","type":"warn-simple","t":1798214400000,"lv":1.385,"dist":0.815,"seen":1798228577971}
+{"id":"MAGIC|ping|1798215300000","coin":"MAGIC","wl":true,"type":"ping","t":1798215300000,"price":0.0798,"r":0.0244,"vm":3.86,"buy":0.596,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1798228577971}
+{"id":"MAGIC|ping-result|1798215300000","coin":"MAGIC","wl":true,"type":"ping-result","t":1798215300000,"of":"MAGIC|ping|1798215300000","spikeAt":null,"maxUp":0.0075,"seen":1798228577971}
+{"id":"AT|warn-simple|1798218000000","coin":"AT","type":"warn-simple","t":1798218000000,"lv":0.0526,"dist":0.15,"seen":1798228577971}
+{"id":"AT|breakout|1798222500000","coin":"AT","type":"breakout","t":1798222500000,"lv":0.0526,"close":0.0533,"vm":0.86,"tb":0.616,"atr4":0.0020059165927442273,"simpleAt":1798218000000,"fullAt":null,"seen":1798228577971}
+{"id":"HYPE|warn-simple|1798223400000","coin":"HYPE","type":"warn-simple","t":1798223400000,"lv":71,"dist":0.94,"seen":1798228577971}
+{"id":"AT|retest-fail|1798224300000","coin":"AT","type":"retest-fail","t":1798224300000,"of":"AT|breakout|1798222500000","lv":0.0526,"seen":1798228577971}
+{"id":"IO|ping|1798225200000","coin":"IO","wl":true,"type":"ping","t":1798225200000,"price":0.0703,"r":0.0086,"vm":25.2,"buy":0.869,"aboveVwap":false,"above16":true,"confirmed":false,"seen":1798228577971}
+{"id":"PIXEL|breakout|1798225200000","coin":"PIXEL","type":"breakout","t":1798225200000,"lv":0.00244,"close":0.00269,"vm":318.26,"tb":0.563,"atr4":0.00005111911517147574,"simpleAt":null,"fullAt":null,"seen":1798228577971}
+{"id":"PIXEL|breakout-result|1798225200000","coin":"PIXEL","type":"breakout-result","t":1798225200000,"of":"PIXEL|breakout|1798225200000","spike":true,"spikeAt":1798226100000,"retest":"retest","seen":1798228577971}
+{"id":"PIXEL|retest-skip|1798226100000","coin":"PIXEL","type":"retest-skip","t":1798226100000,"of":"PIXEL|breakout|1798225200000","why":"R:R 0.1 to the 4H swing high","seen":1798228577971}
