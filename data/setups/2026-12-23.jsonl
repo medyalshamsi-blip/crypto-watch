@@ -129,3 +129,7 @@
 {"id":"SPK|warn-simple|1798058700000","coin":"SPK","type":"warn-simple","t":1798058700000,"lv":0.015871,"dist":0.812,"seen":1798112384389}
 {"id":"JST|breakout-result|1798031700000","coin":"JST","type":"breakout-result","t":1798031700000,"of":"JST|breakout|1798031700000","spike":true,"spikeAt":1798112700000,"retest":"retest","seen":1798138486151}
 {"id":"HOME|breakout-result|1798041600000","coin":"HOME","type":"breakout-result","t":1798041600000,"of":"HOME|breakout|1798041600000","spike":false,"spikeAt":null,"retest":"failed","seen":1798138486151}
+{"id":"G|breakout|1798011900000","coin":"G","type":"breakout","t":1798011900000,"lv":0.00232,"close":0.00233,"vm":20.58,"tb":0.782,"atr4":0.00004685453985512228,"simpleAt":null,"fullAt":null,"seen":1798207561004}
+{"id":"G|breakout-result|1798011900000","coin":"G","type":"breakout-result","t":1798011900000,"of":"G|breakout|1798011900000","spike":true,"spikeAt":1798016400000,"retest":"retest","seen":1798207561004}
+{"id":"G|warn-simple|1798012800000","coin":"G","type":"warn-simple","t":1798012800000,"lv":0.00234,"dist":0.206,"seen":1798207561004}
+{"id":"G|retest-skip|1798012800000","coin":"G","type":"retest-skip","t":1798012800000,"of":"G|breakout|1798011900000","why":"R:R 0.2 to the 4H swing high","seen":1798207561004}

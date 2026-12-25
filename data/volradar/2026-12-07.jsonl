@@ -31,3 +31,5 @@
 {"id":"THE|vr|1796632200000|1","t":1796632200000,"close":1796633100000,"seen":1797404501078,"coin":"THE","dir":1,"gain":0.1133,"hour":0.1133,"burst":0.1133,"kind":"run","peak":3.95,"btc":"down","backfill":true}
 {"id":"ONE|vr|1796662800000|1","t":1796662800000,"close":1796663700000,"seen":1797560926224,"coin":"ONE","dir":1,"gain":0.0621,"hour":0.0516,"burst":0.0621,"kind":"run","peak":5.13,"btc":"down","backfill":true}
 {"id":"ONE|vr|1796664600000|1","t":1796664600000,"close":1796665500000,"seen":1797560926224,"coin":"ONE","dir":1,"gain":0.0735,"hour":0.0735,"burst":0.0735,"kind":"run","peak":23.8,"btc":"down","backfill":true}
+{"id":"G|vr|1796624100000|1","t":1796624100000,"close":1796625000000,"seen":1798207561004,"coin":"G","dir":1,"gain":0.2752,"hour":0.2752,"burst":0.2579,"kind":"one","peak":33.82,"btc":"unknown","backfill":true}
+{"id":"G|vr|1796654700000|-1","t":1796654700000,"close":1796655600000,"seen":1798207561004,"coin":"G","dir":-1,"gain":0.1082,"hour":0.1082,"burst":0.1015,"kind":"run","peak":16.73,"btc":"unknown","backfill":true}

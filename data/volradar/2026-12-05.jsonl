@@ -54,3 +54,7 @@
 {"id":"LINEA|vr|1796491800000|1","t":1796491800000,"close":1796492700000,"seen":1797843988462,"coin":"LINEA","dir":1,"gain":0.0733,"hour":0.0733,"burst":0.0733,"kind":"run","peak":3.02,"btc":"unknown","backfill":true}
 {"id":"LINEA|vr|1796505300000|1","t":1796505300000,"close":1796506200000,"seen":1797843988462,"coin":"LINEA","dir":1,"gain":0.0575,"hour":0.0575,"burst":0.0508,"kind":"run","peak":3.24,"btc":"unknown","backfill":true}
 {"id":"ZK|vr|1796514300000|1","t":1796514300000,"close":1796515200000,"seen":1797843988462,"coin":"ZK","dir":1,"gain":0.0696,"hour":0.0553,"burst":0.0696,"kind":"run","peak":3.38,"btc":"unknown","backfill":true}
+{"id":"ZRO|vr|1796429700000|1","t":1796429700000,"close":1796430600000,"seen":1798207561004,"coin":"ZRO","wl":true,"dir":1,"gain":0.0728,"hour":0.0529,"burst":0.0728,"kind":"run","peak":3.34,"btc":"unknown","backfill":true}
+{"id":"NEAR|vr|1796430600000|-1","t":1796430600000,"close":1796431500000,"seen":1798207561004,"coin":"NEAR","dir":-1,"gain":0.0526,"hour":0.0526,"burst":0.0526,"kind":"run","peak":3.42,"btc":"unknown","backfill":true}
+{"id":"XPL|vr|1796430600000|-1","t":1796430600000,"close":1796431500000,"seen":1798207561004,"coin":"XPL","dir":-1,"gain":0.0796,"hour":0.0796,"burst":0.0796,"kind":"run","peak":4.94,"btc":"unknown","backfill":true}
+{"id":"MARSCOIN|vr|1796440500000|1","t":1796440500000,"close":1796441400000,"seen":1798207561004,"coin":"MARSCOIN","dir":1,"gain":0.125,"hour":0.0951,"burst":0.125,"kind":"run","peak":4.34,"btc":"unknown","backfill":true}

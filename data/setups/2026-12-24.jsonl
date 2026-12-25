@@ -218,3 +218,22 @@
 {"id":"KAVA|warn-simple|1798154100000","coin":"KAVA","type":"warn-simple","t":1798154100000,"lv":0.02841,"dist":0.928,"seen":1798179769565}
 {"id":"ORDI|ping|1798155900000","coin":"ORDI","wl":true,"type":"ping","t":1798155900000,"price":2.333,"r":0.0091,"vm":7.13,"buy":0.955,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1798179769565}
 {"id":"ORDI|ping-result|1798155900000","coin":"ORDI","wl":true,"type":"ping-result","t":1798155900000,"of":"ORDI|ping|1798155900000","spikeAt":null,"maxUp":0.0026,"seen":1798179769565}
+{"id":"TRX|entry|1798083000000","coin":"TRX","type":"entry","t":1798083000000,"of":"TRX|breakout|1798080300000","entry":0.2852,"stop":0.2849185814878321,"target":0.28833349300831185,"rr":null,"costR":0.752,"full":false,"plain":true,"paper":false,"btc":"up","seen":1798207561004}
+{"id":"G|warn-simple|1798097400000","coin":"G","type":"warn-simple","t":1798097400000,"lv":0.0024,"dist":0.885,"seen":1798207561004}
+{"id":"KAVA|breakout-result|1798098300000","coin":"KAVA","type":"breakout-result","t":1798098300000,"of":"KAVA|breakout|1798098300000","spike":false,"spikeAt":null,"retest":"retest","seen":1798207561004}
+{"id":"PENDLE|warn-simple|1798106400000","coin":"PENDLE","type":"warn-simple","t":1798106400000,"lv":0.979,"dist":0.888,"seen":1798207561004}
+{"id":"TRX|exit|1798120800000","coin":"TRX","type":"exit","t":1798120800000,"of":"TRX|entry|1798083000000","why":"stop","px":0.2849185814878321,"r":-1,"r2":-1,"plain":true,"paper":false,"seen":1798207561004}
+{"id":"ETH|breakout-result|1798125300000","coin":"ETH","wl":true,"type":"breakout-result","t":1798125300000,"of":"ETH|breakout|1798125300000","spike":true,"spikeAt":1798195500000,"retest":"retest","seen":1798207561004}
+{"id":"JTO|breakout|1798125300000","coin":"JTO","type":"breakout","t":1798125300000,"lv":0.1631,"close":0.1654,"vm":4.56,"tb":0.383,"atr4":0.0045546207915229875,"simpleAt":1798051500000,"fullAt":null,"seen":1798207561004}
+{"id":"JTO|breakout-result|1798125300000","coin":"JTO","type":"breakout-result","t":1798125300000,"of":"JTO|breakout|1798125300000","spike":true,"spikeAt":1798131600000,"retest":"retest","seen":1798207561004}
+{"id":"GIGGLE|breakout|1798125300000","coin":"GIGGLE","type":"breakout","t":1798125300000,"lv":18.96,"close":19.09,"vm":6.66,"tb":0.71,"atr4":0.4607027311448818,"simpleAt":null,"fullAt":null,"seen":1798207561004}
+{"id":"GIGGLE|breakout-result|1798125300000","coin":"GIGGLE","type":"breakout-result","t":1798125300000,"of":"GIGGLE|breakout|1798125300000","spike":true,"spikeAt":1798182900000,"retest":"failed","seen":1798207561004}
+{"id":"CETUS|warn-simple|1798125300000","coin":"CETUS","type":"warn-simple","t":1798125300000,"lv":0.01347,"dist":0.742,"seen":1798207561004}
+{"id":"ETH|entry|1798126200000","coin":"ETH","wl":true,"type":"entry","t":1798126200000,"of":"ETH|breakout|1798125300000","entry":1594.12,"stop":1571.3546317024145,"target":1654.0193695445946,"rr":null,"costR":0.173,"full":false,"plain":true,"paper":true,"btc":"up","seen":1798207561004}
+{"id":"JTO|retest-skip|1798126200000","coin":"JTO","type":"retest-skip","t":1798126200000,"of":"JTO|breakout|1798125300000","why":"R:R 1.8 to the 4H swing high","seen":1798207561004}
+{"id":"GIGGLE|retest-fail|1798126200000","coin":"GIGGLE","type":"retest-fail","t":1798126200000,"of":"GIGGLE|breakout|1798125300000","lv":18.96,"seen":1798207561004}
+{"id":"ETH|exit|1798128000000","coin":"ETH","wl":true,"type":"exit","t":1798128000000,"of":"ETH|entry|1798126200000","why":"stop","px":1571.3546317024145,"r":-1,"r2":-1,"plain":true,"paper":true,"seen":1798207561004}
+{"id":"FORM|warn-simple|1798128000000","coin":"FORM","type":"warn-simple","t":1798128000000,"lv":0.1398,"dist":0.942,"seen":1798207561004}
+{"id":"CETUS|breakout|1798132500000","coin":"CETUS","type":"breakout","t":1798132500000,"lv":0.01347,"close":0.0136,"vm":9.39,"tb":0.594,"atr4":0.0002956040911503809,"simpleAt":1798125300000,"fullAt":null,"seen":1798207561004}
+{"id":"CETUS|breakout-result|1798132500000","coin":"CETUS","type":"breakout-result","t":1798132500000,"of":"CETUS|breakout|1798132500000","spike":true,"spikeAt":1798152300000,"retest":"retest","seen":1798207561004}
+{"id":"CETUS|retest-skip|1798133400000","coin":"CETUS","type":"retest-skip","t":1798133400000,"of":"CETUS|breakout|1798132500000","why":"R:R 0.5 to the 4H swing high","seen":1798207561004}

@@ -3,3 +3,10 @@
 {"id":"BAT|vr|1798162200000|1","t":1798162200000,"close":1798163100000,"seen":1798179769565,"coin":"BAT","dir":1,"gain":0.0923,"hour":0.0923,"burst":0.0923,"kind":"run","peak":28.69,"btc":"up","backfill":true}
 {"id":"BMT|vr|1798172100000|1","t":1798172100000,"close":1798173000000,"seen":1798179769565,"coin":"BMT","dir":1,"gain":0.0768,"hour":0.0697,"burst":0.0768,"kind":"run","peak":8.1,"btc":"up"}
 {"id":"BMT|vr|1798173000000|1","t":1798173000000,"close":1798173900000,"seen":1798179769565,"coin":"BMT","dir":1,"gain":0.0933,"hour":0.0933,"burst":0.0933,"kind":"run","peak":7.13,"btc":"up"}
+{"id":"FORM|vr|1798180200000|-1","t":1798180200000,"close":1798181100000,"seen":1798207561004,"coin":"FORM","dir":-1,"gain":0.1393,"hour":0.1393,"burst":0.1393,"kind":"run","peak":16.72,"btc":"up","backfill":true}
+{"id":"SUPER|vr|1798187400000|-1","t":1798187400000,"close":1798188300000,"seen":1798207561004,"coin":"SUPER","dir":-1,"gain":0.0532,"hour":0.0532,"burst":0.0532,"kind":"run","peak":24.96,"btc":"up","backfill":true}
+{"id":"HOME|vr|1798187400000|1","t":1798187400000,"close":1798188300000,"seen":1798207561004,"coin":"HOME","dir":1,"gain":0.053,"hour":0.053,"burst":0.053,"kind":"run","peak":5.72,"btc":"up","backfill":true}
+{"id":"MON|vr|1798191900000|1","t":1798191900000,"close":1798192800000,"seen":1798207561004,"coin":"MON","dir":1,"gain":0.0507,"hour":0.0507,"burst":0.0504,"kind":"run","peak":3.06,"btc":"up","backfill":true}
+{"id":"CATI|vr|1798194600000|-1","t":1798194600000,"close":1798195500000,"seen":1798207561004,"coin":"CATI","dir":-1,"gain":0.0555,"hour":0.0555,"burst":0.0555,"kind":"run","peak":3.95,"btc":"up","backfill":true}
+{"id":"CATI|vr|1798198200000|1","t":1798198200000,"close":1798199100000,"seen":1798207561004,"coin":"CATI","dir":1,"gain":0.0597,"hour":0.0597,"burst":0.0597,"kind":"run","peak":3.03,"btc":"up"}
+{"id":"AT|vr|1798205400000|1","t":1798205400000,"close":1798206300000,"seen":1798207561004,"coin":"AT","dir":1,"gain":0.0897,"hour":0.0897,"burst":0.0897,"kind":"run","peak":52.07,"btc":"up"}
