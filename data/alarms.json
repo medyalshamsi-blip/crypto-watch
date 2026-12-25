@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-24T21:32:48.536Z",
+ "heartbeat": "2026-12-25T01:49:35.190Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,141 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-25T01:49:35.190Z",
+   "focus": false,
+   "key": "XRP|close-up|2026-12-24",
+   "coin": "XRP",
+   "type": "close-up",
+   "text": "XRP closed 2026-12-24 at 0.8110, above the bull trigger 0.8028",
+   "strong": true
+  },
+  {
+   "at": "2026-12-25T01:49:35.190Z",
+   "focus": false,
+   "key": "XRP|struct-up|2026-12-24",
+   "coin": "XRP",
+   "type": "struct-up",
+   "text": "XRP daily CHoCH up: closed 2026-12-24 at 0.8110 above the swing at 0.8028",
+   "strong": true
+  },
+  {
+   "at": "2026-12-25T01:49:35.190Z",
+   "focus": false,
+   "key": "PUMP|close-up|2026-12-24",
+   "coin": "PUMP",
+   "type": "close-up",
+   "text": "PUMP closed 2026-12-24 at 0.003185, above the bull trigger 0.002936",
+   "strong": true
+  },
+  {
+   "at": "2026-12-25T01:49:35.190Z",
+   "focus": true,
+   "key": "ETH|brk-up|2026-12-24",
+   "coin": "ETH",
+   "type": "brk-up",
+   "text": "ETH daily breakout up through a support / resistance area on 2026-12-24, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-25T01:49:35.190Z",
+   "focus": true,
+   "key": "PEPE|brk-up|2026-12-24",
+   "coin": "PEPE",
+   "type": "brk-up",
+   "text": "PEPE daily breakout up through a support / resistance area on 2026-12-24, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-25T01:49:35.190Z",
+   "focus": true,
+   "key": "ZRO|brk-up|2026-12-24",
+   "coin": "ZRO",
+   "type": "brk-up",
+   "text": "ZRO daily breakout up through a support / resistance area on 2026-12-24, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-25T01:49:35.190Z",
+   "focus": true,
+   "key": "ORDI|touch-up|2026-12-25",
+   "coin": "ORDI",
+   "type": "touch-up",
+   "text": "ORDI pushed above the bull trigger 2.338 today (high 2.339) and is back below it (now 2.304); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-25T01:49:35.190Z",
+   "focus": true,
+   "key": "ORDI|brk-up|2026-12-24",
+   "coin": "ORDI",
+   "type": "brk-up",
+   "text": "ORDI daily breakout up through a support / resistance area on 2026-12-24, volume 1.9× average",
+   "strong": false
+  },
+  {
+   "at": "2026-12-25T01:49:35.190Z",
+   "focus": false,
+   "key": "NOT|spike|2026-12-24",
+   "coin": "NOT",
+   "type": "spike",
+   "text": "NOT daily volume 2.4× its 20-day average on 2026-12-24, 50% taker buys, green candle; not bullish yet",
+   "strong": false
+  },
+  {
+   "at": "2026-12-25T01:49:35.190Z",
+   "focus": false,
+   "key": "KERNEL|brk-up|2026-12-24",
+   "coin": "KERNEL",
+   "type": "brk-up",
+   "text": "KERNEL daily breakout up through a support / resistance area on 2026-12-24, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-25T01:49:35.190Z",
+   "focus": false,
+   "key": "GRT|brk-up|2026-12-24",
+   "coin": "GRT",
+   "type": "brk-up",
+   "text": "GRT daily breakout up through a support / resistance area on 2026-12-24, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-25T01:49:35.190Z",
+   "focus": false,
+   "key": "MAGIC|brk-down|2026-12-24",
+   "coin": "MAGIC",
+   "type": "brk-down",
+   "text": "MAGIC daily breakout down through a support / resistance area on 2026-12-24, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-25T01:49:35.190Z",
+   "focus": false,
+   "key": "PUMP|touch-up|2026-12-25",
+   "coin": "PUMP",
+   "type": "touch-up",
+   "text": "PUMP pushed above the bull trigger 0.003195 today (high 0.003275) and is back below it (now 0.003183); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-25T01:49:35.190Z",
+   "focus": false,
+   "key": "PUMP|struct-up|2026-12-24",
+   "coin": "PUMP",
+   "type": "struct-up",
+   "text": "PUMP daily BoS up: closed 2026-12-24 at 0.003185 above the swing at 0.002936",
+   "strong": false
+  },
+  {
+   "at": "2026-12-25T01:49:35.190Z",
+   "focus": false,
+   "key": "PUMP|brk-up|2026-12-24",
+   "coin": "PUMP",
+   "type": "brk-up",
+   "text": "PUMP daily breakout up out of the 20-day range on 2026-12-24, volume 1.8× average",
+   "strong": false
+  },
   {
    "at": "2026-12-24T16:27:34.827Z",
    "focus": true,
@@ -2573,141 +2708,6 @@
    "type": "close-down",
    "text": "VIRTUAL closed 2026-12-14 at 0.2484, below the bear trigger 0.2543",
    "strong": true
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": true,
-   "key": "BTC|touch-down|2026-12-15",
-   "coin": "BTC",
-   "type": "touch-down",
-   "text": "BTC is trading below the bear trigger 45,649 (now 44,297); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": true,
-   "key": "ETH|struct-down|2026-12-14",
-   "coin": "ETH",
-   "type": "struct-down",
-   "text": "ETH daily BoS down: closed 2026-12-14 at 1,384.60 below the swing at 1,402.65",
-   "strong": false
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": true,
-   "key": "FLOKI|struct-down|2026-12-14",
-   "coin": "FLOKI",
-   "type": "struct-down",
-   "text": "FLOKI daily BoS down: closed 2026-12-14 at 0.00001358 below the swing at 0.00001381",
-   "strong": false
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": true,
-   "key": "PEPE|touch-down|2026-12-15",
-   "coin": "PEPE",
-   "type": "touch-down",
-   "text": "PEPE is trading below the bear trigger 0.000003430 (now 0.000003410); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": true,
-   "key": "INIT|spike|2026-12-14",
-   "coin": "INIT",
-   "type": "spike",
-   "text": "INIT daily volume 3.3× its 20-day average on 2026-12-14, 50% taker buys, green candle",
-   "strong": false
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": true,
-   "key": "ETHFI|touch-down|2026-12-15",
-   "coin": "ETHFI",
-   "type": "touch-down",
-   "text": "ETHFI dipped below the bear trigger 0.3262 today (low 0.3241) and is back above it (now 0.3332); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": true,
-   "key": "ETHFI|struct-down|2026-12-14",
-   "coin": "ETHFI",
-   "type": "struct-down",
-   "text": "ETHFI daily BoS down: closed 2026-12-14 at 0.3301 below the swing at 0.3317",
-   "strong": false
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": true,
-   "key": "ETHFI|brk-down|2026-12-14",
-   "coin": "ETHFI",
-   "type": "brk-down",
-   "text": "ETHFI daily breakout down through a support / resistance area on 2026-12-14, on low volume",
-   "strong": false
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": true,
-   "key": "ZRO|touch-down|2026-12-15",
-   "coin": "ZRO",
-   "type": "touch-down",
-   "text": "ZRO dipped below the bear trigger 0.5950 today (low 0.5840) and is back above it (now 0.6060); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": true,
-   "key": "ZRO|struct-down|2026-12-14",
-   "coin": "ZRO",
-   "type": "struct-down",
-   "text": "ZRO daily BoS down: closed 2026-12-14 at 0.6090 below the swing at 0.6180",
-   "strong": false
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": true,
-   "key": "ORDI|struct-down|2026-12-14",
-   "coin": "ORDI",
-   "type": "struct-down",
-   "text": "ORDI daily BoS down: closed 2026-12-14 at 1.968 below the swing at 2.044",
-   "strong": false
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": true,
-   "key": "ILV|struct-down|2026-12-14",
-   "coin": "ILV",
-   "type": "struct-down",
-   "text": "ILV daily BoS down: closed 2026-12-14 at 1.890 below the swing at 1.910",
-   "strong": false
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "SOL|struct-down|2026-12-14",
-   "coin": "SOL",
-   "type": "struct-down",
-   "text": "SOL daily BoS down: closed 2026-12-14 at 55.880 below the swing at 55.960",
-   "strong": false
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "XRP|struct-down|2026-12-14",
-   "coin": "XRP",
-   "type": "struct-down",
-   "text": "XRP daily BoS down: closed 2026-12-14 at 0.7460 below the swing at 0.7604",
-   "strong": false
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "IO|touch-down|2026-12-15",
-   "coin": "IO",
-   "type": "touch-down",
-   "text": "IO dipped below the bear trigger 0.06690 today (low 0.06660) and is back above it (now 0.06710); it needs a daily close to count",
-   "strong": false
   }
  ],
  "fired": {
@@ -3084,7 +3084,22 @@
   "XRP|touch-up|2026-12-24": 1798129654827,
   "TRB|touch-up|2026-12-24": 1798129654827,
   "NEIRO|touch-up|2026-12-24": 1798129654827,
-  "VIRTUAL|touch-up|2026-12-24": 1798129654827
+  "VIRTUAL|touch-up|2026-12-24": 1798129654827,
+  "ETH|brk-up|2026-12-24": 1798163375190,
+  "PEPE|brk-up|2026-12-24": 1798163375190,
+  "ZRO|brk-up|2026-12-24": 1798163375190,
+  "ORDI|touch-up|2026-12-25": 1798163375190,
+  "ORDI|brk-up|2026-12-24": 1798163375190,
+  "XRP|close-up|2026-12-24": 1798163375190,
+  "XRP|struct-up|2026-12-24": 1798163375190,
+  "NOT|spike|2026-12-24": 1798163375190,
+  "KERNEL|brk-up|2026-12-24": 1798163375190,
+  "GRT|brk-up|2026-12-24": 1798163375190,
+  "MAGIC|brk-down|2026-12-24": 1798163375190,
+  "PUMP|close-up|2026-12-24": 1798163375190,
+  "PUMP|touch-up|2026-12-25": 1798163375190,
+  "PUMP|struct-up|2026-12-24": 1798163375190,
+  "PUMP|brk-up|2026-12-24": 1798163375190
  },
- "lastSuccess": "2026-12-24T21:32:48.536Z"
+ "lastSuccess": "2026-12-25T01:49:35.190Z"
 }
