@@ -23,3 +23,4 @@
 {"id":"PHA|vr|1797795900000|1","t":1797795900000,"close":1797796800000,"seen":1797805933587,"coin":"PHA","dir":1,"gain":0.1012,"hour":0.1012,"burst":0.0927,"kind":"run","peak":29.68,"btc":"up"}
 {"id":"RARE|vr|1797798600000|1","t":1797798600000,"close":1797799500000,"seen":1797819478691,"coin":"RARE","dir":1,"gain":0.0547,"hour":0.0547,"burst":0.0547,"kind":"run","peak":9.99,"btc":"up","backfill":true}
 {"id":"C|vr|1797784200000|1","t":1797784200000,"close":1797785100000,"seen":1797843988462,"coin":"C","dir":1,"gain":0.0796,"hour":0.0796,"burst":0.0796,"kind":"run","peak":5.93,"btc":"down","backfill":true}
+{"id":"RED|vr|1797773400000|1","t":1797773400000,"close":1797774300000,"seen":1798179769565,"coin":"RED","dir":1,"gain":0.0591,"hour":0.0591,"burst":0.0591,"kind":"run","peak":6.53,"btc":"up","backfill":true}

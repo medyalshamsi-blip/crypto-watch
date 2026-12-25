@@ -26,3 +26,4 @@
 {"id":"STRK|vr|1798129800000|1","t":1798129800000,"close":1798130700000,"seen":1798138486151,"coin":"STRK","dir":1,"gain":0.0526,"hour":0.0526,"burst":0.0526,"kind":"run","peak":3.65,"btc":"up"}
 {"id":"GALA|vr|1798133400000|1","t":1798133400000,"close":1798134300000,"seen":1798138486151,"coin":"GALA","dir":1,"gain":0.0763,"hour":0.0763,"burst":0.0763,"kind":"run","peak":16.01,"btc":"up"}
 {"id":"ZEC|vr|1798150500000|1","t":1798150500000,"close":1798151400000,"seen":1798155260134,"coin":"ZEC","wl":true,"dir":1,"gain":0.0678,"hour":0.0568,"burst":0.0678,"kind":"run","peak":3.96,"btc":"up"}
+{"id":"USUAL|vr|1798155000000|-1","t":1798155000000,"close":1798155900000,"seen":1798179769565,"coin":"USUAL","dir":-1,"gain":0.1567,"hour":0.1567,"burst":0.1567,"kind":"run","peak":3.35,"btc":"up","backfill":true}

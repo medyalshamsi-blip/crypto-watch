@@ -1,0 +1,5 @@
+{"id":"POWR|vr|1798156800000|1","t":1798156800000,"close":1798157700000,"seen":1798179769565,"coin":"POWR","dir":1,"gain":0.2824,"hour":0.2824,"burst":0.2824,"kind":"one","peak":13.94,"btc":"up","backfill":true}
+{"id":"DIA|vr|1798157700000|-1","t":1798157700000,"close":1798158600000,"seen":1798179769565,"coin":"DIA","dir":-1,"gain":0.1016,"hour":0.0588,"burst":0.1016,"kind":"one","peak":5.49,"btc":"up","backfill":true}
+{"id":"BAT|vr|1798162200000|1","t":1798162200000,"close":1798163100000,"seen":1798179769565,"coin":"BAT","dir":1,"gain":0.0923,"hour":0.0923,"burst":0.0923,"kind":"run","peak":28.69,"btc":"up","backfill":true}
+{"id":"BMT|vr|1798172100000|1","t":1798172100000,"close":1798173000000,"seen":1798179769565,"coin":"BMT","dir":1,"gain":0.0768,"hour":0.0697,"burst":0.0768,"kind":"run","peak":8.1,"btc":"up"}
+{"id":"BMT|vr|1798173000000|1","t":1798173000000,"close":1798173900000,"seen":1798179769565,"coin":"BMT","dir":1,"gain":0.0933,"hour":0.0933,"burst":0.0933,"kind":"run","peak":7.13,"btc":"up"}

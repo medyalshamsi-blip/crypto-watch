@@ -204,3 +204,17 @@
 {"id":"PUMP|ping|1798151400000","coin":"PUMP","wl":true,"type":"ping","t":1798151400000,"price":0.003114,"r":0.0233,"vm":5.21,"buy":0.577,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1798155260134}
 {"id":"HYPE|breakout|1798151400000","coin":"HYPE","type":"breakout","t":1798151400000,"lv":69.85,"close":70.71,"vm":4.21,"tb":0.504,"atr4":1.6986119006886065,"simpleAt":null,"fullAt":null,"seen":1798155260134}
 {"id":"HYPE|entry|1798153200000","coin":"HYPE","type":"entry","t":1798153200000,"of":"HYPE|breakout|1798151400000","entry":70.06,"stop":69.6851856532927,"target":71.44111592426086,"rr":null,"costR":0.359,"full":false,"plain":true,"paper":true,"btc":"up","seen":1798155260134}
+{"id":"KAVA|breakout|1798098300000","coin":"KAVA","type":"breakout","t":1798098300000,"lv":0.02797,"close":0.02799,"vm":0.47,"tb":0.451,"atr4":0.0005666292505079266,"simpleAt":null,"fullAt":null,"seen":1798179769565}
+{"id":"KAVA|entry|1798099200000","coin":"KAVA","type":"entry","t":1798099200000,"of":"KAVA|breakout|1798098300000","entry":0.02807,"stop":0.027952036297079097,"target":0.028558936920113215,"rr":11.55,"costR":0.416,"full":false,"plain":true,"paper":false,"btc":"up","seen":1798179769565}
+{"id":"KAVA|exit|1798100100000","coin":"KAVA","type":"exit","t":1798100100000,"of":"KAVA|entry|1798099200000","why":"stop","px":0.027952036297079097,"r":-1,"r2":-1,"plain":true,"paper":false,"seen":1798179769565}
+{"id":"INIT|ping-result|1798149600000","coin":"INIT","wl":true,"type":"ping-result","t":1798149600000,"of":"INIT|ping|1798149600000","spikeAt":null,"maxUp":0.0026,"seen":1798179769565}
+{"id":"ZRO|ping-result|1798151400000","coin":"ZRO","wl":true,"type":"ping-result","t":1798151400000,"of":"ZRO|ping|1798151400000","spikeAt":null,"maxUp":0.0299,"seen":1798179769565}
+{"id":"ILV|ping-result|1798151400000","coin":"ILV","wl":true,"type":"ping-result","t":1798151400000,"of":"ILV|ping|1798151400000","spikeAt":null,"maxUp":0.001,"seen":1798179769565}
+{"id":"XRP|ping-result|1798151400000","coin":"XRP","wl":true,"type":"ping-result","t":1798151400000,"of":"XRP|ping|1798151400000","spikeAt":null,"maxUp":0.0047,"seen":1798179769565}
+{"id":"TIA|ping-result|1798151400000","coin":"TIA","wl":true,"type":"ping-result","t":1798151400000,"of":"TIA|ping|1798151400000","spikeAt":null,"maxUp":0.0041,"seen":1798179769565}
+{"id":"DOGE|ping-result|1798151400000","coin":"DOGE","wl":true,"type":"ping-result","t":1798151400000,"of":"DOGE|ping|1798151400000","spikeAt":null,"maxUp":0.001,"seen":1798179769565}
+{"id":"ZEC|ping-result|1798151400000","coin":"ZEC","wl":true,"type":"ping-result","t":1798151400000,"of":"ZEC|ping|1798151400000","spikeAt":null,"maxUp":0.0145,"seen":1798179769565}
+{"id":"PUMP|ping-result|1798151400000","coin":"PUMP","wl":true,"type":"ping-result","t":1798151400000,"of":"PUMP|ping|1798151400000","spikeAt":null,"maxUp":0.0517,"seen":1798179769565}
+{"id":"KAVA|warn-simple|1798154100000","coin":"KAVA","type":"warn-simple","t":1798154100000,"lv":0.02841,"dist":0.928,"seen":1798179769565}
+{"id":"ORDI|ping|1798155900000","coin":"ORDI","wl":true,"type":"ping","t":1798155900000,"price":2.333,"r":0.0091,"vm":7.13,"buy":0.955,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1798179769565}
+{"id":"ORDI|ping-result|1798155900000","coin":"ORDI","wl":true,"type":"ping-result","t":1798155900000,"of":"ORDI|ping|1798155900000","spikeAt":null,"maxUp":0.0026,"seen":1798179769565}

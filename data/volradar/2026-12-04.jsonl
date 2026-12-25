@@ -138,3 +138,4 @@
 {"id":"HUMA|vr|1796424300000|-1","t":1796424300000,"close":1796425200000,"seen":1797880221220,"coin":"HUMA","dir":-1,"gain":0.095,"hour":0.0865,"burst":0.095,"kind":"run","peak":5,"btc":"unknown","backfill":true}
 {"id":"FOGO|vr|1796424300000|-1","t":1796424300000,"close":1796425200000,"seen":1797880221220,"coin":"FOGO","dir":-1,"gain":0.1364,"hour":0.1364,"burst":0.1231,"kind":"run","peak":12.45,"btc":"unknown","backfill":true}
 {"id":"TWT|vr|1796424300000|-1","t":1796424300000,"close":1796425200000,"seen":1797880221220,"coin":"TWT","dir":-1,"gain":0.1162,"hour":0.1162,"burst":0.1032,"kind":"run","peak":14.76,"btc":"unknown","backfill":true}
+{"id":"MMT|vr|1796401800000|-1","t":1796401800000,"close":1796402700000,"seen":1798179769565,"coin":"MMT","dir":-1,"gain":0.0844,"hour":0.0515,"burst":0.0844,"kind":"run","peak":2.83,"btc":"unknown","backfill":true}
