@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-25T05:43:44.229Z",
+ "heartbeat": "2026-12-25T08:57:58.330Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,33 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-25T08:57:58.330Z",
+   "focus": true,
+   "key": "ETH|touch-up|2026-12-25",
+   "coin": "ETH",
+   "type": "touch-up",
+   "text": "ETH is trading above the bull trigger 1,589.97 (now 1,594.11); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-25T08:57:58.330Z",
+   "focus": false,
+   "key": "NEIRO|touch-up|2026-12-25",
+   "coin": "NEIRO",
+   "type": "touch-up",
+   "text": "NEIRO pushed above the bull trigger 0.00004085 today (high 0.00004087) and is back below it (now 0.00004080); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-25T08:57:58.330Z",
+   "focus": false,
+   "key": "NEWT|touch-up|2026-12-25",
+   "coin": "NEWT",
+   "type": "touch-up",
+   "text": "NEWT pushed above the bull trigger 0.02943 today (high 0.02957) and is back below it (now 0.02940); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-25T05:43:44.229Z",
    "focus": false,
@@ -2681,33 +2708,6 @@
    "type": "close-down",
    "text": "ZEN closed 2026-12-14 at 3.042, below the bear trigger 3.084",
    "strong": true
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "ZEC|close-down|2026-12-14",
-   "coin": "ZEC",
-   "type": "close-down",
-   "text": "ZEC closed 2026-12-14 at 633.49, below the bear trigger 689.04",
-   "strong": true
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "DASH|close-down|2026-12-14",
-   "coin": "DASH",
-   "type": "close-down",
-   "text": "DASH closed 2026-12-14 at 26.740, below the bear trigger 27.300",
-   "strong": true
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "ONDO|close-down|2026-12-14",
-   "coin": "ONDO",
-   "type": "close-down",
-   "text": "ONDO closed 2026-12-14 at 0.2036, below the bear trigger 0.2042",
-   "strong": true
   }
  ],
  "fired": {
@@ -3100,7 +3100,10 @@
   "PUMP|touch-up|2026-12-25": 1798163375190,
   "PUMP|struct-up|2026-12-24": 1798163375190,
   "PUMP|brk-up|2026-12-24": 1798163375190,
-  "TRB|touch-up|2026-12-25": 1798177424229
+  "TRB|touch-up|2026-12-25": 1798177424229,
+  "ETH|touch-up|2026-12-25": 1798189078330,
+  "NEIRO|touch-up|2026-12-25": 1798189078330,
+  "NEWT|touch-up|2026-12-25": 1798189078330
  },
- "lastSuccess": "2026-12-25T05:43:44.229Z"
+ "lastSuccess": "2026-12-25T08:57:58.330Z"
 }
