@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-25T08:57:58.330Z",
+ "heartbeat": "2026-12-25T16:32:55.826Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,33 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-25T16:32:55.826Z",
+   "focus": false,
+   "key": "SOL|touch-up|2026-12-25",
+   "coin": "SOL",
+   "type": "touch-up",
+   "text": "SOL pushed above the bull trigger 62.490 today (high 62.690) and is back below it (now 61.010); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-25T16:32:55.826Z",
+   "focus": false,
+   "key": "AIXBT|touch-up|2026-12-25",
+   "coin": "AIXBT",
+   "type": "touch-up",
+   "text": "AIXBT pushed above the bull trigger 0.01096 today (high 0.01105) and is back below it (now 0.01078); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-25T16:32:55.826Z",
+   "focus": false,
+   "key": "DASH|touch-up|2026-12-25",
+   "coin": "DASH",
+   "type": "touch-up",
+   "text": "DASH pushed above the bull trigger 31.150 today (high 31.450) and is back below it (now 30.020); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-25T08:57:58.330Z",
    "focus": true,
@@ -2681,53 +2708,9 @@
    "type": "close-down",
    "text": "SUI closed 2026-12-14 at 0.5533, below the bear trigger 0.5614",
    "strong": true
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "GRT|close-down|2026-12-14",
-   "coin": "GRT",
-   "type": "close-down",
-   "text": "GRT closed 2026-12-14 at 0.01348, below the bear trigger 0.01400",
-   "strong": true
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "ORCA|close-down|2026-12-14",
-   "coin": "ORCA",
-   "type": "close-down",
-   "text": "ORCA closed 2026-12-14 at 0.9400, below the bear trigger 0.9880",
-   "strong": true
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "ZEN|close-down|2026-12-14",
-   "coin": "ZEN",
-   "type": "close-down",
-   "text": "ZEN closed 2026-12-14 at 3.042, below the bear trigger 3.084",
-   "strong": true
   }
  ],
  "fired": {
-  "ETH|brk-down|2026-12-10": 1796987399735,
-  "JASMY|brk-down|2026-12-10": 1796987399735,
-  "PEPE|brk-down|2026-12-10": 1796987399735,
-  "ETHFI|brk-down|2026-12-10": 1796987399735,
-  "ORDI|brk-down|2026-12-10": 1796987399735,
-  "FET|close-down|2026-12-10": 1796987399735,
-  "FET|struct-down|2026-12-10": 1796987399735,
-  "LDO|touch-down|2026-12-11": 1796987399735,
-  "TIA|touch-down|2026-12-11": 1796987399735,
-  "TRB|brk-down|2026-12-10": 1796987399735,
-  "KERNEL|touch-up|2026-12-11": 1796987399735,
-  "GRT|touch-down|2026-12-11": 1796987399735,
-  "GRT|brk-down|2026-12-10": 1796987399735,
-  "ZEC|touch-down|2026-12-11": 1796987399735,
-  "DASH|brk-down|2026-12-10": 1796987399735,
-  "PUMP|brk-down|2026-12-10": 1796987399735,
-  "VIRTUAL|touch-down|2026-12-11": 1796987399735,
   "INIT|brk-down|2026-12-11": 1797048642566,
   "KERNEL|close-up|2026-12-11": 1797048642566,
   "KERNEL|struct-up|2026-12-11": 1797048642566,
@@ -3103,7 +3086,10 @@
   "TRB|touch-up|2026-12-25": 1798177424229,
   "ETH|touch-up|2026-12-25": 1798189078330,
   "NEIRO|touch-up|2026-12-25": 1798189078330,
-  "NEWT|touch-up|2026-12-25": 1798189078330
+  "NEWT|touch-up|2026-12-25": 1798189078330,
+  "SOL|touch-up|2026-12-25": 1798216375826,
+  "AIXBT|touch-up|2026-12-25": 1798216375826,
+  "DASH|touch-up|2026-12-25": 1798216375826
  },
- "lastSuccess": "2026-12-25T08:57:58.330Z"
+ "lastSuccess": "2026-12-25T16:32:55.826Z"
 }
