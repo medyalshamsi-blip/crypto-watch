@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-26T01:45:57.548Z",
+ "heartbeat": "2026-12-26T05:38:46.876Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,15 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-26T05:38:46.876Z",
+   "focus": false,
+   "key": "NEIRO|touch-up|2026-12-26",
+   "coin": "NEIRO",
+   "type": "touch-up",
+   "text": "NEIRO pushed above the bull trigger 0.00004085 today (high 0.00004089) and is back below it (now 0.00004028); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-26T01:45:57.548Z",
    "focus": true,
@@ -2699,27 +2708,9 @@
    "type": "close-down",
    "text": "XRP closed 2026-12-14 at 0.7460, below the bear trigger 0.7604",
    "strong": true
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "FET|close-down|2026-12-14",
-   "coin": "FET",
-   "type": "close-down",
-   "text": "FET closed 2026-12-14 at 0.08210, below the bear trigger 0.08360",
-   "strong": true
   }
  ],
  "fired": {
-  "INIT|brk-down|2026-12-11": 1797048642566,
-  "KERNEL|close-up|2026-12-11": 1797048642566,
-  "KERNEL|struct-up|2026-12-11": 1797048642566,
-  "KERNEL|brk-up|2026-12-11": 1797048642566,
-  "NEWT|spike|2026-12-11": 1797048642566,
-  "GRT|close-down|2026-12-11": 1797048642566,
-  "MAGIC|brk-up|2026-12-11": 1797048642566,
-  "ZEC|close-down|2026-12-11": 1797048642566,
-  "ZEC|struct-down|2026-12-11": 1797048642566,
   "ETHFI|brk-down|2026-12-12": 1797149496220,
   "ILV|touch-up|2026-12-13": 1797149496220,
   "DOT|touch-up|2026-12-13": 1797149496220,
@@ -3097,7 +3088,8 @@
   "MAGIC|brk-up|2026-12-25": 1798249557548,
   "ORCA|touch-up|2026-12-26": 1798249557548,
   "ORCA|brk-up|2026-12-25": 1798249557548,
-  "DASH|brk-up|2026-12-25": 1798249557548
+  "DASH|brk-up|2026-12-25": 1798249557548,
+  "NEIRO|touch-up|2026-12-26": 1798263526876
  },
- "lastSuccess": "2026-12-26T01:45:57.548Z"
+ "lastSuccess": "2026-12-26T05:38:46.876Z"
 }
