@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-26T05:38:46.876Z",
+ "heartbeat": "2026-12-26T15:16:35.573Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,24 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-26T15:16:35.573Z",
+   "focus": false,
+   "key": "IO|touch-up|2026-12-26",
+   "coin": "IO",
+   "type": "touch-up",
+   "text": "IO pushed above the bull trigger 0.07240 today (high 0.07480) and is back below it (now 0.07180); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-26T15:16:35.573Z",
+   "focus": false,
+   "key": "SAHARA|touch-up|2026-12-26",
+   "coin": "SAHARA",
+   "type": "touch-up",
+   "text": "SAHARA pushed above the bull trigger 0.004390 today (high 0.005000) and is back below it (now 0.003890); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-26T05:38:46.876Z",
    "focus": false,
@@ -2690,24 +2708,6 @@
    "type": "close-down",
    "text": "ILV closed 2026-12-14 at 1.890, below the bear trigger 1.910",
    "strong": true
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "SOL|close-down|2026-12-14",
-   "coin": "SOL",
-   "type": "close-down",
-   "text": "SOL closed 2026-12-14 at 55.880, below the bear trigger 55.960",
-   "strong": true
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "XRP|close-down|2026-12-14",
-   "coin": "XRP",
-   "type": "close-down",
-   "text": "XRP closed 2026-12-14 at 0.7460, below the bear trigger 0.7604",
-   "strong": true
   }
  ],
  "fired": {
@@ -3089,7 +3089,9 @@
   "ORCA|touch-up|2026-12-26": 1798249557548,
   "ORCA|brk-up|2026-12-25": 1798249557548,
   "DASH|brk-up|2026-12-25": 1798249557548,
-  "NEIRO|touch-up|2026-12-26": 1798263526876
+  "NEIRO|touch-up|2026-12-26": 1798263526876,
+  "IO|touch-up|2026-12-26": 1798298195573,
+  "SAHARA|touch-up|2026-12-26": 1798298195573
  },
- "lastSuccess": "2026-12-26T05:38:46.876Z"
+ "lastSuccess": "2026-12-26T15:16:35.573Z"
 }
