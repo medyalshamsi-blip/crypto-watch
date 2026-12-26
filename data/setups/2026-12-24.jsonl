@@ -240,3 +240,8 @@
 {"id":"NEIRO|breakout-result|1798125300000","coin":"NEIRO","wl":true,"type":"breakout-result","t":1798125300000,"of":"NEIRO|breakout|1798125300000","spike":false,"spikeAt":null,"retest":"retest","seen":1798228577971}
 {"id":"VIRTUAL|breakout-result|1798125300000","coin":"VIRTUAL","wl":true,"type":"breakout-result","t":1798125300000,"of":"VIRTUAL|breakout|1798125300000","spike":false,"spikeAt":null,"retest":"failed","seen":1798228577971}
 {"id":"TRB|breakout-result|1798128000000","coin":"TRB","wl":true,"type":"breakout-result","t":1798128000000,"of":"TRB|breakout|1798128000000","spike":false,"spikeAt":null,"retest":"failed","seen":1798228577971}
+{"id":"AUCTION|warn-simple|1798092000000","coin":"AUCTION","type":"warn-simple","t":1798092000000,"lv":2.057,"dist":0.985,"seen":1798243914333}
+{"id":"AUCTION|breakout|1798125300000","coin":"AUCTION","type":"breakout","t":1798125300000,"lv":2.057,"close":2.062,"vm":2.47,"tb":0.785,"atr4":0.04219166267620248,"simpleAt":1798092000000,"fullAt":null,"seen":1798243914333}
+{"id":"AUCTION|breakout-result|1798125300000","coin":"AUCTION","type":"breakout-result","t":1798125300000,"of":"AUCTION|breakout|1798125300000","spike":true,"spikeAt":1798195500000,"retest":"failed","seen":1798243914333}
+{"id":"AUCTION|retest-fail|1798126200000","coin":"AUCTION","type":"retest-fail","t":1798126200000,"of":"AUCTION|breakout|1798125300000","lv":2.057,"seen":1798243914333}
+{"id":"HYPE|breakout-result|1798151400000","coin":"HYPE","type":"breakout-result","t":1798151400000,"of":"HYPE|breakout|1798151400000","spike":false,"spikeAt":null,"retest":"retest","seen":1798243914333}

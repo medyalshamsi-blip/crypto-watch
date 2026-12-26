@@ -1,0 +1,4 @@
+{"id":"XRP|warn-simple|1798243200000","coin":"XRP","wl":true,"type":"warn-simple","t":1798243200000,"lv":0.8329,"dist":0.838,"seen":1798243914333}
+{"id":"HOME|warn-simple|1798243200000","coin":"HOME","type":"warn-simple","t":1798243200000,"lv":0.00931,"dist":0.32,"seen":1798243914333}
+{"id":"BAT|warn-simple|1798243200000","coin":"BAT","type":"warn-simple","t":1798243200000,"lv":0.0728,"dist":0.74,"seen":1798243914333}
+{"id":"AUCTION|warn-simple|1798243200000","coin":"AUCTION","type":"warn-simple","t":1798243200000,"lv":2.1,"dist":0.795,"seen":1798243914333}
