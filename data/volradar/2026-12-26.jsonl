@@ -16,3 +16,8 @@
 {"id":"HOME|vr|1798290900000|-1","t":1798290900000,"close":1798291800000,"seen":1798311369739,"coin":"HOME","dir":-1,"gain":0.0661,"hour":0.0592,"burst":0.0661,"kind":"run","peak":2.77,"btc":"up","backfill":true}
 {"id":"COW|vr|1798295400000|1","t":1798295400000,"close":1798296300000,"seen":1798311369739,"coin":"COW","dir":1,"gain":0.1028,"hour":0.1028,"burst":0.1028,"kind":"run","peak":28.48,"btc":"up","backfill":true}
 {"id":"DYM|vr|1798302600000|1","t":1798302600000,"close":1798303500000,"seen":1798311369739,"coin":"DYM","dir":1,"gain":0.0769,"hour":0.0769,"burst":0.0769,"kind":"run","peak":9.3,"btc":"up"}
+{"id":"API3|vr|1798313400000|-1","t":1798313400000,"close":1798314300000,"seen":1798325464777,"coin":"API3","dir":-1,"gain":0.0525,"hour":0.0525,"burst":0.0525,"kind":"run","peak":4.96,"btc":"up","backfill":true}
+{"id":"ZKC|vr|1798314300000|1","t":1798314300000,"close":1798315200000,"seen":1798325464777,"coin":"ZKC","dir":1,"gain":0.0824,"hour":0.0807,"burst":0.0824,"kind":"run","peak":3.53,"btc":"up"}
+{"id":"ZKC|vr|1798317000000|-1","t":1798317000000,"close":1798317900000,"seen":1798325464777,"coin":"ZKC","dir":-1,"gain":0.0696,"hour":0.0696,"burst":0.0696,"kind":"run","peak":10.37,"btc":"up"}
+{"id":"PSG|vr|1798317900000|1","t":1798317900000,"close":1798318800000,"seen":1798325464777,"coin":"PSG","dir":1,"gain":0.1174,"hour":0.1174,"burst":0.1174,"kind":"run","peak":19.84,"btc":"up"}
+{"id":"BAR|vr|1798317900000|1","t":1798317900000,"close":1798318800000,"seen":1798325464777,"coin":"BAR","dir":1,"gain":0.0688,"hour":0.0688,"burst":0.0688,"kind":"run","peak":9.47,"btc":"up"}
