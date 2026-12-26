@@ -181,3 +181,13 @@
 {"id":"TIA|ping|1798240500000","coin":"TIA","wl":true,"type":"ping","t":1798240500000,"price":0.2507,"r":0.0121,"vm":2.1,"buy":0.883,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798243914333}
 {"id":"CFX|ping|1798240500000","coin":"CFX","wl":true,"type":"ping","t":1798240500000,"price":0.03005,"r":0.0087,"vm":4.73,"buy":0.761,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1798243914333}
 {"id":"AERO|warn-simple|1798242300000","coin":"AERO","type":"warn-simple","t":1798242300000,"lv":0.4324,"dist":0.923,"seen":1798243914333}
+{"id":"AUCTION|breakout-result|1798164900000","coin":"AUCTION","type":"breakout-result","t":1798164900000,"of":"AUCTION|breakout|1798164900000","spike":true,"spikeAt":1798244100000,"retest":"failed","seen":1798265373353}
+{"id":"FORM|breakout-result|1798166700000","coin":"FORM","type":"breakout-result","t":1798166700000,"of":"FORM|breakout|1798166700000","spike":false,"spikeAt":null,"retest":"retest","seen":1798265373353}
+{"id":"ETH|ping-result|1798236900000","coin":"ETH","wl":true,"type":"ping-result","t":1798236900000,"of":"ETH|ping|1798236900000","spikeAt":null,"maxUp":0.002,"seen":1798265373353}
+{"id":"ENA|ping-result|1798236900000","coin":"ENA","wl":true,"type":"ping-result","t":1798236900000,"of":"ENA|ping|1798236900000","spikeAt":null,"maxUp":0.0038,"seen":1798265373353}
+{"id":"SOL|ping-result|1798236900000","coin":"SOL","wl":true,"type":"ping-result","t":1798236900000,"of":"SOL|ping|1798236900000","spikeAt":null,"maxUp":0.0024,"seen":1798265373353}
+{"id":"TAO|ping-result|1798236900000","coin":"TAO","wl":true,"type":"ping-result","t":1798236900000,"of":"TAO|ping|1798236900000","spikeAt":null,"maxUp":0.0146,"seen":1798265373353}
+{"id":"DOGE|ping-result|1798236900000","coin":"DOGE","wl":true,"type":"ping-result","t":1798236900000,"of":"DOGE|ping|1798236900000","spikeAt":null,"maxUp":0.002,"seen":1798265373353}
+{"id":"TAO|ping-result|1798240500000","coin":"TAO","wl":true,"type":"ping-result","t":1798240500000,"of":"TAO|ping|1798240500000","spikeAt":null,"maxUp":0.0138,"seen":1798265373353}
+{"id":"TIA|ping-result|1798240500000","coin":"TIA","wl":true,"type":"ping-result","t":1798240500000,"of":"TIA|ping|1798240500000","spikeAt":null,"maxUp":0.0108,"seen":1798265373353}
+{"id":"CFX|ping-result|1798240500000","coin":"CFX","wl":true,"type":"ping-result","t":1798240500000,"of":"CFX|ping|1798240500000","spikeAt":null,"maxUp":0.005,"seen":1798265373353}

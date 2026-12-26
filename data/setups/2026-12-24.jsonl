@@ -245,3 +245,5 @@
 {"id":"AUCTION|breakout-result|1798125300000","coin":"AUCTION","type":"breakout-result","t":1798125300000,"of":"AUCTION|breakout|1798125300000","spike":true,"spikeAt":1798195500000,"retest":"failed","seen":1798243914333}
 {"id":"AUCTION|retest-fail|1798126200000","coin":"AUCTION","type":"retest-fail","t":1798126200000,"of":"AUCTION|breakout|1798125300000","lv":2.057,"seen":1798243914333}
 {"id":"HYPE|breakout-result|1798151400000","coin":"HYPE","type":"breakout-result","t":1798151400000,"of":"HYPE|breakout|1798151400000","spike":false,"spikeAt":null,"retest":"retest","seen":1798243914333}
+{"id":"T|warn-simple|1798128000000","coin":"T","type":"warn-simple","t":1798128000000,"lv":0.00347,"dist":0.429,"seen":1798265373353}
+{"id":"T|warn-full|1798128000000","coin":"T","type":"warn-full","t":1798128000000,"lv":0.00347,"dist":0.429,"seen":1798265373353}

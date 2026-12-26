@@ -1,0 +1,7 @@
+{"id":"MOVE|vr|1798246800000|1","t":1798246800000,"close":1798247700000,"seen":1798265373353,"coin":"MOVE","dir":1,"gain":0.114,"hour":0.114,"burst":0.114,"kind":"one","peak":20.96,"btc":"up","backfill":true}
+{"id":"ME|vr|1798248600000|1","t":1798248600000,"close":1798249500000,"seen":1798265373353,"coin":"ME","dir":1,"gain":0.064,"hour":0.064,"burst":0.064,"kind":"run","peak":20.24,"btc":"up","backfill":true}
+{"id":"T|vr|1798248600000|1","t":1798248600000,"close":1798249500000,"seen":1798265373353,"coin":"T","dir":1,"gain":0.0514,"hour":0.0514,"burst":0.0514,"kind":"run","peak":4.44,"btc":"up","backfill":true}
+{"id":"CATI|vr|1798260300000|-1","t":1798260300000,"close":1798261200000,"seen":1798265373353,"coin":"CATI","dir":-1,"gain":0.0613,"hour":0.0581,"burst":0.0613,"kind":"run","peak":2.52,"btc":"up"}
+{"id":"MOVE|vr|1798263000000|-1","t":1798263000000,"close":1798263900000,"seen":1798265373353,"coin":"MOVE","dir":-1,"gain":0.0577,"hour":0.0577,"burst":0.0577,"kind":"run","peak":2.99,"btc":"up"}
+{"id":"ME|vr|1798263000000|1","t":1798263000000,"close":1798263900000,"seen":1798265373353,"coin":"ME","dir":1,"gain":0.054,"hour":0.054,"burst":0.054,"kind":"run","peak":4.13,"btc":"up"}
+{"id":"FOGO|vr|1798263900000|1","t":1798263900000,"close":1798264800000,"seen":1798265373353,"coin":"FOGO","dir":1,"gain":0.0625,"hour":0.0625,"burst":0.0552,"kind":"run","peak":9.51,"btc":"up"}
