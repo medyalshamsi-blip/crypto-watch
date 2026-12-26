@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-25T21:36:38.824Z",
+ "heartbeat": "2026-12-26T01:45:57.548Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,78 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-26T01:45:57.548Z",
+   "focus": true,
+   "key": "ETH|touch-up|2026-12-26",
+   "coin": "ETH",
+   "type": "touch-up",
+   "text": "ETH is trading above the bull trigger 1,589.97 (now 1,591.54); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-26T01:45:57.548Z",
+   "focus": true,
+   "key": "ORDI|brk-down|2026-12-25",
+   "coin": "ORDI",
+   "type": "brk-down",
+   "text": "ORDI daily breakout down through a support / resistance area on 2026-12-25, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-26T01:45:57.548Z",
+   "focus": false,
+   "key": "BONK|brk-up|2026-12-25",
+   "coin": "BONK",
+   "type": "brk-up",
+   "text": "BONK daily breakout up through a support / resistance area on 2026-12-25, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-26T01:45:57.548Z",
+   "focus": false,
+   "key": "NEWT|touch-up|2026-12-26",
+   "coin": "NEWT",
+   "type": "touch-up",
+   "text": "NEWT pushed above the bull trigger 0.02943 today (high 0.02948) and is back below it (now 0.02930); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-26T01:45:57.548Z",
+   "focus": false,
+   "key": "MAGIC|brk-up|2026-12-25",
+   "coin": "MAGIC",
+   "type": "brk-up",
+   "text": "MAGIC daily breakout up through a support / resistance area on 2026-12-25, volume 1.6× average",
+   "strong": false
+  },
+  {
+   "at": "2026-12-26T01:45:57.548Z",
+   "focus": false,
+   "key": "ORCA|touch-up|2026-12-26",
+   "coin": "ORCA",
+   "type": "touch-up",
+   "text": "ORCA is trading above the bull trigger 1.028 (now 1.039); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-26T01:45:57.548Z",
+   "focus": false,
+   "key": "ORCA|brk-up|2026-12-25",
+   "coin": "ORCA",
+   "type": "brk-up",
+   "text": "ORCA daily breakout up through a support / resistance area on 2026-12-25, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-26T01:45:57.548Z",
+   "focus": false,
+   "key": "DASH|brk-up|2026-12-25",
+   "coin": "DASH",
+   "type": "brk-up",
+   "text": "DASH daily breakout up through a support / resistance area on 2026-12-25, on low volume",
+   "strong": false
+  },
   {
    "at": "2026-12-25T16:32:55.826Z",
    "focus": false,
@@ -2636,78 +2708,6 @@
    "type": "close-down",
    "text": "FET closed 2026-12-14 at 0.08210, below the bear trigger 0.08360",
    "strong": true
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "TIA|close-down|2026-12-14",
-   "coin": "TIA",
-   "type": "close-down",
-   "text": "TIA closed 2026-12-14 at 0.2255, below the bear trigger 0.2299",
-   "strong": true
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "KAITO|close-down|2026-12-14",
-   "coin": "KAITO",
-   "type": "close-down",
-   "text": "KAITO closed 2026-12-14 at 0.1073, below the bear trigger 0.1099",
-   "strong": true
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "TRB|close-down|2026-12-14",
-   "coin": "TRB",
-   "type": "close-down",
-   "text": "TRB closed 2026-12-14 at 11.720, below the bear trigger 11.830",
-   "strong": true
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "DOGE|close-down|2026-12-14",
-   "coin": "DOGE",
-   "type": "close-down",
-   "text": "DOGE closed 2026-12-14 at 0.04580, below the bear trigger 0.04594",
-   "strong": true
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "NEIRO|close-down|2026-12-14",
-   "coin": "NEIRO",
-   "type": "close-down",
-   "text": "NEIRO closed 2026-12-14 at 0.00003574, below the bear trigger 0.00003732",
-   "strong": true
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "BONK|close-down|2026-12-14",
-   "coin": "BONK",
-   "type": "close-down",
-   "text": "BONK closed 2026-12-14 at 0.000001800, below the bear trigger 0.000001820",
-   "strong": true
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "SAHARA|close-down|2026-12-14",
-   "coin": "SAHARA",
-   "type": "close-down",
-   "text": "SAHARA closed 2026-12-14 at 0.003540, below the bear trigger 0.003620",
-   "strong": true
-  },
-  {
-   "at": "2026-12-15T08:38:22.315Z",
-   "focus": false,
-   "key": "SUI|close-down|2026-12-14",
-   "coin": "SUI",
-   "type": "close-down",
-   "text": "SUI closed 2026-12-14 at 0.5533, below the bear trigger 0.5614",
-   "strong": true
   }
  ],
  "fired": {
@@ -3089,7 +3089,15 @@
   "NEWT|touch-up|2026-12-25": 1798189078330,
   "SOL|touch-up|2026-12-25": 1798216375826,
   "AIXBT|touch-up|2026-12-25": 1798216375826,
-  "DASH|touch-up|2026-12-25": 1798216375826
+  "DASH|touch-up|2026-12-25": 1798216375826,
+  "ETH|touch-up|2026-12-26": 1798249557548,
+  "ORDI|brk-down|2026-12-25": 1798249557548,
+  "BONK|brk-up|2026-12-25": 1798249557548,
+  "NEWT|touch-up|2026-12-26": 1798249557548,
+  "MAGIC|brk-up|2026-12-25": 1798249557548,
+  "ORCA|touch-up|2026-12-26": 1798249557548,
+  "ORCA|brk-up|2026-12-25": 1798249557548,
+  "DASH|brk-up|2026-12-25": 1798249557548
  },
- "lastSuccess": "2026-12-25T21:36:38.824Z"
+ "lastSuccess": "2026-12-26T01:45:57.548Z"
 }
