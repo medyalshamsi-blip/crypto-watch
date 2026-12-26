@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-26T19:26:11.119Z",
+ "heartbeat": "2026-12-26T23:00:26.468Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -3094,5 +3094,5 @@
   "SAHARA|touch-up|2026-12-26": 1798298195573,
   "TAO|touch-up|2026-12-26": 1798313171119
  },
- "lastSuccess": "2026-12-26T19:26:11.119Z"
+ "lastSuccess": "2026-12-26T23:00:26.468Z"
 }
