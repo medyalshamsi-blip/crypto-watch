@@ -5,3 +5,11 @@
 {"id":"MOVE|vr|1798263000000|-1","t":1798263000000,"close":1798263900000,"seen":1798265373353,"coin":"MOVE","dir":-1,"gain":0.0577,"hour":0.0577,"burst":0.0577,"kind":"run","peak":2.99,"btc":"up"}
 {"id":"ME|vr|1798263000000|1","t":1798263000000,"close":1798263900000,"seen":1798265373353,"coin":"ME","dir":1,"gain":0.054,"hour":0.054,"burst":0.054,"kind":"run","peak":4.13,"btc":"up"}
 {"id":"FOGO|vr|1798263900000|1","t":1798263900000,"close":1798264800000,"seen":1798265373353,"coin":"FOGO","dir":1,"gain":0.0625,"hour":0.0625,"burst":0.0552,"kind":"run","peak":9.51,"btc":"up"}
+{"id":"ORCA|vr|1798267500000|1","t":1798267500000,"close":1798268400000,"seen":1798291430205,"coin":"ORCA","wl":true,"dir":1,"gain":0.0608,"hour":0.0588,"burst":0.0608,"kind":"run","peak":15.8,"btc":"up","backfill":true}
+{"id":"ZKC|vr|1798268400000|1","t":1798268400000,"close":1798269300000,"seen":1798291430205,"coin":"ZKC","dir":1,"gain":0.0806,"hour":0.0609,"burst":0.0806,"kind":"run","peak":10.82,"btc":"up","backfill":true}
+{"id":"AIGENSYN|vr|1798276500000|1","t":1798276500000,"close":1798277400000,"seen":1798291430205,"coin":"AIGENSYN","dir":1,"gain":0.2139,"hour":0.2139,"burst":0.2054,"kind":"one","peak":16.58,"btc":"up","backfill":true}
+{"id":"SAHARA|vr|1798281000000|1","t":1798281000000,"close":1798281900000,"seen":1798291430205,"coin":"SAHARA","wl":true,"dir":1,"gain":0.1108,"hour":0.1108,"burst":0.1108,"kind":"run","peak":6.62,"btc":"up"}
+{"id":"FOGO|vr|1798281900000|-1","t":1798281900000,"close":1798282800000,"seen":1798291430205,"coin":"FOGO","dir":-1,"gain":0.0588,"hour":0.0588,"burst":0.0588,"kind":"run","peak":7.14,"btc":"up"}
+{"id":"VANA|vr|1798282800000|1","t":1798282800000,"close":1798283700000,"seen":1798291430205,"coin":"VANA","dir":1,"gain":0.0899,"hour":0.0815,"burst":0.0899,"kind":"run","peak":3.36,"btc":"up"}
+{"id":"ID|vr|1798283700000|1","t":1798283700000,"close":1798284600000,"seen":1798291430205,"coin":"ID","dir":1,"gain":0.2526,"hour":0.2526,"burst":0.2461,"kind":"one","peak":32.58,"btc":"up"}
+{"id":"2Z|vr|1798285500000|1","t":1798285500000,"close":1798286400000,"seen":1798291430205,"coin":"2Z","dir":1,"gain":0.1211,"hour":0.1179,"burst":0.1211,"kind":"run","peak":2.98,"btc":"up"}

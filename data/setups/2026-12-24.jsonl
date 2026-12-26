@@ -247,3 +247,6 @@
 {"id":"HYPE|breakout-result|1798151400000","coin":"HYPE","type":"breakout-result","t":1798151400000,"of":"HYPE|breakout|1798151400000","spike":false,"spikeAt":null,"retest":"retest","seen":1798243914333}
 {"id":"T|warn-simple|1798128000000","coin":"T","type":"warn-simple","t":1798128000000,"lv":0.00347,"dist":0.429,"seen":1798265373353}
 {"id":"T|warn-full|1798128000000","coin":"T","type":"warn-full","t":1798128000000,"lv":0.00347,"dist":0.429,"seen":1798265373353}
+{"id":"CAKE|warn-simple|1798097400000","coin":"CAKE","type":"warn-simple","t":1798097400000,"lv":1.49,"dist":0.931,"seen":1798291430205}
+{"id":"AIGENSYN|warn-simple|1798124400000","coin":"AIGENSYN","type":"warn-simple","t":1798124400000,"lv":0.01172,"dist":0.971,"seen":1798291430205}
+{"id":"2Z|warn-simple|1798125300000","coin":"2Z","type":"warn-simple","t":1798125300000,"lv":0.01383,"dist":0.746,"seen":1798291430205}

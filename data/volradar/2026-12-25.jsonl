@@ -16,3 +16,4 @@
 {"id":"PIXEL|vr|1798227000000|-1","t":1798227000000,"close":1798227900000,"seen":1798228577971,"coin":"PIXEL","dir":-1,"gain":0.1004,"hour":0.1004,"burst":0.1004,"kind":"run","peak":10.14,"btc":"up"}
 {"id":"CATI|vr|1798230600000|-1","t":1798230600000,"close":1798231500000,"seen":1798243914333,"coin":"CATI","dir":-1,"gain":0.1294,"hour":0.1294,"burst":0.1294,"kind":"run","peak":2.79,"btc":"up","backfill":true}
 {"id":"AT|vr|1798237800000|1","t":1798237800000,"close":1798238700000,"seen":1798243914333,"coin":"AT","dir":1,"gain":0.0758,"hour":0.0758,"burst":0.0758,"kind":"run","peak":4.21,"btc":"up"}
+{"id":"LAZIO|vr|1798212600000|-1","t":1798212600000,"close":1798213500000,"seen":1798291430205,"coin":"LAZIO","dir":-1,"gain":0.0596,"hour":0.0596,"burst":0.0596,"kind":"run","peak":2.97,"btc":"up","backfill":true}
