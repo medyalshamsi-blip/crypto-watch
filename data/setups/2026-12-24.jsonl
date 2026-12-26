@@ -250,3 +250,6 @@
 {"id":"CAKE|warn-simple|1798097400000","coin":"CAKE","type":"warn-simple","t":1798097400000,"lv":1.49,"dist":0.931,"seen":1798291430205}
 {"id":"AIGENSYN|warn-simple|1798124400000","coin":"AIGENSYN","type":"warn-simple","t":1798124400000,"lv":0.01172,"dist":0.971,"seen":1798291430205}
 {"id":"2Z|warn-simple|1798125300000","coin":"2Z","type":"warn-simple","t":1798125300000,"lv":0.01383,"dist":0.746,"seen":1798291430205}
+{"id":"COW|warn-simple|1798090200000","coin":"COW","type":"warn-simple","t":1798090200000,"lv":0.1086,"dist":0.853,"seen":1798311369739}
+{"id":"COW|breakout|1798125300000","coin":"COW","type":"breakout","t":1798125300000,"lv":0.1086,"close":0.1092,"vm":5.66,"tb":0.424,"atr4":0.0028558228773294205,"simpleAt":1798090200000,"fullAt":null,"seen":1798311369739}
+{"id":"COW|breakout-result|1798125300000","coin":"COW","type":"breakout-result","t":1798125300000,"of":"COW|breakout|1798125300000","spike":true,"spikeAt":1798128900000,"retest":"failed","seen":1798311369739}
