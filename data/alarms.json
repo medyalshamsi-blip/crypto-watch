@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-27T09:26:59.835Z",
+ "heartbeat": "2026-12-27T16:37:58.478Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,15 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-27T16:37:58.478Z",
+   "focus": false,
+   "key": "PUMP|touch-up|2026-12-27",
+   "coin": "PUMP",
+   "type": "touch-up",
+   "text": "PUMP pushed above the bull trigger 0.003275 today (high 0.003360) and is back below it (now 0.003271); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-27T02:32:56.291Z",
    "focus": false,
@@ -2699,19 +2708,9 @@
    "type": "brk-down",
    "text": "KAITO daily breakout down out of the 20-day range on 2026-12-15, on low volume",
    "strong": false
-  },
-  {
-   "at": "2026-12-16T03:57:06.511Z",
-   "focus": false,
-   "key": "FTT|spike|2026-12-15",
-   "coin": "FTT",
-   "type": "spike",
-   "text": "FTT daily volume 3.0× its 20-day average on 2026-12-15, 41% taker buys, red candle",
-   "strong": false
   }
  ],
  "fired": {
-  "CFX|touch-up|2026-12-13": 1797167429977,
   "INIT|touch-up|2026-12-13": 1797205504183,
   "LDO|touch-down|2026-12-13": 1797205504183,
   "ONDO|touch-down|2026-12-13": 1797205504183,
@@ -3105,7 +3104,8 @@
   "ORCA|spike|2026-12-26": 1798338776291,
   "ORCA|struct-up|2026-12-26": 1798338776291,
   "ORCA|brk-up|2026-12-26": 1798338776291,
-  "DASH|brk-down|2026-12-26": 1798338776291
+  "DASH|brk-down|2026-12-26": 1798338776291,
+  "PUMP|touch-up|2026-12-27": 1798389478478
  },
- "lastSuccess": "2026-12-27T09:26:59.835Z"
+ "lastSuccess": "2026-12-27T16:37:58.478Z"
 }
