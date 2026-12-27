@@ -253,3 +253,7 @@
 {"id":"COW|warn-simple|1798090200000","coin":"COW","type":"warn-simple","t":1798090200000,"lv":0.1086,"dist":0.853,"seen":1798311369739}
 {"id":"COW|breakout|1798125300000","coin":"COW","type":"breakout","t":1798125300000,"lv":0.1086,"close":0.1092,"vm":5.66,"tb":0.424,"atr4":0.0028558228773294205,"simpleAt":1798090200000,"fullAt":null,"seen":1798311369739}
 {"id":"COW|breakout-result|1798125300000","coin":"COW","type":"breakout-result","t":1798125300000,"of":"COW|breakout|1798125300000","spike":true,"spikeAt":1798128900000,"retest":"failed","seen":1798311369739}
+{"id":"BEL|warn-simple|1798122600000","coin":"BEL","type":"warn-simple","t":1798122600000,"lv":0.0772,"dist":0.996,"seen":1798367317851}
+{"id":"BEL|warn-full|1798122600000","coin":"BEL","type":"warn-full","t":1798122600000,"lv":0.0772,"dist":0.996,"seen":1798367317851}
+{"id":"CRV|warn-full|1798123500000","coin":"CRV","type":"warn-full","t":1798123500000,"lv":0.1404,"dist":0.896,"seen":1798367317851}
+{"id":"XAI|warn-simple|1798125300000","coin":"XAI","type":"warn-simple","t":1798125300000,"lv":0.00452,"dist":0.55,"seen":1798367317851}

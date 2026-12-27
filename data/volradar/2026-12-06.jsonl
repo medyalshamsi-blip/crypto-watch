@@ -27,3 +27,4 @@
 {"id":"BIGTIME|vr|1796517000000|1","t":1796517000000,"close":1796517900000,"seen":1797843988462,"coin":"BIGTIME","dir":1,"gain":0.0786,"hour":0.0786,"burst":0.0786,"kind":"run","peak":8.41,"btc":"unknown","backfill":true}
 {"id":"ZK|vr|1796520600000|1","t":1796520600000,"close":1796521500000,"seen":1797843988462,"coin":"ZK","dir":1,"gain":0.1003,"hour":0.1003,"burst":0.1003,"kind":"run","peak":5.54,"btc":"unknown","backfill":true}
 {"id":"XEC|vr|1796545800000|1","t":1796545800000,"close":1796546700000,"seen":1797993194117,"coin":"XEC","dir":1,"gain":0.2625,"hour":0.2625,"burst":0.2625,"kind":"run","peak":20.39,"btc":"unknown","backfill":true}
+{"id":"ERA|vr|1796586300000|1","t":1796586300000,"close":1796587200000,"seen":1798367317851,"coin":"ERA","dir":1,"gain":0.1073,"hour":0.0528,"burst":0.1073,"kind":"run","peak":3.2,"btc":"unknown","backfill":true}
