@@ -218,3 +218,4 @@
 {"id":"CAKE|warn-simple|1798240500000","coin":"CAKE","type":"warn-simple","t":1798240500000,"lv":1.536,"dist":0.954,"seen":1798291430205}
 {"id":"COW|warn-simple|1798175700000","coin":"COW","type":"warn-simple","t":1798175700000,"lv":0.1147,"dist":0.686,"seen":1798311369739}
 {"id":"COW|retest-fail|1798210800000","coin":"COW","type":"retest-fail","t":1798210800000,"of":"COW|breakout|1798125300000","lv":0.1086,"seen":1798311369739}
+{"id":"HYPER|warn-simple|1798185600000","coin":"HYPER","type":"warn-simple","t":1798185600000,"lv":0.0329,"dist":0.924,"seen":1798339186569}

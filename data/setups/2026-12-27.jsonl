@@ -1,0 +1,19 @@
+{"id":"SAHARA|ping|1798330500000","coin":"SAHARA","wl":true,"type":"ping","t":1798330500000,"price":0.0041,"r":0.0149,"vm":9.9,"buy":0.495,"aboveVwap":true,"above16":true,"confirmed":false,"seen":1798339186569}
+{"id":"SAHARA|ping-result|1798330500000","coin":"SAHARA","wl":true,"type":"ping-result","t":1798330500000,"of":"SAHARA|ping|1798330500000","spikeAt":null,"maxUp":0.1366,"seen":1798339186569}
+{"id":"CFG|breakout|1798330500000","coin":"CFG","type":"breakout","t":1798330500000,"lv":0.066,"close":0.0662,"vm":379.38,"tb":0.493,"atr4":0.001988579837574254,"simpleAt":null,"fullAt":null,"seen":1798339186569}
+{"id":"CFG|breakout-result|1798330500000","coin":"CFG","type":"breakout-result","t":1798330500000,"of":"CFG|breakout|1798330500000","spike":true,"spikeAt":1798331400000,"retest":"retest","seen":1798339186569}
+{"id":"CFG|entry|1798331400000","coin":"CFG","type":"entry","t":1798331400000,"of":"CFG|breakout|1798330500000","entry":0.067,"stop":0.06450075100024877,"target":0.07260240385829066,"rr":2.18,"costR":0.073,"full":false,"plain":true,"paper":true,"btc":"up","seen":1798339186569}
+{"id":"BIGTIME|breakout|1798332300000","coin":"BIGTIME","type":"breakout","t":1798332300000,"lv":0.00464,"close":0.0048,"vm":8.9,"tb":0.475,"atr4":0.0001035161955036227,"simpleAt":null,"fullAt":null,"seen":1798339186569}
+{"id":"BIGTIME|breakout-result|1798332300000","coin":"BIGTIME","type":"breakout-result","t":1798332300000,"of":"BIGTIME|breakout|1798332300000","spike":true,"spikeAt":1798333200000,"retest":"retest","seen":1798339186569}
+{"id":"CFG|exit|1798332300000","coin":"CFG","type":"exit","t":1798332300000,"of":"CFG|entry|1798331400000","why":"stop","px":0.06450075100024877,"r":-1,"r2":-1,"plain":true,"paper":true,"seen":1798339186569}
+{"id":"BIGTIME|retest-skip|1798333200000","coin":"BIGTIME","type":"retest-skip","t":1798333200000,"of":"BIGTIME|breakout|1798332300000","why":"R:R 0.4 to the 4H swing high","seen":1798339186569}
+{"id":"SAHARA|ping|1798335000000","coin":"SAHARA","wl":true,"type":"ping","t":1798335000000,"price":0.00421,"r":0.0293,"vm":3,"buy":0.482,"aboveVwap":true,"above16":true,"confirmed":false,"seen":1798339186569}
+{"id":"NEWT|ping|1798336800000","coin":"NEWT","wl":true,"type":"ping","t":1798336800000,"price":0.02895,"r":0.0087,"vm":5.89,"buy":0.993,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798339186569}
+{"id":"HYPER|breakout|1798337700000","coin":"HYPER","type":"breakout","t":1798337700000,"lv":0.0336,"close":0.0341,"vm":16.48,"tb":0.705,"atr4":0.0007697011589240667,"simpleAt":null,"fullAt":null,"seen":1798339186569}
+{"id":"HYPER|breakout-result|1798337700000","coin":"HYPER","type":"breakout-result","t":1798337700000,"of":"HYPER|breakout|1798337700000","spike":true,"spikeAt":1798338600000,"retest":"retest","seen":1798339186569}
+{"id":"IO|ping|1798338600000","coin":"IO","wl":true,"type":"ping","t":1798338600000,"price":0.0704,"r":0.0115,"vm":4.37,"buy":0.796,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798339186569}
+{"id":"NEWT|warn-full|1798338600000","coin":"NEWT","wl":true,"type":"warn-full","t":1798338600000,"lv":0.02976,"dist":0.736,"seen":1798339186569}
+{"id":"SAHARA|warn-simple|1798338600000","coin":"SAHARA","wl":true,"type":"warn-simple","t":1798338600000,"lv":0.005,"dist":0.818,"seen":1798339186569}
+{"id":"SAHARA|ping|1798338600000","coin":"SAHARA","wl":true,"type":"ping","t":1798338600000,"price":0.00486,"r":0.0497,"vm":3.63,"buy":0.497,"aboveVwap":true,"above16":true,"confirmed":false,"seen":1798339186569}
+{"id":"CGPT|ping|1798338600000","coin":"CGPT","wl":true,"type":"ping","t":1798338600000,"price":0.0104,"r":0.0078,"vm":8.19,"buy":0.304,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798339186569}
+{"id":"HYPER|retest-skip|1798338600000","coin":"HYPER","type":"retest-skip","t":1798338600000,"of":"HYPER|breakout|1798337700000","why":"R:R -0.0 to the 4H swing high","seen":1798339186569}

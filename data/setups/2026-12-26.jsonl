@@ -138,3 +138,15 @@
 {"id":"BAR|warn-simple|1798322400000","coin":"BAR","type":"warn-simple","t":1798322400000,"lv":0.178,"dist":0.524,"seen":1798325464777}
 {"id":"TAO|retest-fail|1798323300000","coin":"TAO","wl":true,"type":"retest-fail","t":1798323300000,"of":"TAO|breakout|1798312500000","lv":182.8,"seen":1798325464777}
 {"id":"AIXBT|ping|1798323300000","coin":"AIXBT","wl":true,"type":"ping","t":1798323300000,"price":0.01077,"r":0.0094,"vm":5.18,"buy":0.811,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1798325464777}
+{"id":"RAY|breakout-result|1798245900000","coin":"RAY","type":"breakout-result","t":1798245900000,"of":"RAY|breakout|1798245900000","spike":false,"spikeAt":null,"retest":"failed","seen":1798339186569}
+{"id":"ANIME|breakout-result|1798285500000","coin":"ANIME","type":"breakout-result","t":1798285500000,"of":"ANIME|breakout|1798285500000","spike":true,"spikeAt":1798338600000,"retest":"failed","seen":1798339186569}
+{"id":"HYPER|warn-simple|1798285500000","coin":"HYPER","type":"warn-simple","t":1798285500000,"lv":0.033,"dist":0.483,"seen":1798339186569}
+{"id":"HYPER|warn-full|1798287300000","coin":"HYPER","type":"warn-full","t":1798287300000,"lv":0.033,"dist":0.724,"seen":1798339186569}
+{"id":"HYPER|breakout|1798290900000","coin":"HYPER","type":"breakout","t":1798290900000,"lv":0.033,"close":0.0332,"vm":3.09,"tb":0.622,"atr4":0.0006907419117376608,"simpleAt":1798285500000,"fullAt":1798287300000,"seen":1798339186569}
+{"id":"HYPER|breakout-result|1798290900000","coin":"HYPER","type":"breakout-result","t":1798290900000,"of":"HYPER|breakout|1798290900000","spike":true,"spikeAt":1798337700000,"retest":"failed","seen":1798339186569}
+{"id":"HYPER|retest-fail|1798291800000","coin":"HYPER","type":"retest-fail","t":1798291800000,"of":"HYPER|breakout|1798290900000","lv":0.033,"seen":1798339186569}
+{"id":"API3|breakout-result|1798311600000","coin":"API3","type":"breakout-result","t":1798311600000,"of":"API3|breakout|1798311600000","spike":true,"spikeAt":1798334100000,"retest":"failed","seen":1798339186569}
+{"id":"BONK|ping-result|1798322400000","coin":"BONK","wl":true,"type":"ping-result","t":1798322400000,"of":"BONK|ping|1798322400000","spikeAt":null,"maxUp":0.0052,"seen":1798339186569}
+{"id":"GRT|ping-result|1798322400000","coin":"GRT","wl":true,"type":"ping-result","t":1798322400000,"of":"GRT|ping|1798322400000","spikeAt":null,"maxUp":0.0176,"seen":1798339186569}
+{"id":"AIXBT|ping-result|1798323300000","coin":"AIXBT","wl":true,"type":"ping-result","t":1798323300000,"of":"AIXBT|ping|1798323300000","spikeAt":null,"maxUp":0.0334,"seen":1798339186569}
+{"id":"PSG|exit|1798328700000","coin":"PSG","type":"exit","t":1798328700000,"of":"PSG|entry|1798319700000","why":"stop","px":0.2694923266705067,"r":-1,"r2":-1,"plain":true,"paper":true,"seen":1798339186569}
