@@ -257,3 +257,4 @@
 {"id":"BEL|warn-full|1798122600000","coin":"BEL","type":"warn-full","t":1798122600000,"lv":0.0772,"dist":0.996,"seen":1798367317851}
 {"id":"CRV|warn-full|1798123500000","coin":"CRV","type":"warn-full","t":1798123500000,"lv":0.1404,"dist":0.896,"seen":1798367317851}
 {"id":"XAI|warn-simple|1798125300000","coin":"XAI","type":"warn-simple","t":1798125300000,"lv":0.00452,"dist":0.55,"seen":1798367317851}
+{"id":"ALT|exit|1798136100000","coin":"ALT","type":"exit","t":1798136100000,"of":"ALT|entry|1798126200000","why":"stop","px":0.003924539064818241,"r":-1,"r2":-1,"plain":true,"paper":true,"seen":1798392325827}

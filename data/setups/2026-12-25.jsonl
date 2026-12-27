@@ -222,3 +222,13 @@
 {"id":"XAI|breakout|1798225200000","coin":"XAI","type":"breakout","t":1798225200000,"lv":0.00452,"close":0.00453,"vm":0.78,"tb":0.472,"atr4":0.0000955537365184376,"simpleAt":null,"fullAt":null,"seen":1798367317851}
 {"id":"XAI|breakout-result|1798225200000","coin":"XAI","type":"breakout-result","t":1798225200000,"of":"XAI|breakout|1798225200000","spike":false,"spikeAt":null,"retest":"failed","seen":1798367317851}
 {"id":"XAI|retest-fail|1798226100000","coin":"XAI","type":"retest-fail","t":1798226100000,"of":"XAI|breakout|1798225200000","lv":0.00452,"seen":1798367317851}
+{"id":"ALT|warn-simple|1798157700000","coin":"ALT","type":"warn-simple","t":1798157700000,"lv":0.00398,"dist":0.238,"seen":1798392325827}
+{"id":"RUNE|warn-simple|1798171200000","coin":"RUNE","type":"warn-simple","t":1798171200000,"lv":0.483,"dist":0.188,"seen":1798392325827}
+{"id":"ALT|breakout|1798175700000","coin":"ALT","type":"breakout","t":1798175700000,"lv":0.00398,"close":0.00399,"vm":1.8,"tb":0.718,"atr4":0.00008104705426423727,"simpleAt":1798157700000,"fullAt":null,"seen":1798392325827}
+{"id":"ALT|breakout-result|1798175700000","coin":"ALT","type":"breakout-result","t":1798175700000,"of":"ALT|breakout|1798175700000","spike":true,"spikeAt":1798195500000,"retest":"retest","seen":1798392325827}
+{"id":"ALT|entry|1798176600000","coin":"ALT","type":"entry","t":1798176600000,"of":"ALT|breakout|1798175700000","entry":0.00399,"stop":0.003977110411601052,"target":0.004051743122716773,"rr":null,"costR":0.481,"full":false,"plain":true,"paper":true,"btc":"up","seen":1798392325827}
+{"id":"HOLO|warn-simple|1798185600000","coin":"HOLO","type":"warn-simple","t":1798185600000,"lv":0.0351,"dist":0.966,"seen":1798392325827}
+{"id":"RUNE|breakout|1798185600000","coin":"RUNE","type":"breakout","t":1798185600000,"lv":0.483,"close":0.484,"vm":17.57,"tb":0.613,"atr4":0.010614219666492083,"simpleAt":1798171200000,"fullAt":null,"seen":1798392325827}
+{"id":"RUNE|breakout-result|1798185600000","coin":"RUNE","type":"breakout-result","t":1798185600000,"of":"RUNE|breakout|1798185600000","spike":true,"spikeAt":1798191900000,"retest":"retest","seen":1798392325827}
+{"id":"RUNE|retest-skip|1798186500000","coin":"RUNE","type":"retest-skip","t":1798186500000,"of":"RUNE|breakout|1798185600000","why":"R:R 0.5 to the 4H swing high","seen":1798392325827}
+{"id":"ALT|exit|1798194600000","coin":"ALT","type":"exit","t":1798194600000,"of":"ALT|entry|1798176600000","why":"target","px":0.004051743122716773,"r":2,"r2":2,"plain":true,"paper":true,"seen":1798392325827}

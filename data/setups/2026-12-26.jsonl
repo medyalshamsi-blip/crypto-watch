@@ -153,3 +153,4 @@
 {"id":"XAI|warn-simple|1798263000000","coin":"XAI","type":"warn-simple","t":1798263000000,"lv":0.00461,"dist":0.971,"seen":1798367317851}
 {"id":"BEL|warn-simple|1798290000000","coin":"BEL","type":"warn-simple","t":1798290000000,"lv":0.0774,"dist":0.301,"seen":1798367317851}
 {"id":"BEL|warn-full|1798290900000","coin":"BEL","type":"warn-full","t":1798290900000,"lv":0.0774,"dist":0.753,"seen":1798367317851}
+{"id":"RUNE|warn-simple|1798245900000","coin":"RUNE","type":"warn-simple","t":1798245900000,"lv":0.497,"dist":0.921,"seen":1798392325827}

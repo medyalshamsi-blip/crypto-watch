@@ -10,3 +10,11 @@
 {"id":"INIT|vr|1798357500000|1","t":1798357500000,"close":1798358400000,"seen":1798367317851,"coin":"INIT","wl":true,"dir":1,"gain":0.0538,"hour":0.0538,"burst":0.0509,"kind":"run","peak":7.78,"btc":"up"}
 {"id":"SAHARA|vr|1798358400000|1","t":1798358400000,"close":1798359300000,"seen":1798367317851,"coin":"SAHARA","wl":true,"dir":1,"gain":0.0737,"hour":0.0519,"burst":0.0737,"kind":"run","peak":2.9,"btc":"up"}
 {"id":"PIXEL|vr|1798360200000|1","t":1798360200000,"close":1798361100000,"seen":1798367317851,"coin":"PIXEL","dir":1,"gain":0.0606,"hour":0.0606,"burst":0.0606,"kind":"run","peak":11.47,"btc":"up"}
+{"id":"DYM|vr|1798369200000|1","t":1798369200000,"close":1798370100000,"seen":1798392325827,"coin":"DYM","dir":1,"gain":0.0756,"hour":0.0556,"burst":0.0756,"kind":"run","peak":2.69,"btc":"up","backfill":true}
+{"id":"DYM|vr|1798371000000|1","t":1798371000000,"close":1798371900000,"seen":1798392325827,"coin":"DYM","dir":1,"gain":0.0579,"hour":0.0579,"burst":0.0579,"kind":"run","peak":10.9,"btc":"up","backfill":true}
+{"id":"DYM|vr|1798375500000|1","t":1798375500000,"close":1798376400000,"seen":1798392325827,"coin":"DYM","dir":1,"gain":0.0996,"hour":0.0922,"burst":0.0996,"kind":"run","peak":4.96,"btc":"up","backfill":true}
+{"id":"HOLO|vr|1798378200000|1","t":1798378200000,"close":1798379100000,"seen":1798392325827,"coin":"HOLO","dir":1,"gain":0.0948,"hour":0.0948,"burst":0.0948,"kind":"run","peak":5.37,"btc":"up","backfill":true}
+{"id":"BEL|vr|1798382700000|-1","t":1798382700000,"close":1798383600000,"seen":1798392325827,"coin":"BEL","dir":-1,"gain":0.0681,"hour":0.059,"burst":0.0681,"kind":"run","peak":6.99,"btc":"up"}
+{"id":"HOME|vr|1798385400000|1","t":1798385400000,"close":1798386300000,"seen":1798392325827,"coin":"HOME","dir":1,"gain":0.0858,"hour":0.0858,"burst":0.0858,"kind":"run","peak":3.85,"btc":"up"}
+{"id":"SAHARA|vr|1798386300000|-1","t":1798386300000,"close":1798387200000,"seen":1798392325827,"coin":"SAHARA","wl":true,"dir":-1,"gain":0.066,"hour":0.0585,"burst":0.066,"kind":"run","peak":5.65,"btc":"up"}
+{"id":"THE|vr|1798388100000|1","t":1798388100000,"close":1798389000000,"seen":1798392325827,"coin":"THE","dir":1,"gain":0.1805,"hour":0.1805,"burst":0.105,"kind":"one","peak":12.37,"btc":"up"}
