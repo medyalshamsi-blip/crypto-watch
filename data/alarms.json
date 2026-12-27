@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-27T02:32:56.291Z",
+ "heartbeat": "2026-12-27T09:26:59.835Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -2711,9 +2711,6 @@
   }
  ],
  "fired": {
-  "ETHFI|brk-down|2026-12-12": 1797149496220,
-  "ILV|touch-up|2026-12-13": 1797149496220,
-  "DOT|touch-up|2026-12-13": 1797149496220,
   "CFX|touch-up|2026-12-13": 1797167429977,
   "INIT|touch-up|2026-12-13": 1797205504183,
   "LDO|touch-down|2026-12-13": 1797205504183,
@@ -3110,5 +3107,5 @@
   "ORCA|brk-up|2026-12-26": 1798338776291,
   "DASH|brk-down|2026-12-26": 1798338776291
  },
- "lastSuccess": "2026-12-27T02:32:56.291Z"
+ "lastSuccess": "2026-12-27T09:26:59.835Z"
 }
