@@ -11,3 +11,17 @@
 {"id":"HOLO|vr|1798453800000|1","t":1798453800000,"close":1798454700000,"seen":1798458527040,"coin":"HOLO","dir":1,"gain":0.1142,"hour":0.1142,"burst":0.1142,"kind":"run","peak":12.15,"btc":"down"}
 {"id":"BEL|vr|1798454700000|-1","t":1798454700000,"close":1798455600000,"seen":1798458527040,"coin":"BEL","dir":-1,"gain":0.0664,"hour":0.0541,"burst":0.0664,"kind":"run","peak":3.98,"btc":"down"}
 {"id":"HOME|vr|1798455600000|1","t":1798455600000,"close":1798456500000,"seen":1798458527040,"coin":"HOME","dir":1,"gain":0.1031,"hour":0.0965,"burst":0.1031,"kind":"run","peak":4.62,"btc":"down"}
+{"id":"CATI|vr|1798467300000|-1","t":1798467300000,"close":1798468200000,"seen":1798497523257,"coin":"CATI","dir":-1,"gain":0.0559,"hour":0.0506,"burst":0.0559,"kind":"run","peak":4.57,"btc":"down","backfill":true}
+{"id":"HYPER|vr|1798467300000|-1","t":1798467300000,"close":1798468200000,"seen":1798497523257,"coin":"HYPER","dir":-1,"gain":0.0585,"hour":0.0532,"burst":0.0585,"kind":"run","peak":10.69,"btc":"down","backfill":true}
+{"id":"INIT|vr|1798468200000|1","t":1798468200000,"close":1798469100000,"seen":1798497523257,"coin":"INIT","wl":true,"dir":1,"gain":0.1215,"hour":0.1215,"burst":0.1215,"kind":"run","peak":11.45,"btc":"down","backfill":true}
+{"id":"ZIL|vr|1798468200000|-1","t":1798468200000,"close":1798469100000,"seen":1798497523257,"coin":"ZIL","dir":-1,"gain":0.0742,"hour":0.0742,"burst":0.0742,"kind":"run","peak":7.51,"btc":"down","backfill":true}
+{"id":"FRAX|vr|1798469100000|1","t":1798469100000,"close":1798470000000,"seen":1798497523257,"coin":"FRAX","dir":1,"gain":0.0571,"hour":0.0571,"burst":0.0551,"kind":"run","peak":8.5,"btc":"down","backfill":true}
+{"id":"BEL|vr|1798469100000|1","t":1798469100000,"close":1798470000000,"seen":1798497523257,"coin":"BEL","dir":1,"gain":0.1015,"hour":0.0913,"burst":0.1015,"kind":"one","peak":12.73,"btc":"down","backfill":true}
+{"id":"HOME|vr|1798479000000|1","t":1798479000000,"close":1798479900000,"seen":1798497523257,"coin":"HOME","dir":1,"gain":0.2006,"hour":0.2006,"burst":0.2006,"kind":"run","peak":6.12,"btc":"up","backfill":true}
+{"id":"HUMA|vr|1798479000000|1","t":1798479000000,"close":1798479900000,"seen":1798497523257,"coin":"HUMA","dir":1,"gain":0.0577,"hour":0.0577,"burst":0.0577,"kind":"run","peak":12.98,"btc":"up","backfill":true}
+{"id":"FOGO|vr|1798479000000|1","t":1798479000000,"close":1798479900000,"seen":1798497523257,"coin":"FOGO","dir":1,"gain":0.063,"hour":0.063,"burst":0.063,"kind":"run","peak":17.66,"btc":"up","backfill":true}
+{"id":"BANK|vr|1798481700000|-1","t":1798481700000,"close":1798482600000,"seen":1798497523257,"coin":"BANK","dir":-1,"gain":0.0806,"hour":0.0604,"burst":0.0806,"kind":"run","peak":3.81,"btc":"up","backfill":true}
+{"id":"CATI|vr|1798482600000|-1","t":1798482600000,"close":1798483500000,"seen":1798497523257,"coin":"CATI","dir":-1,"gain":0.0654,"hour":0.0654,"burst":0.0654,"kind":"run","peak":3.14,"btc":"up","backfill":true}
+{"id":"BANANA|vr|1798484400000|1","t":1798484400000,"close":1798485300000,"seen":1798497523257,"coin":"BANANA","dir":1,"gain":0.2307,"hour":0.2307,"burst":0.2307,"kind":"one","peak":5.51,"btc":"up","backfill":true}
+{"id":"DIA|vr|1798486200000|-1","t":1798486200000,"close":1798487100000,"seen":1798497523257,"coin":"DIA","dir":-1,"gain":0.0586,"hour":0.0586,"burst":0.0586,"kind":"run","peak":5.56,"btc":"up"}
+{"id":"BANK|vr|1798489800000|1","t":1798489800000,"close":1798490700000,"seen":1798497523257,"coin":"BANK","dir":1,"gain":0.0549,"hour":0.0549,"burst":0.0549,"kind":"run","peak":3.08,"btc":"up"}
