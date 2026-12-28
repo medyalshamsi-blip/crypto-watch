@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-28T09:45:20.897Z",
+ "heartbeat": "2026-12-28T20:21:19.695Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,24 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-28T20:21:19.695Z",
+   "focus": true,
+   "key": "JASMY|touch-down|2026-12-28",
+   "coin": "JASMY",
+   "type": "touch-down",
+   "text": "JASMY dipped below the bear trigger 0.002540 today (low 0.002530) and is back above it (now 0.002540); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-28T20:21:19.695Z",
+   "focus": true,
+   "key": "INIT|touch-up|2026-12-28",
+   "coin": "INIT",
+   "type": "touch-up",
+   "text": "INIT pushed above the bull trigger 0.2880 today (high 0.3009) and is back below it (now 0.2609); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-28T09:45:20.897Z",
    "focus": true,
@@ -2690,41 +2708,9 @@
    "type": "touch-up",
    "text": "ZEN pushed above the bull trigger 3.276 today (high 3.600) and is back below it (now 3.182); it needs a daily close to count",
    "strong": false
-  },
-  {
-   "at": "2026-12-17T05:38:28.609Z",
-   "focus": false,
-   "key": "PUMP|touch-up|2026-12-17",
-   "coin": "PUMP",
-   "type": "touch-up",
-   "text": "PUMP is trading above the bull trigger 0.002528 (now 0.002543); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-17T02:51:52.236Z",
-   "focus": true,
-   "key": "FLOKI|close-up|2026-12-16",
-   "coin": "FLOKI",
-   "type": "close-up",
-   "text": "FLOKI closed 2026-12-16 at 0.00001487, above the bull trigger 0.00001486",
-   "strong": true
   }
  ],
  "fired": {
-  "INIT|touch-down|2026-12-14": 1797246035325,
-  "INIT|spike|2026-12-13": 1797246035325,
-  "TRUMP|touch-up|2026-12-14": 1797246035325,
-  "ILV|touch-up|2026-12-14": 1797246035325,
-  "ILV|spike|2026-12-13": 1797246035325,
-  "KERNEL|touch-up|2026-12-14": 1797246035325,
-  "NEIRO|touch-down|2026-12-14": 1797246035325,
-  "NEWT|touch-up|2026-12-14": 1797246035325,
-  "MAGIC|touch-up|2026-12-14": 1797246035325,
-  "MAGIC|brk-up|2026-12-13": 1797246035325,
-  "ORCA|touch-down|2026-12-14": 1797246035325,
-  "CFX|touch-up|2026-12-14": 1797246035325,
-  "CFX|spike|2026-12-13": 1797246035325,
-  "INIT|touch-up|2026-12-14": 1797256256390,
   "BTC|touch-down|2026-12-15": 1797323902315,
   "ETH|close-down|2026-12-14": 1797323902315,
   "ETH|struct-down|2026-12-14": 1797323902315,
@@ -3131,7 +3117,9 @@
   "DOGE|touch-down|2026-12-28": 1798451120897,
   "BONK|touch-down|2026-12-28": 1798451120897,
   "SUI|touch-down|2026-12-28": 1798451120897,
-  "MAGIC|touch-down|2026-12-28": 1798451120897
+  "MAGIC|touch-down|2026-12-28": 1798451120897,
+  "JASMY|touch-down|2026-12-28": 1798489279695,
+  "INIT|touch-up|2026-12-28": 1798489279695
  },
- "lastSuccess": "2026-12-28T09:45:20.897Z"
+ "lastSuccess": "2026-12-28T20:21:19.695Z"
 }
