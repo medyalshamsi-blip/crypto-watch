@@ -154,3 +154,12 @@
 {"id":"BEL|warn-simple|1798290000000","coin":"BEL","type":"warn-simple","t":1798290000000,"lv":0.0774,"dist":0.301,"seen":1798367317851}
 {"id":"BEL|warn-full|1798290900000","coin":"BEL","type":"warn-full","t":1798290900000,"lv":0.0774,"dist":0.753,"seen":1798367317851}
 {"id":"RUNE|warn-simple|1798245900000","coin":"RUNE","type":"warn-simple","t":1798245900000,"lv":0.497,"dist":0.921,"seen":1798392325827}
+{"id":"ONG|warn-simple|1798243200000","coin":"ONG","type":"warn-simple","t":1798243200000,"lv":0.05153,"dist":0.268,"seen":1798458527040}
+{"id":"ONG|breakout|1798252200000","coin":"ONG","type":"breakout","t":1798252200000,"lv":0.05153,"close":0.05158,"vm":1.11,"tb":0.527,"atr4":0.0009339624664776245,"simpleAt":1798243200000,"fullAt":null,"seen":1798458527040}
+{"id":"ONG|breakout-result|1798252200000","coin":"ONG","type":"breakout-result","t":1798252200000,"of":"ONG|breakout|1798252200000","spike":false,"spikeAt":null,"retest":"retest","seen":1798458527040}
+{"id":"ONG|entry|1798253100000","coin":"ONG","type":"entry","t":1798253100000,"of":"ONG|breakout|1798252200000","entry":0.0516,"stop":0.051504535546085826,"target":0.052256026554298056,"rr":6.77,"costR":0.618,"full":false,"plain":true,"paper":false,"btc":"up","seen":1798458527040}
+{"id":"ONG|exit|1798254000000","coin":"ONG","type":"exit","t":1798254000000,"of":"ONG|entry|1798253100000","why":"stop","px":0.051504535546085826,"r":-1,"r2":-1,"plain":true,"paper":false,"seen":1798458527040}
+{"id":"SFP|warn-simple|1798289100000","coin":"SFP","type":"warn-simple","t":1798289100000,"lv":0.1714,"dist":0.965,"seen":1798458527040}
+{"id":"SFP|breakout|1798291800000","coin":"SFP","type":"breakout","t":1798291800000,"lv":0.1714,"close":0.1718,"vm":3.06,"tb":0.752,"atr4":0.0036269012929942028,"simpleAt":1798289100000,"fullAt":null,"seen":1798458527040}
+{"id":"SFP|breakout-result|1798291800000","coin":"SFP","type":"breakout-result","t":1798291800000,"of":"SFP|breakout|1798291800000","spike":false,"spikeAt":null,"retest":"failed","seen":1798458527040}
+{"id":"SFP|retest-fail|1798292700000","coin":"SFP","type":"retest-fail","t":1798292700000,"of":"SFP|breakout|1798291800000","lv":0.1714,"seen":1798458527040}
