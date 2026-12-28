@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-28T01:02:20.398Z",
+ "heartbeat": "2026-12-28T05:58:26.740Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,42 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-28T05:58:26.740Z",
+   "focus": false,
+   "key": "FET|touch-down|2026-12-28",
+   "coin": "FET",
+   "type": "touch-down",
+   "text": "FET is trading below the bear trigger 0.07680 (now 0.07490); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-28T05:58:26.740Z",
+   "focus": false,
+   "key": "KERNEL|touch-down|2026-12-28",
+   "coin": "KERNEL",
+   "type": "touch-down",
+   "text": "KERNEL dipped below the bear trigger 0.04290 today (low 0.04240) and is back above it (now 0.04340); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-28T05:58:26.740Z",
+   "focus": false,
+   "key": "GRT|touch-down|2026-12-28",
+   "coin": "GRT",
+   "type": "touch-down",
+   "text": "GRT dipped below the bear trigger 0.01322 today (low 0.01319) and is back above it (now 0.01328); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-28T05:58:26.740Z",
+   "focus": false,
+   "key": "CGPT|touch-down|2026-12-28",
+   "coin": "CGPT",
+   "type": "touch-down",
+   "text": "CGPT dipped below the bear trigger 0.009740 today (low 0.009700) and is back above it (now 0.009820); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-28T01:02:20.398Z",
    "focus": true,
@@ -2672,42 +2708,6 @@
    "type": "brk-down",
    "text": "MAGIC daily breakout down through a support / resistance area on 2026-12-16, on low volume",
    "strong": false
-  },
-  {
-   "at": "2026-12-17T02:51:52.236Z",
-   "focus": false,
-   "key": "CFX|spike|2026-12-16",
-   "coin": "CFX",
-   "type": "spike",
-   "text": "CFX daily volume 8.0× its 20-day average on 2026-12-16, 52% taker buys, green candle; not bullish yet",
-   "strong": false
-  },
-  {
-   "at": "2026-12-16T22:47:11.416Z",
-   "focus": false,
-   "key": "DOT|touch-down|2026-12-16",
-   "coin": "DOT",
-   "type": "touch-down",
-   "text": "DOT dipped below the bear trigger 0.5250 today (low 0.5190) and is back above it (now 0.5260); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-16T22:47:11.416Z",
-   "focus": false,
-   "key": "KAITO|touch-down|2026-12-16",
-   "coin": "KAITO",
-   "type": "touch-down",
-   "text": "KAITO dipped below the bear trigger 0.09990 today (low 0.09860) and is back above it (now 0.1033); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-16T22:47:11.416Z",
-   "focus": false,
-   "key": "MAGIC|touch-down|2026-12-16",
-   "coin": "MAGIC",
-   "type": "touch-down",
-   "text": "MAGIC is trading below the bear trigger 0.07020 (now 0.06950); it needs a daily close to count",
-   "strong": false
   }
  ],
  "fired": {
@@ -3120,7 +3120,11 @@
   "GRT|brk-down|2026-12-27": 1798419740398,
   "ORCA|brk-down|2026-12-27": 1798419740398,
   "PUMP|close-up|2026-12-27": 1798419740398,
-  "PUMP|brk-up|2026-12-27": 1798419740398
+  "PUMP|brk-up|2026-12-27": 1798419740398,
+  "FET|touch-down|2026-12-28": 1798437506740,
+  "KERNEL|touch-down|2026-12-28": 1798437506740,
+  "GRT|touch-down|2026-12-28": 1798437506740,
+  "CGPT|touch-down|2026-12-28": 1798437506740
  },
- "lastSuccess": "2026-12-28T01:02:20.398Z"
+ "lastSuccess": "2026-12-28T05:58:26.740Z"
 }
