@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-28T05:58:26.740Z",
+ "heartbeat": "2026-12-28T09:45:20.897Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,69 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-28T09:45:20.897Z",
+   "focus": true,
+   "key": "FLOKI|touch-down|2026-12-28",
+   "coin": "FLOKI",
+   "type": "touch-down",
+   "text": "FLOKI is trading below the bear trigger 0.00001480 (now 0.00001459); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-28T09:45:20.897Z",
+   "focus": true,
+   "key": "ETHFI|touch-down|2026-12-28",
+   "coin": "ETHFI",
+   "type": "touch-down",
+   "text": "ETHFI is trading below the bear trigger 0.3300 (now 0.3288); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-28T09:45:20.897Z",
+   "focus": false,
+   "key": "DOT|touch-down|2026-12-28",
+   "coin": "DOT",
+   "type": "touch-down",
+   "text": "DOT is trading below the bear trigger 0.5190 (now 0.5140); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-28T09:45:20.897Z",
+   "focus": false,
+   "key": "DOGE|touch-down|2026-12-28",
+   "coin": "DOGE",
+   "type": "touch-down",
+   "text": "DOGE dipped below the bear trigger 0.04669 today (low 0.04668) and is back above it (now 0.04705); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-28T09:45:20.897Z",
+   "focus": false,
+   "key": "BONK|touch-down|2026-12-28",
+   "coin": "BONK",
+   "type": "touch-down",
+   "text": "BONK dipped below the bear trigger 0.000001850 today (low 0.000001830) and is back above it (now 0.000001850); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-28T09:45:20.897Z",
+   "focus": false,
+   "key": "SUI|touch-down|2026-12-28",
+   "coin": "SUI",
+   "type": "touch-down",
+   "text": "SUI dipped below the bear trigger 0.5445 today (low 0.5423) and is back above it (now 0.5475); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-28T09:45:20.897Z",
+   "focus": false,
+   "key": "MAGIC|touch-down|2026-12-28",
+   "coin": "MAGIC",
+   "type": "touch-down",
+   "text": "MAGIC is trading below the bear trigger 0.07160 (now 0.06980); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-28T05:58:26.740Z",
    "focus": false,
@@ -2645,69 +2708,6 @@
    "type": "close-up",
    "text": "FLOKI closed 2026-12-16 at 0.00001487, above the bull trigger 0.00001486",
    "strong": true
-  },
-  {
-   "at": "2026-12-17T02:51:52.236Z",
-   "focus": true,
-   "key": "FLOKI|struct-up|2026-12-16",
-   "coin": "FLOKI",
-   "type": "struct-up",
-   "text": "FLOKI daily CHoCH up: closed 2026-12-16 at 0.00001487 above the swing at 0.00001486",
-   "strong": true
-  },
-  {
-   "at": "2026-12-17T02:51:52.236Z",
-   "focus": false,
-   "key": "SOL|close-down|2026-12-16",
-   "coin": "SOL",
-   "type": "close-down",
-   "text": "SOL closed 2026-12-16 at 54.210, below the bear trigger 54.620",
-   "strong": true
-  },
-  {
-   "at": "2026-12-17T02:51:52.236Z",
-   "focus": true,
-   "key": "FLOKI|spike|2026-12-16",
-   "coin": "FLOKI",
-   "type": "spike",
-   "text": "FLOKI daily volume 5.3× its 20-day average on 2026-12-16, 51% taker buys, green candle; not bullish yet",
-   "strong": false
-  },
-  {
-   "at": "2026-12-17T02:51:52.236Z",
-   "focus": true,
-   "key": "PEPE|brk-up|2026-12-16",
-   "coin": "PEPE",
-   "type": "brk-up",
-   "text": "PEPE daily breakout up through a support / resistance area on 2026-12-16, on low volume",
-   "strong": false
-  },
-  {
-   "at": "2026-12-17T02:51:52.236Z",
-   "focus": true,
-   "key": "ETHFI|brk-up|2026-12-16",
-   "coin": "ETHFI",
-   "type": "brk-up",
-   "text": "ETHFI daily breakout up through a support / resistance area on 2026-12-16, on low volume",
-   "strong": false
-  },
-  {
-   "at": "2026-12-17T02:51:52.236Z",
-   "focus": false,
-   "key": "NOT|touch-up|2026-12-17",
-   "coin": "NOT",
-   "type": "touch-up",
-   "text": "NOT is trading above the bull trigger 0.0002490 (now 0.0004380); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-17T02:51:52.236Z",
-   "focus": false,
-   "key": "MAGIC|brk-down|2026-12-16",
-   "coin": "MAGIC",
-   "type": "brk-down",
-   "text": "MAGIC daily breakout down through a support / resistance area on 2026-12-16, on low volume",
-   "strong": false
   }
  ],
  "fired": {
@@ -3124,7 +3124,14 @@
   "FET|touch-down|2026-12-28": 1798437506740,
   "KERNEL|touch-down|2026-12-28": 1798437506740,
   "GRT|touch-down|2026-12-28": 1798437506740,
-  "CGPT|touch-down|2026-12-28": 1798437506740
+  "CGPT|touch-down|2026-12-28": 1798437506740,
+  "FLOKI|touch-down|2026-12-28": 1798451120897,
+  "ETHFI|touch-down|2026-12-28": 1798451120897,
+  "DOT|touch-down|2026-12-28": 1798451120897,
+  "DOGE|touch-down|2026-12-28": 1798451120897,
+  "BONK|touch-down|2026-12-28": 1798451120897,
+  "SUI|touch-down|2026-12-28": 1798451120897,
+  "MAGIC|touch-down|2026-12-28": 1798451120897
  },
- "lastSuccess": "2026-12-28T05:58:26.740Z"
+ "lastSuccess": "2026-12-28T09:45:20.897Z"
 }
