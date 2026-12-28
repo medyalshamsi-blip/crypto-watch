@@ -12,3 +12,4 @@
 {"id":"ENA|vr|1798049700000|1","t":1798049700000,"close":1798050600000,"seen":1798067508282,"coin":"ENA","wl":true,"dir":1,"gain":0.0635,"hour":0.0535,"burst":0.0635,"kind":"run","peak":9.53,"btc":"up","backfill":true}
 {"id":"PUMP|vr|1798055100000|1","t":1798055100000,"close":1798056000000,"seen":1798067508282,"coin":"PUMP","wl":true,"dir":1,"gain":0.0641,"hour":0.0629,"burst":0.0641,"kind":"run","peak":6.64,"btc":"up","backfill":true}
 {"id":"SOMI|vr|1798064100000|1","t":1798064100000,"close":1798065000000,"seen":1798067508282,"coin":"SOMI","dir":1,"gain":0.0594,"hour":0.051,"burst":0.0594,"kind":"run","peak":2.65,"btc":"up"}
+{"id":"GPS|vr|1797986700000|-1","t":1797986700000,"close":1797987600000,"seen":1798426490555,"coin":"GPS","dir":-1,"gain":0.0749,"hour":0.0701,"burst":0.0749,"kind":"run","peak":4.22,"btc":"up","backfill":true}

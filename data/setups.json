@@ -1,9 +1,9 @@
 {
  "about": "Written by engine/setups-log.js on GitHub Actions every hour: breakout-and-retest setups replayed on closed Binance 15m candles. Read by the dashboard and the Claude alarm relay. Paper trades only. Not financial advice.",
- "updated": "2026-12-27T22:26:16.931Z",
+ "updated": "2026-12-28T02:54:50.555Z",
  "liveSince": "2026-11-27T00:39:22.377Z",
  "source": "data-api.binance.vision",
- "coins": 110,
+ "coins": 114,
  "failed": {},
  "rules": {
   "swing": 2,
@@ -38,109 +38,89 @@
    "status": "failed",
    "wl": true,
    "ceiling": 0.003275,
-   "price": 0.003398
+   "price": 0.003241
   },
   "UNI": {
    "status": "failed",
    "ceiling": 4.62,
-   "price": 4.596
+   "price": 4.508
   },
   "HOME": {
    "status": "failed",
    "ceiling": 0.00931,
-   "price": 0.00923
-  },
-  "BIGTIME": {
-   "status": "skipped",
-   "ceiling": 0.00464,
-   "price": 0.00507
-  },
-  "HYPE": {
-   "status": "near",
-   "ceiling": 71,
-   "price": 70.2
+   "price": 0.00938
   },
   "TRX": {
    "status": "failed",
    "ceiling": 0.2873,
-   "price": 0.2866
-  },
-  "PROM": {
-   "status": "near",
-   "ceiling": 4.507,
-   "price": 4.381
+   "price": 0.2859
   },
   "THE": {
    "status": "skipped",
    "ceiling": 0.0217,
-   "price": 0.0244
+   "price": 0.0225
+  },
+  "VTHO": {
+   "status": "skipped",
+   "ceiling": 0.000406,
+   "price": 0.000419
   },
   "PIXEL": {
    "status": "failed",
    "ceiling": 0.00277,
-   "price": 0.00264
-  },
-  "CFG": {
-   "status": "done",
-   "ceiling": 0.066,
-   "price": 0.0615
+   "price": 0.00254
   },
   "BEL": {
    "status": "skipped",
    "ceiling": 0.0813,
-   "price": 0.0809
+   "price": 0.0891
   },
   "HOLO": {
    "status": "failed",
    "ceiling": 0.0351,
-   "price": 0.0342
+   "price": 0.0353
   },
   "ALT": {
    "status": "skipped",
    "ceiling": 0.00407,
-   "price": 0.0039
+   "price": 0.00376
   },
   "XAI": {
    "status": "failed",
    "ceiling": 0.00464,
-   "price": 0.00445
-  },
-  "HYPER": {
-   "status": "skipped",
-   "ceiling": 0.0336,
-   "price": 0.0322
-  },
-  "ANIME": {
-   "status": "failed",
-   "ceiling": 0.002182,
-   "price": 0.002011
+   "price": 0.00433
   },
   "RUNE": {
    "status": "failed",
    "ceiling": 0.497,
-   "price": 0.486
+   "price": 0.481
   },
   "ALICE": {
    "status": "failed",
    "ceiling": 0.0861,
-   "price": 0.0841
+   "price": 0.0814
+  },
+  "ANIME": {
+   "status": "failed",
+   "ceiling": 0.002182,
+   "price": 0.001959
   }
  },
  "live": {
   "since": "2026-11-27T00:39:22.377Z",
-  "spikes": 313,
-  "breakouts": 444,
+  "spikes": 314,
+  "breakouts": 445,
   "scanner": {
    "simple": {
-    "alerts": 636,
-    "ledToSpike": 0.277,
-    "spikesWarned": 0.572,
+    "alerts": 637,
+    "ledToSpike": 0.276,
+    "spikesWarned": 0.57,
     "medianLeadH": 2.75
    },
    "full": {
     "alerts": 36,
     "ledToSpike": 0.417,
-    "spikesWarned": 0.042,
+    "spikesWarned": 0.041,
     "medianLeadH": 1.5
    }
   },
@@ -1472,19 +1452,19 @@
   },
   "notes": {
    "failedRetests": 208,
-   "skippedRetests": 98,
+   "skippedRetests": 99,
    "openOrPending": 0
   }
  },
  "withBackfill": {
   "since": "1970-01-01T00:00:00.000Z",
-  "spikes": 362,
-  "breakouts": 518,
+  "spikes": 363,
+  "breakouts": 519,
   "scanner": {
    "simple": {
-    "alerts": 773,
+    "alerts": 774,
     "ledToSpike": 0.27,
-    "spikesWarned": 0.583,
+    "spikesWarned": 0.581,
     "medianLeadH": 2.5
    },
    "full": {
@@ -2902,115 +2882,53 @@
   },
   "notes": {
    "failedRetests": 253,
-   "skippedRetests": 103,
+   "skippedRetests": 104,
    "openOrPending": 0
   }
  },
  "latest": [
   {
-   "id": "UNI|warn-simple|1798401600000",
-   "coin": "UNI",
-   "type": "warn-simple",
-   "t": 1798401600000,
-   "lv": 4.739,
-   "dist": 0.849,
-   "seen": 1798410376931
+   "id": "VTHO|retest-skip|1798420500000",
+   "coin": "VTHO",
+   "type": "retest-skip",
+   "t": 1798420500000,
+   "of": "VTHO|breakout|1798416900000",
+   "why": "R:R 1.2 to the 4H swing high",
+   "seen": 1798426490555
   },
   {
-   "id": "HOME|retest-fail|1798401600000",
-   "coin": "HOME",
-   "type": "retest-fail",
-   "t": 1798401600000,
-   "of": "HOME|breakout|1798400700000",
-   "lv": 0.00931,
-   "seen": 1798410376931
-  },
-  {
-   "id": "HOME|breakout|1798400700000",
-   "coin": "HOME",
+   "id": "VTHO|breakout|1798416900000",
+   "coin": "VTHO",
    "type": "breakout",
-   "t": 1798400700000,
-   "lv": 0.00931,
-   "close": 0.00946,
-   "vm": 1.42,
-   "tb": 0.542,
-   "atr4": 0.0006805305456897502,
+   "t": 1798416900000,
+   "lv": 0.000406,
+   "close": 0.000472,
+   "vm": 713.66,
+   "tb": 0.505,
+   "atr4": 0.000007609252059183505,
    "simpleAt": null,
    "fullAt": null,
-   "seen": 1798410376931
+   "seen": 1798426490555
   },
   {
-   "id": "PROM|warn-simple|1798397100000",
-   "coin": "PROM",
-   "type": "warn-simple",
-   "t": 1798397100000,
-   "lv": 4.507,
-   "dist": 0.934,
-   "seen": 1798410376931
-  },
-  {
-   "id": "MON|warn-simple|1798397100000",
-   "coin": "MON",
-   "type": "warn-simple",
-   "t": 1798397100000,
-   "lv": 0.009675,
-   "dist": 0.718,
-   "seen": 1798410376931
-  },
-  {
-   "id": "PUMP|breakout-result|1798388100000",
-   "coin": "PUMP",
-   "wl": true,
+   "id": "VTHO|breakout-result|1798416900000",
+   "coin": "VTHO",
    "type": "breakout-result",
-   "t": 1798388100000,
-   "of": "PUMP|breakout|1798388100000",
+   "t": 1798416900000,
+   "of": "VTHO|breakout|1798416900000",
    "spike": true,
-   "spikeAt": 1798393500000,
-   "retest": "failed",
-   "seen": 1798410376931
+   "spikeAt": 1798417800000,
+   "retest": "retest",
+   "seen": 1798426490555
   },
   {
-   "id": "ALICE|retest-fail|1798371900000",
-   "coin": "ALICE",
-   "type": "retest-fail",
-   "t": 1798371900000,
-   "of": "ALICE|breakout|1798371000000",
-   "lv": 0.0861,
-   "seen": 1798410376931
-  },
-  {
-   "id": "ALICE|breakout|1798371000000",
-   "coin": "ALICE",
-   "type": "breakout",
-   "t": 1798371000000,
-   "lv": 0.0861,
-   "close": 0.0874,
-   "vm": 5.1,
-   "tb": 0.665,
-   "atr4": 0.001416538806148611,
-   "simpleAt": null,
-   "fullAt": null,
-   "seen": 1798410376931
-  },
-  {
-   "id": "ALICE|breakout-result|1798371000000",
-   "coin": "ALICE",
-   "type": "breakout-result",
-   "t": 1798371000000,
-   "of": "ALICE|breakout|1798371000000",
-   "spike": true,
-   "spikeAt": 1798371900000,
-   "retest": "failed",
-   "seen": 1798410376931
-  },
-  {
-   "id": "ALICE|warn-simple|1798225200000",
-   "coin": "ALICE",
+   "id": "C|warn-simple|1798182000000",
+   "coin": "C",
    "type": "warn-simple",
-   "t": 1798225200000,
-   "lv": 0.0861,
-   "dist": 0.912,
-   "seen": 1798410376931
+   "t": 1798182000000,
+   "lv": 0.0545,
+   "dist": 0.677,
+   "seen": 1798426490555
   }
  ],
  "pings": {
@@ -3028,12 +2946,12 @@
    "win": 8
   },
   "since": "2026-11-27T15:05:23.230Z",
-  "coins": 109,
+  "coins": 113,
   "watchlistCoins": 42,
   "live": {
    "watchlist": {
-    "pings": 1897,
-    "open": 4,
+    "pings": 1903,
+    "open": 1,
     "followed": 57,
     "hitRate": 0.03,
     "spikes": 100,
@@ -3044,9 +2962,9 @@
   },
   "last20Days": {
    "watchlist": {
-    "pings": 1177,
+    "pings": 1176,
     "followed": 33,
-    "hitRate": 0.028,
+    "hitRate": 0.0281,
     "chance": 0.0042,
     "spikes": 44,
     "caught": 25,
@@ -3054,17 +2972,62 @@
     "leadMin": 60
    },
    "all": {
-    "pings": 3290,
-    "followed": 149,
-    "hitRate": 0.0453,
-    "chance": 0.007,
-    "spikes": 191,
-    "caught": 126,
-    "caughtShare": 0.6597,
+    "pings": 3450,
+    "followed": 156,
+    "hitRate": 0.0452,
+    "chance": 0.0072,
+    "spikes": 202,
+    "caught": 131,
+    "caughtShare": 0.6485,
     "leadMin": 45
    }
   },
   "recent": [
+   {
+    "id": "ZRO|ping|1798419600000",
+    "coin": "ZRO",
+    "wl": true,
+    "type": "ping",
+    "t": 1798419600000,
+    "price": 0.578,
+    "r": 0.0087,
+    "vm": 4.16,
+    "buy": 0.246,
+    "aboveVwap": true,
+    "above16": false,
+    "confirmed": false,
+    "seen": 1798426490555
+   },
+   {
+    "id": "SAHARA|ping|1798417800000",
+    "coin": "SAHARA",
+    "wl": true,
+    "type": "ping",
+    "t": 1798417800000,
+    "price": 0.00448,
+    "r": 0.037,
+    "vm": 6.45,
+    "buy": 0.504,
+    "aboveVwap": true,
+    "above16": false,
+    "confirmed": false,
+    "seen": 1798426490555
+   },
+   {
+    "id": "INIT|ping|1798410600000",
+    "coin": "INIT",
+    "wl": true,
+    "type": "ping",
+    "t": 1798410600000,
+    "price": 0.25785,
+    "r": 0.0188,
+    "vm": 2.42,
+    "buy": 0.264,
+    "aboveVwap": true,
+    "above16": false,
+    "confirmed": false,
+    "seen": 1798426490555
+   },
    {
     "id": "GRT|ping|1798407000000",
     "coin": "GRT",
@@ -3514,96 +3477,6 @@
     "above16": false,
     "confirmed": false,
     "seen": 1798367317851
-   },
-   {
-    "id": "IO|ping|1798338600000",
-    "coin": "IO",
-    "wl": true,
-    "type": "ping",
-    "t": 1798338600000,
-    "price": 0.0704,
-    "r": 0.0115,
-    "vm": 4.37,
-    "buy": 0.796,
-    "aboveVwap": true,
-    "above16": false,
-    "confirmed": false,
-    "seen": 1798339186569
-   },
-   {
-    "id": "SAHARA|ping|1798338600000",
-    "coin": "SAHARA",
-    "wl": true,
-    "type": "ping",
-    "t": 1798338600000,
-    "price": 0.00486,
-    "r": 0.0497,
-    "vm": 3.63,
-    "buy": 0.497,
-    "aboveVwap": true,
-    "above16": true,
-    "confirmed": false,
-    "seen": 1798339186569
-   },
-   {
-    "id": "CGPT|ping|1798338600000",
-    "coin": "CGPT",
-    "wl": true,
-    "type": "ping",
-    "t": 1798338600000,
-    "price": 0.0104,
-    "r": 0.0078,
-    "vm": 8.19,
-    "buy": 0.304,
-    "aboveVwap": true,
-    "above16": false,
-    "confirmed": false,
-    "seen": 1798339186569
-   },
-   {
-    "id": "NEWT|ping|1798336800000",
-    "coin": "NEWT",
-    "wl": true,
-    "type": "ping",
-    "t": 1798336800000,
-    "price": 0.02895,
-    "r": 0.0087,
-    "vm": 5.89,
-    "buy": 0.993,
-    "aboveVwap": true,
-    "above16": false,
-    "confirmed": false,
-    "seen": 1798339186569
-   },
-   {
-    "id": "SAHARA|ping|1798335000000",
-    "coin": "SAHARA",
-    "wl": true,
-    "type": "ping",
-    "t": 1798335000000,
-    "price": 0.00421,
-    "r": 0.0293,
-    "vm": 3,
-    "buy": 0.482,
-    "aboveVwap": true,
-    "above16": true,
-    "confirmed": false,
-    "seen": 1798339186569
-   },
-   {
-    "id": "SAHARA|ping|1798330500000",
-    "coin": "SAHARA",
-    "wl": true,
-    "type": "ping",
-    "t": 1798330500000,
-    "price": 0.0041,
-    "r": 0.0149,
-    "vm": 9.9,
-    "buy": 0.495,
-    "aboveVwap": true,
-    "above16": true,
-    "confirmed": false,
-    "seen": 1798339186569
    }
   ]
  }

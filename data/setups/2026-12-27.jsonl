@@ -127,3 +127,9 @@
 {"id":"ZRO|ping|1798406100000","coin":"ZRO","wl":true,"type":"ping","t":1798406100000,"price":0.617,"r":0.0082,"vm":3.59,"buy":0.763,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798410376931}
 {"id":"BONK|ping|1798406100000","coin":"BONK","wl":true,"type":"ping","t":1798406100000,"price":0.00000194,"r":0.0104,"vm":2.45,"buy":0.682,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1798410376931}
 {"id":"GRT|ping|1798407000000","coin":"GRT","wl":true,"type":"ping","t":1798407000000,"price":0.01374,"r":0.0103,"vm":3.3,"buy":0.524,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1798410376931}
+{"id":"INIT|ping-result|1798406100000","coin":"INIT","wl":true,"type":"ping-result","t":1798406100000,"of":"INIT|ping|1798406100000","spikeAt":null,"maxUp":0.0584,"seen":1798426490555}
+{"id":"ZRO|ping-result|1798406100000","coin":"ZRO","wl":true,"type":"ping-result","t":1798406100000,"of":"ZRO|ping|1798406100000","spikeAt":null,"maxUp":0.0081,"seen":1798426490555}
+{"id":"BONK|ping-result|1798406100000","coin":"BONK","wl":true,"type":"ping-result","t":1798406100000,"of":"BONK|ping|1798406100000","spikeAt":null,"maxUp":0,"seen":1798426490555}
+{"id":"GRT|ping-result|1798407000000","coin":"GRT","wl":true,"type":"ping-result","t":1798407000000,"of":"GRT|ping|1798407000000","spikeAt":null,"maxUp":0.0255,"seen":1798426490555}
+{"id":"INIT|ping|1798410600000","coin":"INIT","wl":true,"type":"ping","t":1798410600000,"price":0.25785,"r":0.0188,"vm":2.42,"buy":0.264,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798426490555}
+{"id":"INIT|ping-result|1798410600000","coin":"INIT","wl":true,"type":"ping-result","t":1798410600000,"of":"INIT|ping|1798410600000","spikeAt":null,"maxUp":0.0161,"seen":1798426490555}

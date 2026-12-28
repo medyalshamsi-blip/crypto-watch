@@ -233,3 +233,4 @@
 {"id":"RUNE|retest-skip|1798186500000","coin":"RUNE","type":"retest-skip","t":1798186500000,"of":"RUNE|breakout|1798185600000","why":"R:R 0.5 to the 4H swing high","seen":1798392325827}
 {"id":"ALT|exit|1798194600000","coin":"ALT","type":"exit","t":1798194600000,"of":"ALT|entry|1798176600000","why":"target","px":0.004051743122716773,"r":2,"r2":2,"plain":true,"paper":true,"seen":1798392325827}
 {"id":"ALICE|warn-simple|1798225200000","coin":"ALICE","type":"warn-simple","t":1798225200000,"lv":0.0861,"dist":0.912,"seen":1798410376931}
+{"id":"C|warn-simple|1798182000000","coin":"C","type":"warn-simple","t":1798182000000,"lv":0.0545,"dist":0.677,"seen":1798426490555}

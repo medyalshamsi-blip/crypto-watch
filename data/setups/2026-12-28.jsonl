@@ -1,0 +1,6 @@
+{"id":"VTHO|breakout|1798416900000","coin":"VTHO","type":"breakout","t":1798416900000,"lv":0.000406,"close":0.000472,"vm":713.66,"tb":0.505,"atr4":0.000007609252059183505,"simpleAt":null,"fullAt":null,"seen":1798426490555}
+{"id":"VTHO|breakout-result|1798416900000","coin":"VTHO","type":"breakout-result","t":1798416900000,"of":"VTHO|breakout|1798416900000","spike":true,"spikeAt":1798417800000,"retest":"retest","seen":1798426490555}
+{"id":"SAHARA|ping|1798417800000","coin":"SAHARA","wl":true,"type":"ping","t":1798417800000,"price":0.00448,"r":0.037,"vm":6.45,"buy":0.504,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798426490555}
+{"id":"SAHARA|ping-result|1798417800000","coin":"SAHARA","wl":true,"type":"ping-result","t":1798417800000,"of":"SAHARA|ping|1798417800000","spikeAt":null,"maxUp":0.0871,"seen":1798426490555}
+{"id":"ZRO|ping|1798419600000","coin":"ZRO","wl":true,"type":"ping","t":1798419600000,"price":0.578,"r":0.0087,"vm":4.16,"buy":0.246,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798426490555}
+{"id":"VTHO|retest-skip|1798420500000","coin":"VTHO","type":"retest-skip","t":1798420500000,"of":"VTHO|breakout|1798416900000","why":"R:R 1.2 to the 4H swing high","seen":1798426490555}
