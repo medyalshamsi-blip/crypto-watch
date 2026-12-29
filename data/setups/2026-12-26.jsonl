@@ -164,3 +164,5 @@
 {"id":"SFP|breakout-result|1798291800000","coin":"SFP","type":"breakout-result","t":1798291800000,"of":"SFP|breakout|1798291800000","spike":false,"spikeAt":null,"retest":"failed","seen":1798458527040}
 {"id":"SFP|retest-fail|1798292700000","coin":"SFP","type":"retest-fail","t":1798292700000,"of":"SFP|breakout|1798291800000","lv":0.1714,"seen":1798458527040}
 {"id":"CRV|breakout-result|1798290900000","coin":"CRV","type":"breakout-result","t":1798290900000,"of":"CRV|breakout|1798290900000","spike":false,"spikeAt":null,"retest":"failed","seen":1798519310936}
+{"id":"AEVO|warn-simple|1798299000000","coin":"AEVO","type":"warn-simple","t":1798299000000,"lv":0.01547,"dist":0.613,"seen":1798551599150}
+{"id":"ROBO|warn-full|1798300800000","coin":"ROBO","type":"warn-full","t":1798300800000,"lv":0.00269,"dist":0.895,"seen":1798551599150}

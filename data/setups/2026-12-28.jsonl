@@ -135,3 +135,5 @@
 {"id":"RUNE|warn-simple|1798501500000","coin":"RUNE","type":"warn-simple","t":1798501500000,"lv":0.499,"dist":0.954,"seen":1798519310936}
 {"id":"PENDLE|breakout|1798501500000","coin":"PENDLE","type":"breakout","t":1798501500000,"lv":1,"close":1.015,"vm":3.59,"tb":0.555,"atr4":0.024729122773987488,"simpleAt":null,"fullAt":null,"seen":1798519310936}
 {"id":"PENDLE|breakout-result|1798501500000","coin":"PENDLE","type":"breakout-result","t":1798501500000,"of":"PENDLE|breakout|1798501500000","spike":true,"spikeAt":1798502400000,"retest":"failed","seen":1798519310936}
+{"id":"AEVO|warn-simple|1798491600000","coin":"AEVO","type":"warn-simple","t":1798491600000,"lv":0.01617,"dist":0.887,"seen":1798551599150}
+{"id":"AEVO|warn-full|1798491600000","coin":"AEVO","type":"warn-full","t":1798491600000,"lv":0.01617,"dist":0.887,"seen":1798551599150}
