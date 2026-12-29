@@ -140,3 +140,4 @@
 {"id":"THE|entry|1798389000000","coin":"THE","type":"entry","t":1798389000000,"of":"THE|breakout|1798388100000","entry":0.0242,"stop":0.020906365342272953,"target":0.031005396506240273,"rr":null,"costR":0.02,"full":false,"plain":true,"paper":true,"btc":"up","seen":1798458527040}
 {"id":"HOME|breakout-result|1798400700000","coin":"HOME","type":"breakout-result","t":1798400700000,"of":"HOME|breakout|1798400700000","spike":true,"spikeAt":1798448400000,"retest":"failed","seen":1798458527040}
 {"id":"RUNE|breakout-result|1798385400000","coin":"RUNE","type":"breakout-result","t":1798385400000,"of":"RUNE|breakout|1798385400000","spike":false,"spikeAt":null,"retest":"failed","seen":1798497523257}
+{"id":"HAEDAL|warn-simple|1798354800000","coin":"HAEDAL","type":"warn-simple","t":1798354800000,"lv":0.01542,"dist":0.885,"seen":1798579084161}
