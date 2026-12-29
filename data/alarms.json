@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-29T10:55:22.500Z",
+ "heartbeat": "2026-12-29T18:48:13.925Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,51 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-29T18:48:13.925Z",
+   "focus": true,
+   "key": "JASMY|touch-down|2026-12-29",
+   "coin": "JASMY",
+   "type": "touch-down",
+   "text": "JASMY dipped below the bear trigger 0.002540 today (low 0.002530) and is back above it (now 0.002540); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-29T18:48:13.925Z",
+   "focus": false,
+   "key": "FET|touch-down|2026-12-29",
+   "coin": "FET",
+   "type": "touch-down",
+   "text": "FET is trading below the bear trigger 0.07280 (now 0.07260); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-29T18:48:13.925Z",
+   "focus": false,
+   "key": "SUI|touch-down|2026-12-29",
+   "coin": "SUI",
+   "type": "touch-down",
+   "text": "SUI dipped below the bear trigger 0.5445 today (low 0.5438) and is back above it (now 0.5457); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-29T18:48:13.925Z",
+   "focus": false,
+   "key": "ZEC|touch-up|2026-12-29",
+   "coin": "ZEC",
+   "type": "touch-up",
+   "text": "ZEC is trading above the bull trigger 836.70 (now 840.70); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-29T18:48:13.925Z",
+   "focus": false,
+   "key": "CGPT|touch-down|2026-12-29",
+   "coin": "CGPT",
+   "type": "touch-down",
+   "text": "CGPT dipped below the bear trigger 0.009740 today (low 0.009720) and is back above it (now 0.009770); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-29T10:55:22.500Z",
    "focus": true,
@@ -2663,51 +2708,6 @@
    "type": "struct-up",
    "text": "INIT daily BoS up: closed 2026-12-17 at 0.2407 above the swing at 0.2380",
    "strong": false
-  },
-  {
-   "at": "2026-12-18T05:02:04.479Z",
-   "focus": true,
-   "key": "INIT|brk-up|2026-12-17",
-   "coin": "INIT",
-   "type": "brk-up",
-   "text": "INIT daily breakout up out of the 20-day range on 2026-12-17, on low volume",
-   "strong": false
-  },
-  {
-   "at": "2026-12-18T05:02:04.479Z",
-   "focus": true,
-   "key": "ENA|brk-up|2026-12-17",
-   "coin": "ENA",
-   "type": "brk-up",
-   "text": "ENA daily breakout up out of the 20-day range on 2026-12-17, on low volume",
-   "strong": false
-  },
-  {
-   "at": "2026-12-18T05:02:04.479Z",
-   "focus": true,
-   "key": "TRUMP|brk-down|2026-12-17",
-   "coin": "TRUMP",
-   "type": "brk-down",
-   "text": "TRUMP daily breakout down through a support / resistance area on 2026-12-17, on low volume",
-   "strong": false
-  },
-  {
-   "at": "2026-12-18T05:02:04.479Z",
-   "focus": false,
-   "key": "NOT|spike|2026-12-17",
-   "coin": "NOT",
-   "type": "spike",
-   "text": "NOT daily volume 44.7× its 20-day average on 2026-12-17, 49% taker buys, green candle; not bullish yet",
-   "strong": false
-  },
-  {
-   "at": "2026-12-18T05:02:04.479Z",
-   "focus": false,
-   "key": "NOT|brk-up|2026-12-17",
-   "coin": "NOT",
-   "type": "brk-up",
-   "text": "NOT daily breakout up out of the 20-day range on 2026-12-17, volume 44.7× average",
-   "strong": false
   }
  ],
  "fired": {
@@ -3075,7 +3075,12 @@
   "ETHFI|touch-down|2026-12-29": 1798541722500,
   "ZRO|touch-down|2026-12-29": 1798541722500,
   "DOGE|touch-down|2026-12-29": 1798541722500,
-  "GRT|touch-down|2026-12-29": 1798541722500
+  "GRT|touch-down|2026-12-29": 1798541722500,
+  "JASMY|touch-down|2026-12-29": 1798570093925,
+  "FET|touch-down|2026-12-29": 1798570093925,
+  "SUI|touch-down|2026-12-29": 1798570093925,
+  "ZEC|touch-up|2026-12-29": 1798570093925,
+  "CGPT|touch-down|2026-12-29": 1798570093925
  },
- "lastSuccess": "2026-12-29T10:55:22.500Z"
+ "lastSuccess": "2026-12-29T18:48:13.925Z"
 }
