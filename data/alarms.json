@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-28T20:21:19.695Z",
+ "heartbeat": "2026-12-29T03:13:10.114Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,177 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-29T03:13:10.114Z",
+   "focus": true,
+   "key": "FLOKI|close-down|2026-12-28",
+   "coin": "FLOKI",
+   "type": "close-down",
+   "text": "FLOKI closed 2026-12-28 at 0.00001466, below the bear trigger 0.00001480",
+   "strong": true
+  },
+  {
+   "at": "2026-12-29T03:13:10.114Z",
+   "focus": true,
+   "key": "FLOKI|struct-down|2026-12-28",
+   "coin": "FLOKI",
+   "type": "struct-down",
+   "text": "FLOKI daily CHoCH down: closed 2026-12-28 at 0.00001466 below the swing at 0.00001480",
+   "strong": true
+  },
+  {
+   "at": "2026-12-29T03:13:10.114Z",
+   "focus": true,
+   "key": "ZRO|close-down|2026-12-28",
+   "coin": "ZRO",
+   "type": "close-down",
+   "text": "ZRO closed 2026-12-28 at 0.5610, below the bear trigger 0.5840",
+   "strong": true
+  },
+  {
+   "at": "2026-12-29T03:13:10.114Z",
+   "focus": false,
+   "key": "FET|close-down|2026-12-28",
+   "coin": "FET",
+   "type": "close-down",
+   "text": "FET closed 2026-12-28 at 0.07560, below the bear trigger 0.07680",
+   "strong": true
+  },
+  {
+   "at": "2026-12-29T03:13:10.114Z",
+   "focus": false,
+   "key": "FET|struct-down|2026-12-28",
+   "coin": "FET",
+   "type": "struct-down",
+   "text": "FET daily CHoCH down: closed 2026-12-28 at 0.07560 below the swing at 0.07680",
+   "strong": true
+  },
+  {
+   "at": "2026-12-29T03:13:10.114Z",
+   "focus": false,
+   "key": "KERNEL|close-down|2026-12-28",
+   "coin": "KERNEL",
+   "type": "close-down",
+   "text": "KERNEL closed 2026-12-28 at 0.04210, below the bear trigger 0.04290",
+   "strong": true
+  },
+  {
+   "at": "2026-12-29T03:13:10.114Z",
+   "focus": false,
+   "key": "KERNEL|struct-down|2026-12-28",
+   "coin": "KERNEL",
+   "type": "struct-down",
+   "text": "KERNEL daily CHoCH down: closed 2026-12-28 at 0.04210 below the swing at 0.04290",
+   "strong": true
+  },
+  {
+   "at": "2026-12-29T03:13:10.114Z",
+   "focus": false,
+   "key": "MAGIC|close-down|2026-12-28",
+   "coin": "MAGIC",
+   "type": "close-down",
+   "text": "MAGIC closed 2026-12-28 at 0.06900, below the bear trigger 0.07160",
+   "strong": true
+  },
+  {
+   "at": "2026-12-29T03:13:10.114Z",
+   "focus": false,
+   "key": "MAGIC|struct-down|2026-12-28",
+   "coin": "MAGIC",
+   "type": "struct-down",
+   "text": "MAGIC daily CHoCH down: closed 2026-12-28 at 0.06900 below the swing at 0.07160",
+   "strong": true
+  },
+  {
+   "at": "2026-12-29T03:13:10.114Z",
+   "focus": true,
+   "key": "FLOKI|brk-down|2026-12-28",
+   "coin": "FLOKI",
+   "type": "brk-down",
+   "text": "FLOKI daily breakout down through a support / resistance area on 2026-12-28, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-29T03:13:10.114Z",
+   "focus": true,
+   "key": "ZRO|spike|2026-12-28",
+   "coin": "ZRO",
+   "type": "spike",
+   "text": "ZRO daily volume 2.9× its 20-day average on 2026-12-28, 53% taker buys, red candle; not bullish yet",
+   "strong": false
+  },
+  {
+   "at": "2026-12-29T03:13:10.114Z",
+   "focus": true,
+   "key": "ZRO|brk-down|2026-12-28",
+   "coin": "ZRO",
+   "type": "brk-down",
+   "text": "ZRO daily breakout down out of the 20-day range on 2026-12-28, volume 2.9× average",
+   "strong": false
+  },
+  {
+   "at": "2026-12-29T03:13:10.114Z",
+   "focus": false,
+   "key": "FET|brk-down|2026-12-28",
+   "coin": "FET",
+   "type": "brk-down",
+   "text": "FET daily breakout down out of the 20-day range on 2026-12-28, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-29T03:13:10.114Z",
+   "focus": false,
+   "key": "DOT|touch-down|2026-12-29",
+   "coin": "DOT",
+   "type": "touch-down",
+   "text": "DOT dipped below the bear trigger 0.5190 today (low 0.5130) and is back above it (now 0.5190); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-29T03:13:10.114Z",
+   "focus": false,
+   "key": "SAHARA|spike|2026-12-28",
+   "coin": "SAHARA",
+   "type": "spike",
+   "text": "SAHARA daily volume 3.0× its 20-day average on 2026-12-28, 50% taker buys, red candle",
+   "strong": false
+  },
+  {
+   "at": "2026-12-29T03:13:10.114Z",
+   "focus": false,
+   "key": "MAGIC|brk-down|2026-12-28",
+   "coin": "MAGIC",
+   "type": "brk-down",
+   "text": "MAGIC daily breakout down through a support / resistance area on 2026-12-28, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-29T03:13:10.114Z",
+   "focus": false,
+   "key": "DASH|brk-down|2026-12-28",
+   "coin": "DASH",
+   "type": "brk-down",
+   "text": "DASH daily breakout down through a support / resistance area on 2026-12-28, on low volume",
+   "strong": false
+  },
+  {
+   "at": "2026-12-29T03:13:10.114Z",
+   "focus": false,
+   "key": "PUMP|touch-up|2026-12-29",
+   "coin": "PUMP",
+   "type": "touch-up",
+   "text": "PUMP pushed above the bull trigger 0.003570 today (high 0.003575) and is back below it (now 0.003518); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-29T03:13:10.114Z",
+   "focus": false,
+   "key": "PUMP|spike|2026-12-28",
+   "coin": "PUMP",
+   "type": "spike",
+   "text": "PUMP daily volume 2.0× its 20-day average on 2026-12-28, 49% taker buys, green candle",
+   "strong": false
+  },
   {
    "at": "2026-12-28T20:21:19.695Z",
    "focus": true,
@@ -2537,177 +2708,6 @@
    "type": "touch-up",
    "text": "TIA pushed above the bull trigger 0.2482 today (high 0.2506) and is back below it (now 0.2462); it needs a daily close to count",
    "strong": false
-  },
-  {
-   "at": "2026-12-18T05:02:04.479Z",
-   "focus": false,
-   "key": "KERNEL|touch-up|2026-12-18",
-   "coin": "KERNEL",
-   "type": "touch-up",
-   "text": "KERNEL is trading above the bull trigger 0.04160 (now 0.04210); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-18T05:02:04.479Z",
-   "focus": false,
-   "key": "BONK|touch-up|2026-12-18",
-   "coin": "BONK",
-   "type": "touch-up",
-   "text": "BONK pushed above the bull trigger 0.000001940 today (high 0.000001960) and is back below it (now 0.000001920); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-18T05:02:04.479Z",
-   "focus": false,
-   "key": "ORCA|brk-up|2026-12-17",
-   "coin": "ORCA",
-   "type": "brk-up",
-   "text": "ORCA daily breakout up through a support / resistance area on 2026-12-17, on low volume",
-   "strong": false
-  },
-  {
-   "at": "2026-12-18T05:02:04.479Z",
-   "focus": false,
-   "key": "ZEN|touch-up|2026-12-18",
-   "coin": "ZEN",
-   "type": "touch-up",
-   "text": "ZEN pushed above the bull trigger 3.276 today (high 3.282) and is back below it (now 3.234); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-17T20:33:00.909Z",
-   "focus": true,
-   "key": "ETH|touch-up|2026-12-17",
-   "coin": "ETH",
-   "type": "touch-up",
-   "text": "ETH pushed above the bull trigger 1,497.80 today (high 1,508.54) and is back below it (now 1,491.29); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-17T20:33:00.909Z",
-   "focus": true,
-   "key": "INIT|touch-up|2026-12-17",
-   "coin": "INIT",
-   "type": "touch-up",
-   "text": "INIT is trading above the bull trigger 0.2380 (now 0.2436); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-17T20:33:00.909Z",
-   "focus": true,
-   "key": "ETHFI|touch-up|2026-12-17",
-   "coin": "ETHFI",
-   "type": "touch-up",
-   "text": "ETHFI is trading above the bull trigger 0.3744 (now 0.3816); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-17T20:33:00.909Z",
-   "focus": true,
-   "key": "ZRO|touch-up|2026-12-17",
-   "coin": "ZRO",
-   "type": "touch-up",
-   "text": "ZRO is trading above the bull trigger 0.6740 (now 0.6820); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-17T20:33:00.909Z",
-   "focus": false,
-   "key": "KERNEL|touch-up|2026-12-17",
-   "coin": "KERNEL",
-   "type": "touch-up",
-   "text": "KERNEL is trading above the bull trigger 0.04160 (now 0.04180); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-17T20:33:00.909Z",
-   "focus": false,
-   "key": "VIRTUAL|touch-up|2026-12-17",
-   "coin": "VIRTUAL",
-   "type": "touch-up",
-   "text": "VIRTUAL is trading above the bull trigger 0.2753 (now 0.2774); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-17T16:04:44.187Z",
-   "focus": false,
-   "key": "FET|touch-up|2026-12-17",
-   "coin": "FET",
-   "type": "touch-up",
-   "text": "FET is trading above the bull trigger 0.08890 (now 0.08950); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-17T16:04:44.187Z",
-   "focus": false,
-   "key": "TAO|touch-up|2026-12-17",
-   "coin": "TAO",
-   "type": "touch-up",
-   "text": "TAO pushed above the bull trigger 160.20 today (high 163.60) and is back below it (now 160.20); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-17T16:04:44.187Z",
-   "focus": false,
-   "key": "DOT|touch-up|2026-12-17",
-   "coin": "DOT",
-   "type": "touch-up",
-   "text": "DOT pushed above the bull trigger 0.5750 today (high 0.5890) and is back below it (now 0.5750); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-17T16:04:44.187Z",
-   "focus": false,
-   "key": "TIA|touch-up|2026-12-17",
-   "coin": "TIA",
-   "type": "touch-up",
-   "text": "TIA pushed above the bull trigger 0.2482 today (high 0.2491) and is back below it (now 0.2461); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-17T16:04:44.187Z",
-   "focus": false,
-   "key": "BONK|touch-up|2026-12-17",
-   "coin": "BONK",
-   "type": "touch-up",
-   "text": "BONK pushed above the bull trigger 0.000001940 today (high 0.000001960) and is back below it (now 0.000001940); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-17T09:43:45.987Z",
-   "focus": true,
-   "key": "PEPE|touch-up|2026-12-17",
-   "coin": "PEPE",
-   "type": "touch-up",
-   "text": "PEPE pushed above the bull trigger 0.000003840 today (high 0.000003870) and is back below it (now 0.000003710); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-17T09:43:45.987Z",
-   "focus": false,
-   "key": "LDO|touch-up|2026-12-17",
-   "coin": "LDO",
-   "type": "touch-up",
-   "text": "LDO is trading above the bull trigger 0.1921 (now 0.1954); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-17T05:38:28.609Z",
-   "focus": true,
-   "key": "ENA|touch-up|2026-12-17",
-   "coin": "ENA",
-   "type": "touch-up",
-   "text": "ENA is trading above the bull trigger 0.1079 (now 0.1088); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-17T05:38:28.609Z",
-   "focus": false,
-   "key": "ZEN|touch-up|2026-12-17",
-   "coin": "ZEN",
-   "type": "touch-up",
-   "text": "ZEN pushed above the bull trigger 3.276 today (high 3.600) and is back below it (now 3.182); it needs a daily close to count",
-   "strong": false
   }
  ],
  "fired": {
@@ -3119,7 +3119,26 @@
   "SUI|touch-down|2026-12-28": 1798451120897,
   "MAGIC|touch-down|2026-12-28": 1798451120897,
   "JASMY|touch-down|2026-12-28": 1798489279695,
-  "INIT|touch-up|2026-12-28": 1798489279695
+  "INIT|touch-up|2026-12-28": 1798489279695,
+  "FLOKI|close-down|2026-12-28": 1798513990114,
+  "FLOKI|struct-down|2026-12-28": 1798513990114,
+  "FLOKI|brk-down|2026-12-28": 1798513990114,
+  "ZRO|close-down|2026-12-28": 1798513990114,
+  "ZRO|spike|2026-12-28": 1798513990114,
+  "ZRO|brk-down|2026-12-28": 1798513990114,
+  "FET|close-down|2026-12-28": 1798513990114,
+  "FET|struct-down|2026-12-28": 1798513990114,
+  "FET|brk-down|2026-12-28": 1798513990114,
+  "DOT|touch-down|2026-12-29": 1798513990114,
+  "KERNEL|close-down|2026-12-28": 1798513990114,
+  "KERNEL|struct-down|2026-12-28": 1798513990114,
+  "SAHARA|spike|2026-12-28": 1798513990114,
+  "MAGIC|close-down|2026-12-28": 1798513990114,
+  "MAGIC|struct-down|2026-12-28": 1798513990114,
+  "MAGIC|brk-down|2026-12-28": 1798513990114,
+  "DASH|brk-down|2026-12-28": 1798513990114,
+  "PUMP|touch-up|2026-12-29": 1798513990114,
+  "PUMP|spike|2026-12-28": 1798513990114
  },
- "lastSuccess": "2026-12-28T20:21:19.695Z"
+ "lastSuccess": "2026-12-29T03:13:10.114Z"
 }
