@@ -34,3 +34,4 @@
 {"id":"SAGA|vr|1796754600000|1","t":1796754600000,"close":1796755500000,"seen":1797114383787,"coin":"SAGA","dir":1,"gain":0.0558,"hour":0.0558,"burst":0.0558,"kind":"run","peak":9.74,"btc":"down","backfill":true}
 {"id":"SAGA|vr|1796769900000|1","t":1796769900000,"close":1796770800000,"seen":1797114383787,"coin":"SAGA","dir":1,"gain":0.0738,"hour":0.0738,"burst":0.0607,"kind":"run","peak":4.13,"btc":"down","backfill":true}
 {"id":"ZK|vr|1796705100000|1","t":1796705100000,"close":1796706000000,"seen":1797843988462,"coin":"ZK","dir":1,"gain":0.0705,"hour":0.0705,"burst":0.0553,"kind":"run","peak":2.52,"btc":"unknown","backfill":true}
+{"id":"INIT|vr|1796740200000|-1","t":1796740200000,"close":1796741100000,"seen":1798519310936,"coin":"INIT","wl":true,"dir":-1,"gain":0.0507,"hour":0.0507,"burst":0.0507,"kind":"run","peak":2.58,"btc":"unknown","backfill":true}

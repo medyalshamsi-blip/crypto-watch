@@ -1,0 +1,5 @@
+{"id":"SAHARA|vr|1798504200000|1","t":1798504200000,"close":1798505100000,"seen":1798519310936,"coin":"SAHARA","wl":true,"dir":1,"gain":0.0825,"hour":0.0825,"burst":0.0825,"kind":"run","peak":9.16,"btc":"up","backfill":true}
+{"id":"FRAX|vr|1798504200000|-1","t":1798504200000,"close":1798505100000,"seen":1798519310936,"coin":"FRAX","dir":-1,"gain":0.0846,"hour":0.0846,"burst":0.0846,"kind":"run","peak":2.66,"btc":"up","backfill":true}
+{"id":"HYPER|vr|1798505100000|1","t":1798505100000,"close":1798506000000,"seen":1798519310936,"coin":"HYPER","dir":1,"gain":0.1424,"hour":0.1424,"burst":0.1324,"kind":"run","peak":20.59,"btc":"up","backfill":true}
+{"id":"ZRX|vr|1798510500000|1","t":1798510500000,"close":1798511400000,"seen":1798519310936,"coin":"ZRX","dir":1,"gain":0.1248,"hour":0.1248,"burst":0.1123,"kind":"one","peak":10.76,"btc":"up"}
+{"id":"FRAX|vr|1798511400000|-1","t":1798511400000,"close":1798512300000,"seen":1798519310936,"coin":"FRAX","dir":-1,"gain":0.0787,"hour":0.0787,"burst":0.0787,"kind":"run","peak":3.33,"btc":"up"}

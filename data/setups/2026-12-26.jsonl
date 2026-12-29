@@ -163,3 +163,4 @@
 {"id":"SFP|breakout|1798291800000","coin":"SFP","type":"breakout","t":1798291800000,"lv":0.1714,"close":0.1718,"vm":3.06,"tb":0.752,"atr4":0.0036269012929942028,"simpleAt":1798289100000,"fullAt":null,"seen":1798458527040}
 {"id":"SFP|breakout-result|1798291800000","coin":"SFP","type":"breakout-result","t":1798291800000,"of":"SFP|breakout|1798291800000","spike":false,"spikeAt":null,"retest":"failed","seen":1798458527040}
 {"id":"SFP|retest-fail|1798292700000","coin":"SFP","type":"retest-fail","t":1798292700000,"of":"SFP|breakout|1798291800000","lv":0.1714,"seen":1798458527040}
+{"id":"CRV|breakout-result|1798290900000","coin":"CRV","type":"breakout-result","t":1798290900000,"of":"CRV|breakout|1798290900000","spike":false,"spikeAt":null,"retest":"failed","seen":1798519310936}
