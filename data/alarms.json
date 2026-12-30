@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-30T09:17:21.890Z",
+ "heartbeat": "2026-12-30T19:46:11.033Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,78 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-30T19:46:11.033Z",
+   "focus": true,
+   "key": "ORDI|touch-down|2026-12-30",
+   "coin": "ORDI",
+   "type": "touch-down",
+   "text": "ORDI dipped below the bear trigger 2.127 today (low 2.113) and is back above it (now 2.127); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-30T19:46:11.033Z",
+   "focus": false,
+   "key": "TAO|touch-down|2026-12-30",
+   "coin": "TAO",
+   "type": "touch-down",
+   "text": "TAO is trading below the bear trigger 157.70 (now 152.40); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-30T19:46:11.033Z",
+   "focus": false,
+   "key": "LDO|touch-up|2026-12-30",
+   "coin": "LDO",
+   "type": "touch-up",
+   "text": "LDO pushed above the bull trigger 0.2280 today (high 0.2294) and is back below it (now 0.2178); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-30T19:46:11.033Z",
+   "focus": false,
+   "key": "KERNEL|touch-down|2026-12-30",
+   "coin": "KERNEL",
+   "type": "touch-down",
+   "text": "KERNEL dipped below the bear trigger 0.04130 today (low 0.04100) and is back above it (now 0.04130); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-30T19:46:11.033Z",
+   "focus": false,
+   "key": "SUI|touch-down|2026-12-30",
+   "coin": "SUI",
+   "type": "touch-down",
+   "text": "SUI is trading below the bear trigger 0.5419 (now 0.5384); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-30T19:46:11.033Z",
+   "focus": false,
+   "key": "MAGIC|touch-up|2026-12-30",
+   "coin": "MAGIC",
+   "type": "touch-up",
+   "text": "MAGIC is trading above the bull trigger 0.08250 (now 0.08520); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-30T19:46:11.033Z",
+   "focus": false,
+   "key": "CFX|touch-down|2026-12-30",
+   "coin": "CFX",
+   "type": "touch-down",
+   "text": "CFX is trading below the bear trigger 0.02834 (now 0.02829); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-30T19:46:11.033Z",
+   "focus": false,
+   "key": "PUMP|touch-up|2026-12-30",
+   "coin": "PUMP",
+   "type": "touch-up",
+   "text": "PUMP pushed above the bull trigger 0.003575 today (high 0.003605) and is back below it (now 0.003452); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-30T09:17:21.890Z",
    "focus": false,
@@ -2636,86 +2708,9 @@
    "type": "touch-up",
    "text": "TIA is trading above the bull trigger 0.2560 (now 0.2575); it needs a daily close to count",
    "strong": false
-  },
-  {
-   "at": "2026-12-19T02:06:03.336Z",
-   "focus": false,
-   "key": "DOGE|touch-up|2026-12-19",
-   "coin": "DOGE",
-   "type": "touch-up",
-   "text": "DOGE is trading above the bull trigger 0.04918 (now 0.04990); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-19T02:06:03.336Z",
-   "focus": false,
-   "key": "KERNEL|struct-up|2026-12-18",
-   "coin": "KERNEL",
-   "type": "struct-up",
-   "text": "KERNEL daily BoS up: closed 2026-12-18 at 0.04440 above the swing at 0.04160",
-   "strong": false
-  },
-  {
-   "at": "2026-12-19T02:06:03.336Z",
-   "focus": false,
-   "key": "KERNEL|brk-up|2026-12-18",
-   "coin": "KERNEL",
-   "type": "brk-up",
-   "text": "KERNEL daily breakout up out of the 20-day range on 2026-12-18, volume 1.5× average",
-   "strong": false
-  },
-  {
-   "at": "2026-12-19T02:06:03.336Z",
-   "focus": false,
-   "key": "SUI|touch-up|2026-12-19",
-   "coin": "SUI",
-   "type": "touch-up",
-   "text": "SUI is trading above the bull trigger 0.5918 (now 0.6118); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-19T02:06:03.336Z",
-   "focus": false,
-   "key": "AIXBT|touch-up|2026-12-19",
-   "coin": "AIXBT",
-   "type": "touch-up",
-   "text": "AIXBT is trading above the bull trigger 0.01099 (now 0.01106); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-19T02:06:03.336Z",
-   "focus": false,
-   "key": "ZEC|touch-up|2026-12-19",
-   "coin": "ZEC",
-   "type": "touch-up",
-   "text": "ZEC pushed above the bull trigger 690.10 today (high 694.90) and is back below it (now 685.20); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-19T02:06:03.336Z",
-   "focus": false,
-   "key": "DASH|touch-up|2026-12-19",
-   "coin": "DASH",
-   "type": "touch-up",
-   "text": "DASH is trading above the bull trigger 28.990 (now 29.230); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-19T02:06:03.336Z",
-   "focus": false,
-   "key": "PUMP|brk-up|2026-12-18",
-   "coin": "PUMP",
-   "type": "brk-up",
-   "text": "PUMP daily breakout up through a support / resistance area on 2026-12-18, on low volume",
-   "strong": false
   }
  ],
  "fired": {
-  "ONDO|touch-down|2026-12-16": 1797421209425,
-  "FLOKI|touch-up|2026-12-16": 1797434522597,
-  "SOL|touch-down|2026-12-16": 1797434522597,
-  "ORCA|touch-down|2026-12-16": 1797434522597,
-  "CFX|touch-up|2026-12-16": 1797434522597,
   "DOT|touch-down|2026-12-16": 1797461231416,
   "KAITO|touch-down|2026-12-16": 1797461231416,
   "MAGIC|touch-down|2026-12-16": 1797461231416,
@@ -3083,7 +3078,15 @@
   "ZEC|touch-up|2026-12-30": 1798610339380,
   "ONDO|touch-down|2026-12-30": 1798610339380,
   "ZEN|touch-up|2026-12-30": 1798622241890,
-  "DASH|touch-up|2026-12-30": 1798622241890
+  "DASH|touch-up|2026-12-30": 1798622241890,
+  "ORDI|touch-down|2026-12-30": 1798659971033,
+  "TAO|touch-down|2026-12-30": 1798659971033,
+  "LDO|touch-up|2026-12-30": 1798659971033,
+  "KERNEL|touch-down|2026-12-30": 1798659971033,
+  "SUI|touch-down|2026-12-30": 1798659971033,
+  "MAGIC|touch-up|2026-12-30": 1798659971033,
+  "CFX|touch-down|2026-12-30": 1798659971033,
+  "PUMP|touch-up|2026-12-30": 1798659971033
  },
- "lastSuccess": "2026-12-30T09:17:21.890Z"
+ "lastSuccess": "2026-12-30T19:46:11.033Z"
 }
