@@ -137,3 +137,6 @@
 {"id":"WIF|warn-simple|1798583400000","coin":"WIF","type":"warn-simple","t":1798583400000,"lv":0.1213,"dist":0.822,"seen":1798595713771}
 {"id":"KITE|warn-simple|1798583400000","coin":"KITE","type":"warn-simple","t":1798583400000,"lv":0.0672,"dist":0.986,"seen":1798595713771}
 {"id":"WIF|warn-full|1798586100000","coin":"WIF","type":"warn-full","t":1798586100000,"lv":0.1213,"dist":0.785,"seen":1798595713771}
+{"id":"UNI|breakout-result|1798514100000","coin":"UNI","type":"breakout-result","t":1798514100000,"of":"UNI|breakout|1798514100000","spike":false,"spikeAt":null,"retest":"retest","seen":1798623008536}
+{"id":"PENGU|breakout-result|1798547400000","coin":"PENGU","type":"breakout-result","t":1798547400000,"of":"PENGU|breakout|1798547400000","spike":true,"spikeAt":1798611300000,"retest":"retest","seen":1798623008536}
+{"id":"币安人生|breakout-result|1798561800000","coin":"币安人生","type":"breakout-result","t":1798561800000,"of":"币安人生|breakout|1798561800000","spike":true,"spikeAt":1798605000000,"retest":"retest","seen":1798623008536}

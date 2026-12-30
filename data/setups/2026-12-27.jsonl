@@ -141,3 +141,4 @@
 {"id":"HOME|breakout-result|1798400700000","coin":"HOME","type":"breakout-result","t":1798400700000,"of":"HOME|breakout|1798400700000","spike":true,"spikeAt":1798448400000,"retest":"failed","seen":1798458527040}
 {"id":"RUNE|breakout-result|1798385400000","coin":"RUNE","type":"breakout-result","t":1798385400000,"of":"RUNE|breakout|1798385400000","spike":false,"spikeAt":null,"retest":"failed","seen":1798497523257}
 {"id":"HAEDAL|warn-simple|1798354800000","coin":"HAEDAL","type":"warn-simple","t":1798354800000,"lv":0.01542,"dist":0.885,"seen":1798579084161}
+{"id":"KAVA|warn-full|1798364700000","coin":"KAVA","type":"warn-full","t":1798364700000,"lv":0.02841,"dist":0.883,"seen":1798623008536}
