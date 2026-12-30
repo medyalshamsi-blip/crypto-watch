@@ -127,3 +127,13 @@
 {"id":"FTT|ping|1798575300000","coin":"FTT","wl":true,"type":"ping","t":1798575300000,"price":0.1345,"r":0.0128,"vm":2.77,"buy":0.374,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798579084161}
 {"id":"SAHARA|ping|1798576200000","coin":"SAHARA","wl":true,"type":"ping","t":1798576200000,"price":0.00393,"r":0.0103,"vm":2.06,"buy":0.495,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1798579084161}
 {"id":"TAO|ping|1798578900000","coin":"TAO","wl":true,"type":"ping","t":1798578900000,"price":176.3,"r":0.015,"vm":3.21,"buy":0.501,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1798579084161}
+{"id":"FTT|ping-result|1798575300000","coin":"FTT","wl":true,"type":"ping-result","t":1798575300000,"of":"FTT|ping|1798575300000","spikeAt":null,"maxUp":0.0126,"seen":1798595713771}
+{"id":"SAHARA|ping-result|1798576200000","coin":"SAHARA","wl":true,"type":"ping-result","t":1798576200000,"of":"SAHARA|ping|1798576200000","spikeAt":null,"maxUp":0.0076,"seen":1798595713771}
+{"id":"TAO|ping-result|1798578900000","coin":"TAO","wl":true,"type":"ping-result","t":1798578900000,"of":"TAO|ping|1798578900000","spikeAt":null,"maxUp":0.0159,"seen":1798595713771}
+{"id":"NEWT|ping|1798580700000","coin":"NEWT","wl":true,"type":"ping","t":1798580700000,"price":0.02756,"r":0.0084,"vm":6.15,"buy":0.967,"aboveVwap":false,"above16":true,"confirmed":false,"seen":1798595713771}
+{"id":"NEWT|ping-result|1798580700000","coin":"NEWT","wl":true,"type":"ping-result","t":1798580700000,"of":"NEWT|ping|1798580700000","spikeAt":null,"maxUp":0.0105,"seen":1798595713771}
+{"id":"ZEC|ping|1798583400000","coin":"ZEC","wl":true,"type":"ping","t":1798583400000,"price":878.6,"r":0.0087,"vm":3.64,"buy":0.37,"aboveVwap":true,"above16":true,"confirmed":false,"seen":1798595713771}
+{"id":"ZEC|ping-result|1798583400000","coin":"ZEC","wl":true,"type":"ping-result","t":1798583400000,"of":"ZEC|ping|1798583400000","spikeAt":null,"maxUp":0.0014,"seen":1798595713771}
+{"id":"WIF|warn-simple|1798583400000","coin":"WIF","type":"warn-simple","t":1798583400000,"lv":0.1213,"dist":0.822,"seen":1798595713771}
+{"id":"KITE|warn-simple|1798583400000","coin":"KITE","type":"warn-simple","t":1798583400000,"lv":0.0672,"dist":0.986,"seen":1798595713771}
+{"id":"WIF|warn-full|1798586100000","coin":"WIF","type":"warn-full","t":1798586100000,"lv":0.1213,"dist":0.785,"seen":1798595713771}

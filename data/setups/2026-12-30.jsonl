@@ -1,0 +1,6 @@
+{"id":"BONK|ping|1798591500000","coin":"BONK","wl":true,"type":"ping","t":1798591500000,"price":0.00000191,"r":0.0106,"vm":2.54,"buy":0.872,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798595713771}
+{"id":"BARD|breakout|1798591500000","coin":"BARD","type":"breakout","t":1798591500000,"lv":0.1036,"close":0.1055,"vm":1.75,"tb":0.626,"atr4":0.0049398197849084575,"simpleAt":1798574400000,"fullAt":null,"seen":1798595713771}
+{"id":"NIGHT|warn-simple|1798591500000","coin":"NIGHT","type":"warn-simple","t":1798591500000,"lv":0.04218,"dist":0.664,"seen":1798595713771}
+{"id":"BARD|retest-fail|1798593300000","coin":"BARD","type":"retest-fail","t":1798593300000,"of":"BARD|breakout|1798591500000","lv":0.1036,"seen":1798595713771}
+{"id":"TAO|ping|1798594200000","coin":"TAO","wl":true,"type":"ping","t":1798594200000,"price":182.2,"r":0.0139,"vm":5.16,"buy":0.619,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1798595713771}
+{"id":"GRT|ping|1798594200000","coin":"GRT","wl":true,"type":"ping","t":1798594200000,"price":0.0131,"r":0.0085,"vm":2.41,"buy":0.463,"aboveVwap":true,"above16":true,"confirmed":false,"seen":1798595713771}

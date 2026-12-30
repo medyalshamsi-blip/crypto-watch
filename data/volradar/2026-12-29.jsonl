@@ -33,3 +33,4 @@
 {"id":"GENIUS|vr|1798566300000|1","t":1798566300000,"close":1798567200000,"seen":1798579084161,"coin":"GENIUS","dir":1,"gain":0.082,"hour":0.053,"burst":0.082,"kind":"run","peak":4.95,"btc":"down","backfill":true}
 {"id":"BANANA|vr|1798572600000|1","t":1798572600000,"close":1798573500000,"seen":1798579084161,"coin":"BANANA","dir":1,"gain":0.0886,"hour":0.0886,"burst":0.0886,"kind":"run","peak":3.87,"btc":"down"}
 {"id":"YB|vr|1798573500000|1","t":1798573500000,"close":1798574400000,"seen":1798579084161,"coin":"YB","dir":1,"gain":0.0815,"hour":0.0815,"burst":0.0696,"kind":"run","peak":3.83,"btc":"down"}
+{"id":"FRAX|vr|1798587900000|-1","t":1798587900000,"close":1798588800000,"seen":1798595713771,"coin":"FRAX","dir":-1,"gain":0.0549,"hour":0.0549,"burst":0.0512,"kind":"run","peak":3.19,"btc":"down"}

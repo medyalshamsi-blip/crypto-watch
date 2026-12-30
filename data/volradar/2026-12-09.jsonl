@@ -43,3 +43,5 @@
 {"id":"LINEA|vr|1796776200000|1","t":1796776200000,"close":1796777100000,"seen":1797843988462,"coin":"LINEA","dir":1,"gain":0.052,"hour":0.052,"burst":0.052,"kind":"run","peak":11.3,"btc":"unknown","backfill":true}
 {"id":"TREE|vr|1796814000000|-1","t":1796814000000,"close":1796814900000,"seen":1797958572441,"coin":"TREE","dir":-1,"gain":0.0741,"hour":0.0741,"burst":0.0506,"kind":"run","peak":3.01,"btc":"unknown","backfill":true}
 {"id":"AUCTION|vr|1796791500000|-1","t":1796791500000,"close":1796792400000,"seen":1798243914333,"coin":"AUCTION","dir":-1,"gain":0.0744,"hour":0.0744,"burst":0.0561,"kind":"run","peak":17.55,"btc":"unknown","backfill":true}
+{"id":"EDEN|vr|1796814000000|1","t":1796814000000,"close":1796814900000,"seen":1798595713771,"coin":"EDEN","dir":1,"gain":0.1658,"hour":0.1658,"burst":0.1658,"kind":"one","peak":2.94,"btc":"unknown","backfill":true}
+{"id":"INIT|vr|1796823000000|1","t":1796823000000,"close":1796823900000,"seen":1798595713771,"coin":"INIT","wl":true,"dir":1,"gain":0.0653,"hour":0.0653,"burst":0.0653,"kind":"run","peak":3.28,"btc":"unknown","backfill":true}
