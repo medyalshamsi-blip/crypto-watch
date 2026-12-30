@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-30T19:46:11.033Z",
+ "heartbeat": "2026-12-30T22:57:46.059Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -2711,12 +2711,6 @@
   }
  ],
  "fired": {
-  "DOT|touch-down|2026-12-16": 1797461231416,
-  "KAITO|touch-down|2026-12-16": 1797461231416,
-  "MAGIC|touch-down|2026-12-16": 1797461231416,
-  "ZEC|touch-down|2026-12-16": 1797461231416,
-  "DASH|touch-down|2026-12-16": 1797461231416,
-  "PUMP|touch-down|2026-12-16": 1797461231416,
   "FLOKI|close-up|2026-12-16": 1797475912236,
   "FLOKI|spike|2026-12-16": 1797475912236,
   "FLOKI|struct-up|2026-12-16": 1797475912236,
@@ -3088,5 +3082,5 @@
   "CFX|touch-down|2026-12-30": 1798659971033,
   "PUMP|touch-up|2026-12-30": 1798659971033
  },
- "lastSuccess": "2026-12-30T19:46:11.033Z"
+ "lastSuccess": "2026-12-30T22:57:46.059Z"
 }
