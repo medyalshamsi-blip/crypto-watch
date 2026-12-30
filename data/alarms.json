@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-30T05:58:59.380Z",
+ "heartbeat": "2026-12-30T09:17:21.890Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,24 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-30T09:17:21.890Z",
+   "focus": false,
+   "key": "ZEN|touch-up|2026-12-30",
+   "coin": "ZEN",
+   "type": "touch-up",
+   "text": "ZEN is trading above the bull trigger 3.431 (now 3.580); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-30T09:17:21.890Z",
+   "focus": false,
+   "key": "DASH|touch-up|2026-12-30",
+   "coin": "DASH",
+   "type": "touch-up",
+   "text": "DASH is trading above the bull trigger 31.450 (now 33.090); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-30T05:58:59.380Z",
    "focus": true,
@@ -2690,24 +2708,6 @@
    "type": "brk-up",
    "text": "PUMP daily breakout up through a support / resistance area on 2026-12-18, on low volume",
    "strong": false
-  },
-  {
-   "at": "2026-12-18T23:06:48.989Z",
-   "focus": true,
-   "key": "ENA|touch-up|2026-12-18",
-   "coin": "ENA",
-   "type": "touch-up",
-   "text": "ENA pushed above the bull trigger 0.1200 today (high 0.1239) and is back below it (now 0.1189); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-18T23:06:48.989Z",
-   "focus": true,
-   "key": "ZRO|touch-up|2026-12-18",
-   "coin": "ZRO",
-   "type": "touch-up",
-   "text": "ZRO is trading above the bull trigger 0.6740 (now 0.6810); it needs a daily close to count",
-   "strong": false
   }
  ],
  "fired": {
@@ -3081,7 +3081,9 @@
   "INIT|touch-down|2026-12-30": 1798610339380,
   "FET|touch-down|2026-12-30": 1798610339380,
   "ZEC|touch-up|2026-12-30": 1798610339380,
-  "ONDO|touch-down|2026-12-30": 1798610339380
+  "ONDO|touch-down|2026-12-30": 1798610339380,
+  "ZEN|touch-up|2026-12-30": 1798622241890,
+  "DASH|touch-up|2026-12-30": 1798622241890
  },
- "lastSuccess": "2026-12-30T05:58:59.380Z"
+ "lastSuccess": "2026-12-30T09:17:21.890Z"
 }
