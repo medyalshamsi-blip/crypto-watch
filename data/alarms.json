@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-31T11:35:22.693Z",
+ "heartbeat": "2026-12-31T19:00:30.797Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,69 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-31T19:00:30.797Z",
+   "focus": true,
+   "key": "TRUMP|touch-down|2026-12-31",
+   "coin": "TRUMP",
+   "type": "touch-down",
+   "text": "TRUMP dipped below the bear trigger 0.7170 today (low 0.7100) and is back above it (now 0.7280); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-31T19:00:30.797Z",
+   "focus": false,
+   "key": "SOL|touch-up|2026-12-31",
+   "coin": "SOL",
+   "type": "touch-up",
+   "text": "SOL pushed above the bull trigger 62.690 today (high 63.070) and is back below it (now 59.170); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-31T19:00:30.797Z",
+   "focus": false,
+   "key": "XRP|touch-down|2026-12-31",
+   "coin": "XRP",
+   "type": "touch-down",
+   "text": "XRP dipped below the bear trigger 0.7355 today (low 0.7323) and is back above it (now 0.7370); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-31T19:00:30.797Z",
+   "focus": false,
+   "key": "IO|touch-down|2026-12-31",
+   "coin": "IO",
+   "type": "touch-down",
+   "text": "IO dipped below the bear trigger 0.06490 today (low 0.06480) and is back above it (now 0.06540); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-31T19:00:30.797Z",
+   "focus": false,
+   "key": "KAITO|touch-down|2026-12-31",
+   "coin": "KAITO",
+   "type": "touch-down",
+   "text": "KAITO dipped below the bear trigger 0.1050 today (low 0.1047) and is back above it (now 0.1050); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-31T19:00:30.797Z",
+   "focus": false,
+   "key": "SUI|touch-down|2026-12-31",
+   "coin": "SUI",
+   "type": "touch-down",
+   "text": "SUI dipped below the bear trigger 0.5445 today (low 0.5388) and is back above it (now 0.5454); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-31T19:00:30.797Z",
+   "focus": false,
+   "key": "ONDO|touch-down|2026-12-31",
+   "coin": "ONDO",
+   "type": "touch-down",
+   "text": "ONDO is trading below the bear trigger 0.1403 (now 0.1344); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-31T11:35:22.693Z",
    "focus": false,
@@ -2645,77 +2708,9 @@
    "type": "struct-up",
    "text": "MAGIC daily BoS up: closed 2026-12-19 at 0.07910 above the swing at 0.07880",
    "strong": false
-  },
-  {
-   "at": "2026-12-20T00:00:31.220Z",
-   "focus": false,
-   "key": "MAGIC|brk-up|2026-12-19",
-   "coin": "MAGIC",
-   "type": "brk-up",
-   "text": "MAGIC daily breakout up out of the 20-day range on 2026-12-19, volume 2.3× average",
-   "strong": false
-  },
-  {
-   "at": "2026-12-20T00:00:31.220Z",
-   "focus": false,
-   "key": "VIRTUAL|spike|2026-12-19",
-   "coin": "VIRTUAL",
-   "type": "spike",
-   "text": "VIRTUAL daily volume 4.0× its 20-day average on 2026-12-19, 50% taker buys, green candle; not bullish yet",
-   "strong": false
-  },
-  {
-   "at": "2026-12-19T14:06:56.736Z",
-   "focus": false,
-   "key": "TRB|touch-up|2026-12-19",
-   "coin": "TRB",
-   "type": "touch-up",
-   "text": "TRB pushed above the bull trigger 12.400 today (high 12.420) and is back below it (now 12.330); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-19T14:06:56.736Z",
-   "focus": false,
-   "key": "KERNEL|touch-up|2026-12-19",
-   "coin": "KERNEL",
-   "type": "touch-up",
-   "text": "KERNEL is trading above the bull trigger 0.04540 (now 0.04620); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-19T07:51:16.051Z",
-   "focus": false,
-   "key": "GRT|touch-up|2026-12-19",
-   "coin": "GRT",
-   "type": "touch-up",
-   "text": "GRT is trading above the bull trigger 0.01453 (now 0.01459); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-19T07:51:16.051Z",
-   "focus": false,
-   "key": "MAGIC|touch-up|2026-12-19",
-   "coin": "MAGIC",
-   "type": "touch-up",
-   "text": "MAGIC is trading above the bull trigger 0.07880 (now 0.08000); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-19T04:54:50.945Z",
-   "focus": true,
-   "key": "INIT|touch-up|2026-12-19",
-   "coin": "INIT",
-   "type": "touch-up",
-   "text": "INIT is trading above the bull trigger 0.2859 (now 0.2888); it needs a daily close to count",
-   "strong": false
   }
  ],
  "fired": {
-  "FET|touch-up|2026-12-17": 1797523484187,
-  "TAO|touch-up|2026-12-17": 1797523484187,
-  "DOT|touch-up|2026-12-17": 1797523484187,
-  "TIA|touch-up|2026-12-17": 1797523484187,
-  "BONK|touch-up|2026-12-17": 1797523484187,
   "ETH|touch-up|2026-12-17": 1797539580909,
   "INIT|touch-up|2026-12-17": 1797539580909,
   "ETHFI|touch-up|2026-12-17": 1797539580909,
@@ -3106,7 +3101,14 @@
   "CGPT|touch-up|2026-12-31": 1798696809404,
   "TRB|touch-up|2026-12-31": 1798716922693,
   "NEIRO|touch-up|2026-12-31": 1798716922693,
-  "NEWT|touch-up|2026-12-31": 1798716922693
+  "NEWT|touch-up|2026-12-31": 1798716922693,
+  "TRUMP|touch-down|2026-12-31": 1798743630797,
+  "SOL|touch-up|2026-12-31": 1798743630797,
+  "XRP|touch-down|2026-12-31": 1798743630797,
+  "IO|touch-down|2026-12-31": 1798743630797,
+  "KAITO|touch-down|2026-12-31": 1798743630797,
+  "SUI|touch-down|2026-12-31": 1798743630797,
+  "ONDO|touch-down|2026-12-31": 1798743630797
  },
- "lastSuccess": "2026-12-31T11:35:22.693Z"
+ "lastSuccess": "2026-12-31T19:00:30.797Z"
 }
