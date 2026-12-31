@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-31T06:00:09.404Z",
+ "heartbeat": "2026-12-31T11:35:22.693Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,33 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-31T11:35:22.693Z",
+   "focus": false,
+   "key": "TRB|touch-up|2026-12-31",
+   "coin": "TRB",
+   "type": "touch-up",
+   "text": "TRB is trading above the bull trigger 12.610 (now 12.680); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-31T11:35:22.693Z",
+   "focus": false,
+   "key": "NEIRO|touch-up|2026-12-31",
+   "coin": "NEIRO",
+   "type": "touch-up",
+   "text": "NEIRO pushed above the bull trigger 0.00004134 today (high 0.00004200) and is back below it (now 0.00004039); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-31T11:35:22.693Z",
+   "focus": false,
+   "key": "NEWT|touch-up|2026-12-31",
+   "coin": "NEWT",
+   "type": "touch-up",
+   "text": "NEWT pushed above the bull trigger 0.03014 today (high 0.03073) and is back below it (now 0.02960); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-31T06:00:09.404Z",
    "focus": false,
@@ -2681,38 +2708,9 @@
    "type": "touch-up",
    "text": "INIT is trading above the bull trigger 0.2859 (now 0.2888); it needs a daily close to count",
    "strong": false
-  },
-  {
-   "at": "2026-12-19T04:54:50.945Z",
-   "focus": true,
-   "key": "ORDI|touch-up|2026-12-19",
-   "coin": "ORDI",
-   "type": "touch-up",
-   "text": "ORDI pushed above the bull trigger 2.324 today (high 2.329) and is back below it (now 2.309); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-19T04:54:50.945Z",
-   "focus": false,
-   "key": "KAITO|touch-up|2026-12-19",
-   "coin": "KAITO",
-   "type": "touch-up",
-   "text": "KAITO pushed above the bull trigger 0.1137 today (high 0.1143) and is back below it (now 0.1133); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-19T02:06:03.336Z",
-   "focus": true,
-   "key": "ETH|close-up|2026-12-18",
-   "coin": "ETH",
-   "type": "close-up",
-   "text": "ETH closed 2026-12-18 at 1,515.79, above the bull trigger 1,497.80",
-   "strong": true
   }
  ],
  "fired": {
-  "PEPE|touch-up|2026-12-17": 1797500625987,
-  "LDO|touch-up|2026-12-17": 1797500625987,
   "FET|touch-up|2026-12-17": 1797523484187,
   "TAO|touch-up|2026-12-17": 1797523484187,
   "DOT|touch-up|2026-12-17": 1797523484187,
@@ -3105,7 +3103,10 @@
   "DASH|brk-up|2026-12-30": 1798688506012,
   "PUMP|touch-up|2026-12-31": 1798688506012,
   "ZEN|touch-up|2026-12-31": 1798696809404,
-  "CGPT|touch-up|2026-12-31": 1798696809404
+  "CGPT|touch-up|2026-12-31": 1798696809404,
+  "TRB|touch-up|2026-12-31": 1798716922693,
+  "NEIRO|touch-up|2026-12-31": 1798716922693,
+  "NEWT|touch-up|2026-12-31": 1798716922693
  },
- "lastSuccess": "2026-12-31T06:00:09.404Z"
+ "lastSuccess": "2026-12-31T11:35:22.693Z"
 }
