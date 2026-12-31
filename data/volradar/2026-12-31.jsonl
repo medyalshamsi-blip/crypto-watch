@@ -1,0 +1,12 @@
+{"id":"ARKM|vr|1798676100000|1","t":1798676100000,"close":1798677000000,"seen":1798699449600,"coin":"ARKM","dir":1,"gain":0.1519,"hour":0.1465,"burst":0.1519,"kind":"run","peak":12.12,"btc":"up","backfill":true}
+{"id":"PROVE|vr|1798677000000|1","t":1798677000000,"close":1798677900000,"seen":1798699449600,"coin":"PROVE","dir":1,"gain":0.2251,"hour":0.2251,"burst":0.2251,"kind":"run","peak":5.65,"btc":"up","backfill":true}
+{"id":"ERA|vr|1798677900000|1","t":1798677900000,"close":1798678800000,"seen":1798699449600,"coin":"ERA","dir":1,"gain":0.0691,"hour":0.0622,"burst":0.0691,"kind":"run","peak":7.96,"btc":"up","backfill":true}
+{"id":"SOMI|vr|1798681500000|1","t":1798681500000,"close":1798682400000,"seen":1798699449600,"coin":"SOMI","dir":1,"gain":0.1111,"hour":0.1111,"burst":0.0931,"kind":"run","peak":4.56,"btc":"up","backfill":true}
+{"id":"STRK|vr|1798684200000|1","t":1798684200000,"close":1798685100000,"seen":1798699449600,"coin":"STRK","dir":1,"gain":0.0504,"hour":0.0504,"burst":0.0504,"kind":"run","peak":3.12,"btc":"up","backfill":true}
+{"id":"ENJ|vr|1798688700000|1","t":1798688700000,"close":1798689600000,"seen":1798699449600,"coin":"ENJ","dir":1,"gain":0.1053,"hour":0.1053,"burst":0.1053,"kind":"run","peak":2.6,"btc":"up"}
+{"id":"CKB|vr|1798688700000|1","t":1798688700000,"close":1798689600000,"seen":1798699449600,"coin":"CKB","dir":1,"gain":0.0598,"hour":0.0598,"burst":0.059,"kind":"run","peak":8.72,"btc":"up"}
+{"id":"RED|vr|1798689600000|1","t":1798689600000,"close":1798690500000,"seen":1798699449600,"coin":"RED","dir":1,"gain":0.1297,"hour":0.1297,"burst":0.1297,"kind":"one","peak":5.83,"btc":"up"}
+{"id":"TURBO|vr|1798691400000|1","t":1798691400000,"close":1798692300000,"seen":1798699449600,"coin":"TURBO","dir":1,"gain":0.098,"hour":0.098,"burst":0.098,"kind":"run","peak":18.45,"btc":"up"}
+{"id":"BANANA|vr|1798692300000|1","t":1798692300000,"close":1798693200000,"seen":1798699449600,"coin":"BANANA","dir":1,"gain":0.0615,"hour":0.0615,"burst":0.0559,"kind":"run","peak":3.63,"btc":"up"}
+{"id":"ENJ|vr|1798693200000|1","t":1798693200000,"close":1798694100000,"seen":1798699449600,"coin":"ENJ","dir":1,"gain":0.1105,"hour":0.1105,"burst":0.1105,"kind":"one","peak":5.32,"btc":"up"}
+{"id":"ZAMA|vr|1798695900000|1","t":1798695900000,"close":1798696800000,"seen":1798699449600,"coin":"ZAMA","dir":1,"gain":0.0742,"hour":0.068,"burst":0.0742,"kind":"run","peak":4.55,"btc":"up"}
