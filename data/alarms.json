@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2026-12-31T03:41:46.012Z",
+ "heartbeat": "2026-12-31T06:00:09.404Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,24 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2026-12-31T06:00:09.404Z",
+   "focus": false,
+   "key": "ZEN|touch-up|2026-12-31",
+   "coin": "ZEN",
+   "type": "touch-up",
+   "text": "ZEN pushed above the bull trigger 3.892 today (high 3.920) and is back below it (now 3.891); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2026-12-31T06:00:09.404Z",
+   "focus": false,
+   "key": "CGPT|touch-up|2026-12-31",
+   "coin": "CGPT",
+   "type": "touch-up",
+   "text": "CGPT pushed above the bull trigger 0.01075 today (high 0.01077) and is back below it (now 0.01068); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2026-12-31T03:41:46.012Z",
    "focus": true,
@@ -2690,30 +2708,9 @@
    "type": "close-up",
    "text": "ETH closed 2026-12-18 at 1,515.79, above the bull trigger 1,497.80",
    "strong": true
-  },
-  {
-   "at": "2026-12-19T02:06:03.336Z",
-   "focus": true,
-   "key": "ETH|struct-up|2026-12-18",
-   "coin": "ETH",
-   "type": "struct-up",
-   "text": "ETH daily CHoCH up: closed 2026-12-18 at 1,515.79 above the swing at 1,497.80",
-   "strong": true
-  },
-  {
-   "at": "2026-12-19T02:06:03.336Z",
-   "focus": true,
-   "key": "PEPE|close-up|2026-12-18",
-   "coin": "PEPE",
-   "type": "close-up",
-   "text": "PEPE closed 2026-12-18 at 0.000003960, above the bull trigger 0.000003840",
-   "strong": true
   }
  ],
  "fired": {
-  "ENA|touch-up|2026-12-17": 1797485908609,
-  "ZEN|touch-up|2026-12-17": 1797485908609,
-  "PUMP|touch-up|2026-12-17": 1797485908609,
   "PEPE|touch-up|2026-12-17": 1797500625987,
   "LDO|touch-up|2026-12-17": 1797500625987,
   "FET|touch-up|2026-12-17": 1797523484187,
@@ -3106,7 +3103,9 @@
   "DASH|spike|2026-12-30": 1798688506012,
   "DASH|struct-up|2026-12-30": 1798688506012,
   "DASH|brk-up|2026-12-30": 1798688506012,
-  "PUMP|touch-up|2026-12-31": 1798688506012
+  "PUMP|touch-up|2026-12-31": 1798688506012,
+  "ZEN|touch-up|2026-12-31": 1798696809404,
+  "CGPT|touch-up|2026-12-31": 1798696809404
  },
- "lastSuccess": "2026-12-31T03:41:46.012Z"
+ "lastSuccess": "2026-12-31T06:00:09.404Z"
 }
