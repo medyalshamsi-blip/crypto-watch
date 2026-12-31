@@ -42,3 +42,4 @@
 {"id":"PORTAL|vr|1797021000000|-1","t":1797021000000,"close":1797021900000,"seen":1797055033086,"coin":"PORTAL","dir":-1,"gain":0.0628,"hour":0.0628,"burst":0.0628,"kind":"run","peak":3.68,"btc":"down","backfill":true}
 {"id":"XPL|vr|1797028200000|1","t":1797028200000,"close":1797029100000,"seen":1797055033086,"coin":"XPL","dir":1,"gain":0.0628,"hour":0.0628,"burst":0.0628,"kind":"run","peak":4.19,"btc":"down","backfill":true}
 {"id":"BIO|vr|1797028200000|1","t":1797028200000,"close":1797029100000,"seen":1797055033086,"coin":"BIO","dir":1,"gain":0.067,"hour":0.067,"burst":0.067,"kind":"run","peak":12.74,"btc":"down","backfill":true}
+{"id":"BLUR|vr|1796974200000|1","t":1796974200000,"close":1796975100000,"seen":1798754143098,"coin":"BLUR","dir":1,"gain":0.0736,"hour":0.0736,"burst":0.0736,"kind":"run","peak":8.47,"btc":"unknown","backfill":true}

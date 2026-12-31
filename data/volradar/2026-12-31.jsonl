@@ -21,3 +21,10 @@
 {"id":"AMP|vr|1798720200000|1","t":1798720200000,"close":1798721100000,"seen":1798730736394,"coin":"AMP","dir":1,"gain":0.2169,"hour":0.2169,"burst":0.2169,"kind":"run","peak":14.6,"btc":"up"}
 {"id":"HOME|vr|1798721100000|-1","t":1798721100000,"close":1798722000000,"seen":1798730736394,"coin":"HOME","dir":-1,"gain":0.1136,"hour":0.1136,"burst":0.0728,"kind":"run","peak":5.14,"btc":"up"}
 {"id":"BANANA|vr|1798723800000|1","t":1798723800000,"close":1798724700000,"seen":1798730736394,"coin":"BANANA","dir":1,"gain":0.0895,"hour":0.0895,"burst":0.0895,"kind":"run","peak":3.45,"btc":"up"}
+{"id":"AMP|vr|1798731000000|1","t":1798731000000,"close":1798731900000,"seen":1798754143098,"coin":"AMP","dir":1,"gain":0.1292,"hour":0.1292,"burst":0.1292,"kind":"run","peak":2.94,"btc":"up","backfill":true}
+{"id":"FRAX|vr|1798734600000|1","t":1798734600000,"close":1798735500000,"seen":1798754143098,"coin":"FRAX","dir":1,"gain":0.0616,"hour":0.0616,"burst":0.0616,"kind":"run","peak":3.45,"btc":"up","backfill":true}
+{"id":"C98|vr|1798738200000|1","t":1798738200000,"close":1798739100000,"seen":1798754143098,"coin":"C98","dir":1,"gain":0.0527,"hour":0.0527,"burst":0.0527,"kind":"run","peak":3.41,"btc":"up","backfill":true}
+{"id":"TURBO|vr|1798740000000|1","t":1798740000000,"close":1798740900000,"seen":1798754143098,"coin":"TURBO","dir":1,"gain":0.0823,"hour":0.0647,"burst":0.0823,"kind":"run","peak":4.15,"btc":"up","backfill":true}
+{"id":"TST|vr|1798745400000|1","t":1798745400000,"close":1798746300000,"seen":1798754143098,"coin":"TST","dir":1,"gain":0.1443,"hour":0.1443,"burst":0.1443,"kind":"run","peak":12.73,"btc":"up"}
+{"id":"RAD|vr|1798749000000|1","t":1798749000000,"close":1798749900000,"seen":1798754143098,"coin":"RAD","dir":1,"gain":0.1339,"hour":0.1339,"burst":0.1339,"kind":"run","peak":13.97,"btc":"up"}
+{"id":"C98|vr|1798750800000|1","t":1798750800000,"close":1798751700000,"seen":1798754143098,"coin":"C98","dir":1,"gain":0.4402,"hour":0.4402,"burst":0.4402,"kind":"one","peak":15.24,"btc":"up"}
