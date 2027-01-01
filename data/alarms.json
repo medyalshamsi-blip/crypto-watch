@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2027-01-01T06:32:33.737Z",
+ "heartbeat": "2027-01-01T09:43:16.089Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,15 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2027-01-01T09:43:16.089Z",
+   "focus": false,
+   "key": "TIA|touch-up|2027-01-01",
+   "coin": "TIA",
+   "type": "touch-up",
+   "text": "TIA is trading above the bull trigger 0.2541 (now 0.2547); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2027-01-01T06:32:33.737Z",
    "focus": false,
@@ -2699,20 +2708,9 @@
    "type": "struct-up",
    "text": "SUI daily CHoCH up: closed 2026-12-19 at 0.6104 above the swing at 0.5918",
    "strong": true
-  },
-  {
-   "at": "2026-12-20T00:00:31.220Z",
-   "focus": false,
-   "key": "GRT|close-up|2026-12-19",
-   "coin": "GRT",
-   "type": "close-up",
-   "text": "GRT closed 2026-12-19 at 0.01483, above the bull trigger 0.01453",
-   "strong": true
   }
  ],
  "fired": {
-  "FLOKI|touch-up|2026-12-18": 1797581451201,
-  "ETHFI|touch-up|2026-12-18": 1797581451201,
   "CGPT|touch-up|2026-12-18": 1797605940710,
   "VIRTUAL|touch-up|2026-12-18": 1797605940710,
   "ETH|touch-up|2026-12-18": 1797623112676,
@@ -3089,7 +3087,8 @@
   "ONDO|brk-down|2026-12-31": 1798763372536,
   "PUMP|close-up|2026-12-31": 1798763372536,
   "PUMP|brk-up|2026-12-31": 1798763372536,
-  "KAITO|touch-down|2027-01-01": 1798785153737
+  "KAITO|touch-down|2027-01-01": 1798785153737,
+  "TIA|touch-up|2027-01-01": 1798796596089
  },
- "lastSuccess": "2027-01-01T06:32:33.737Z"
+ "lastSuccess": "2027-01-01T09:43:16.089Z"
 }
