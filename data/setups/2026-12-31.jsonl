@@ -278,3 +278,4 @@
 {"id":"NEWT|breakout-result|1798700400000","coin":"NEWT","wl":true,"type":"breakout-result","t":1798700400000,"of":"NEWT|breakout|1798700400000","spike":false,"spikeAt":null,"retest":"retest","seen":1798802529547}
 {"id":"HYPE|breakout-result|1798715700000","coin":"HYPE","type":"breakout-result","t":1798715700000,"of":"HYPE|breakout|1798715700000","spike":false,"spikeAt":null,"retest":"retest","seen":1798802529547}
 {"id":"CHIP|breakout-result|1798752600000","coin":"CHIP","type":"breakout-result","t":1798752600000,"of":"CHIP|breakout|1798752600000","spike":true,"spikeAt":1798785000000,"retest":"retest","seen":1798802529547}
+{"id":"NEAR|breakout-result|1798722000000","coin":"NEAR","type":"breakout-result","t":1798722000000,"of":"NEAR|breakout|1798722000000","spike":false,"spikeAt":null,"retest":"failed","seen":1798829778908}
