@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2027-01-01T00:29:32.536Z",
+ "heartbeat": "2027-01-01T06:32:33.737Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,15 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2027-01-01T06:32:33.737Z",
+   "focus": false,
+   "key": "KAITO|touch-down|2027-01-01",
+   "coin": "KAITO",
+   "type": "touch-down",
+   "text": "KAITO dipped below the bear trigger 0.1050 today (low 0.1049) and is back above it (now 0.1070); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2027-01-01T00:29:32.536Z",
    "focus": false,
@@ -2699,47 +2708,9 @@
    "type": "close-up",
    "text": "GRT closed 2026-12-19 at 0.01483, above the bull trigger 0.01453",
    "strong": true
-  },
-  {
-   "at": "2026-12-20T00:00:31.220Z",
-   "focus": false,
-   "key": "GRT|struct-up|2026-12-19",
-   "coin": "GRT",
-   "type": "struct-up",
-   "text": "GRT daily CHoCH up: closed 2026-12-19 at 0.01483 above the swing at 0.01470",
-   "strong": true
   }
  ],
  "fired": {
-  "FLOKI|spike|2026-12-17": 1797570124479,
-  "JASMY|spike|2026-12-17": 1797570124479,
-  "PEPE|touch-up|2026-12-18": 1797570124479,
-  "INIT|close-up|2026-12-17": 1797570124479,
-  "INIT|touch-up|2026-12-18": 1797570124479,
-  "INIT|struct-up|2026-12-17": 1797570124479,
-  "INIT|brk-up|2026-12-17": 1797570124479,
-  "ENA|close-up|2026-12-17": 1797570124479,
-  "ENA|struct-up|2026-12-17": 1797570124479,
-  "ENA|brk-up|2026-12-17": 1797570124479,
-  "TRUMP|brk-down|2026-12-17": 1797570124479,
-  "NOT|close-up|2026-12-17": 1797570124479,
-  "NOT|spike|2026-12-17": 1797570124479,
-  "NOT|struct-up|2026-12-17": 1797570124479,
-  "NOT|brk-up|2026-12-17": 1797570124479,
-  "FET|close-up|2026-12-17": 1797570124479,
-  "FET|struct-up|2026-12-17": 1797570124479,
-  "TAO|touch-up|2026-12-18": 1797570124479,
-  "IO|touch-up|2026-12-18": 1797570124479,
-  "DOT|touch-up|2026-12-18": 1797570124479,
-  "LDO|close-up|2026-12-17": 1797570124479,
-  "LDO|struct-up|2026-12-17": 1797570124479,
-  "TIA|touch-up|2026-12-18": 1797570124479,
-  "KERNEL|touch-up|2026-12-18": 1797570124479,
-  "BONK|touch-up|2026-12-18": 1797570124479,
-  "ORCA|brk-up|2026-12-17": 1797570124479,
-  "ZEN|touch-up|2026-12-18": 1797570124479,
-  "PUMP|close-up|2026-12-17": 1797570124479,
-  "PUMP|struct-up|2026-12-17": 1797570124479,
   "FLOKI|touch-up|2026-12-18": 1797581451201,
   "ETHFI|touch-up|2026-12-18": 1797581451201,
   "CGPT|touch-up|2026-12-18": 1797605940710,
@@ -3117,7 +3088,8 @@
   "ONDO|struct-down|2026-12-31": 1798763372536,
   "ONDO|brk-down|2026-12-31": 1798763372536,
   "PUMP|close-up|2026-12-31": 1798763372536,
-  "PUMP|brk-up|2026-12-31": 1798763372536
+  "PUMP|brk-up|2026-12-31": 1798763372536,
+  "KAITO|touch-down|2027-01-01": 1798785153737
  },
- "lastSuccess": "2027-01-01T00:29:32.536Z"
+ "lastSuccess": "2027-01-01T06:32:33.737Z"
 }
