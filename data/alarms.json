@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2027-01-01T17:44:11.991Z",
+ "heartbeat": "2027-01-01T22:53:44.122Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,141 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2027-01-01T22:53:44.122Z",
+   "focus": true,
+   "key": "BTC|touch-down|2027-01-01",
+   "coin": "BTC",
+   "type": "touch-down",
+   "text": "BTC is trading below the bear trigger 47,676 (now 47,587); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2027-01-01T22:53:44.122Z",
+   "focus": true,
+   "key": "FLOKI|touch-down|2027-01-01",
+   "coin": "FLOKI",
+   "type": "touch-down",
+   "text": "FLOKI is trading below the bear trigger 0.00001429 (now 0.00001399); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2027-01-01T22:53:44.122Z",
+   "focus": true,
+   "key": "ETHFI|touch-down|2027-01-01",
+   "coin": "ETHFI",
+   "type": "touch-down",
+   "text": "ETHFI is trading below the bear trigger 0.3140 (now 0.3072); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2027-01-01T22:53:44.122Z",
+   "focus": true,
+   "key": "TRUMP|touch-down|2027-01-01",
+   "coin": "TRUMP",
+   "type": "touch-down",
+   "text": "TRUMP is trading below the bear trigger 0.7170 (now 0.7060); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2027-01-01T22:53:44.122Z",
+   "focus": true,
+   "key": "ORDI|touch-down|2027-01-01",
+   "coin": "ORDI",
+   "type": "touch-down",
+   "text": "ORDI dipped below the bear trigger 2.113 today (low 2.104) and is back above it (now 2.124); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2027-01-01T22:53:44.122Z",
+   "focus": false,
+   "key": "XRP|touch-down|2027-01-01",
+   "coin": "XRP",
+   "type": "touch-down",
+   "text": "XRP is trading below the bear trigger 0.7355 (now 0.7307); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2027-01-01T22:53:44.122Z",
+   "focus": false,
+   "key": "FET|touch-down|2027-01-01",
+   "coin": "FET",
+   "type": "touch-down",
+   "text": "FET is trading below the bear trigger 0.07020 (now 0.06990); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2027-01-01T22:53:44.122Z",
+   "focus": false,
+   "key": "TAO|touch-down|2027-01-01",
+   "coin": "TAO",
+   "type": "touch-down",
+   "text": "TAO is trading below the bear trigger 150.10 (now 144.00); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2027-01-01T22:53:44.122Z",
+   "focus": false,
+   "key": "IO|touch-down|2027-01-01",
+   "coin": "IO",
+   "type": "touch-down",
+   "text": "IO is trading below the bear trigger 0.06490 (now 0.06380); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2027-01-01T22:53:44.122Z",
+   "focus": false,
+   "key": "DOGE|touch-down|2027-01-01",
+   "coin": "DOGE",
+   "type": "touch-down",
+   "text": "DOGE is trading below the bear trigger 0.04538 (now 0.04382); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2027-01-01T22:53:44.122Z",
+   "focus": false,
+   "key": "NEIRO|touch-down|2027-01-01",
+   "coin": "NEIRO",
+   "type": "touch-down",
+   "text": "NEIRO dipped below the bear trigger 0.00003793 today (low 0.00003766) and is back above it (now 0.00003838); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2027-01-01T22:53:44.122Z",
+   "focus": false,
+   "key": "BONK|touch-down|2027-01-01",
+   "coin": "BONK",
+   "type": "touch-down",
+   "text": "BONK dipped below the bear trigger 0.000001820 today (low 0.000001800) and is back above it (now 0.000001840); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2027-01-01T22:53:44.122Z",
+   "focus": false,
+   "key": "GRT|touch-down|2027-01-01",
+   "coin": "GRT",
+   "type": "touch-down",
+   "text": "GRT is trading below the bear trigger 0.01290 (now 0.01281); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2027-01-01T22:53:44.122Z",
+   "focus": false,
+   "key": "ORCA|touch-down|2027-01-01",
+   "coin": "ORCA",
+   "type": "touch-down",
+   "text": "ORCA is trading below the bear trigger 0.9880 (now 0.9740); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2027-01-01T22:53:44.122Z",
+   "focus": false,
+   "key": "VIRTUAL|touch-down|2027-01-01",
+   "coin": "VIRTUAL",
+   "type": "touch-down",
+   "text": "VIRTUAL is trading below the bear trigger 0.2779 (now 0.2727); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2027-01-01T17:44:11.991Z",
    "focus": true,
@@ -2573,145 +2708,9 @@
    "type": "struct-down",
    "text": "ONDO daily BoS down: closed 2026-12-20 at 0.1883 below the swing at 0.1947",
    "strong": false
-  },
-  {
-   "at": "2026-12-21T01:33:20.866Z",
-   "focus": false,
-   "key": "ONDO|brk-down|2026-12-20",
-   "coin": "ONDO",
-   "type": "brk-down",
-   "text": "ONDO daily breakout down out of the 20-day range on 2026-12-20, volume 4.2× average",
-   "strong": false
-  },
-  {
-   "at": "2026-12-20T22:20:34.178Z",
-   "focus": true,
-   "key": "TRUMP|touch-down|2026-12-20",
-   "coin": "TRUMP",
-   "type": "touch-down",
-   "text": "TRUMP dipped below the bear trigger 0.7400 today (low 0.7360) and is back above it (now 0.7440); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-20T22:20:34.178Z",
-   "focus": false,
-   "key": "ONDO|touch-down|2026-12-20",
-   "coin": "ONDO",
-   "type": "touch-down",
-   "text": "ONDO is trading below the bear trigger 0.1947 (now 0.1893); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-20T18:50:08.275Z",
-   "focus": false,
-   "key": "FTT|touch-up|2026-12-20",
-   "coin": "FTT",
-   "type": "touch-up",
-   "text": "FTT is trading above the bull trigger 0.1398 (now 0.1534); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-20T14:30:05.064Z",
-   "focus": false,
-   "key": "XRP|touch-up|2026-12-20",
-   "coin": "XRP",
-   "type": "touch-up",
-   "text": "XRP pushed above the bull trigger 0.7949 today (high 0.8017) and is back below it (now 0.7848); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-20T14:30:05.064Z",
-   "focus": false,
-   "key": "KERNEL|touch-up|2026-12-20",
-   "coin": "KERNEL",
-   "type": "touch-up",
-   "text": "KERNEL is trading above the bull trigger 0.04730 (now 0.04850); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-20T14:30:05.064Z",
-   "focus": false,
-   "key": "MAGIC|touch-up|2026-12-20",
-   "coin": "MAGIC",
-   "type": "touch-up",
-   "text": "MAGIC is trading above the bull trigger 0.08290 (now 0.08360); it needs a daily close to count",
-   "strong": false
-  },
-  {
-   "at": "2026-12-20T00:00:31.220Z",
-   "focus": true,
-   "key": "BTC|close-up|2026-12-19",
-   "coin": "BTC",
-   "type": "close-up",
-   "text": "BTC closed 2026-12-19 at 47,077, above the bull trigger 46,493",
-   "strong": true
-  },
-  {
-   "at": "2026-12-20T00:00:31.220Z",
-   "focus": true,
-   "key": "PEPE|close-up|2026-12-19",
-   "coin": "PEPE",
-   "type": "close-up",
-   "text": "PEPE closed 2026-12-19 at 0.000004140, above the bull trigger 0.000003980",
-   "strong": true
-  },
-  {
-   "at": "2026-12-20T00:00:31.220Z",
-   "focus": true,
-   "key": "ENA|close-up|2026-12-19",
-   "coin": "ENA",
-   "type": "close-up",
-   "text": "ENA closed 2026-12-19 at 0.1333, above the bull trigger 0.1239",
-   "strong": true
-  },
-  {
-   "at": "2026-12-20T00:00:31.220Z",
-   "focus": true,
-   "key": "ZRO|close-up|2026-12-19",
-   "coin": "ZRO",
-   "type": "close-up",
-   "text": "ZRO closed 2026-12-19 at 0.7220, above the bull trigger 0.7010",
-   "strong": true
-  },
-  {
-   "at": "2026-12-20T00:00:31.220Z",
-   "focus": false,
-   "key": "SOL|close-up|2026-12-19",
-   "coin": "SOL",
-   "type": "close-up",
-   "text": "SOL closed 2026-12-19 at 60.300, above the bull trigger 58.650",
-   "strong": true
-  },
-  {
-   "at": "2026-12-20T00:00:31.220Z",
-   "focus": false,
-   "key": "XRP|close-up|2026-12-19",
-   "coin": "XRP",
-   "type": "close-up",
-   "text": "XRP closed 2026-12-19 at 0.7936, above the bull trigger 0.7923",
-   "strong": true
-  },
-  {
-   "at": "2026-12-20T00:00:31.220Z",
-   "focus": false,
-   "key": "TIA|close-up|2026-12-19",
-   "coin": "TIA",
-   "type": "close-up",
-   "text": "TIA closed 2026-12-19 at 0.2563, above the bull trigger 0.2560",
-   "strong": true
-  },
-  {
-   "at": "2026-12-20T00:00:31.220Z",
-   "focus": false,
-   "key": "DOGE|close-up|2026-12-19",
-   "coin": "DOGE",
-   "type": "close-up",
-   "text": "DOGE closed 2026-12-19 at 0.05015, above the bull trigger 0.04918",
-   "strong": true
   }
  ],
  "fired": {
-  "ETH|touch-up|2026-12-18": 1797623112676,
   "ENA|touch-up|2026-12-18": 1797635208989,
   "ZRO|touch-up|2026-12-18": 1797635208989,
   "SUI|touch-up|2026-12-18": 1797635208989,
@@ -3090,7 +3089,22 @@
   "ETH|touch-up|2027-01-01": 1798825451991,
   "PEPE|touch-down|2027-01-01": 1798825451991,
   "LDO|touch-up|2027-01-01": 1798825451991,
-  "PUMP|touch-up|2027-01-01": 1798825451991
+  "PUMP|touch-up|2027-01-01": 1798825451991,
+  "BTC|touch-down|2027-01-01": 1798844024122,
+  "FLOKI|touch-down|2027-01-01": 1798844024122,
+  "ETHFI|touch-down|2027-01-01": 1798844024122,
+  "TRUMP|touch-down|2027-01-01": 1798844024122,
+  "ORDI|touch-down|2027-01-01": 1798844024122,
+  "XRP|touch-down|2027-01-01": 1798844024122,
+  "FET|touch-down|2027-01-01": 1798844024122,
+  "TAO|touch-down|2027-01-01": 1798844024122,
+  "IO|touch-down|2027-01-01": 1798844024122,
+  "DOGE|touch-down|2027-01-01": 1798844024122,
+  "NEIRO|touch-down|2027-01-01": 1798844024122,
+  "BONK|touch-down|2027-01-01": 1798844024122,
+  "GRT|touch-down|2027-01-01": 1798844024122,
+  "ORCA|touch-down|2027-01-01": 1798844024122,
+  "VIRTUAL|touch-down|2027-01-01": 1798844024122
  },
- "lastSuccess": "2027-01-01T17:44:11.991Z"
+ "lastSuccess": "2027-01-01T22:53:44.122Z"
 }
