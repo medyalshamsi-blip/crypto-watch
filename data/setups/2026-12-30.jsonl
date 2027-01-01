@@ -332,3 +332,4 @@
 {"id":"MET|warn-full|1798635600000","coin":"MET","type":"warn-full","t":1798635600000,"lv":0.1733,"dist":0.455,"seen":1798730736394}
 {"id":"EGLD|warn-simple|1798668900000","coin":"EGLD","type":"warn-simple","t":1798668900000,"lv":2.626,"dist":0.714,"seen":1798730736394}
 {"id":"PORTAL|breakout-result|1798666200000","coin":"PORTAL","type":"breakout-result","t":1798666200000,"of":"PORTAL|breakout|1798666200000","spike":false,"spikeAt":null,"retest":"failed","seen":1798754143098}
+{"id":"CHIP|warn-full|1798608600000","coin":"CHIP","type":"warn-full","t":1798608600000,"lv":0.02155,"dist":0.584,"seen":1798771802055}

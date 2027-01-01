@@ -1,0 +1,7 @@
+{"id":"ZRO|ping|1798763400000","coin":"ZRO","wl":true,"type":"ping","t":1798763400000,"price":0.569,"r":0.0089,"vm":2.41,"buy":0.791,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798771802055}
+{"id":"ZRO|ping-result|1798763400000","coin":"ZRO","wl":true,"type":"ping-result","t":1798763400000,"of":"ZRO|ping|1798763400000","spikeAt":null,"maxUp":0.0105,"seen":1798771802055}
+{"id":"SAHARA|ping|1798765200000","coin":"SAHARA","wl":true,"type":"ping","t":1798765200000,"price":0.00388,"r":0.0184,"vm":4.05,"buy":0.67,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1798771802055}
+{"id":"FTT|ping|1798767900000","coin":"FTT","wl":true,"type":"ping","t":1798767900000,"price":0.1346,"r":0.0205,"vm":7.12,"buy":0.935,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1798771802055}
+{"id":"SAHARA|ping|1798768800000","coin":"SAHARA","wl":true,"type":"ping","t":1798768800000,"price":0.00399,"r":0.0257,"vm":12.79,"buy":0.605,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1798771802055}
+{"id":"KMNO|warn-simple|1798768800000","coin":"KMNO","type":"warn-simple","t":1798768800000,"lv":0.02193,"dist":0.432,"seen":1798771802055}
+{"id":"HYPE|warn-simple|1798771500000","coin":"HYPE","type":"warn-simple","t":1798771500000,"lv":71.88,"dist":0.97,"seen":1798771802055}

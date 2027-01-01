@@ -260,3 +260,15 @@
 {"id":"TRB|ping|1798752600000","coin":"TRB","wl":true,"type":"ping","t":1798752600000,"price":12.42,"r":0.0089,"vm":2.07,"buy":0.78,"aboveVwap":false,"above16":true,"confirmed":false,"seen":1798754143098}
 {"id":"ZEC|warn-simple|1798752600000","coin":"ZEC","wl":true,"type":"warn-simple","t":1798752600000,"lv":1078.1,"dist":0.702,"seen":1798754143098}
 {"id":"CHIP|breakout|1798752600000","coin":"CHIP","type":"breakout","t":1798752600000,"lv":0.02206,"close":0.02209,"vm":1.47,"tb":0.498,"atr4":0.0008334639790730248,"simpleAt":1798678800000,"fullAt":null,"seen":1798754143098}
+{"id":"LDO|breakout-result|1798678800000","coin":"LDO","wl":true,"type":"breakout-result","t":1798678800000,"of":"LDO|breakout|1798678800000","spike":false,"spikeAt":null,"retest":"retest","seen":1798771802055}
+{"id":"NEIRO|warn-full|1798678800000","coin":"NEIRO","wl":true,"type":"warn-full","t":1798678800000,"lv":0.00004134,"dist":0.905,"seen":1798771802055}
+{"id":"POL|breakout-result|1798678800000","coin":"POL","type":"breakout-result","t":1798678800000,"of":"POL|breakout|1798678800000","spike":false,"spikeAt":null,"retest":"failed","seen":1798771802055}
+{"id":"TIA|breakout-result|1798679700000","coin":"TIA","wl":true,"type":"breakout-result","t":1798679700000,"of":"TIA|breakout|1798679700000","spike":false,"spikeAt":null,"retest":"retest","seen":1798771802055}
+{"id":"BCH|breakout-result|1798679700000","coin":"BCH","type":"breakout-result","t":1798679700000,"of":"BCH|breakout|1798679700000","spike":false,"spikeAt":null,"retest":"failed","seen":1798771802055}
+{"id":"TRB|ping-result|1798752600000","coin":"TRB","wl":true,"type":"ping-result","t":1798752600000,"of":"TRB|ping|1798752600000","spikeAt":null,"maxUp":0.004,"seen":1798771802055}
+{"id":"CHIP|entry|1798753500000","coin":"CHIP","type":"entry","t":1798753500000,"of":"CHIP|breakout|1798752600000","entry":0.0221,"stop":0.02193732943503528,"target":0.022624539928126745,"rr":null,"costR":0.289,"full":false,"plain":true,"paper":false,"btc":"up","seen":1798771802055}
+{"id":"WIN|breakout|1798754400000","coin":"WIN","type":"breakout","t":1798754400000,"lv":0.0000835,"close":0.00008356,"vm":0.41,"tb":0.719,"atr4":0.0000022442260483825,"simpleAt":1798747200000,"fullAt":null,"seen":1798771802055}
+{"id":"ILV|ping|1798755300000","coin":"ILV","wl":true,"type":"ping","t":1798755300000,"price":1.925,"r":0.0084,"vm":3.24,"buy":0.992,"aboveVwap":false,"above16":true,"confirmed":false,"seen":1798771802055}
+{"id":"ILV|ping-result|1798755300000","coin":"ILV","wl":true,"type":"ping-result","t":1798755300000,"of":"ILV|ping|1798755300000","spikeAt":null,"maxUp":0.0036,"seen":1798771802055}
+{"id":"WIN|retest-fail|1798755300000","coin":"WIN","type":"retest-fail","t":1798755300000,"of":"WIN|breakout|1798754400000","lv":0.0000835,"seen":1798771802055}
+{"id":"CHIP|exit|1798759800000","coin":"CHIP","type":"exit","t":1798759800000,"of":"CHIP|entry|1798753500000","why":"stop","px":0.02193732943503528,"r":-1,"r2":-1,"plain":true,"paper":false,"seen":1798771802055}

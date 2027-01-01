@@ -28,3 +28,5 @@
 {"id":"TST|vr|1798745400000|1","t":1798745400000,"close":1798746300000,"seen":1798754143098,"coin":"TST","dir":1,"gain":0.1443,"hour":0.1443,"burst":0.1443,"kind":"run","peak":12.73,"btc":"up"}
 {"id":"RAD|vr|1798749000000|1","t":1798749000000,"close":1798749900000,"seen":1798754143098,"coin":"RAD","dir":1,"gain":0.1339,"hour":0.1339,"burst":0.1339,"kind":"run","peak":13.97,"btc":"up"}
 {"id":"C98|vr|1798750800000|1","t":1798750800000,"close":1798751700000,"seen":1798754143098,"coin":"C98","dir":1,"gain":0.4402,"hour":0.4402,"burst":0.4402,"kind":"one","peak":15.24,"btc":"up"}
+{"id":"BANANA|vr|1798753500000|1","t":1798753500000,"close":1798754400000,"seen":1798771802055,"coin":"BANANA","dir":1,"gain":0.0976,"hour":0.085,"burst":0.0976,"kind":"run","peak":12.15,"btc":"up","backfill":true}
+{"id":"BANK|vr|1798756200000|1","t":1798756200000,"close":1798757100000,"seen":1798771802055,"coin":"BANK","dir":1,"gain":0.0503,"hour":0.0503,"burst":0.0503,"kind":"run","peak":4.08,"btc":"up","backfill":true}
