@@ -1,6 +1,6 @@
 {
  "about": "Written by engine/alarms.js on GitHub Actions. Read by the dashboard and by the Claude alarm relay. Not financial advice.",
- "heartbeat": "2027-01-01T09:43:16.089Z",
+ "heartbeat": "2027-01-01T17:44:11.991Z",
  "ok": true,
  "scanned": 43,
  "of": 44,
@@ -9,6 +9,42 @@
   "POPCAT": "not on Binance spot"
  },
  "alerts": [
+  {
+   "at": "2027-01-01T17:44:11.991Z",
+   "focus": true,
+   "key": "ETH|touch-up|2027-01-01",
+   "coin": "ETH",
+   "type": "touch-up",
+   "text": "ETH pushed above the bull trigger 1,625.73 today (high 1,629.60) and is back below it (now 1,622.32); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2027-01-01T17:44:11.991Z",
+   "focus": true,
+   "key": "PEPE|touch-down|2027-01-01",
+   "coin": "PEPE",
+   "type": "touch-down",
+   "text": "PEPE dipped below the bear trigger 0.000003670 today (low 0.000003610) and is back above it (now 0.000003720); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2027-01-01T17:44:11.991Z",
+   "focus": false,
+   "key": "LDO|touch-up|2027-01-01",
+   "coin": "LDO",
+   "type": "touch-up",
+   "text": "LDO pushed above the bull trigger 0.2280 today (high 0.2321) and is back below it (now 0.2279); it needs a daily close to count",
+   "strong": false
+  },
+  {
+   "at": "2027-01-01T17:44:11.991Z",
+   "focus": false,
+   "key": "PUMP|touch-up|2027-01-01",
+   "coin": "PUMP",
+   "type": "touch-up",
+   "text": "PUMP pushed above the bull trigger 0.003886 today (high 0.003972) and is back below it (now 0.003860); it needs a daily close to count",
+   "strong": false
+  },
   {
    "at": "2027-01-01T09:43:16.089Z",
    "focus": false,
@@ -2672,47 +2708,9 @@
    "type": "close-up",
    "text": "DOGE closed 2026-12-19 at 0.05015, above the bull trigger 0.04918",
    "strong": true
-  },
-  {
-   "at": "2026-12-20T00:00:31.220Z",
-   "focus": false,
-   "key": "DOGE|struct-up|2026-12-19",
-   "coin": "DOGE",
-   "type": "struct-up",
-   "text": "DOGE daily CHoCH up: closed 2026-12-19 at 0.05015 above the swing at 0.04918",
-   "strong": true
-  },
-  {
-   "at": "2026-12-20T00:00:31.220Z",
-   "focus": false,
-   "key": "KERNEL|close-up|2026-12-19",
-   "coin": "KERNEL",
-   "type": "close-up",
-   "text": "KERNEL closed 2026-12-19 at 0.04690, above the bull trigger 0.04540",
-   "strong": true
-  },
-  {
-   "at": "2026-12-20T00:00:31.220Z",
-   "focus": false,
-   "key": "SUI|close-up|2026-12-19",
-   "coin": "SUI",
-   "type": "close-up",
-   "text": "SUI closed 2026-12-19 at 0.6104, above the bull trigger 0.5918",
-   "strong": true
-  },
-  {
-   "at": "2026-12-20T00:00:31.220Z",
-   "focus": false,
-   "key": "SUI|struct-up|2026-12-19",
-   "coin": "SUI",
-   "type": "struct-up",
-   "text": "SUI daily CHoCH up: closed 2026-12-19 at 0.6104 above the swing at 0.5918",
-   "strong": true
   }
  ],
  "fired": {
-  "CGPT|touch-up|2026-12-18": 1797605940710,
-  "VIRTUAL|touch-up|2026-12-18": 1797605940710,
   "ETH|touch-up|2026-12-18": 1797623112676,
   "ENA|touch-up|2026-12-18": 1797635208989,
   "ZRO|touch-up|2026-12-18": 1797635208989,
@@ -3088,7 +3086,11 @@
   "PUMP|close-up|2026-12-31": 1798763372536,
   "PUMP|brk-up|2026-12-31": 1798763372536,
   "KAITO|touch-down|2027-01-01": 1798785153737,
-  "TIA|touch-up|2027-01-01": 1798796596089
+  "TIA|touch-up|2027-01-01": 1798796596089,
+  "ETH|touch-up|2027-01-01": 1798825451991,
+  "PEPE|touch-down|2027-01-01": 1798825451991,
+  "LDO|touch-up|2027-01-01": 1798825451991,
+  "PUMP|touch-up|2027-01-01": 1798825451991
  },
- "lastSuccess": "2027-01-01T09:43:16.089Z"
+ "lastSuccess": "2027-01-01T17:44:11.991Z"
 }
