@@ -3,3 +3,8 @@
 {"id":"FF|vr|1798767000000|-1","t":1798767000000,"close":1798767900000,"seen":1798771802055,"coin":"FF","dir":-1,"gain":0.0548,"hour":0.0548,"burst":0.0548,"kind":"run","peak":2.71,"btc":"up"}
 {"id":"HOME|vr|1798770600000|1","t":1798770600000,"close":1798771500000,"seen":1798771802055,"coin":"HOME","dir":1,"gain":0.111,"hour":0.111,"burst":0.111,"kind":"run","peak":2.87,"btc":"up"}
 {"id":"BANANA|vr|1798770600000|1","t":1798770600000,"close":1798771500000,"seen":1798771802055,"coin":"BANANA","dir":1,"gain":0.1199,"hour":0.0531,"burst":0.1199,"kind":"run","peak":3.05,"btc":"up"}
+{"id":"NIGHT|vr|1798781400000|1","t":1798781400000,"close":1798782300000,"seen":1798802529547,"coin":"NIGHT","dir":1,"gain":0.0565,"hour":0.0565,"burst":0.0565,"kind":"run","peak":2.57,"btc":"up","backfill":true}
+{"id":"BICO|vr|1798784100000|1","t":1798784100000,"close":1798785000000,"seen":1798802529547,"coin":"BICO","dir":1,"gain":0.174,"hour":0.168,"burst":0.174,"kind":"run","peak":10.86,"btc":"up","backfill":true}
+{"id":"SPELL|vr|1798784100000|1","t":1798784100000,"close":1798785000000,"seen":1798802529547,"coin":"SPELL","dir":1,"gain":0.1543,"hour":0.1434,"burst":0.1543,"kind":"run","peak":3.33,"btc":"up","backfill":true}
+{"id":"BICO|vr|1798795800000|1","t":1798795800000,"close":1798796700000,"seen":1798802529547,"coin":"BICO","dir":1,"gain":0.1039,"hour":0.1039,"burst":0.1039,"kind":"run","peak":3.58,"btc":"up"}
+{"id":"1000CAT|vr|1798798500000|-1","t":1798798500000,"close":1798799400000,"seen":1798802529547,"coin":"1000CAT","dir":-1,"gain":0.0562,"hour":0.0533,"burst":0.0562,"kind":"run","peak":12.63,"btc":"up"}

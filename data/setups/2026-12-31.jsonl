@@ -272,3 +272,9 @@
 {"id":"ILV|ping-result|1798755300000","coin":"ILV","wl":true,"type":"ping-result","t":1798755300000,"of":"ILV|ping|1798755300000","spikeAt":null,"maxUp":0.0036,"seen":1798771802055}
 {"id":"WIN|retest-fail|1798755300000","coin":"WIN","type":"retest-fail","t":1798755300000,"of":"WIN|breakout|1798754400000","lv":0.0000835,"seen":1798771802055}
 {"id":"CHIP|exit|1798759800000","coin":"CHIP","type":"exit","t":1798759800000,"of":"CHIP|entry|1798753500000","why":"stop","px":0.02193732943503528,"r":-1,"r2":-1,"plain":true,"paper":false,"seen":1798771802055}
+{"id":"HEMI|warn-simple|1798677900000","coin":"HEMI","type":"warn-simple","t":1798677900000,"lv":0.00222,"dist":0.934,"seen":1798802529547}
+{"id":"NEIRO|breakout-result|1798697700000","coin":"NEIRO","wl":true,"type":"breakout-result","t":1798697700000,"of":"NEIRO|breakout|1798697700000","spike":false,"spikeAt":null,"retest":"failed","seen":1798802529547}
+{"id":"CGPT|breakout-result|1798698600000","coin":"CGPT","wl":true,"type":"breakout-result","t":1798698600000,"of":"CGPT|breakout|1798698600000","spike":false,"spikeAt":null,"retest":"retest","seen":1798802529547}
+{"id":"NEWT|breakout-result|1798700400000","coin":"NEWT","wl":true,"type":"breakout-result","t":1798700400000,"of":"NEWT|breakout|1798700400000","spike":false,"spikeAt":null,"retest":"retest","seen":1798802529547}
+{"id":"HYPE|breakout-result|1798715700000","coin":"HYPE","type":"breakout-result","t":1798715700000,"of":"HYPE|breakout|1798715700000","spike":false,"spikeAt":null,"retest":"retest","seen":1798802529547}
+{"id":"CHIP|breakout-result|1798752600000","coin":"CHIP","type":"breakout-result","t":1798752600000,"of":"CHIP|breakout|1798752600000","spike":true,"spikeAt":1798785000000,"retest":"retest","seen":1798802529547}
