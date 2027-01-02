@@ -279,3 +279,9 @@
 {"id":"HYPE|breakout-result|1798715700000","coin":"HYPE","type":"breakout-result","t":1798715700000,"of":"HYPE|breakout|1798715700000","spike":false,"spikeAt":null,"retest":"retest","seen":1798802529547}
 {"id":"CHIP|breakout-result|1798752600000","coin":"CHIP","type":"breakout-result","t":1798752600000,"of":"CHIP|breakout|1798752600000","spike":true,"spikeAt":1798785000000,"retest":"retest","seen":1798802529547}
 {"id":"NEAR|breakout-result|1798722000000","coin":"NEAR","type":"breakout-result","t":1798722000000,"of":"NEAR|breakout|1798722000000","spike":false,"spikeAt":null,"retest":"failed","seen":1798829778908}
+{"id":"TRX|warn-full|1798681500000","coin":"TRX","type":"warn-full","t":1798681500000,"lv":0.2877,"dist":0.784,"seen":1798850874608}
+{"id":"REZ|warn-simple|1798697700000","coin":"REZ","type":"warn-simple","t":1798697700000,"lv":0.002487,"dist":0.831,"seen":1798850874608}
+{"id":"REZ|breakout|1798721100000","coin":"REZ","type":"breakout","t":1798721100000,"lv":0.002487,"close":0.002492,"vm":7.53,"tb":0.543,"atr4":0.00006638432366236016,"simpleAt":1798697700000,"fullAt":null,"seen":1798850874608}
+{"id":"REZ|breakout-result|1798721100000","coin":"REZ","type":"breakout-result","t":1798721100000,"of":"REZ|breakout|1798721100000","spike":true,"spikeAt":1798773300000,"retest":"failed","seen":1798850874608}
+{"id":"REZ|retest-fail|1798722000000","coin":"REZ","type":"retest-fail","t":1798722000000,"of":"REZ|breakout|1798721100000","lv":0.002487,"seen":1798850874608}
+{"id":"WIN|breakout-result|1798754400000","coin":"WIN","type":"breakout-result","t":1798754400000,"of":"WIN|breakout|1798754400000","spike":false,"spikeAt":null,"retest":"failed","seen":1798850874608}

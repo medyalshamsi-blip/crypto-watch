@@ -95,3 +95,27 @@
 {"id":"TUT|warn-simple|1798823700000","coin":"TUT","type":"warn-simple","t":1798823700000,"lv":0.01123,"dist":0.795,"seen":1798829778908}
 {"id":"TURBO|exit|1798824600000","coin":"TURBO","type":"exit","t":1798824600000,"of":"TURBO|entry|1798822800000","why":"stop","px":0.0006184218648147245,"r":-1,"r2":-1,"plain":true,"paper":true,"seen":1798829778908}
 {"id":"PENGU|warn-simple|1798824600000","coin":"PENGU","type":"warn-simple","t":1798824600000,"lv":0.003885,"dist":0.823,"seen":1798829778908}
+{"id":"REZ|warn-simple|1798770600000","coin":"REZ","type":"warn-simple","t":1798770600000,"lv":0.002532,"dist":0.69,"seen":1798850874608}
+{"id":"REZ|breakout|1798773300000","coin":"REZ","type":"breakout","t":1798773300000,"lv":0.002532,"close":0.002545,"vm":7.1,"tb":0.695,"atr4":0.00007103803173695525,"simpleAt":1798770600000,"fullAt":null,"seen":1798850874608}
+{"id":"REZ|retest-fail|1798774200000","coin":"REZ","type":"retest-fail","t":1798774200000,"of":"REZ|breakout|1798773300000","lv":0.002532,"seen":1798850874608}
+{"id":"ZEC|ping-result|1798823700000","coin":"ZEC","wl":true,"type":"ping-result","t":1798823700000,"of":"ZEC|ping|1798823700000","spikeAt":null,"maxUp":0.0053,"seen":1798850874608}
+{"id":"ONDO|ping-result|1798823700000","coin":"ONDO","wl":true,"type":"ping-result","t":1798823700000,"of":"ONDO|ping|1798823700000","spikeAt":null,"maxUp":0.0057,"seen":1798850874608}
+{"id":"REZ|warn-simple|1798823700000","coin":"REZ","type":"warn-simple","t":1798823700000,"lv":0.0026,"dist":0.962,"seen":1798850874608}
+{"id":"1000CHEEMS|warn-simple|1798830000000","coin":"1000CHEEMS","type":"warn-simple","t":1798830000000,"lv":0.00028,"dist":0.86,"seen":1798850874608}
+{"id":"QNT|warn-simple|1798830900000","coin":"QNT","type":"warn-simple","t":1798830900000,"lv":126.02,"dist":0.434,"seen":1798850874608}
+{"id":"QNT|warn-full|1798830900000","coin":"QNT","type":"warn-full","t":1798830900000,"lv":126.02,"dist":0.434,"seen":1798850874608}
+{"id":"QNT|breakout|1798831800000","coin":"QNT","type":"breakout","t":1798831800000,"lv":126.02,"close":126.69,"vm":3.85,"tb":0.558,"atr4":2.6472947657400003,"simpleAt":1798830900000,"fullAt":1798830900000,"seen":1798850874608}
+{"id":"QNT|breakout-result|1798831800000","coin":"QNT","type":"breakout-result","t":1798831800000,"of":"QNT|breakout|1798831800000","spike":true,"spikeAt":1798832700000,"retest":"retest","seen":1798850874608}
+{"id":"AIXBT|ping|1798832700000","coin":"AIXBT","wl":true,"type":"ping","t":1798832700000,"price":0.01097,"r":0.0148,"vm":19.83,"buy":0.674,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1798850874608}
+{"id":"AIXBT|ping-result|1798832700000","coin":"AIXBT","wl":true,"type":"ping-result","t":1798832700000,"of":"AIXBT|ping|1798832700000","spikeAt":null,"maxUp":0,"seen":1798850874608}
+{"id":"QNT|retest-skip|1798832700000","coin":"QNT","type":"retest-skip","t":1798832700000,"of":"QNT|breakout|1798831800000","why":"R:R 1.5 to the 4H swing high","seen":1798850874608}
+{"id":"1000CHEEMS|breakout|1798835400000","coin":"1000CHEEMS","type":"breakout","t":1798835400000,"lv":0.00028,"close":0.000281,"vm":1.24,"tb":0.508,"atr4":0.00000912983004573718,"simpleAt":1798830000000,"fullAt":null,"seen":1798850874608}
+{"id":"1000CHEEMS|breakout-result|1798835400000","coin":"1000CHEEMS","type":"breakout-result","t":1798835400000,"of":"1000CHEEMS|breakout|1798835400000","spike":true,"spikeAt":1798838100000,"retest":"retest","seen":1798850874608}
+{"id":"1000CHEEMS|retest-skip|1798836300000","coin":"1000CHEEMS","type":"retest-skip","t":1798836300000,"of":"1000CHEEMS|breakout|1798835400000","why":"R:R 0.1 to the 4H swing high","seen":1798850874608}
+{"id":"JASMY|ping|1798837200000","coin":"JASMY","wl":true,"type":"ping","t":1798837200000,"price":0.00264,"r":0.0115,"vm":3.45,"buy":0.988,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798850874608}
+{"id":"JASMY|ping-result|1798837200000","coin":"JASMY","wl":true,"type":"ping-result","t":1798837200000,"of":"JASMY|ping|1798837200000","spikeAt":null,"maxUp":0,"seen":1798850874608}
+{"id":"LAYER|breakout|1798838100000","coin":"LAYER","type":"breakout","t":1798838100000,"lv":0.0378,"close":0.0388,"vm":292.4,"tb":0.452,"atr4":0.0007772693174050006,"simpleAt":null,"fullAt":null,"seen":1798850874608}
+{"id":"LAYER|breakout-result|1798838100000","coin":"LAYER","type":"breakout-result","t":1798838100000,"of":"LAYER|breakout|1798838100000","spike":true,"spikeAt":1798839000000,"retest":"failed","seen":1798850874608}
+{"id":"LAYER|retest-fail|1798839000000","coin":"LAYER","type":"retest-fail","t":1798839000000,"of":"LAYER|breakout|1798838100000","lv":0.0378,"seen":1798850874608}
+{"id":"SAHARA|ping|1798844400000","coin":"SAHARA","wl":true,"type":"ping","t":1798844400000,"price":0.00377,"r":0.008,"vm":2.27,"buy":0.638,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1798850874608}
+{"id":"INIT|ping|1798846200000","coin":"INIT","wl":true,"type":"ping","t":1798846200000,"price":0.19761,"r":0.0122,"vm":2.48,"buy":0.768,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1798850874608}
