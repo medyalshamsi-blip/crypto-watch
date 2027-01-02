@@ -121,3 +121,7 @@
 {"id":"INIT|ping|1798846200000","coin":"INIT","wl":true,"type":"ping","t":1798846200000,"price":0.19761,"r":0.0122,"vm":2.48,"buy":0.768,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1798850874608}
 {"id":"SAHARA|ping-result|1798844400000","coin":"SAHARA","wl":true,"type":"ping-result","t":1798844400000,"of":"SAHARA|ping|1798844400000","spikeAt":null,"maxUp":0,"seen":1798876198322}
 {"id":"INIT|ping-result|1798846200000","coin":"INIT","wl":true,"type":"ping-result","t":1798846200000,"of":"INIT|ping|1798846200000","spikeAt":null,"maxUp":0.0028,"seen":1798876198322}
+{"id":"TRX|breakout-result|1798795800000","coin":"TRX","type":"breakout-result","t":1798795800000,"of":"TRX|breakout|1798795800000","spike":false,"spikeAt":null,"retest":"failed","seen":1798903655331}
+{"id":"NEAR|breakout-result|1798806600000","coin":"NEAR","type":"breakout-result","t":1798806600000,"of":"NEAR|breakout|1798806600000","spike":false,"spikeAt":null,"retest":"failed","seen":1798903655331}
+{"id":"PUMP|breakout-result|1798810200000","coin":"PUMP","wl":true,"type":"breakout-result","t":1798810200000,"of":"PUMP|breakout|1798810200000","spike":false,"spikeAt":null,"retest":"failed","seen":1798903655331}
+{"id":"LINEA|breakout-result|1798811100000","coin":"LINEA","type":"breakout-result","t":1798811100000,"of":"LINEA|breakout|1798811100000","spike":false,"spikeAt":null,"retest":"failed","seen":1798903655331}

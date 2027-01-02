@@ -10,3 +10,17 @@
 {"id":"AVNT|breakout|1798872300000","coin":"AVNT","type":"breakout","t":1798872300000,"lv":0.0553,"close":0.0566,"vm":2.11,"tb":0.426,"atr4":0.0025558260920837635,"simpleAt":null,"fullAt":null,"seen":1798876198322}
 {"id":"AVNT|breakout-result|1798872300000","coin":"AVNT","type":"breakout-result","t":1798872300000,"of":"AVNT|breakout|1798872300000","spike":true,"spikeAt":1798873200000,"retest":"retest","seen":1798876198322}
 {"id":"AVNT|entry|1798873200000","coin":"AVNT","type":"entry","t":1798873200000,"of":"AVNT|breakout|1798872300000","entry":0.0596,"stop":0.05415481665078461,"target":0.07102757250714387,"rr":null,"costR":0.03,"full":false,"plain":true,"paper":true,"btc":"down","seen":1798876198322}
+{"id":"AVNT|exit|1798876800000","coin":"AVNT","type":"exit","t":1798876800000,"of":"AVNT|entry|1798873200000","why":"stop","px":0.05415481665078461,"r":-1,"r2":-1,"plain":true,"paper":true,"seen":1798903655331}
+{"id":"INIT|ping|1798877700000","coin":"INIT","wl":true,"type":"ping","t":1798877700000,"price":0.21012,"r":0.0166,"vm":2.35,"buy":0.692,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798903655331}
+{"id":"INIT|ping-result|1798877700000","coin":"INIT","wl":true,"type":"ping-result","t":1798877700000,"of":"INIT|ping|1798877700000","spikeAt":null,"maxUp":0.2604,"seen":1798903655331}
+{"id":"KERNEL|ping|1798879500000","coin":"KERNEL","wl":true,"type":"ping","t":1798879500000,"price":0.0387,"r":0.0265,"vm":37.11,"buy":0.626,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1798903655331}
+{"id":"KERNEL|ping-result|1798879500000","coin":"KERNEL","wl":true,"type":"ping-result","t":1798879500000,"of":"KERNEL|ping|1798879500000","spikeAt":null,"maxUp":0.0181,"seen":1798903655331}
+{"id":"ZEC|ping|1798881300000","coin":"ZEC","wl":true,"type":"ping","t":1798881300000,"price":909.1,"r":0.0164,"vm":2.12,"buy":0.5,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1798903655331}
+{"id":"ZEC|ping-result|1798881300000","coin":"ZEC","wl":true,"type":"ping-result","t":1798881300000,"of":"ZEC|ping|1798881300000","spikeAt":null,"maxUp":0.0077,"seen":1798903655331}
+{"id":"KERNEL|ping|1798883100000","coin":"KERNEL","wl":true,"type":"ping","t":1798883100000,"price":0.0389,"r":0.0237,"vm":7.42,"buy":0.88,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798903655331}
+{"id":"KERNEL|ping-result|1798883100000","coin":"KERNEL","wl":true,"type":"ping-result","t":1798883100000,"of":"KERNEL|ping|1798883100000","spikeAt":null,"maxUp":0.0231,"seen":1798903655331}
+{"id":"INIT|ping|1798884900000","coin":"INIT","wl":true,"type":"ping","t":1798884900000,"price":0.25849,"r":0.0967,"vm":3.06,"buy":0.726,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798903655331}
+{"id":"INIT|ping-result|1798884900000","coin":"INIT","wl":true,"type":"ping-result","t":1798884900000,"of":"INIT|ping|1798884900000","spikeAt":null,"maxUp":0.0445,"seen":1798903655331}
+{"id":"NOT|ping|1798896600000","coin":"NOT","wl":true,"type":"ping","t":1798896600000,"price":0.000264,"r":0.0076,"vm":3.79,"buy":0.258,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1798903655331}
+{"id":"ZRO|ping|1798897500000","coin":"ZRO","wl":true,"type":"ping","t":1798897500000,"price":0.535,"r":0.021,"vm":9.92,"buy":0.639,"aboveVwap":true,"above16":true,"confirmed":true,"seen":1798903655331}
+{"id":"NOM|warn-simple|1798898400000","coin":"NOM","type":"warn-simple","t":1798898400000,"lv":0.001002,"dist":0.593,"seen":1798903655331}

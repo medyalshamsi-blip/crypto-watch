@@ -5,3 +5,11 @@
 {"id":"ZAMA|vr|1798864200000|-1","t":1798864200000,"close":1798865100000,"seen":1798876198322,"coin":"ZAMA","dir":-1,"gain":0.0635,"hour":0.0635,"burst":0.0635,"kind":"run","peak":8.98,"btc":"down","backfill":true}
 {"id":"AVNT|vr|1798871400000|1","t":1798871400000,"close":1798872300000,"seen":1798876198322,"coin":"AVNT","dir":1,"gain":0.1598,"hour":0.1598,"burst":0.1598,"kind":"run","peak":4.42,"btc":"down"}
 {"id":"SPK|vr|1798872300000|-1","t":1798872300000,"close":1798873200000,"seen":1798876198322,"coin":"SPK","dir":-1,"gain":0.0636,"hour":0.0636,"burst":0.0602,"kind":"run","peak":3.56,"btc":"down"}
+{"id":"BICO|vr|1798876800000|1","t":1798876800000,"close":1798877700000,"seen":1798903655331,"coin":"BICO","dir":1,"gain":0.1408,"hour":0.1408,"burst":0.1408,"kind":"one","peak":8.42,"btc":"down","backfill":true}
+{"id":"ENJ|vr|1798877700000|1","t":1798877700000,"close":1798878600000,"seen":1798903655331,"coin":"ENJ","dir":1,"gain":0.0691,"hour":0.0691,"burst":0.0691,"kind":"run","peak":6.2,"btc":"down","backfill":true}
+{"id":"BANANA|vr|1798878600000|1","t":1798878600000,"close":1798879500000,"seen":1798903655331,"coin":"BANANA","dir":1,"gain":0.1156,"hour":0.1156,"burst":0.1156,"kind":"run","peak":6.43,"btc":"down","backfill":true}
+{"id":"ENJ|vr|1798878600000|1","t":1798878600000,"close":1798879500000,"seen":1798903655331,"coin":"ENJ","dir":1,"gain":0.0691,"hour":0.0691,"burst":0.0691,"kind":"run","peak":17.34,"btc":"down","backfill":true}
+{"id":"INIT|vr|1798882200000|-1","t":1798882200000,"close":1798883100000,"seen":1798903655331,"coin":"INIT","wl":true,"dir":-1,"gain":0.0702,"hour":0.0702,"burst":0.0702,"kind":"run","peak":5.47,"btc":"down","backfill":true}
+{"id":"AUDIO|vr|1798893000000|1","t":1798893000000,"close":1798893900000,"seen":1798903655331,"coin":"AUDIO","dir":1,"gain":0.0914,"hour":0.0914,"burst":0.0914,"kind":"run","peak":4.92,"btc":"down"}
+{"id":"NOM|vr|1798900200000|-1","t":1798900200000,"close":1798901100000,"seen":1798903655331,"coin":"NOM","dir":-1,"gain":0.079,"hour":0.079,"burst":0.079,"kind":"run","peak":5.03,"btc":"down"}
+{"id":"BANANA|vr|1798901100000|1","t":1798901100000,"close":1798902000000,"seen":1798903655331,"coin":"BANANA","dir":1,"gain":0.0857,"hour":0.0857,"burst":0.0829,"kind":"run","peak":3.76,"btc":"down"}
