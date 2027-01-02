@@ -1,0 +1,12 @@
+{"id":"INIT|ping|1798852500000","coin":"INIT","wl":true,"type":"ping","t":1798852500000,"price":0.19496,"r":0.0304,"vm":5.96,"buy":0.906,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798876198322}
+{"id":"INIT|ping-result|1798852500000","coin":"INIT","wl":true,"type":"ping-result","t":1798852500000,"of":"INIT|ping|1798852500000","spikeAt":1798855200000,"maxUp":0.0505,"seen":1798876198322}
+{"id":"ILV|ping|1798853400000","coin":"ILV","wl":true,"type":"ping","t":1798853400000,"price":1.85,"r":0.0076,"vm":2.5,"buy":0.737,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798876198322}
+{"id":"ILV|ping-result|1798853400000","coin":"ILV","wl":true,"type":"ping-result","t":1798853400000,"of":"ILV|ping|1798853400000","spikeAt":null,"maxUp":-0.0022,"seen":1798876198322}
+{"id":"INIT|spike5|1798855200000","coin":"INIT","wl":true,"type":"spike5","t":1798855200000,"gain":0.0518,"seen":1798876198322}
+{"id":"FTT|ping|1798856100000","coin":"FTT","wl":true,"type":"ping","t":1798856100000,"price":0.1321,"r":0.013,"vm":5.6,"buy":0.921,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798876198322}
+{"id":"FTT|ping-result|1798856100000","coin":"FTT","wl":true,"type":"ping-result","t":1798856100000,"of":"FTT|ping|1798856100000","spikeAt":null,"maxUp":0.0053,"seen":1798876198322}
+{"id":"FTT|ping|1798862400000","coin":"FTT","wl":true,"type":"ping","t":1798862400000,"price":0.1323,"r":0.0161,"vm":2.89,"buy":0.947,"aboveVwap":true,"above16":false,"confirmed":false,"seen":1798876198322}
+{"id":"FTT|ping-result|1798862400000","coin":"FTT","wl":true,"type":"ping-result","t":1798862400000,"of":"FTT|ping|1798862400000","spikeAt":null,"maxUp":0,"seen":1798876198322}
+{"id":"AVNT|breakout|1798872300000","coin":"AVNT","type":"breakout","t":1798872300000,"lv":0.0553,"close":0.0566,"vm":2.11,"tb":0.426,"atr4":0.0025558260920837635,"simpleAt":null,"fullAt":null,"seen":1798876198322}
+{"id":"AVNT|breakout-result|1798872300000","coin":"AVNT","type":"breakout-result","t":1798872300000,"of":"AVNT|breakout|1798872300000","spike":true,"spikeAt":1798873200000,"retest":"retest","seen":1798876198322}
+{"id":"AVNT|entry|1798873200000","coin":"AVNT","type":"entry","t":1798873200000,"of":"AVNT|breakout|1798872300000","entry":0.0596,"stop":0.05415481665078461,"target":0.07102757250714387,"rr":null,"costR":0.03,"full":false,"plain":true,"paper":true,"btc":"down","seen":1798876198322}

@@ -1,1 +1,7 @@
 {"id":"CVC|vr|1798849800000|1","t":1798849800000,"close":1798850700000,"seen":1798850874608,"coin":"CVC","dir":1,"gain":0.0642,"hour":0.0642,"burst":0.0642,"kind":"run","peak":3.34,"btc":"down"}
+{"id":"TURBO|vr|1798856100000|-1","t":1798856100000,"close":1798857000000,"seen":1798876198322,"coin":"TURBO","dir":-1,"gain":0.0799,"hour":0.0515,"burst":0.0799,"kind":"run","peak":4.63,"btc":"down","backfill":true}
+{"id":"AVNT|vr|1798861500000|1","t":1798861500000,"close":1798862400000,"seen":1798876198322,"coin":"AVNT","dir":1,"gain":0.0731,"hour":0.0515,"burst":0.0731,"kind":"run","peak":10.99,"btc":"down","backfill":true}
+{"id":"ZAMA|vr|1798863300000|-1","t":1798863300000,"close":1798864200000,"seen":1798876198322,"coin":"ZAMA","dir":-1,"gain":0.0788,"hour":0.0676,"burst":0.0788,"kind":"run","peak":3.13,"btc":"down","backfill":true}
+{"id":"ZAMA|vr|1798864200000|-1","t":1798864200000,"close":1798865100000,"seen":1798876198322,"coin":"ZAMA","dir":-1,"gain":0.0635,"hour":0.0635,"burst":0.0635,"kind":"run","peak":8.98,"btc":"down","backfill":true}
+{"id":"AVNT|vr|1798871400000|1","t":1798871400000,"close":1798872300000,"seen":1798876198322,"coin":"AVNT","dir":1,"gain":0.1598,"hour":0.1598,"burst":0.1598,"kind":"run","peak":4.42,"btc":"down"}
+{"id":"SPK|vr|1798872300000|-1","t":1798872300000,"close":1798873200000,"seen":1798876198322,"coin":"SPK","dir":-1,"gain":0.0636,"hour":0.0636,"burst":0.0602,"kind":"run","peak":3.56,"btc":"down"}

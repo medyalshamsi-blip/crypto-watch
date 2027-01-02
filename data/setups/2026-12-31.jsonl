@@ -285,3 +285,4 @@
 {"id":"REZ|breakout-result|1798721100000","coin":"REZ","type":"breakout-result","t":1798721100000,"of":"REZ|breakout|1798721100000","spike":true,"spikeAt":1798773300000,"retest":"failed","seen":1798850874608}
 {"id":"REZ|retest-fail|1798722000000","coin":"REZ","type":"retest-fail","t":1798722000000,"of":"REZ|breakout|1798721100000","lv":0.002487,"seen":1798850874608}
 {"id":"WIN|breakout-result|1798754400000","coin":"WIN","type":"breakout-result","t":1798754400000,"of":"WIN|breakout|1798754400000","spike":false,"spikeAt":null,"retest":"failed","seen":1798850874608}
+{"id":"BOME|warn-simple|1798678800000","coin":"BOME","type":"warn-simple","t":1798678800000,"lv":0.000468,"dist":0.8,"seen":1798876198322}

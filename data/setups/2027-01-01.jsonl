@@ -119,3 +119,5 @@
 {"id":"LAYER|retest-fail|1798839000000","coin":"LAYER","type":"retest-fail","t":1798839000000,"of":"LAYER|breakout|1798838100000","lv":0.0378,"seen":1798850874608}
 {"id":"SAHARA|ping|1798844400000","coin":"SAHARA","wl":true,"type":"ping","t":1798844400000,"price":0.00377,"r":0.008,"vm":2.27,"buy":0.638,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1798850874608}
 {"id":"INIT|ping|1798846200000","coin":"INIT","wl":true,"type":"ping","t":1798846200000,"price":0.19761,"r":0.0122,"vm":2.48,"buy":0.768,"aboveVwap":false,"above16":false,"confirmed":false,"seen":1798850874608}
+{"id":"SAHARA|ping-result|1798844400000","coin":"SAHARA","wl":true,"type":"ping-result","t":1798844400000,"of":"SAHARA|ping|1798844400000","spikeAt":null,"maxUp":0,"seen":1798876198322}
+{"id":"INIT|ping-result|1798846200000","coin":"INIT","wl":true,"type":"ping-result","t":1798846200000,"of":"INIT|ping|1798846200000","spikeAt":null,"maxUp":0.0028,"seen":1798876198322}

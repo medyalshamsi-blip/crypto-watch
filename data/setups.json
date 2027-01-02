@@ -1,9 +1,9 @@
 {
  "about": "Written by engine/setups-log.js on GitHub Actions every hour: breakout-and-retest setups replayed on closed Binance 15m candles. Read by the dashboard and the Claude alarm relay. Paper trades only. Not financial advice.",
- "updated": "2027-01-02T00:47:54.608Z",
+ "updated": "2027-01-02T07:49:58.322Z",
  "liveSince": "2026-11-27T00:39:22.377Z",
  "source": "data-api.binance.vision",
- "coins": 136,
+ "coins": 134,
  "failed": {},
  "rules": {
   "swing": 2,
@@ -38,100 +38,98 @@
    "status": "skipped",
    "wl": true,
    "ceiling": 0.259,
-   "price": 0.2323
+   "price": 0.2324
   },
   "PUMP": {
    "status": "failed",
    "wl": true,
    "ceiling": 0.003886,
-   "price": 0.003488
+   "price": 0.003492
   },
   "NEAR": {
    "status": "failed",
    "ceiling": 2.701,
-   "price": 2.532
+   "price": 2.456
   },
   "HYPE": {
    "status": "failed",
    "ceiling": 71.88,
-   "price": 68.95
+   "price": 68.01
   },
   "TRX": {
    "status": "failed",
    "ceiling": 0.2877,
-   "price": 0.2847
+   "price": 0.2826
   },
   "QNT": {
    "status": "skipped",
    "ceiling": 126.02,
-   "price": 119.31
+   "price": 114.89
   },
   "TURBO": {
    "status": "done",
    "ceiling": 0.000635,
-   "price": 0.000568
+   "price": 0.000524
   },
   "HEMI": {
    "status": "failed",
    "ceiling": 0.00222,
-   "price": 0.00215
+   "price": 0.00213
+  },
+  "AVNT": {
+   "status": "entry",
+   "ceiling": 0.0553,
+   "price": 0.0548,
+   "entry": 0.0596,
+   "stop": 0.05415481665078461,
+   "target": 0.07102757250714387
   },
   "TLM": {
    "status": "done",
    "ceiling": 0.000852,
-   "price": 0.000744
-  },
-  "SPELL": {
-   "status": "failed",
-   "ceiling": 0.0000572,
-   "price": 0.0000477
-  },
-  "LINEA": {
-   "status": "failed",
-   "ceiling": 0.001882,
-   "price": 0.001701
-  },
-  "1000CAT": {
-   "status": "failed",
-   "ceiling": 0.001269,
-   "price": 0.001113
-  },
-  "LAYER": {
-   "status": "failed",
-   "ceiling": 0.0378,
-   "price": 0.0335
+   "price": 0.000746
   },
   "CVC": {
    "status": "skipped",
    "ceiling": 0.01072,
-   "price": 0.01044
+   "price": 0.00909
+  },
+  "LAYER": {
+   "status": "failed",
+   "ceiling": 0.0378,
+   "price": 0.0325
+  },
+  "LINEA": {
+   "status": "failed",
+   "ceiling": 0.001882,
+   "price": 0.001694
   },
   "1000CHEEMS": {
    "status": "skipped",
    "ceiling": 0.00028,
-   "price": 0.000276
+   "price": 0.000255
   },
-  "REZ": {
+  "1000CAT": {
    "status": "failed",
-   "ceiling": 0.002532,
-   "price": 0.002319
+   "ceiling": 0.001269,
+   "price": 0.001109
   }
  },
  "live": {
   "since": "2026-11-27T00:39:22.377Z",
-  "spikes": 396,
-  "breakouts": 554,
+  "spikes": 397,
+  "breakouts": 555,
   "scanner": {
    "simple": {
-    "alerts": 770,
-    "ledToSpike": 0.299,
-    "spikesWarned": 0.588,
+    "alerts": 771,
+    "ledToSpike": 0.298,
+    "spikesWarned": 0.587,
     "medianLeadH": 2.5
    },
    "full": {
     "alerts": 56,
     "ledToSpike": 0.393,
-    "spikesWarned": 0.051,
+    "spikesWarned": 0.05,
     "medianLeadH": 3.5
    }
   },
@@ -1848,18 +1846,18 @@
   "notes": {
    "failedRetests": 252,
    "skippedRetests": 117,
-   "openOrPending": 0
+   "openOrPending": 1
   }
  },
  "withBackfill": {
   "since": "1970-01-01T00:00:00.000Z",
-  "spikes": 445,
-  "breakouts": 628,
+  "spikes": 446,
+  "breakouts": 629,
   "scanner": {
    "simple": {
-    "alerts": 907,
+    "alerts": 908,
     "ledToSpike": 0.29,
-    "spikesWarned": 0.596,
+    "spikesWarned": 0.594,
     "medianLeadH": 2.5
    },
    "full": {
@@ -3662,242 +3660,60 @@
   "notes": {
    "failedRetests": 297,
    "skippedRetests": 122,
-   "openOrPending": 0
+   "openOrPending": 1
   }
  },
  "latest": [
   {
-   "id": "LAYER|retest-fail|1798839000000",
-   "coin": "LAYER",
-   "type": "retest-fail",
-   "t": 1798839000000,
-   "of": "LAYER|breakout|1798838100000",
-   "lv": 0.0378,
-   "seen": 1798850874608
+   "id": "AVNT|entry|1798873200000",
+   "coin": "AVNT",
+   "type": "entry",
+   "t": 1798873200000,
+   "of": "AVNT|breakout|1798872300000",
+   "entry": 0.0596,
+   "stop": 0.05415481665078461,
+   "target": 0.07102757250714387,
+   "rr": null,
+   "costR": 0.03,
+   "full": false,
+   "plain": true,
+   "paper": true,
+   "btc": "down",
+   "seen": 1798876198322
   },
   {
-   "id": "LAYER|breakout|1798838100000",
-   "coin": "LAYER",
+   "id": "AVNT|breakout|1798872300000",
+   "coin": "AVNT",
    "type": "breakout",
-   "t": 1798838100000,
-   "lv": 0.0378,
-   "close": 0.0388,
-   "vm": 292.4,
-   "tb": 0.452,
-   "atr4": 0.0007772693174050006,
+   "t": 1798872300000,
+   "lv": 0.0553,
+   "close": 0.0566,
+   "vm": 2.11,
+   "tb": 0.426,
+   "atr4": 0.0025558260920837635,
    "simpleAt": null,
    "fullAt": null,
-   "seen": 1798850874608
+   "seen": 1798876198322
   },
   {
-   "id": "LAYER|breakout-result|1798838100000",
-   "coin": "LAYER",
+   "id": "AVNT|breakout-result|1798872300000",
+   "coin": "AVNT",
    "type": "breakout-result",
-   "t": 1798838100000,
-   "of": "LAYER|breakout|1798838100000",
+   "t": 1798872300000,
+   "of": "AVNT|breakout|1798872300000",
    "spike": true,
-   "spikeAt": 1798839000000,
-   "retest": "failed",
-   "seen": 1798850874608
-  },
-  {
-   "id": "1000CHEEMS|retest-skip|1798836300000",
-   "coin": "1000CHEEMS",
-   "type": "retest-skip",
-   "t": 1798836300000,
-   "of": "1000CHEEMS|breakout|1798835400000",
-   "why": "R:R 0.1 to the 4H swing high",
-   "seen": 1798850874608
-  },
-  {
-   "id": "1000CHEEMS|breakout|1798835400000",
-   "coin": "1000CHEEMS",
-   "type": "breakout",
-   "t": 1798835400000,
-   "lv": 0.00028,
-   "close": 0.000281,
-   "vm": 1.24,
-   "tb": 0.508,
-   "atr4": 0.00000912983004573718,
-   "simpleAt": 1798830000000,
-   "fullAt": null,
-   "seen": 1798850874608
-  },
-  {
-   "id": "1000CHEEMS|breakout-result|1798835400000",
-   "coin": "1000CHEEMS",
-   "type": "breakout-result",
-   "t": 1798835400000,
-   "of": "1000CHEEMS|breakout|1798835400000",
-   "spike": true,
-   "spikeAt": 1798838100000,
+   "spikeAt": 1798873200000,
    "retest": "retest",
-   "seen": 1798850874608
+   "seen": 1798876198322
   },
   {
-   "id": "QNT|retest-skip|1798832700000",
-   "coin": "QNT",
-   "type": "retest-skip",
-   "t": 1798832700000,
-   "of": "QNT|breakout|1798831800000",
-   "why": "R:R 1.5 to the 4H swing high",
-   "seen": 1798850874608
-  },
-  {
-   "id": "QNT|breakout|1798831800000",
-   "coin": "QNT",
-   "type": "breakout",
-   "t": 1798831800000,
-   "lv": 126.02,
-   "close": 126.69,
-   "vm": 3.85,
-   "tb": 0.558,
-   "atr4": 2.6472947657400003,
-   "simpleAt": 1798830900000,
-   "fullAt": 1798830900000,
-   "seen": 1798850874608
-  },
-  {
-   "id": "QNT|breakout-result|1798831800000",
-   "coin": "QNT",
-   "type": "breakout-result",
-   "t": 1798831800000,
-   "of": "QNT|breakout|1798831800000",
-   "spike": true,
-   "spikeAt": 1798832700000,
-   "retest": "retest",
-   "seen": 1798850874608
-  },
-  {
-   "id": "QNT|warn-simple|1798830900000",
-   "coin": "QNT",
+   "id": "BOME|warn-simple|1798678800000",
+   "coin": "BOME",
    "type": "warn-simple",
-   "t": 1798830900000,
-   "lv": 126.02,
-   "dist": 0.434,
-   "seen": 1798850874608
-  },
-  {
-   "id": "QNT|warn-full|1798830900000",
-   "coin": "QNT",
-   "type": "warn-full",
-   "t": 1798830900000,
-   "lv": 126.02,
-   "dist": 0.434,
-   "seen": 1798850874608
-  },
-  {
-   "id": "1000CHEEMS|warn-simple|1798830000000",
-   "coin": "1000CHEEMS",
-   "type": "warn-simple",
-   "t": 1798830000000,
-   "lv": 0.00028,
-   "dist": 0.86,
-   "seen": 1798850874608
-  },
-  {
-   "id": "REZ|warn-simple|1798823700000",
-   "coin": "REZ",
-   "type": "warn-simple",
-   "t": 1798823700000,
-   "lv": 0.0026,
-   "dist": 0.962,
-   "seen": 1798850874608
-  },
-  {
-   "id": "REZ|retest-fail|1798774200000",
-   "coin": "REZ",
-   "type": "retest-fail",
-   "t": 1798774200000,
-   "of": "REZ|breakout|1798773300000",
-   "lv": 0.002532,
-   "seen": 1798850874608
-  },
-  {
-   "id": "REZ|breakout|1798773300000",
-   "coin": "REZ",
-   "type": "breakout",
-   "t": 1798773300000,
-   "lv": 0.002532,
-   "close": 0.002545,
-   "vm": 7.1,
-   "tb": 0.695,
-   "atr4": 0.00007103803173695525,
-   "simpleAt": 1798770600000,
-   "fullAt": null,
-   "seen": 1798850874608
-  },
-  {
-   "id": "REZ|warn-simple|1798770600000",
-   "coin": "REZ",
-   "type": "warn-simple",
-   "t": 1798770600000,
-   "lv": 0.002532,
-   "dist": 0.69,
-   "seen": 1798850874608
-  },
-  {
-   "id": "WIN|breakout-result|1798754400000",
-   "coin": "WIN",
-   "type": "breakout-result",
-   "t": 1798754400000,
-   "of": "WIN|breakout|1798754400000",
-   "spike": false,
-   "spikeAt": null,
-   "retest": "failed",
-   "seen": 1798850874608
-  },
-  {
-   "id": "REZ|retest-fail|1798722000000",
-   "coin": "REZ",
-   "type": "retest-fail",
-   "t": 1798722000000,
-   "of": "REZ|breakout|1798721100000",
-   "lv": 0.002487,
-   "seen": 1798850874608
-  },
-  {
-   "id": "REZ|breakout|1798721100000",
-   "coin": "REZ",
-   "type": "breakout",
-   "t": 1798721100000,
-   "lv": 0.002487,
-   "close": 0.002492,
-   "vm": 7.53,
-   "tb": 0.543,
-   "atr4": 0.00006638432366236016,
-   "simpleAt": 1798697700000,
-   "fullAt": null,
-   "seen": 1798850874608
-  },
-  {
-   "id": "REZ|breakout-result|1798721100000",
-   "coin": "REZ",
-   "type": "breakout-result",
-   "t": 1798721100000,
-   "of": "REZ|breakout|1798721100000",
-   "spike": true,
-   "spikeAt": 1798773300000,
-   "retest": "failed",
-   "seen": 1798850874608
-  },
-  {
-   "id": "REZ|warn-simple|1798697700000",
-   "coin": "REZ",
-   "type": "warn-simple",
-   "t": 1798697700000,
-   "lv": 0.002487,
-   "dist": 0.831,
-   "seen": 1798850874608
-  },
-  {
-   "id": "TRX|warn-full|1798681500000",
-   "coin": "TRX",
-   "type": "warn-full",
-   "t": 1798681500000,
-   "lv": 0.2877,
-   "dist": 0.784,
-   "seen": 1798850874608
+   "t": 1798678800000,
+   "lv": 0.000468,
+   "dist": 0.8,
+   "seen": 1798876198322
   }
  ],
  "pings": {
@@ -3915,43 +3731,103 @@
    "win": 8
   },
   "since": "2026-11-27T15:05:23.230Z",
-  "coins": 135,
+  "coins": 133,
   "watchlistCoins": 42,
   "live": {
    "watchlist": {
-    "pings": 2163,
-    "open": 2,
-    "followed": 64,
-    "hitRate": 0.0296,
-    "spikes": 110,
-    "caught": 55,
-    "caughtShare": 0.5,
+    "pings": 2169,
+    "open": 0,
+    "followed": 65,
+    "hitRate": 0.03,
+    "spikes": 111,
+    "caught": 56,
+    "caughtShare": 0.5045,
     "leadMin": 45
    }
   },
   "last20Days": {
    "watchlist": {
-    "pings": 1165,
+    "pings": 1166,
     "followed": 34,
     "hitRate": 0.0292,
-    "chance": 0.0043,
-    "spikes": 45,
-    "caught": 27,
-    "caughtShare": 0.6,
+    "chance": 0.0044,
+    "spikes": 46,
+    "caught": 28,
+    "caughtShare": 0.6087,
     "leadMin": 30
    },
    "all": {
-    "pings": 4095,
-    "followed": 180,
-    "hitRate": 0.044,
-    "chance": 0.0064,
-    "spikes": 217,
-    "caught": 148,
-    "caughtShare": 0.682,
+    "pings": 3990,
+    "followed": 164,
+    "hitRate": 0.0411,
+    "chance": 0.0062,
+    "spikes": 204,
+    "caught": 134,
+    "caughtShare": 0.6569,
     "leadMin": 45
    }
   },
   "recent": [
+   {
+    "id": "FTT|ping|1798862400000",
+    "coin": "FTT",
+    "wl": true,
+    "type": "ping",
+    "t": 1798862400000,
+    "price": 0.1323,
+    "r": 0.0161,
+    "vm": 2.89,
+    "buy": 0.947,
+    "aboveVwap": true,
+    "above16": false,
+    "confirmed": false,
+    "seen": 1798876198322
+   },
+   {
+    "id": "FTT|ping|1798856100000",
+    "coin": "FTT",
+    "wl": true,
+    "type": "ping",
+    "t": 1798856100000,
+    "price": 0.1321,
+    "r": 0.013,
+    "vm": 5.6,
+    "buy": 0.921,
+    "aboveVwap": true,
+    "above16": false,
+    "confirmed": false,
+    "seen": 1798876198322
+   },
+   {
+    "id": "ILV|ping|1798853400000",
+    "coin": "ILV",
+    "wl": true,
+    "type": "ping",
+    "t": 1798853400000,
+    "price": 1.85,
+    "r": 0.0076,
+    "vm": 2.5,
+    "buy": 0.737,
+    "aboveVwap": true,
+    "above16": false,
+    "confirmed": false,
+    "seen": 1798876198322
+   },
+   {
+    "id": "INIT|ping|1798852500000",
+    "coin": "INIT",
+    "wl": true,
+    "type": "ping",
+    "t": 1798852500000,
+    "price": 0.19496,
+    "r": 0.0304,
+    "vm": 5.96,
+    "buy": 0.906,
+    "aboveVwap": true,
+    "above16": false,
+    "confirmed": false,
+    "seen": 1798876198322
+   },
    {
     "id": "INIT|ping|1798846200000",
     "coin": "INIT",
@@ -4296,96 +4172,6 @@
     "above16": false,
     "confirmed": false,
     "seen": 1798802529547
-   },
-   {
-    "id": "LDO|ping|1798785900000",
-    "coin": "LDO",
-    "wl": true,
-    "type": "ping",
-    "t": 1798785900000,
-    "price": 0.2215,
-    "r": 0.011,
-    "vm": 3.37,
-    "buy": 0.423,
-    "aboveVwap": true,
-    "above16": true,
-    "confirmed": false,
-    "seen": 1798802529547
-   },
-   {
-    "id": "ENA|ping|1798785000000",
-    "coin": "ENA",
-    "wl": true,
-    "type": "ping",
-    "t": 1798785000000,
-    "price": 0.1216,
-    "r": 0.0091,
-    "vm": 2.33,
-    "buy": 0.679,
-    "aboveVwap": true,
-    "above16": false,
-    "confirmed": false,
-    "seen": 1798802529547
-   },
-   {
-    "id": "DASH|ping|1798772400000",
-    "coin": "DASH",
-    "wl": true,
-    "type": "ping",
-    "t": 1798772400000,
-    "price": 33.93,
-    "r": 0.0095,
-    "vm": 2.26,
-    "buy": 0.867,
-    "aboveVwap": true,
-    "above16": true,
-    "confirmed": true,
-    "seen": 1798802529547
-   },
-   {
-    "id": "SAHARA|ping|1798768800000",
-    "coin": "SAHARA",
-    "wl": true,
-    "type": "ping",
-    "t": 1798768800000,
-    "price": 0.00399,
-    "r": 0.0257,
-    "vm": 12.79,
-    "buy": 0.605,
-    "aboveVwap": true,
-    "above16": true,
-    "confirmed": true,
-    "seen": 1798771802055
-   },
-   {
-    "id": "FTT|ping|1798767900000",
-    "coin": "FTT",
-    "wl": true,
-    "type": "ping",
-    "t": 1798767900000,
-    "price": 0.1346,
-    "r": 0.0205,
-    "vm": 7.12,
-    "buy": 0.935,
-    "aboveVwap": true,
-    "above16": true,
-    "confirmed": true,
-    "seen": 1798771802055
-   },
-   {
-    "id": "SAHARA|ping|1798765200000",
-    "coin": "SAHARA",
-    "wl": true,
-    "type": "ping",
-    "t": 1798765200000,
-    "price": 0.00388,
-    "r": 0.0184,
-    "vm": 4.05,
-    "buy": 0.67,
-    "aboveVwap": true,
-    "above16": true,
-    "confirmed": true,
-    "seen": 1798771802055
    }
   ]
  }
